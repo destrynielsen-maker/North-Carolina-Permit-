@@ -15,6 +15,10 @@ Field schema verification does not prove live query success or record accuracy.
 
 Four Brunswick project/permit pairs (701993/1000, 701929/1000, 701925/1000, and 701833/1000) matched the county's [monthly archive](https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Monthly_Permit_Locations/FeatureServer/0) and active permit layer on issue date and active status. The archive and live layer share a county publisher. The `EstimatedRetailValue` field is shown as the county estimate, and size is labeled as reported area under roof. The source does not establish a prime contractor.
 
+[Cary development plans](https://data.carync.gov/explore/assets/developments/) and [building permit applications](https://data.carync.gov/explore/assets/permit-applications/) are collected in a separate planning pipeline. The town documents that one building application can produce multiple permits. Approval of a site or subdivision plan is shown with the town's approval evidence. Proposed lots and units stay outside issuance and construction counts.
+
+[Johnston County's issued-by-date report](https://www.johnstonnc.gov/insp/content.cfm?pageid=92) provides the issuance date, work type, site address, subdivision, cost, area and contractor role. Its [permit-number lookup](https://www.johnstonnc.gov/insp/content.cfm?pageid=86) uses a search form. The collector reads the county's published CSV exports by residential work type and uses a bounded set of date-of-issuance reports to check cost, square footage, and completion. It links to the exact permit-number results. Conflicting results are held. Contractor fields can contain trade contractors, so the collector leaves the builder role blank.
+
 ## Chunk 7 investigation: additional sources (not live)
 
 | Area | Official evidence | Status | Hold reason |

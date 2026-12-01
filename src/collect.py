@@ -84,6 +84,7 @@ SOURCES = [
         'units': 'DWELLING_UNITS', 'square_feet_field': 'SQFT_FLOOR',
         'completion': 'CO_SIGNOFF_DATE', 'contractor_role': 'Contractor (Durham issued-building report)',
         'days': 120, 'freshness_days': 62, 'check_interval_hours': 22, 'report_source': True,
+        'collector': 'durham_reports', 'report_issue_status': 'Issued in monthly report',
         'validation': 'Monthly City-County issued-building reports matched by permit and issue date to Durham GIS',
     },
     {
@@ -109,6 +110,19 @@ SOURCES = [
         'id': 'wake', 'name': 'Wake County', 'enabled': False,
         'url': 'https://maps.wake.gov/arcgis/rest/services/Inspections/Building_Permits/MapServer/0',
         'reason': 'Legacy GIS returns service not found. A current official export and issuer/overlap checks are needed.',
+    },
+    {
+        'id': 'johnston', 'name': 'Johnston County', 'enabled': True,
+        'url': 'https://www.johnstonnc.gov/insp/Worktypelookup.cfm',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['work'], 'work_fields': ['construction_type'],
+        'description_fields': ['work'], 'contractor': None,
+        'valuation': 'amount', 'address_fields': ['address'],
+        'units': None, 'square_feet_field': 'area', 'completion': 'completion',
+        'days': 75, 'freshness_days': 30, 'check_interval_hours': 22,
+        'report_source': True, 'collector': 'johnston_reports',
+        'report_issue_status': 'Issued in county date report',
+        'validation': 'Official issued-by-work-type exports with bounded detail checks; GC role unavailable',
     },
 ]
 
@@ -399,7 +413,7 @@ def opportunity(record, today):
     builder_points = 15 if record.get('contractor') and record.get('contractor_role') else 0
     channels = 5 if builder_points and (record.get('contractor_phone') or record.get('contractor_email')) else 0
     if record.get('report_status_only'):
-        stage = 'Issued in monthly report · verify current status'
+        stage = 'Issued in agency report · verify current status'
     elif has_inspection:
         stage = 'Inspection reported · confirm remaining scope'
     elif age <= 30:
@@ -432,7 +446,7 @@ def normalize(a, source, today=None):
     status = str(value(a, source['status']) or '').strip()
     report_status_only = not status and source.get('report_source', False)
     if report_status_only:
-        status = 'Issued in monthly report'
+        status = source['report_issue_status']
     if BAD_STATUS.search(status):
         return None
     kind = category(a, source)
@@ -486,8 +500,9 @@ def normalize(a, source, today=None):
         'project_contact': source_contact(a, 'PROJECT_CONTACT') if is_new_hanover else '',
         'project_number': source_contact(a, 'projnum') if is_mecklenburg else project_number,
         'permit_reference': f'{project_number} / {number}' if is_brunswick else number,
-        'subdivision': source_contact(a, 'subdiv') if is_mecklenburg else '',
-        'lot': source_contact(a, 'corlotid') if is_raleigh else '',
+        'subdivision': source_contact(a, 'subdiv') if is_mecklenburg else source_contact(a, 'subdivision')
+        if source['id'] == 'johnston' else '',
+        'lot': source_contact(a, 'corlotid') if is_raleigh else source_contact(a, 'lot'),
         'parcel_number': (
             source_contact(a, 'parcelnum') if is_mecklenburg
             else source_contact(a, 'PID') if is_new_hanover
@@ -588,12 +603,16 @@ def collect(source, today=None, diagnostics=None):
     Pagination cap errors rather than falsely claiming a complete scan.
     """
     today = today or dt.datetime.now(dt.timezone.utc).date()
-    if source.get('report_source'):
-        from durham_reports import collect_durham
-        scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
+    if source.get('collector') in ('durham_reports', 'johnston_reports'):
+        if source['collector'] == 'durham_reports':
+            from durham_reports import collect_durham
+            scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
+        else:
+            from johnston_reports import collect_johnston
+            scanned_rows, scanned, report_details = collect_johnston(today, issue_date, source['days'], source.get('prior_records', {}))
         rows = [record for attributes in scanned_rows if (record := normalize(attributes, source, today))]
         if diagnostics is not None:
-            diagnostics.update(scanned=scanned, qualified=len(rows), joined_report_records=len(scanned_rows),
+            diagnostics.update(scanned=scanned, qualified=len(rows), screened_input_rows=len(scanned_rows),
                                **report_details)
         return rows, scanned
     info = get(source['url'], {'f': 'json'})
@@ -816,7 +835,8 @@ def main():
                           newest_raw_issue_date=latest_previous)
             try:
                 source_diag = {}
-                rows, scanned = collect(source, today=today, diagnostics=source_diag)
+                collection_source = dict(source, prior_records=saved) if source.get('id') == 'johnston' else source
+                rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}
                 latest = source_diag.get('newest_raw_issue_date')
