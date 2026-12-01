@@ -16,6 +16,7 @@ APPLICATIONS = 'permit-applications'
 PAGE_SIZE = 100
 MAX_PAGES = 12
 WINDOW_DAYS = 365
+CARY_SCHEMA_VERSION = 3
 CHATHAM_SUBDIVISIONS = ('https://gisservices.chathamcountync.gov/opendataagol/rest/services/'
                         'Cadastral/Chatham_Subdivisions/MapServer/0')
 
@@ -115,7 +116,7 @@ def normalize_application(row, today):
         'source_record_url': evidence_url(APPLICATIONS, 'permitnum', number),
     }
     certificate = issue_date(row.get('coissueddate'))
-    if (certificate and max(applied, today - dt.timedelta(days=120)) <= certificate <= today
+    if (certificate and applied <= certificate <= today
             and row.get('jurisdiction') == 'TC' and row.get('statuscurrentmapped') in ('Occupancy', 'Permit Finaled')):
         record.update(
             record_stage='construction_certificate',
@@ -127,7 +128,6 @@ def normalize_application(row, today):
 
 def collect_cary(today):
     date_filter = f"date'{today - dt.timedelta(days=WINDOW_DAYS)}'"
-    certificate_filter = f"date'{today - dt.timedelta(days=120)}'"
     developments = read_cary(DEVELOPMENTS, (
         f"(actiondate >= {date_filter} or applicationdate >= {date_filter}) and reviewtype = 'New plan'"
     ), (
@@ -136,7 +136,7 @@ def collect_cary(today):
         'totalunits', 'totalsqft', 'last_edited_date',
     ))
     applications = read_cary(APPLICATIONS, (
-        f"(applieddate >= {date_filter} or coissueddate >= {certificate_filter}) "
+        f"(applieddate >= {date_filter} or coissueddate >= {date_filter}) "
         "and permittypemapped = 'Building' and workclassmapped = 'New' "
         "and permittype IN ('B101','B102','B103','B104','B105')"
     ), (
@@ -205,7 +205,7 @@ def main():
         records = [record for record in previous.get('records', []) if record.get('jurisdiction') == jurisdiction]
         last_attempt = prior.get('last_attempt_utc')
         fresh_check = last_attempt and now - dt.datetime.fromisoformat(last_attempt) < dt.timedelta(hours=interval)
-        schema_current = jurisdiction != 'Cary' or prior.get('schema_version') == 2
+        schema_current = jurisdiction != 'Cary' or prior.get('schema_version') == CARY_SCHEMA_VERSION
         if not (prior.get('state') == 'collected' and fresh_check and schema_current):
             status['last_attempt_utc'] = now.isoformat()
             try:
@@ -216,7 +216,7 @@ def main():
                     records = latest
                 status.update(state='collected', last_success_utc=now.isoformat(), detail=None)
                 if jurisdiction == 'Cary':
-                    status['schema_version'] = 2
+                    status['schema_version'] = CARY_SCHEMA_VERSION
             except Exception as exc:
                 status.update(state='retained', detail=str(exc)[:250])
         period_ends = [record['report_period_end'] for record in records if record.get('report_period_end')]
