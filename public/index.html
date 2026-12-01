@@ -24,7 +24,7 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <header><h1>North Carolina Construction Intelligence</h1><p>Publicly issued new construction · builder intelligence · permit opportunities</p></header>
 <main>
 <div class="metrics">
-  <div class="metric"><strong id="total">—</strong><span>Current screened permits</span></div>
+  <div class="metric"><strong id="total">—</strong><span>Matching current permits</span></div>
   <div class="metric"><strong id="archived">—</strong><span>Historic Charlotte snapshot</span></div>
   <div class="metric"><strong id="sf">—</strong><span>Single-family</span></div>
   <div class="metric"><strong id="mf">—</strong><span>Multifamily</span></div>
@@ -32,17 +32,18 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 </div>
 <section class="panel">
 <h2>Construction opportunities</h2>
-<p class="muted">Click a permit number for a sales-friendly project page with builder details and contacts when provided by the agency. Original GIS sources and official city permit pages are in the next column. These are screened public-record opportunities, not independently verified leads. Mecklenburg County records collected before the commercial-use pause are marked historic and excluded from the default current view.</p>
+<p class="muted">Click a permit number for a sales-friendly project page with builder details and contacts when provided by the agency. Original GIS sources and official city permit pages are in the next column. Each permit shows its verification status. Mecklenburg County records collected before the commercial-use pause are marked historic and excluded from the default current view.</p>
 <div class="filters">
-<select id="freshness" title="Choose current or archived permit records"><option value="current">Current collections</option><option value="all">Include historic Charlotte</option><option value="historic">Historic Charlotte only</option></select>
+<select id="freshness" title="Choose current or archived permit records"><option value="current">Current collections</option><option value="completed">Final inspection, completed or closed</option><option value="retained">Historical and retained permits</option><option value="historic">Historic Charlotte only</option><option value="all">All records</option></select>
 <input id="search" placeholder="Search builder, permit, address or project">
 <select id="type"><option value="">All types</option><option>Single Family</option><option>Multifamily</option><option>Commercial</option></select>
 <select id="jur"><option value="">All jurisdictions</option></select>
-<select id="days"><option value="365">Past year</option><option value="90">90 days</option><option value="30">30 days</option><option value="7">7 days</option></select>
+<select id="days"><option value="">All issuance dates</option><option value="365">Past year</option><option value="90">90 days</option><option value="30">30 days</option><option value="7">7 days</option></select>
 <select id="score"><option value="0">All scores</option><option value="40">40+</option><option value="60">60+</option><option value="80">80+</option></select>
 <select id="contact" title="Filter by source-published builder contact details"><option value="">All contact availability</option><option value="any">Has phone or email</option><option value="phone">Has phone</option><option value="email">Has email</option></select>
 <select id="builderStatus" title="Filter permits by whether a builder was listed in the official feed"><option value="">All builder records</option><option value="listed">Builder listed</option><option value="missing">Builder missing — research</option></select>
-<button id="export">Export CSV</button>
+<button id="top" type="button">Top opportunities</button>
+<button id="export" type="button">Export CSV</button>
 </div>
 <div class="scroller"><table><thead><tr>
 <th data-key="issued_date">Issued ↕</th><th data-key="score">Score ↕</th><th>Type</th><th>Jurisdiction</th><th>Address / Description</th><th>Builder</th><th data-key="valuation">Value ↕</th><th>Permit details</th><th>Official source</th>
@@ -66,9 +67,10 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <p class="muted"><a href="data/chunk13_review_queue.json" target="_blank" rel="noopener noreferrer">Complete review queue and source evidence</a> · <a href="data/chunk14_validation.json" target="_blank" rel="noopener noreferrer">GIS consistency audit</a> · <a href="data/review_status.json" target="_blank" rel="noopener noreferrer">Curated review status</a> · <a href="data/release_readiness.json" target="_blank" rel="noopener noreferrer">Release blockers</a></p>
 </section>
 <section class="panel" style="margin-top:18px">
-<h2>Source status</h2><p class="muted" id="checked">No live source check has been confirmed.</p><div id="sources" class="muted"></div>
+<h2>Source status</h2><p class="muted" id="checked">Loading source freshness…</p><div id="sources" class="muted"></div>
+<p><a href="data/diagnostics.json">Source diagnostics</a> · <a href="data/record_verifications.json" id="permitAudit" hidden>Official permit spot checks</a></p>
 <h3>Additional county research (not included in permit totals)</h3>
-<p class="muted">Wake and Brunswick remain on hold. Use official public search sites to check individual permits. The Wake GIS link host is legacy; do not treat it as a verified direct permit page. These links open a search or portal—not an automatically verified record.</p>
+<p class="muted">Wake and Brunswick research samples are reviewed separately from the production collection. Use official public search sites to check individual permits. The Wake GIS link host is legacy; do not treat it as a verified direct permit page. These links open a search or portal—not an automatically verified record.</p>
 <p><a href="https://wakecountync-energovpub.tylerhost.net/apps/selfservice" target="_blank" rel="noopener noreferrer">Wake County public permit search</a>
  · <a href="https://bcpp.brunswickcountync.gov/" target="_blank" rel="noopener noreferrer">Brunswick permit portal</a>
  · <a href="https://brunswickcountync.gov/195/Permit-Reports" target="_blank" rel="noopener noreferrer">Brunswick new-home records</a>
@@ -80,7 +82,8 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 (function(){
 var all=[],order="issued_date",dir=-1;
 function el(id){return document.getElementById(id)}
-function money(n){return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n||0)}
+function money(n){return n == null ? "Not reported" : new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n)}
+function isCurrent(p){return !p.collection_mode||p.collection_mode==="current_scan"}
 function verificationIssueUrl(p){
  // This drafts an issue for a human reviewer; it does not verify a permit.
  function safe(v){return String(v==null?"":v).replace(/[<>\r\n]/g," ").slice(0,240)}
@@ -140,21 +143,23 @@ function filtered(){
  return all.filter(function(p){
   var hasPhone=!!String(p.contractor_phone||"").trim();
   var hasEmail=!!String(p.contractor_email||"").trim();
-  var archived=p.collection_mode==="historic_snapshot";
-  return (freshness==="all"||(freshness==="historic"&&archived)||(freshness==="current"&&!archived))
+  var archived=p.collection_mode==="historic_snapshot", current=isCurrent(p);
+  var closed=["completed","closed","final_inspection"].includes(p.record_stage);
+  return (freshness==="all"||(freshness==="historic"&&archived)||(freshness==="current"&&current&&!closed)
+   ||(freshness==="completed"&&closed)||(freshness==="retained"&&!current&&!archived))
    &&(!contact||(contact==="any"&&(hasPhone||hasEmail))||(contact==="phone"&&hasPhone)||(contact==="email"&&hasEmail))
    &&(!builderStatus||(builderStatus==="listed"&&!!String(p.contractor||"").trim())||
          (builderStatus==="missing"&&!String(p.contractor||"").trim()))
    &&(!kind||p.category===kind)&&(!j||p.jurisdiction===j)&&Number(p.score)>=score
-   &&(now-Date.parse(p.issued_date+"T12:00:00Z"))/86400000<=days
+   &&(!days||Math.floor((now-Date.parse(p.issued_date+"T00:00:00Z"))/86400000)<=days)
    &&[p.address,p.contractor,p.contractor_dba,p.contractor_license,
       p.contractor_phone,p.contractor_email,p.project_name,p.project_number,
       p.description,p.permit_number,p.jurisdiction].join(" ").toLowerCase().includes(q);
- }).sort(function(a,b){return ((a[order]>b[order])?1:(a[order]<b[order])?-1:0)*dir});
+ }).sort(function(a,b){return (((a[order]>b[order])?1:(a[order]<b[order])?-1:0)*dir)||b.issued_date.localeCompare(a.issued_date)||a.id.localeCompare(b.id)});
 }
 function render(){
  var data=filtered(),tbody=el("rows");tbody.textContent="";
- el("total").textContent=data.filter(function(p){return p.collection_mode!=="historic_snapshot"}).length;
+ el("total").textContent=data.filter(function(p){return isCurrent(p)}).length;
  el("archived").textContent=all.filter(function(p){return p.collection_mode==="historic_snapshot"}).length;
  el("sf").textContent=data.filter(function(p){return p.category==="Single Family"}).length;
  el("mf").textContent=data.filter(function(p){return p.category==="Multifamily"}).length;
@@ -167,6 +172,10 @@ function render(){
    var archive=document.createElement("div");archive.className="muted";
    archive.textContent="HISTORIC SNAPSHOT — not refreshed after "+String(p.snapshot_as_of_utc||"2026-11-12").slice(0,10)+"; current status unconfirmed";
    description.appendChild(archive);
+  }
+  if(p.collection_mode!=="historic_snapshot"&&p.purchasing_stage){
+   var stage=document.createElement("div");stage.className="muted";stage.textContent=p.purchasing_stage;
+   description.appendChild(stage);
   }
   var builderCell=textCell(tr,p.contractor||"Not listed");
   if(!p.contractor&&p.jurisdiction==="Mecklenburg County / Charlotte"){
@@ -206,7 +215,7 @@ function render(){
  });
 }
 function exportCsv(){
- var cols=["issued_date","score","category","jurisdiction","address","contractor","valuation","permit_number","description","project_name","project_number","subdivision","parcel_number","square_feet","stories","heated_square_feet","unheated_square_feet","contractor_phone","contractor_email","contractor_license","collection_mode","snapshot_as_of_utc","lead_verification_status","sales_detail_url","official_source_navigation_url","permit_detail_url","source_record_url","source_url"];
+ var cols=["issued_date","application_date","last_inspection_date","completion_date","record_stage","purchasing_stage","score","category","jurisdiction","address","contractor","contractor_role","valuation","permit_number","description","project_name","project_number","subdivision","lot","project_phase","parcel_number","square_feet","housing_units","stories","heated_square_feet","unheated_square_feet","contractor_phone","contractor_email","contractor_license","collection_mode","snapshot_as_of_utc","first_seen_utc","last_seen_utc","lead_verification_status","record_verification_url","sales_detail_url","official_source_navigation_url","permit_detail_url","source_record_url","source_url"];
  // Government-supplied text may be interpreted as a formula by Excel or Sheets.
  // Prefix dangerous leading formula operators, including after whitespace.
  function quote(x){
@@ -217,7 +226,9 @@ function exportCsv(){
  var rows=filtered(),historicOnly=rows.length>0&&rows.every(function(p){return p.collection_mode==="historic_snapshot"});
  if(!rows.length){el("empty").textContent="No matching permits to export. Adjust filters and try again.";return;}
  var lines=[cols.map(quote).join(",")].concat(rows.map(function(p){return cols.map(function(k){
-  if(k==="lead_verification_status")return quote(p.collection_mode==="historic_snapshot"?"HISTORIC SNAPSHOT - NOT A CURRENT LEAD":"SCREENED PUBLIC RECORD - NOT INDEPENDENTLY VERIFIED");
+  if(k==="lead_verification_status")return quote(p.collection_mode==="historic_snapshot"?"HISTORIC SNAPSHOT - NOT A CURRENT LEAD":
+    p.verification_status==="official_record_spot_checked"?"OFFICIAL RECORD SPOT-CHECKED":
+    "SCREENED PUBLIC RECORD - NOT INDEPENDENTLY VERIFIED");
   if(k==="sales_detail_url")return quote(new URL(detailUrl(p),location.href).href);
   if(k==="official_source_navigation_url")return quote(p.collection_mode==="historic_snapshot"
    ?"https://maps.mecklenburgcountync.gov/openmapping/data.html"
@@ -231,7 +242,10 @@ function exportCsv(){
 ["search","type","jur","days","score","contact","builderStatus","freshness"].forEach(function(id){el(id).addEventListener("input",render)});
 document.querySelectorAll("th[data-key]").forEach(function(th){th.addEventListener("click",function(){var key=th.dataset.key;dir=(key===order)?-dir:-1;order=key;render()})});
 el("export").addEventListener("click",exportCsv);
-fetch("data/builder_rankings.json").then(function(r){
+el("top").addEventListener("click",function(){
+ el("freshness").value="current";el("days").value="90";el("score").value="60";order="score";dir=-1;render();
+});
+fetch("data/builder_rankings.json",{cache:"no-cache"}).then(function(r){
  if(!r.ok)throw Error("Builder rankings unavailable");
  return r.json();
 }).then(function(report){
@@ -371,22 +385,37 @@ Promise.all([
 }).catch(function(){el("countyReviewNotice").textContent="Research queue not yet available. Main permit dashboard is unaffected.";});
 
 Promise.all([
- fetch("data/permits.json").then(function(r){if(!r.ok)throw Error("Permit data missing");return r.json()}),
- fetch("data/sources.json").then(function(r){if(!r.ok)throw Error("Source data missing");return r.json()})
+ fetch("data/permits.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw Error("Permit data missing");return r.json()}),
+ fetch("data/sources.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw Error("Source data missing");return r.json()})
 ]).then(function(data){
  all=data[0];var info=data[1],names=[...new Set(all.map(function(p){return p.jurisdiction}))].sort();
  names.forEach(function(n){el("jur").add(new Option(n,n))});
- el("checked").textContent="Last source check: "+(info.last_checked_utc||"not run")+" · Record verification pending.";
+ var checkAge=(Date.now()-Date.parse(info.last_checked_utc))/3600000;
+ el("checked").textContent="Last pipeline check · "+(info.last_checked_utc||"Unavailable")+
+   (checkAge>18?" · Update overdue":"");
+ if(info.official_spot_checks)el("permitAudit").hidden=false;
  (info.sources||[]).forEach(function(s){
   var div=document.createElement("div");div.className="source";
   var b=document.createElement("strong");b.textContent=s.name+": ";div.appendChild(b);
-  div.appendChild(document.createTextNode(s.state+" · "+(s.qualified||0)+" current screened"+(s.archived_count?" · "+s.archived_count+" historic as of "+String(s.snapshot_as_of_utc||"").slice(0,10):"")+" · "+(s.detail||"")));
+  var counts=s.archived_count?s.archived_count+" archived as of "+String(s.snapshot_as_of_utc||"").slice(0,10):
+   (s.qualified||0)+" current / "+(s.scanned||0)+" scanned"+
+   (s.retained_count?" · "+s.retained_count+" retained":"");
+  div.appendChild(document.createTextNode(s.state+" · "+counts+" · "+(s.detail||"")));
+  if(s.last_attempt_utc){
+   var timeline=document.createElement("div");
+   timeline.textContent="Last usable scan "+(s.last_success_utc||"unavailable")+
+    " · Latest source issuance "+(s.scan_newest_raw_issue_date||s.newest_raw_issue_date||"unavailable")+
+    (s.upstream_data_edit_date?" · Source data edited "+s.upstream_data_edit_date:"")+
+    (typeof s.new_permits==="number"?" · "+s.new_permits+" first seen in this scan":"")+
+    (s.matched_official_spot_checks?" · "+s.matched_official_spot_checks+" spot-checked":"");
+   div.appendChild(timeline);
+  }
   var link=document.createElement("a");
   link.href=s.collection_mode==="historic_snapshot"?"https://maps.mecklenburgcountync.gov/openmapping/data.html":s.source_url;
   link.target="_blank";link.rel="noopener noreferrer";
   link.textContent=s.collection_mode==="historic_snapshot"?" official download catalog":" official source";
   div.appendChild(link);el("sources").appendChild(div);
- });render();
+ });el("days").value="365";render();
 }).catch(function(e){el("empty").textContent="Collector has not provided data yet: "+e.message});
 })();
 </script>

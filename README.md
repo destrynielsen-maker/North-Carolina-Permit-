@@ -13,7 +13,7 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | Wake County | Paused | Need to validate schema and Raleigh overlap |
 | Durham | Paused | Existing active permit layer lacks issue dates |
 
-**Records are screened candidates**, not individually verified permits or statewide coverage. Current scheduled collection covers Raleigh, New Hanover County, and Greensboro. The previous Mecklenburg data is preserved only as a dated historical snapshot. Record-level issuance and classification verification remains pending.
+**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, and Greensboro. Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
 
 ## Local development
 
@@ -32,6 +32,13 @@ The [permit refresh workflow](.github/workflows/permits.yml) runs on pushes to `
 Dashboard URL (after successful deployment): https://destrynielsen-maker.github.io/North-Carolina-Permit-/
 
 Every successful refresh writes `public/data/diagnostics.json`, aggregated work types, permit types, statuses, and rejection reasons to diagnose undercounting. These aggregate diagnostics contain no rejected permit addresses.
+
+Source health reports the last attempt, last usable scan, most recent source issuance, and counts of first-seen records. A successful HTTP request does not refresh a source's issuance date. Records missing from a scan, retained after a failure, or held in the Mecklenburg snapshot remain accessible through their permit links and historical filters. They stay out of the current opportunities and feeds.
+
+The recent feeds use official issue dates and link to the sales detail page. Each item retains an official source reference. Top Opportunities ranks recently issued projects by recency, source-reported construction progress, project size or valuation, and listed contractor information. Completed and closed permits and records with a final inspection have their own filter. The purchasing-stage indicators describe the evidence available for outreach timing.
+
+The [December 1 official-record spot checks](public/data/record_verifications.json) cover four permits each for Raleigh, Greensboro, and New Hanover County. The check compares permit number, issue date, construction classification, contractor field, address, issuing-agency status, and valuation. A spot-check status applies only to the labeled record fields. It does not certify a contractor license or establish purchase commitments.
+
 
 Chunk 6 also adds a **non-destructive** `public/data/overlap_audit.json` for exact cross-source permit-number collisions (no automatic merges), and safely consolidates contractor spelling, punctuation and license-label variants in builder rollups while retaining original aliases. Wake County remains disabled until its issuer and duplicate coverage are confirmed.
 
@@ -63,7 +70,7 @@ The [Chunk 12 validation report](docs/CHUNK_12_VALIDATION.md) describes the safe
 
 The dashboard includes a separate **County research queue — NOT published leads** table. It shows a bounded set of Wake and Brunswick candidate permit numbers with government GIS exact-permit queries plus the current official public search sites. It does not convert older Wake links into unverified new portal deep links or assign Brunswick subcontractors as primary homebuilders.
 
-The queue is created in `public/data/chunk13_review_queue.json` by `src/review_chunk13.py` when the workflow runs successfully. All rows have `included_in_sales_leads=false` and require separate manual issuer, date and prime-builder verification. The active dashboard and RSS continue to use the existing four verified-for-collection (not individually audited) GIS sources. See [Chunk 13 notes](docs/CHUNK_13_VALIDATION.md).
+The queue is created in `public/data/chunk13_review_queue.json` by `src/review_chunk13.py` when the workflow runs successfully. All rows have `included_in_sales_leads=false` and require separate manual issuer, date and prime-builder verification. The production dashboard and RSS draw current permits from the enabled sources. See [Chunk 13 notes](docs/CHUNK_13_VALIDATION.md).
 
 ## Chunk 15 — manual verification issue drafts
 

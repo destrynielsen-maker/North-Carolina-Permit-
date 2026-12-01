@@ -6,6 +6,7 @@ queries still need validation. Do not equate a screened permit with a certified 
 from __future__ import annotations
 
 import datetime as dt
+from email.utils import format_datetime
 from collections import Counter
 import json
 import pathlib
@@ -18,6 +19,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / 'public' / 'data'
 MAX_PAGES = 40
 DAYS_TO_KEEP = 365
+RECENT_FEED_DAYS = 90
+SITE_URL = "https://destrynielsen-maker.github.io/North-Carolina-Permit-/"
 
 SOURCES = [
     {
@@ -29,7 +32,9 @@ SOURCES = [
         'description_fields': ['proposedworkdescription', 'description', 'perm_comments', 'proposeduse'],
         'contractor': 'contractorcompanyname', 'valuation': 'estprojectcost',
         'address_fields': ['originaladdress1', 'originalcity', 'originalstate'],
-        'units': 'housingunitstotal', 'days': 180,
+        'units': 'housingunitstotal', 'days': 180, 'freshness_days': 14,
+        'applied': 'applieddate', 'completion': 'coissueddate',
+        'contractor_role': 'Contractor company (Raleigh permit)',
         'validation': 'published field schema confirmed; record-level verification pending',
     },
     {
@@ -38,8 +43,10 @@ SOURCES = [
         'date': 'ISSUE_DATE', 'number': 'PERMIT_NUMBER', 'status': 'PERMIT_STATUS',
         'type_fields': ['PERMIT_TYPE'], 'work_fields': ['WORK_CLASS'],
         'description_fields': ['DESCRIPTION', 'PROJECT'], 'contractor': 'GENERAL_CONTRACTOR',
-        'valuation': 'VALUATION', 'address_fields': ['NUMBER', 'STREET', 'TYPE', 'CITY', 'STATE'],
-        'units': None, 'days': 365,
+        'valuation': 'VALUATION', 'address_fields': ['NUMBER', 'SUBNUM', 'STREET', 'TYPE', 'DIR', 'UNIT', 'CITY', 'STATE', 'ZIPCODE'],
+        'units': None, 'days': 365, 'freshness_days': 45,
+        'applied': 'APPLICATION_DATE', 'inspection': 'LAST_INSPECTION_DATE', 'completion': 'FINALED_DATE',
+        'contractor_role': 'General contractor (county permit)',
         'validation': 'published field schema confirmed; record-level verification pending; monthly refresh',
     },
     {
@@ -63,7 +70,8 @@ SOURCES = [
         'work_fields': ['ApplicationType'],
         'description_fields': ['Description'], 'contractor': 'Contractor',
         'valuation': 'TotalCost', 'address_fields': ['FullAddress', 'City', 'State'],
-        'units': 'NumUnits', 'days': 365,
+        'units': 'NumUnits', 'days': 365, 'freshness_days': 14,
+        'completion': 'FinalCODate', 'contractor_role': 'Building contractor (city permit)',
         'validation': 'official issued-date/contractor schema confirmed; live records and screening require review',
     },
     {
@@ -92,10 +100,17 @@ NEW_BUILD = re.compile(
     r'new multi[ -]?family|new apartment|new townhouse|new townhome|'
     r'ground.?up|construct(?:ion|ing)? (?:a |an )?new|new house|new structure)\b', re.I
 )
-MULTI = re.compile(r'\b(multi[ -]?family|apartment\w*|duplex|triplex|quadplex|fourplex|townhome\w*|townhouse\w*|condominium\w*)\b', re.I)
-COMMERCIAL = re.compile(r'\b(commercial|industrial|warehouse|office|retail|restaurant|hotel|school|mixed[ -]?use|business|factory)\b', re.I)
+ATTACHED = re.compile(r'\b(townhome\w*|townhouse\w*|single[ -]family attached)\b', re.I)
+MULTI = re.compile(r'\b(multi[ -]?family|apartment\w*|duplex|triplex|quadplex|fourplex|(?:two|three|four|five)(?: or more)? family building|condominium\w*)\b', re.I)
+COMMERCIAL = re.compile(r'\b(commercial|industrial|warehouse|office|retail|restaurant|hotel|school|educational|mercantile|mixed[ -]?use|business|factory)\b', re.I)
 SINGLE = re.compile(r'\b(single[ -]?family|sfr|residen\w*|dwelling|house|home|detached)\b', re.I)
-BAD_STATUS = re.compile(r'\b(void\w*|cancel\w*|withdraw\w*|denied|expired|revoked|pending|applied|not issued|under review|in review|incomplete|on hold|stop work(?: order)?)\b', re.I)
+COMPLETED = re.compile(
+    r'^(?:completed?|finaled|finalized|co issued|certificate (?:of (?:occupancy|compliance)(?: \([A-Z]+\))? )?issued)$',
+    re.I,
+)
+FINAL_INSPECTION = re.compile(r'^final inspection made$', re.I)
+CLOSED = re.compile(r'^(?:closed|inactive)$', re.I)
+BAD_STATUS = re.compile(r'\b(void\w*|cancel\w*|withdraw\w*|denied|rejected|expired|revoked|pending|applied|awaiting payment|not issued|under review|in review|incomplete|on hold|stop work(?: order)?)\b', re.I)
 
 
 def value(a, key):
@@ -142,6 +157,9 @@ def category(a, source):
         return None
     if MULTI.search(all_text):
         return 'Multifamily'
+    if ATTACHED.search(all_text):
+        units = optional_number(value(a, source.get('units')))
+        return 'Multifamily' if units and units > 1 else 'Single Family'
     if COMMERCIAL.search(all_text):
         return 'Commercial'
     if SINGLE.search(all_text):
@@ -267,7 +285,8 @@ def manual_qa_samples(permits, sources, failed=(), per_source=6):
                 'status':p.get('status',''), 'source_url':source['url'],
                 'source_query_url':query_url, 'permit_detail_url': public_permit_detail_url(source, p['permit_number']),
                 'collection_state':'retained_from_previous_run' if name in failed else 'current_scan',
-                'verification_status':'manual_review_required',
+                'verification_status': p.get('verification_status')
+                if p.get('verification_status') == 'official_record_spot_checked' else 'manual_review_required',
                 'verification_checklist':['confirm permit number in issuing-agency record',
                     'confirm original issue date and current status',
                     'confirm ground-up classification and building use',
@@ -293,6 +312,11 @@ def public_permit_detail_url(source, permit_number):
 
 def public_record_query_url(source, a):
     """Link a unique GIS feature by layer OBJECTID; keep source_url separately."""
+    permit_guid = source_contact(a, 'PMPERMITID') if source['id'] == 'new_hanover' else ''
+    if re.fullmatch(r'[0-9a-f-]{36}', permit_guid, re.I):
+        return source['url'] + '/query?' + urllib.parse.urlencode({
+            'f': 'pjson', 'where': "PMPERMITID = '" + permit_guid + "'",
+            'outFields': '*', 'returnGeometry': 'false'})
     object_id = value(a, 'OBJECTID')
     if type(object_id) is int and 0 < object_id <= 2147483647:
         return source['url'] + '/query?' + urllib.parse.urlencode({
@@ -316,6 +340,39 @@ def source_contact(a, field):
     return str(raw).strip()[:200] if raw not in (None, '') else ''
 
 
+def iso_date(raw):
+    parsed = issue_date(raw)
+    return parsed.isoformat() if parsed else None
+
+
+def opportunity(record, today):
+    """Score observable permit-stage signals; purchase orders are not inferred."""
+    if record.get('collection_mode') in ('retained_source_error', 'retained_source_stale', 'historical_permit'):
+        return 0, 'Historical record · confirm current status'
+    if record['record_stage'] == 'completed':
+        return 0, 'Completion documented'
+    if record['record_stage'] == 'closed':
+        return 0, 'Closed · current scope unconfirmed'
+    if record['record_stage'] == 'final_inspection':
+        return 0, 'Final inspection reported · completion unconfirmed'
+    age = (today - issue_date(record['issued_date'])).days
+    recency = max(0, 38 - age // 2)
+    has_inspection = bool(record.get('last_inspection_date'))
+    stage_points = 10 if has_inspection else 25 if age <= 30 else 15
+    amount = record.get('valuation') or 0
+    scope_points = 10 if amount >= 1000000 else 6 if amount >= 250000 else 2 if amount >= 100000 else 0
+    scope_points += 7 if (record.get('housing_units') or 0) >= 4 or (record.get('square_feet') or 0) >= 10000 else 0
+    builder_points = 15 if record.get('contractor') and record.get('contractor_role') else 0
+    channels = 5 if builder_points and (record.get('contractor_phone') or record.get('contractor_email')) else 0
+    if has_inspection:
+        stage = 'Inspection reported · confirm remaining scope'
+    elif age <= 30:
+        stage = 'Recently issued · confirm procurement timing'
+    else:
+        stage = 'Issued · verify construction progress'
+    return recency + stage_points + scope_points + builder_points + channels, stage
+
+
 def normalize(a, source, today=None):
     today = today or dt.datetime.now(dt.timezone.utc).date()
     number = str(value(a, source['number']) or '').strip()
@@ -329,27 +386,33 @@ def normalize(a, source, today=None):
     if kind is None:
         return None
     raw = value(a, source['valuation'])
-    try:
-        amount = max(0.0, float(str(raw).replace(',', '').replace('$', '')))
-    except (ValueError, TypeError):
-        amount = 0.0
+    amount = optional_number(str(raw).replace(',', '').replace('$', ''))
     contractor = str(value(a, source['contractor']) or '').strip()
     description = parts(a, source['description_fields'])[:500]
     address = parts(a, source['address_fields'])
-    age = (today - issued).days
-    score = min(100, 35 + (20 if age <= 30 else 10 if age <= 90 else 0)
-                + (15 if contractor else 0)
-                + (15 if amount >= 500000 else 5 if amount >= 100000 else 0)
-                + (10 if kind == 'Multifamily' else 5 if kind == 'Commercial' else 0))
+    application = issue_date(value(a, source.get('applied')))
+    inspection = issue_date(value(a, source.get('inspection')))
+    completion = issue_date(value(a, source.get('completion')))
+    inspection = inspection if inspection and issued <= inspection <= today else None
+    completion = completion if completion and issued <= completion <= today else None
+    stage = ('completed' if completion or COMPLETED.fullmatch(status.strip()) else
+             'closed' if CLOSED.fullmatch(status.strip()) else
+             'final_inspection' if FINAL_INSPECTION.fullmatch(status.strip()) else 'issued')
     is_raleigh = source.get('id') == 'raleigh'
     is_new_hanover = source.get('id') == 'new_hanover'
     is_mecklenburg = source.get('id') == 'mecklenburg'
     is_greensboro = source.get('id') == 'greensboro'
-    return {
+    record = {
         'id': source['id'] + ':' + number, 'jurisdiction': source['name'],
         'permit_number': number, 'issued_date': issued.isoformat(), 'category': kind,
         'address': address, 'contractor': contractor, 'description': description,
-        'status': status.strip(), 'valuation': amount, 'score': score, 'source_url': source['url'],
+        'status': status.strip(), 'valuation': amount, 'source_url': source['url'],
+        'record_stage': stage,
+        'application_date': application.isoformat() if application and application <= issued else None,
+        'last_inspection_date': inspection.isoformat() if inspection else None,
+        'completion_date': completion.isoformat() if completion else None,
+        'contractor_role': source.get('contractor_role', '') if contractor else '',
+        'verification_status': 'screened_official_source',
         'verification': 'screened government record — not independently verified',
         'permit_detail_url': public_permit_detail_url(source, number),
         'source_record_url': public_record_query_url(source, a),
@@ -362,6 +425,7 @@ def normalize(a, source, today=None):
         'project_contact': source_contact(a, 'PROJECT_CONTACT') if is_new_hanover else '',
         'project_number': source_contact(a, 'projnum') if is_mecklenburg else '',
         'subdivision': source_contact(a, 'subdiv') if is_mecklenburg else '',
+        'lot': source_contact(a, 'corlotid') if is_raleigh else '',
         'parcel_number': (
             source_contact(a, 'parcelnum') if is_mecklenburg
             else source_contact(a, 'PID') if is_new_hanover
@@ -392,12 +456,17 @@ def normalize(a, source, today=None):
             'contractoraddress1', 'contractorcity', 'contractorstate', 'contractorzip'
         ])[:260] if is_raleigh else '',
     }
+    record['score'], record['purchasing_stage'] = opportunity(record, today)
+    return record
 
 
 def get(url, params=None):
     if params:
         url += '?' + urllib.parse.urlencode(params)
-    request = urllib.request.Request(url, headers={'User-Agent': 'NCConstructionIntelligence/0.2 source-audit'})
+    request = urllib.request.Request(url, headers={
+        'User-Agent': 'NCConstructionIntelligence/0.3',
+        'Cache-Control': 'no-cache', 'Pragma': 'no-cache',
+    })
     with urllib.request.urlopen(request, timeout=35) as response:
         return json.load(response)
 
@@ -453,12 +522,16 @@ def collect(source, today=None, diagnostics=None):
     cutoff = today - dt.timedelta(days=lookback)
     where = f"{source['date']} IS NOT NULL AND {source['date']} >= DATE '{cutoff.isoformat()}'"
     rows, scanned, offset = [], 0, 0
+    object_ids = set()
+    newest_raw_issue_date = None
     work_types, permit_types, statuses, rejected = Counter(), Counter(), Counter(), Counter()
 
     def finish():
         if diagnostics is not None:
             diagnostics.update({
                 'scanned': scanned, 'qualified': len(rows),
+                'newest_raw_issue_date': newest_raw_issue_date,
+                'upstream_data_edit_date': iso_date(info.get('editingInfo', {}).get('dataLastEditDate')),
                 'work_types': dict(work_types.most_common(15)),
                 'permit_types': dict(permit_types.most_common(15)),
                 'statuses': dict(statuses.most_common(15)),
@@ -473,12 +546,20 @@ def collect(source, today=None, diagnostics=None):
         })
         if 'error' in page:
             raise RuntimeError('ArcGIS query error: ' + str(page['error'])[:180])
-        if 'features' not in page:
-            raise RuntimeError('No features key in query response')
-        features = page['features']
+        features = page.get('features')
+        if not isinstance(features, list):
+            raise RuntimeError('No features list in query response')
         scanned += len(features)
         for feature in features:
             attributes = feature.get('attributes', {})
+            row_oid = value(attributes, oid)
+            if row_oid is not None:
+                if row_oid in object_ids:
+                    raise RuntimeError('Repeated GIS object ID across paginated results; scan incomplete')
+                object_ids.add(row_oid)
+            raw_date = issue_date(value(attributes, source['date']))
+            if raw_date and raw_date <= today:
+                newest_raw_issue_date = max(newest_raw_issue_date or '', raw_date.isoformat())
             record = normalize(attributes, source, today)
             if diagnostics is not None:
                 work_types[parts(attributes, source['work_fields'])[:100] or '(blank)'] += 1
@@ -496,19 +577,32 @@ def collect(source, today=None, diagnostics=None):
     raise RuntimeError(f'Pagination cap {MAX_PAGES} reached; incomplete scan ({scanned} records)')
 
 
+def opportunity_order(record):
+    return (-record['score'], -issue_date(record['issued_date']).toordinal(), record['id'])
+
+
 def rss(title, records, path):
     root = ET.Element('rss', version='2.0')
     channel = ET.SubElement(root, 'channel')
     ET.SubElement(channel, 'title').text = title
-    ET.SubElement(channel, 'description').text = 'Screened public permits, not verified sales leads; confirm with issuing agency'
-    ET.SubElement(channel, 'link').text = 'https://destrynielsen-maker.github.io/North-Carolina-Permit-/'
-    for p in sorted(records, key=lambda x: x['issued_date'], reverse=True)[:100]:
+    ET.SubElement(channel, 'description').text = 'Recently issued new construction screened from official permit records'
+    ET.SubElement(channel, 'link').text = SITE_URL
+    order = opportunity_order if path == 'top.xml' else (
+        lambda p: (-issue_date(p['issued_date']).toordinal(), p['id']))
+    for p in sorted(records, key=order)[:100]:
         item = ET.SubElement(channel, 'item')
         ET.SubElement(item, 'title').text = f"{p['category']} · {p['jurisdiction']} · {p['permit_number']}"
-        ET.SubElement(item, 'description').text = f"{p['address']} | {p['contractor']} | $" + f"{p['valuation']:,.0f} | score {p['score']}"
+        evidence = p.get('permit_detail_url') or p.get('source_record_url') or p['source_url']
+        valuation = f"${p['valuation']:,.0f}" if p.get('valuation') else 'Valuation unavailable'
+        ET.SubElement(item, 'description').text = (
+            f"{p['address']} | {p['contractor'] or 'Contractor unavailable'} | {valuation} | "
+            f"score {p['score']} | {p['purchasing_stage']} | Official record: {evidence}")
         ET.SubElement(item, 'guid', isPermaLink='false').text = p['id']
-        ET.SubElement(item, 'link').text = p.get('permit_detail_url') or p['source_url']
-    (ROOT / 'public' / path).write_bytes(ET.tostring(root, encoding='utf-8', xml_declaration=True))
+        ET.SubElement(item, 'link').text = SITE_URL + 'permit.html?' + urllib.parse.urlencode({'id': p['id']})
+        ET.SubElement(item, 'pubDate').text = format_datetime(
+            dt.datetime.combine(issue_date(p['issued_date']), dt.time(), dt.timezone.utc), usegmt=True)
+        ET.SubElement(item, 'source', url=p['source_url']).text = p['jurisdiction']
+    (OUT.parent / path).write_bytes(ET.tostring(root, encoding='utf-8', xml_declaration=True))
 
 
 def sales_field_coverage(permits):
@@ -554,6 +648,7 @@ def preserve_historic_mecklenburg(records, as_of):
             continue
         item=dict(record)
         item['collection_mode']='historic_snapshot'
+        item['verification_status']='historical_snapshot'
         item['snapshot_as_of_utc']=as_of
         item['verification']='Historic Mecklenburg government GIS snapshot — not refreshed; verify current permit status with issuer'
         preserved.append(item)
@@ -561,71 +656,131 @@ def preserve_historic_mecklenburg(records, as_of):
     return preserved
 
 
-def read_json_array(path):
-    try:
-        raw=json.loads(path.read_text(encoding='utf-8'))
-        return raw if isinstance(raw,list) else []
-    except (OSError,ValueError,TypeError):
-        return []
-
-
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    permits, health, diagnostics_by_source = [], [], []
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.date()
+    checked_at = now.isoformat()
+    diagnostics_by_source, health = [], []
     old = OUT / 'permits.json'
-    archived_file=OUT / 'mecklenburg_snapshot.json'
-    # Once frozen, the standalone local archive is authoritative. Never
-    # rebuild it from new GIS calls or silently replace its contents.
-    meck_source=next(x for x in SOURCES if x.get('id')=='mecklenburg')
-    if archived_file.exists():
-        archived=preserve_historic_mecklenburg(
-            read_json_array(archived_file),meck_source['snapshot_as_of_utc'])
-    else:
-        archived=preserve_historic_mecklenburg(
-            read_json_array(old),meck_source['snapshot_as_of_utc'])
-        if archived:
-            archived_file.write_text(json.dumps(archived,indent=2)+'\n',encoding='utf-8')
+    prior = json.loads(old.read_text(encoding='utf-8')) if old.exists() else []
+    health_path = OUT / 'sources.json'
+    previous_run = json.loads(health_path.read_text(encoding='utf-8')) if health_path.exists() else {}
+    old_health = {source['name']: source for source in previous_run.get('sources', [])}
+    audits_path = OUT / 'record_verifications.json'
+    audit_rows = json.loads(audits_path.read_text(encoding='utf-8'))['records'] if audits_path.exists() else []
+    audit_by_id = {row['id']: row for row in audit_rows}
+    old_records = {}
+    for record in prior:
+        old_records.setdefault(record['jurisdiction'], {})[record['id']] = record
+    archived_file = OUT / 'mecklenburg_snapshot.json'
+    meck_source = next(source for source in SOURCES if source.get('snapshot_only'))
+    archived = preserve_historic_mecklenburg(
+        json.loads(archived_file.read_text(encoding='utf-8')) if archived_file.exists() else prior,
+        meck_source['snapshot_as_of_utc'])
+    if not archived_file.exists() and archived:
+        archived_file.write_text(json.dumps(archived, indent=2) + '\n', encoding='utf-8')
+    permits = list(archived)
+    current_permits = []
     for source in SOURCES:
+        name = source['name']
+        status = {'id': source['id'], 'name': name, 'source_url': source['url'],
+                  'scanned': 0, 'qualified': 0}
+        health.append(status)
         if source.get('snapshot_only'):
-            permits.extend(archived)
-            health.append({
-                'name':source['name'],'source_url':source['url'],
-                'state':'historic snapshot - live API polling disabled',
-                'detail':source['reason'],
-                'scanned':0,'qualified':0,'archived_count':len(archived),
-                'snapshot_as_of_utc':source['snapshot_as_of_utc'],
-                'collection_mode':'historic_snapshot',
-            })
+            status.update(state='historic snapshot - live API polling disabled', detail=source['reason'],
+                          archived_count=len(archived), collection_mode='historic_snapshot',
+                          snapshot_as_of_utc=source['snapshot_as_of_utc'])
             continue
+
+        previous = old_health.get(name, {})
+        saved = old_records.pop(name, {})
+        last_success = previous.get('last_success_utc')
+        if not last_success and previous.get('state', '').startswith('collected') and 'last_success_utc' not in previous:
+            last_success = previous_run.get('last_checked_utc')
+        latest_previous = previous.get('newest_raw_issue_date')
         if not source['enabled']:
-            health.append({'name': source['name'], 'source_url': source['url'],
-                           'state': 'paused - not qualified for issued-lead collection',
-                           'detail': source['reason'], 'scanned': 0, 'qualified': 0})
-            continue
-        try:
-            source_diag = {}
-            records, scanned = collect(source, diagnostics=source_diag)
-            diagnostics_by_source.append({'source': source['name'], **source_diag})
-            permits.extend(records)
-            health.append({'name': source['name'], 'source_url': source['url'],
-                           'state': 'collected - sample verification pending',
-                           'detail': source['validation'], 'scanned': scanned, 'qualified': len(records)})
-        except Exception as exc:
-            health.append({'name': source['name'], 'source_url': source['url'],
-                           'state': 'error - requires investigation', 'detail': str(exc)[:250],
-                           'scanned': 0, 'qualified': 0})
-    failed = {h['name'] for h in health if h['state'].startswith('error')}
-    if failed and old.exists():
-        try:
-            for p in json.loads(old.read_text(encoding='utf-8')):
-                if p.get('jurisdiction') in failed and issue_date(p.get('issued_date')):
-                    if 0 <= (dt.datetime.now(dt.timezone.utc).date() - issue_date(p['issued_date'])).days <= DAYS_TO_KEEP:
-                        permits.append(p)
-        except (ValueError, KeyError, TypeError):
-            pass
-    permits = sorted({p['id']: p for p in permits}.values(),
-                     key=lambda x: (x['issued_date'], x['score']), reverse=True)
-    current_permits=[p for p in permits if p.get('collection_mode')!='historic_snapshot']
+            status.update(state='paused - research only', detail=source['reason'])
+            observed, past_mode = {}, 'historical_permit'
+        else:
+            status.update(last_attempt_utc=checked_at, last_success_utc=last_success,
+                          newest_raw_issue_date=latest_previous)
+            try:
+                source_diag = {}
+                rows, scanned = collect(source, today=today, diagnostics=source_diag)
+                # The first instance has the newest issue date and highest OID.
+                observed = {record['id']: record for record in reversed(rows)}
+                latest = source_diag.get('newest_raw_issue_date')
+                latest_qualified = max((record['issued_date'] for record in observed.values()), default=None)
+                baseline = max((record['issued_date'] for record in saved.values()), default=None)
+                reported_issue_age = issue_date(latest)
+                stale = reported_issue_age and (today - reported_issue_age).days > source.get('freshness_days', 14)
+                regressed = latest_previous and latest and latest < latest_previous
+                is_current = bool(observed and not stale and not regressed)
+                past_mode = 'historical_permit' if is_current else 'retained_source_stale'
+                mode = 'current_scan' if is_current else 'retained_source_stale'
+                first_seen = set(observed) - set(saved)
+                status.update(
+                    state='collected' if is_current else 'degraded - source freshness or coverage',
+                    detail=('Source reported an older issue-date cutoff than the prior scan' if regressed
+                            else 'Newest source issuance exceeds the expected cadence' if stale
+                            else 'No qualifying permit records returned' if not observed
+                            else source['validation']),
+                    scanned=scanned, qualified=len(observed) if is_current else 0,
+                    qualified_in_scan=len(observed),
+                    duplicate_permit_rows=len(rows) - len(observed),
+                    last_success_utc=checked_at if is_current else last_success,
+                    newest_raw_issue_date=max(filter(None, (latest_previous, latest)), default=None),
+                    scan_newest_raw_issue_date=latest, newest_qualified_issue_date=latest_qualified,
+                    upstream_data_edit_date=source_diag.get('upstream_data_edit_date'),
+                    new_permits=len(first_seen) if is_current and last_success else 0,
+                    new_permits_after_prior_issue_date=sum(
+                        observed[key]['issued_date'] > baseline for key in first_seen
+                    ) if is_current and baseline else 0,
+                )
+                diagnostics_by_source.append({'source': name, **source_diag})
+                if not is_current:
+                    observed = {}
+                for key, record in observed.items():
+                    prior_record = saved.get(key)
+                    record['collection_mode'] = mode
+                    record['first_seen_utc'] = prior_record.get('first_seen_utc') if prior_record else checked_at
+                    record['last_seen_utc'] = checked_at if is_current else (prior_record or {}).get('last_seen_utc')
+                    record['score'], record['purchasing_stage'] = opportunity(record, today)
+                    audit = audit_by_id.get(key)
+                    if audit and all(record.get(field) == confirmed
+                                     for field, confirmed in audit['fields'].items()):
+                        record.update(
+                            verification_status='official_record_spot_checked',
+                            verification=f"Official permit fields spot-checked on {audit['checked_on']}",
+                            verified_on=audit['checked_on'],
+                            record_verification_url=audit['evidence_urls'][0],
+                        )
+                status['matched_official_spot_checks'] = sum(
+                    record['verification_status'] == 'official_record_spot_checked' for record in observed.values()
+                )
+            except Exception as exc:
+                status.update(state='error - prior records retained',
+                              detail=str(exc)[:250],
+                              newest_qualified_issue_date=previous.get('newest_qualified_issue_date'))
+                observed, past_mode = {}, 'retained_source_error'
+            current_permits.extend(record for record in observed.values()
+                                   if record['collection_mode'] == 'current_scan')
+            permits.extend(observed.values())
+
+        retained = {key: record for key, record in saved.items() if key not in observed}
+        status['retained_count'] = len(retained)
+        for record in retained.values():
+            record.setdefault('last_seen_utc', last_success)
+            permits.append(dict(record, collection_mode=past_mode, score=0,
+                                purchasing_stage='Historical record · confirm current status'))
+    # Preserve identifiers even if a source is removed from the active config.
+    for name, records in old_records.items():
+        if name != meck_source['name']:
+            permits.extend(dict(record, collection_mode='historical_permit', score=0,
+                                purchasing_stage='Historical record · confirm current status')
+                           for record in records.values())
+    permits.sort(key=lambda record: (record['issued_date'], record['score'], record['id']), reverse=True)
     (OUT / 'permits.json').write_text(json.dumps(permits, indent=2) + '\n', encoding='utf-8')
     (OUT / 'sales_field_coverage.json').write_text(json.dumps({
         'note': 'Source-published business contact availability among screened records; not independently verified leads',
@@ -640,7 +795,7 @@ def main():
     (OUT / 'qa_samples.json').write_text(json.dumps({
         'method': 'Deterministic category-first and newest-date samples; manually verify with issuing agency',
         'independently_verified': False,
-        'records': manual_qa_samples(permits, SOURCES, failed),
+        'records': manual_qa_samples(current_permits, SOURCES),
     }, indent=2) + '\n', encoding='utf-8')
     collisions = cross_source_number_collisions(permits)
     (OUT / 'overlap_audit.json').write_text(json.dumps({
@@ -652,9 +807,10 @@ def main():
         'note': 'Aggregated counts from latest successful scans; no individual rejected records',
         'sources': diagnostics_by_source,
     }, indent=2) + '\n', encoding='utf-8')
-    (OUT / 'sources.json').write_text(json.dumps({
-        'last_checked_utc': dt.datetime.now(dt.timezone.utc).isoformat(),
-        'live_verified': False, 'coverage_note': 'Partial market coverage; record-level verification pending',
+    health_path.write_text(json.dumps({
+        'last_checked_utc': checked_at,
+        'live_verified': False, 'official_spot_checks': len(audit_rows),
+        'coverage_note': 'Partial market coverage. Individual verification applies only to labeled records.',
         'sources': health}, indent=2) + '\n', encoding='utf-8')
     builders = {}
     for p in current_permits:
@@ -665,7 +821,7 @@ def main():
                                           'valuation': 0, 'jurisdictions': set(),
                                           'aliases': set()})
             b['projects'] += 1
-            b['valuation'] += p['valuation']
+            b['valuation'] += p['valuation'] or 0
             b['jurisdictions'].add(p['jurisdiction'])
             b['aliases'].add(name)
     rolled = []
@@ -676,6 +832,8 @@ def main():
     (OUT / 'builders.json').write_text(json.dumps(
         sorted(rolled, key=lambda b: (-b['projects'], b['builder'].casefold())),
         indent=2) + '\n', encoding='utf-8')
+    feed_permits = [p for p in current_permits if p['record_stage'] == 'issued'
+                    and (today - issue_date(p['issued_date'])).days <= RECENT_FEED_DAYS]
     for filename, title, condition in [
         ('all.xml', 'NC issued new construction candidates', lambda x: True),
         ('single-family.xml', 'NC single family candidates', lambda x: x['category'] == 'Single Family'),
@@ -683,7 +841,7 @@ def main():
         ('commercial.xml', 'NC commercial candidates', lambda x: x['category'] == 'Commercial'),
         ('top.xml', 'NC top opportunity candidates', lambda x: x['score'] >= 60),
     ]:
-        rss(title, [p for p in current_permits if condition(p)], filename)
+        rss(title, [p for p in feed_permits if condition(p)], filename)
     print(json.dumps({'current_screened': len(current_permits), 'historic_mecklenburg_snapshot': len(archived), 'sources': health}, indent=2))
 
 

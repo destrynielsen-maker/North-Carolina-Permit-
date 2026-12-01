@@ -83,8 +83,17 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
     <div><div class="f-label">Heated square footage</div><div id="heated_sqft" class="f-value"></div></div>
     <div><div class="f-label">Unheated square footage</div><div id="unheated_sqft" class="f-value"></div></div>
     <div><div class="f-label">Subdivision</div><div id="subdivision" class="f-value"></div></div>
+    <div><div class="f-label">Lot identifier</div><div id="lot" class="f-value"></div></div>
     <div><div class="f-label">Project phase</div><div id="projectphase" class="f-value"></div></div>
     <div><div class="f-label">Stories</div><div id="stories" class="f-value"></div></div>
+   </div>
+   <hr>
+   <div class="grid">
+    <div><div class="f-label">Application date</div><div id="application" class="f-value"></div></div>
+    <div><div class="f-label">Last reported inspection</div><div id="inspection" class="f-value"></div></div>
+    <div><div class="f-label">Completion date</div><div id="completion" class="f-value"></div></div>
+    <div><div class="f-label">Opportunity score</div><div id="opportunity" class="f-value"></div></div>
+    <div><div class="f-label">Purchasing stage signal</div><div id="purchasing" class="f-value"></div></div>
    </div>
    <hr>
    <div class="f-label">Project scope / description</div>
@@ -104,6 +113,7 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
   <section class="panel">
    <h2>Builder / general contractor</h2>
    <div id="builder" class="business"></div>
+   <div id="builderrole" class="f-value"></div>
    <div class="f-label">Other listed project contact (not necessarily the GC)</div>
    <div id="projectcontact" class="f-value" style="margin-bottom:16px"></div>
    <div class="grid">
@@ -143,7 +153,7 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
 "use strict";
 function el(id){return document.getElementById(id);}
 function text(id,val){var node=el(id);var good=val!==null&&val!==undefined&&String(val).trim()!=="";node.textContent=good?String(val):"Not provided";node.classList.toggle("empty",!good);}
-function money(n){if(n===null||n===undefined||isNaN(Number(n)))return "Not provided";return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(Number(n));}
+function money(n){if(n===null||n===undefined||!Number.isFinite(Number(n)))return "Not provided";return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(Number(n));}
 function qty(n,suffix){return typeof n==="number"&&Number.isFinite(n)&&n>0?new Intl.NumberFormat("en-US").format(n)+(suffix||""):"Not provided";}
 function trusted(url,kind){
  try{
@@ -187,6 +197,13 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   el("recordfreshness").textContent="HISTORIC SNAPSHOT · not refreshed since "+asOf;
   el("verificationnotice").textContent="Archived Mecklenburg permit data collected before the commercial live-service pause, dated "+asOf+". This is NOT a current permit status, newly issued lead, or independently verified construction project. Confirm the permit directly with Mecklenburg County before outreach.";
  }
+ if(!historic){
+  var freshness={current_scan:"Seen in latest usable scan",retained_source_error:"Retained after source error",
+    retained_source_stale:"Retained while source freshness is degraded",historical_permit:"Historical permit"};
+  el("recordfreshness").textContent=(freshness[p.collection_mode]||"Previously screened")+
+    (p.last_seen_utc?" · "+String(p.last_seen_utc).slice(0,10):"");
+  text("verificationnotice",p.verification||"Screened public record · not independently verified");
+ }
  text("heading",p.project_name||p.address||p.permit_number);
  text("place",p.address);text("category",p.category);text("status",p.status);
  text("value",money(p.valuation));text("permit",p.permit_number);text("issued",p.issued_date);
@@ -195,10 +212,13 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  text("permittype",p.permit_type);text("units",qty(p.housing_units));
  text("sqft",qty(p.square_feet));text("stories",qty(p.stories));
  text("heated_sqft",qty(p.heated_square_feet));text("unheated_sqft",qty(p.unheated_square_feet));
- text("subdivision",p.subdivision);text("projectphase",p.project_phase);
+ text("subdivision",p.subdivision);text("lot",p.lot);text("projectphase",p.project_phase);
+ text("application",p.application_date);text("inspection",p.last_inspection_date);text("completion",p.completion_date);
+ text("opportunity",p.collection_mode==="current_scan"&&p.record_stage==="issued"?String(p.score)+" / 100":null);
+ text("purchasing",p.purchasing_stage);
  text("parcelnumber",p.parcel_number);text("taxjurisdiction",p.tax_jurisdiction);
  text("description",p.description);text("siteaddress",p.address);
- text("builder",p.contractor||"Not listed in source");
+ text("builder",p.contractor||"Not listed in source");text("builderrole",p.contractor_role);
  text("license",p.contractor_license);text("dba",p.contractor_dba);
  text("businessaddress",p.contractor_address);
  contact("phone",p.contractor_phone,"tel:",/^[+()0-9 .-]{7,25}$/);
@@ -215,6 +235,11 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);
   addLink("Original data source",database,false);
+  if(p.verification_status==="official_record_spot_checked"){
+   var methods=document.createElement("a");
+   methods.href="data/record_verifications.json";methods.textContent="Spot-check evidence";
+   methods.className="action secondary";el("sourcelinks").appendChild(methods);
+  }
  }
  if(p.jurisdiction==="Mecklenburg County / Charlotte"){
   addLink("County permit search (enter permit #)","https://gis.mecklenburgcountync.gov/meck-accela/",false);
