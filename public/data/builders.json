@@ -22,6 +22,32 @@
     ]
   },
   {
+    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
+    "projects": 156,
+    "valuation": 49992258.85000001,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc. T/A Emerald Homes",
+      "D.R. Horton, Inc., T-A Emerald Homes"
+    ]
+  },
+  {
+    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+    "projects": 151,
+    "valuation": 55594600.72,
+    "jurisdictions": [
+      "Durham City and County",
+      "New Hanover County"
+    ],
+    "aliases": [
+      "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+      "Pulte Home Company, LLC"
+    ]
+  },
+  {
     "builder": "TRUE HOMES, LLC",
     "projects": 139,
     "valuation": 28091700.0,
@@ -33,10 +59,36 @@
     ]
   },
   {
-    "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 128,
-    "valuation": 34234493.54000001,
+    "builder": "Meritage Homes of the Carolinas, Inc.",
+    "projects": 137,
+    "valuation": 52879369.93,
     "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "Meritage Homes of the Carolinas, Inc."
+    ]
+  },
+  {
+    "builder": "LENNAR CAROLINAS, LLC",
+    "projects": 132,
+    "valuation": 57119210.74999999,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "LENNAR CAROLINAS, LLC",
+      "Lennar Carolinas, LLC"
+    ]
+  },
+  {
+    "builder": "STANLEY MARTIN HOMES LLC",
+    "projects": 131,
+    "valuation": 35575146.54000001,
+    "jurisdictions": [
+      "Durham City and County",
       "Greensboro",
       "Raleigh"
     ],
@@ -46,47 +98,14 @@
     ]
   },
   {
-    "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 109,
-    "valuation": 43500581.93,
+    "builder": "JORDAN, HAROLD K. CO., INC.",
+    "projects": 56,
+    "valuation": 36544036.0,
     "jurisdictions": [
-      "Raleigh"
+      "Durham City and County"
     ],
     "aliases": [
-      "Meritage Homes of the Carolinas, Inc."
-    ]
-  },
-  {
-    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 74,
-    "valuation": 20886075.719999995,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "PULTE HOME COMPANY LLC (B) (LIC# 19311)"
-    ]
-  },
-  {
-    "builder": "LENNAR CAROLINAS, LLC",
-    "projects": 58,
-    "valuation": 19667421.749999993,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LENNAR CAROLINAS, LLC"
-    ]
-  },
-  {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 55,
-    "valuation": 14543560.850000009,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes"
+      "JORDAN, HAROLD K. CO., INC."
     ]
   },
   {
@@ -145,6 +164,17 @@
     ]
   },
   {
+    "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
+    "projects": 33,
+    "valuation": 17168448.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES"
+    ]
+  },
+  {
     "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
     "projects": 32,
     "valuation": 8483506.8,
@@ -197,6 +227,17 @@
     ],
     "aliases": [
       "Center Park Builder Services NC, LLC"
+    ]
+  },
+  {
+    "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
+    "projects": 21,
+    "valuation": 11381865.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "FRANK L. BLUM CONSTRUCTION COMPANY"
     ]
   },
   {
@@ -265,6 +306,19 @@
     ],
     "aliases": [
       "HARDISON HOMES LLC (LIC# 72498)"
+    ]
+  },
+  {
+    "builder": "HOMES BY DICKERSON INC",
+    "projects": 18,
+    "valuation": 8218898.58,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "HOMES BY DICKERSON INC",
+      "HOMES BY DICKERSON, INC."
     ]
   },
   {
@@ -367,6 +421,17 @@
     ]
   },
   {
+    "builder": "Ryan Homes and/or NV Homes NVR, Inc.",
+    "projects": 14,
+    "valuation": 6225355.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Ryan Homes and/or NV Homes NVR, Inc."
+    ]
+  },
+  {
     "builder": "TM BTR OF CAROLINAS, LLC",
     "projects": 14,
     "valuation": 4798368.960000001,
@@ -445,6 +510,17 @@
     ]
   },
   {
+    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
+    "projects": 10,
+    "valuation": 5457936.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "EPCON COMMUNITIES CAROLINAS LLC"
+    ]
+  },
+  {
     "builder": "FACT Construction Company",
     "projects": 10,
     "valuation": 5496874.8,
@@ -500,6 +576,17 @@
     ]
   },
   {
+    "builder": "Starlight Homes North Carolina L.L.C.",
+    "projects": 10,
+    "valuation": 3034240.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Starlight Homes North Carolina L.L.C."
+    ]
+  },
+  {
     "builder": "BEAZER HOMES CORP, T/A",
     "projects": 9,
     "valuation": 3383772.63,
@@ -530,6 +617,19 @@
     ],
     "aliases": [
       "D STONE BUILDERS, INC"
+    ]
+  },
+  {
+    "builder": "TRI Pointe Homes Holdings, Inc",
+    "projects": 9,
+    "valuation": 4144909.56,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "TRI Pointe Homes Holdings, Inc",
+      "TRI Pointe Homes Holdings, Inc."
     ]
   },
   {
@@ -599,6 +699,17 @@
     ]
   },
   {
+    "builder": "JPI Construction, LLC",
+    "projects": 8,
+    "valuation": 86907880.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "JPI Construction, LLC"
+    ]
+  },
+  {
     "builder": "P4 CONSTRUCTION, LLC",
     "projects": 8,
     "valuation": 1051200.0,
@@ -621,6 +732,17 @@
     ]
   },
   {
+    "builder": "BEAZER HOMES CORP.",
+    "projects": 7,
+    "valuation": 3257320.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "BEAZER HOMES CORP."
+    ]
+  },
+  {
     "builder": "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)",
     "projects": 7,
     "valuation": 1081944.9,
@@ -640,6 +762,17 @@
     ],
     "aliases": [
       "COMET BUILDERS, LLC"
+    ]
+  },
+  {
+    "builder": "Family Building Company, LLC",
+    "projects": 7,
+    "valuation": 1804278.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Family Building Company, LLC"
     ]
   },
   {
@@ -676,6 +809,17 @@
     ]
   },
   {
+    "builder": "KB HOME, RALEIGH-DURHAM LLC",
+    "projects": 7,
+    "valuation": 2478784.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "KB HOME, RALEIGH-DURHAM LLC"
+    ]
+  },
+  {
     "builder": "Legacy Custom Homes NC, Inc",
     "projects": 7,
     "valuation": 3691396.83,
@@ -695,6 +839,17 @@
     ],
     "aliases": [
       "MURDOCK GANNON CONSTRUCTION, I"
+    ]
+  },
+  {
+    "builder": "PROPERTIES GROUP, INC., T/A MUNGO HOMES",
+    "projects": 7,
+    "valuation": 3124880.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "PROPERTIES GROUP, INC., T/A MUNGO HOMES"
     ]
   },
   {
@@ -731,14 +886,16 @@
     ]
   },
   {
-    "builder": "HOMES BY DICKERSON INC",
+    "builder": "DRB Group - North Carolina, LLC",
     "projects": 6,
-    "valuation": 4086656.58,
+    "valuation": 4693865.92,
     "jurisdictions": [
+      "Durham City and County",
       "Raleigh"
     ],
     "aliases": [
-      "HOMES BY DICKERSON INC"
+      "DRB Group - North Carolina, LLC",
+      "DRB Group North Carolina, LLC"
     ]
   },
   {
@@ -786,6 +943,28 @@
     ]
   },
   {
+    "builder": "CAMDEN DEVELOPMENT, INC.",
+    "projects": 5,
+    "valuation": 43123377.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CAMDEN DEVELOPMENT, INC."
+    ]
+  },
+  {
+    "builder": "Cape Residential, LLC",
+    "projects": 5,
+    "valuation": 1358368.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Cape Residential, LLC"
+    ]
+  },
+  {
     "builder": "CCH RDU, LLC",
     "projects": 5,
     "valuation": 3529899.5700000003,
@@ -794,6 +973,17 @@
     ],
     "aliases": [
       "CCH RDU, LLC"
+    ]
+  },
+  {
+    "builder": "Durham Building Company, LLC",
+    "projects": 5,
+    "valuation": 1960861.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Durham Building Company, LLC"
     ]
   },
   {
@@ -860,6 +1050,28 @@
     ],
     "aliases": [
       "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
+    ]
+  },
+  {
+    "builder": "McKee Homes LLC",
+    "projects": 5,
+    "valuation": 3794736.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "McKee Homes LLC"
+    ]
+  },
+  {
+    "builder": "R&K Cleaning and restoration Inc. AKA Knapp Construction",
+    "projects": 5,
+    "valuation": 1744432.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "R&K Cleaning and restoration Inc. AKA Knapp Construction"
     ]
   },
   {
@@ -951,6 +1163,17 @@
     ]
   },
   {
+    "builder": "Brown Roots Construction, LLC",
+    "projects": 4,
+    "valuation": 564984.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Brown Roots Construction, LLC"
+    ]
+  },
+  {
     "builder": "Caruso Homes",
     "projects": 4,
     "valuation": 2173080.9699999997,
@@ -1028,6 +1251,19 @@
     ]
   },
   {
+    "builder": "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
+    "projects": 4,
+    "valuation": 26834305.53,
+    "jurisdictions": [
+      "Durham City and County",
+      "New Hanover County"
+    ],
+    "aliases": [
+      "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
+      "Monteith Construction Corp."
+    ]
+  },
+  {
     "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
     "projects": 4,
     "valuation": 1061541.25,
@@ -1058,6 +1294,17 @@
     ],
     "aliases": [
       "ALLURE HOMES, LLC"
+    ]
+  },
+  {
+    "builder": "B. Wallace Design & Construction, LLC",
+    "projects": 3,
+    "valuation": 827376.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "B. Wallace Design & Construction, LLC"
     ]
   },
   {
@@ -1105,6 +1352,17 @@
     ]
   },
   {
+    "builder": "Draughn Building Company, LLC",
+    "projects": 3,
+    "valuation": 1085508.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Draughn Building Company, LLC"
+    ]
+  },
+  {
     "builder": "Eastwood Construction Partners, LLC",
     "projects": 3,
     "valuation": 922040.1299999999,
@@ -1138,6 +1396,17 @@
     ]
   },
   {
+    "builder": "HOVE DEVELOPMENT, INC.",
+    "projects": 3,
+    "valuation": 855000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "HOVE DEVELOPMENT, INC."
+    ]
+  },
+  {
     "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
     "projects": 3,
     "valuation": 523656.92,
@@ -1149,6 +1418,17 @@
     ]
   },
   {
+    "builder": "LEGACY BUILDING CO., LLC",
+    "projects": 3,
+    "valuation": 1695000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "LEGACY BUILDING CO., LLC"
+    ]
+  },
+  {
     "builder": "LEGACY CUSTOM HOMES",
     "projects": 3,
     "valuation": 1202196.04,
@@ -1157,17 +1437,6 @@
     ],
     "aliases": [
       "LEGACY CUSTOM HOMES"
-    ]
-  },
-  {
-    "builder": "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
-    "projects": 3,
-    "valuation": 13238333.53,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)"
     ]
   },
   {
@@ -1270,17 +1539,6 @@
     ]
   },
   {
-    "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 3,
-    "valuation": 1263085.56,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TRI Pointe Homes Holdings, Inc"
-    ]
-  },
-  {
     "builder": "W.C. CONSTRUCTION COMPANY, LLC",
     "projects": 3,
     "valuation": 6234552.0,
@@ -1348,6 +1606,17 @@
     ]
   },
   {
+    "builder": "AMS Investments, LLC",
+    "projects": 2,
+    "valuation": 1065330.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "AMS Investments, LLC"
+    ]
+  },
+  {
     "builder": "BELL CUSTOM HOMES LLC (LIC# 76096)",
     "projects": 2,
     "valuation": 1121318.43,
@@ -1356,6 +1625,17 @@
     ],
     "aliases": [
       "BELL CUSTOM HOMES LLC (LIC# 76096)"
+    ]
+  },
+  {
+    "builder": "BETTER CONSTRUCTION LLC",
+    "projects": 2,
+    "valuation": 480000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "BETTER CONSTRUCTION LLC"
     ]
   },
   {
@@ -1426,6 +1706,17 @@
     ]
   },
   {
+    "builder": "East Coast Custom Contractors, LLC",
+    "projects": 2,
+    "valuation": 373000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "East Coast Custom Contractors, LLC"
+    ]
+  },
+  {
     "builder": "EASTERN HOME AND PROPERTY LLC (LIC# 81476)",
     "projects": 2,
     "valuation": 595566.0,
@@ -1448,6 +1739,17 @@
     ]
   },
   {
+    "builder": "Fargo Construction Partners, LLC",
+    "projects": 2,
+    "valuation": 641020.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Fargo Construction Partners, LLC"
+    ]
+  },
+  {
     "builder": "FOURTH ELM CONSTRUCTION, LLC",
     "projects": 2,
     "valuation": 9507010.0,
@@ -1456,6 +1758,17 @@
     ],
     "aliases": [
       "FOURTH ELM CONSTRUCTION, LLC"
+    ]
+  },
+  {
+    "builder": "FSC II, LLC dba Fred Smith Company",
+    "projects": 2,
+    "valuation": 4040108.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "FSC II, LLC dba Fred Smith Company"
     ]
   },
   {
@@ -1646,6 +1959,17 @@
     ]
   },
   {
+    "builder": "ORDNER CONSTRUCTION CO. INC",
+    "projects": 2,
+    "valuation": 32800000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "ORDNER CONSTRUCTION CO. INC"
+    ]
+  },
+  {
     "builder": "PANORAMA COMPANIES, LLC",
     "projects": 2,
     "valuation": 0,
@@ -1654,6 +1978,17 @@
     ],
     "aliases": [
       "PANORAMA COMPANIES, LLC"
+    ]
+  },
+  {
+    "builder": "Production Construction Inc.",
+    "projects": 2,
+    "valuation": 774400.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Production Construction Inc."
     ]
   },
   {
@@ -1701,6 +2036,18 @@
     ]
   },
   {
+    "builder": "SAMET CORPORATION",
+    "projects": 2,
+    "valuation": 38842093.0,
+    "jurisdictions": [
+      "Durham City and County",
+      "Greensboro"
+    ],
+    "aliases": [
+      "SAMET CORPORATION"
+    ]
+  },
+  {
     "builder": "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)",
     "projects": 2,
     "valuation": 546928.11,
@@ -1720,6 +2067,17 @@
     ],
     "aliases": [
       "schumacher homes"
+    ]
+  },
+  {
+    "builder": "Sean Holland",
+    "projects": 2,
+    "valuation": 423240.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Sean Holland"
     ]
   },
   {
@@ -1888,6 +2246,17 @@
     ]
   },
   {
+    "builder": "2X4 Custom Homes LLC",
+    "projects": 1,
+    "valuation": 834592.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "2X4 Custom Homes LLC"
+    ]
+  },
+  {
     "builder": "3 PILLARS HOMES, LLC",
     "projects": 1,
     "valuation": 160000.0,
@@ -1932,6 +2301,17 @@
     ]
   },
   {
+    "builder": "ALBERT FONTENELLE, T/A MATRIX BUILDERS",
+    "projects": 1,
+    "valuation": 693088.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "ALBERT FONTENELLE, T/A MATRIX BUILDERS"
+    ]
+  },
+  {
     "builder": "AMERICA'S HOME PLACE",
     "projects": 1,
     "valuation": 637024.0,
@@ -1962,6 +2342,17 @@
     ],
     "aliases": [
       "Annex Construction, LLC"
+    ]
+  },
+  {
+    "builder": "ARCHITECTS, P.C. Avalonbay Communities, Inc.",
+    "projects": 1,
+    "valuation": 94197.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "ARCHITECTS, P.C. Avalonbay Communities, Inc."
     ]
   },
   {
@@ -2097,6 +2488,28 @@
     ]
   },
   {
+    "builder": "Benco Construction, LLC",
+    "projects": 1,
+    "valuation": 44900000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Benco Construction, LLC"
+    ]
+  },
+  {
+    "builder": "BIERMAN LLC",
+    "projects": 1,
+    "valuation": 493649.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "BIERMAN LLC"
+    ]
+  },
+  {
     "builder": "BKA BUILDERS LLC",
     "projects": 1,
     "valuation": 607539.0,
@@ -2149,6 +2562,17 @@
     ],
     "aliases": [
       "Boney Building & Realty Company"
+    ]
+  },
+  {
+    "builder": "Bordeaux Construction Company, Inc.",
+    "projects": 1,
+    "valuation": 25909611.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Bordeaux Construction Company, Inc."
     ]
   },
   {
@@ -2229,6 +2653,17 @@
     ]
   },
   {
+    "builder": "Caliber Custom Builds, LLC",
+    "projects": 1,
+    "valuation": 398430.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Caliber Custom Builds, LLC"
+    ]
+  },
+  {
     "builder": "CAMBRIDGE CLASSIC HOMES LLC",
     "projects": 1,
     "valuation": 975133.2,
@@ -2281,6 +2716,17 @@
     ],
     "aliases": [
       "CAROLINA MOUNTAINS TO COAST HOMES, LLC (LIC# 100273)"
+    ]
+  },
+  {
+    "builder": "CAROLINA's CONSTRUCTION ORGANIZATION INC.",
+    "projects": 1,
+    "valuation": 226560.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CAROLINA's CONSTRUCTION ORGANIZATION INC."
     ]
   },
   {
@@ -2339,6 +2785,28 @@
     ]
   },
   {
+    "builder": "CLAYTON    PROPERTIES GROUP, INC., T/A      Cost MUNGO HOMES",
+    "projects": 1,
+    "valuation": 665456.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CLAYTON    PROPERTIES GROUP, INC., T/A      Cost MUNGO HOMES"
+    ]
+  },
+  {
+    "builder": "Clayton Homes #781",
+    "projects": 1,
+    "valuation": 268128.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Clayton Homes #781"
+    ]
+  },
+  {
     "builder": "CLAYTON HOMES GREENSBORO",
     "projects": 1,
     "valuation": 54157.0,
@@ -2358,6 +2826,17 @@
     ],
     "aliases": [
       "CLAYTON HOMES OF RALEIGH"
+    ]
+  },
+  {
+    "builder": "Clayton Homes of Youngsville #665",
+    "projects": 1,
+    "valuation": 14000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Clayton Homes of Youngsville #665"
     ]
   },
   {
@@ -2493,14 +2972,25 @@
     ]
   },
   {
-    "builder": "DRB Group - North Carolina, LLC",
+    "builder": "Don Collins Builder, Inc.",
     "projects": 1,
-    "valuation": 1300057.92,
+    "valuation": 2015000.0,
     "jurisdictions": [
-      "Raleigh"
+      "Durham City and County"
     ],
     "aliases": [
-      "DRB Group - North Carolina, LLC"
+      "Don Collins Builder, Inc."
+    ]
+  },
+  {
+    "builder": "Done Right the First Time Contractors - Troy Anthony White",
+    "projects": 1,
+    "valuation": 493000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Done Right the First Time Contractors - Troy Anthony White"
     ]
   },
   {
@@ -2534,6 +3024,17 @@
     ],
     "aliases": [
       "DUNBAR & SMITH, INC"
+    ]
+  },
+  {
+    "builder": "E2 BUILD LLC",
+    "projects": 1,
+    "valuation": 566368.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "E2 BUILD LLC"
     ]
   },
   {
@@ -2589,6 +3090,17 @@
     ],
     "aliases": [
       "ELITE QUALITY CONSTRUCTION INC"
+    ]
+  },
+  {
+    "builder": "EPLUS Construction LLC AKA Bunn-Brantley",
+    "projects": 1,
+    "valuation": 3208461.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "EPLUS Construction LLC AKA Bunn-Brantley"
     ]
   },
   {
@@ -2655,6 +3167,17 @@
     ],
     "aliases": [
       "FORREST CONSTRUCTION UNLIMITED LLC ((GC) LIC# 109008)"
+    ]
+  },
+  {
+    "builder": "G & G BUILDERS OF WENDELL, INC.",
+    "projects": 1,
+    "valuation": 136852.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "G & G BUILDERS OF WENDELL, INC."
     ]
   },
   {
@@ -2746,6 +3269,17 @@
     ]
   },
   {
+    "builder": "Hearthstone Luxury Homes, LLC",
+    "projects": 1,
+    "valuation": 1067210.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Hearthstone Luxury Homes, LLC"
+    ]
+  },
+  {
     "builder": "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)",
     "projects": 1,
     "valuation": 718208.48,
@@ -2823,6 +3357,28 @@
     ]
   },
   {
+    "builder": "HOPPER CONSTRUCTION, INC.",
+    "projects": 1,
+    "valuation": 1393000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "HOPPER CONSTRUCTION, INC."
+    ]
+  },
+  {
+    "builder": "HUTSON HOMES, INC.",
+    "projects": 1,
+    "valuation": 924000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "HUTSON HOMES, INC."
+    ]
+  },
+  {
     "builder": "IA1 PROPERTIES LLC",
     "projects": 1,
     "valuation": 150000.0,
@@ -2853,6 +3409,28 @@
     ],
     "aliases": [
       "Irima General Contracting LLC"
+    ]
+  },
+  {
+    "builder": "J & J Siding Company Inc",
+    "projects": 1,
+    "valuation": 797031.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "J & J Siding Company Inc"
+    ]
+  },
+  {
+    "builder": "Jacob Wells",
+    "projects": 1,
+    "valuation": 300256.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Jacob Wells"
     ]
   },
   {
@@ -2897,6 +3475,17 @@
     ],
     "aliases": [
       "JESSIE HOWIE T/A (B) (LIC# 51630)"
+    ]
+  },
+  {
+    "builder": "JMP CONSTRUCTION INC",
+    "projects": 1,
+    "valuation": 857472.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "JMP CONSTRUCTION INC"
     ]
   },
   {
@@ -2963,6 +3552,17 @@
     ],
     "aliases": [
       "KBY GROUP INC"
+    ]
+  },
+  {
+    "builder": "Kelvin Tyrone Green",
+    "projects": 1,
+    "valuation": 613360.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Kelvin Tyrone Green"
     ]
   },
   {
@@ -3153,6 +3753,17 @@
     ]
   },
   {
+    "builder": "METROCON, INC.",
+    "projects": 1,
+    "valuation": 10707090.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "METROCON, INC."
+    ]
+  },
+  {
     "builder": "MIDDLEBURG CONSTRUCTION LLC (B) (LIC# 81228)",
     "projects": 1,
     "valuation": 71478.85,
@@ -3252,6 +3863,17 @@
     ]
   },
   {
+    "builder": "NorthView Construction, LLC",
+    "projects": 1,
+    "valuation": 8139.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "NorthView Construction, LLC"
+    ]
+  },
+  {
     "builder": "Oakmere Development Group",
     "projects": 1,
     "valuation": 591474.18,
@@ -3282,6 +3904,28 @@
     ],
     "aliases": [
       "PARAGON BUILDING GROUP"
+    ]
+  },
+  {
+    "builder": "PC Construction Company",
+    "projects": 1,
+    "valuation": 20000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "PC Construction Company"
+    ]
+  },
+  {
+    "builder": "Persepolis Construction LLC",
+    "projects": 1,
+    "valuation": 577456.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Persepolis Construction LLC"
     ]
   },
   {
@@ -3340,6 +3984,17 @@
     ]
   },
   {
+    "builder": "Prewitt-Douglas Custom Homes, Inc. AKA: Prewitt Custom Homes, Inc.",
+    "projects": 1,
+    "valuation": 246069.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Prewitt-Douglas Custom Homes, Inc. AKA: Prewitt Custom Homes, Inc."
+    ]
+  },
+  {
     "builder": "R. Stewart Homes, LLC",
     "projects": 1,
     "valuation": 1127764.0,
@@ -3362,6 +4017,17 @@
     ]
   },
   {
+    "builder": "Raunel Beritez",
+    "projects": 1,
+    "valuation": 572352.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Raunel Beritez"
+    ]
+  },
+  {
     "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
     "projects": 1,
     "valuation": 709060.11,
@@ -3370,6 +4036,17 @@
     ],
     "aliases": [
       "REDEEMING DEVELOPMENT GROUP LLC."
+    ]
+  },
+  {
+    "builder": "ReNew Design and Build LLC AKA: ReNew Renovations & Repairs ReNew Design and Build",
+    "projects": 1,
+    "valuation": 272096.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "ReNew Design and Build LLC AKA: ReNew Renovations & Repairs ReNew Design and Build"
     ]
   },
   {
@@ -3461,6 +4138,17 @@
     ]
   },
   {
+    "builder": "S & R General Contracting",
+    "projects": 1,
+    "valuation": 458656.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "S & R General Contracting"
+    ]
+  },
+  {
     "builder": "SALT ROCK BUILDERS LLC (B) (LIC# 60508)",
     "projects": 1,
     "valuation": 461920.32,
@@ -3483,14 +4171,14 @@
     ]
   },
   {
-    "builder": "SAMET CORPORATION",
+    "builder": "Sanchez & Son Construction, LLC",
     "projects": 1,
-    "valuation": 25605694.0,
+    "valuation": 692900.0,
     "jurisdictions": [
-      "Greensboro"
+      "Durham City and County"
     ],
     "aliases": [
-      "SAMET CORPORATION"
+      "Sanchez & Son Construction, LLC"
     ]
   },
   {
@@ -3714,6 +4402,50 @@
     ]
   },
   {
+    "builder": "Trabar Homes, LLC",
+    "projects": 1,
+    "valuation": 319000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Trabar Homes, LLC"
+    ]
+  },
+  {
+    "builder": "Travars Built Homes, Inc.",
+    "projects": 1,
+    "valuation": 751872.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Travars Built Homes, Inc."
+    ]
+  },
+  {
+    "builder": "Triangle Residential Options for Substance",
+    "projects": 1,
+    "valuation": 1500.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Triangle Residential Options for Substance"
+    ]
+  },
+  {
+    "builder": "TRINITY DESIGN BUILD INC",
+    "projects": 1,
+    "valuation": 1679348.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "TRINITY DESIGN BUILD INC"
+    ]
+  },
+  {
     "builder": "TURNER-DUNN CONSTRUCTION, LLC ((GC) LIC# 102411)",
     "projects": 1,
     "valuation": 110069.42,
@@ -3791,6 +4523,17 @@
     ]
   },
   {
+    "builder": "Vulcan Elements Inc.",
+    "projects": 1,
+    "valuation": 1000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Vulcan Elements Inc."
+    ]
+  },
+  {
     "builder": "W. H. Bass, Inc.",
     "projects": 1,
     "valuation": 456019.2,
@@ -3843,6 +4586,17 @@
     ],
     "aliases": [
       "WD CUSTOM HOMES"
+    ]
+  },
+  {
+    "builder": "Weitz Real Estate LLC",
+    "projects": 1,
+    "valuation": 1126048.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Weitz Real Estate LLC"
     ]
   },
   {
@@ -3942,6 +4696,28 @@
     ],
     "aliases": [
       "WYNNEFIELD PROPERTIES, INC"
+    ]
+  },
+  {
+    "builder": "Yasir Ali Syed",
+    "projects": 1,
+    "valuation": 871200.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Yasir Ali Syed"
+    ]
+  },
+  {
+    "builder": "Young & Son Builders LLC",
+    "projects": 1,
+    "valuation": 1282336.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Young & Son Builders LLC"
     ]
   }
 ]
