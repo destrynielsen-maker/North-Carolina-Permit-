@@ -26,25 +26,27 @@
       "rank": 1
     },
     {
-      "builder": "LENNAR CAROLINAS, LLC",
+      "builder": "LENNAR CAROLINAS LLC",
       "aliases": [
+        "LENNAR CAROLINAS LLC",
         "LENNAR CAROLINAS, LLC",
         "Lennar Carolinas, LLC"
       ],
-      "permit_count": 139,
+      "permit_count": 140,
       "valuation": 57780056.75,
       "valued_permits": 139,
       "jurisdictions": [
         "Durham City and County",
+        "Garner",
         "Leland",
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 139
+        "Single Family": 140
       },
       "last_issued_date": "2026-11-30",
-      "issued_last_30_days": 15,
-      "issued_last_90_days": 87,
+      "issued_last_30_days": 16,
+      "issued_last_90_days": 88,
       "average_valuation": 415683.86,
       "rank": 2
     },
@@ -137,6 +139,33 @@
       "rank": 6
     },
     {
+      "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+      "aliases": [
+        "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+        "PULTE HOME COMPANY, LLC",
+        "Pulte Home Company, LLC"
+      ],
+      "permit_count": 153,
+      "valuation": 55594600.72,
+      "valued_permits": 151,
+      "jurisdictions": [
+        "Burlington",
+        "Durham City and County",
+        "Garner",
+        "New Hanover County"
+      ],
+      "categories": {
+        "Commercial": 1,
+        "Multifamily": 12,
+        "Single Family": 140
+      },
+      "last_issued_date": "2026-11-23",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 45,
+      "average_valuation": 368176.16,
+      "rank": 7
+    },
+    {
       "builder": "True Homes LLC",
       "aliases": [
         "True Homes LLC",
@@ -156,50 +185,27 @@
       "issued_last_30_days": 22,
       "issued_last_90_days": 44,
       "average_valuation": 215756.11,
-      "rank": 7
-    },
-    {
-      "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-      "aliases": [
-        "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-        "Pulte Home Company, LLC"
-      ],
-      "permit_count": 152,
-      "valuation": 55594600.72,
-      "valued_permits": 151,
-      "jurisdictions": [
-        "Burlington",
-        "Durham City and County",
-        "New Hanover County"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Multifamily": 12,
-        "Single Family": 139
-      },
-      "last_issued_date": "2026-11-02",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 44,
-      "average_valuation": 368176.16,
       "rank": 8
     },
     {
-      "builder": "Mattamy Homes LLC",
+      "builder": "MATTAMY HOMES LLC",
       "aliases": [
+        "MATTAMY HOMES LLC",
         "Mattamy Homes LLC"
       ],
-      "permit_count": 52,
+      "permit_count": 58,
       "valuation": 23209575.0,
       "valued_permits": 52,
       "jurisdictions": [
+        "Garner",
         "Harnett County"
       ],
       "categories": {
-        "Single Family": 52
+        "Single Family": 58
       },
-      "last_issued_date": "2026-11-23",
-      "issued_last_30_days": 9,
-      "issued_last_90_days": 38,
+      "last_issued_date": "2026-12-01",
+      "issued_last_30_days": 15,
+      "issued_last_90_days": 44,
       "average_valuation": 446337.98,
       "rank": 9
     },

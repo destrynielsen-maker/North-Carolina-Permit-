@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-01T20:47:44.952701+00:00",
+  "as_of_utc": "2026-12-01T20:55:34.765576+00:00",
   "sources": [
     {
       "jurisdiction": "Brunswick County",
@@ -91,6 +91,29 @@
       "housing_units_available": 570,
       "source_record_url_available": 586,
       "permit_detail_url_available": 0,
+      "phone_or_email_available": 0,
+      "historical_snapshot_count": 0
+    },
+    {
+      "jurisdiction": "Garner",
+      "screened_permits": 8,
+      "contractor_available": 8,
+      "contractor_phone_available": 0,
+      "contractor_email_available": 0,
+      "contractor_license_available": 0,
+      "project_name_available": 0,
+      "project_number_available": 0,
+      "project_contact_available": 0,
+      "subdivision_available": 0,
+      "parcel_number_available": 8,
+      "project_phase_available": 0,
+      "square_feet_available": 8,
+      "stories_available": 0,
+      "heated_square_feet_available": 0,
+      "unheated_square_feet_available": 0,
+      "housing_units_available": 0,
+      "source_record_url_available": 8,
+      "permit_detail_url_available": 8,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
     },

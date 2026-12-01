@@ -421,6 +421,138 @@
       ]
     },
     {
+      "id": "garner:RNBP-26-0937",
+      "jurisdiction": "Garner",
+      "permit_number": "RNBP-26-0937",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "140 BULL BAY LN, GARNER, NC 27529",
+      "contractor": "MATTAMY HOMES LLC",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://twn-garner-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/783e5da6-6e00-403c-80cb-b4ff01314575",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "garner:RNBP-26-0936",
+      "jurisdiction": "Garner",
+      "permit_number": "RNBP-26-0936",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "148 BULL BAY LN, GARNER, NC 27529",
+      "contractor": "MATTAMY HOMES LLC",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://twn-garner-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/e9d588a0-b0c3-4fa6-9e7f-b4ff012c2fa0",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "garner:RNBP-26-0935",
+      "jurisdiction": "Garner",
+      "permit_number": "RNBP-26-0935",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "152 BULL BAY LN, GARNER, NC 27529",
+      "contractor": "MATTAMY HOMES LLC",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://twn-garner-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/6f498f5d-78b3-40d4-b78c-b4ff01289f10",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "garner:RNBP-26-0934",
+      "jurisdiction": "Garner",
+      "permit_number": "RNBP-26-0934",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "156 BULL BAY LN, GARNER, NC 27529",
+      "contractor": "MATTAMY HOMES LLC",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://twn-garner-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/339d244d-68ad-4d93-94fc-b4ff01242e52",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "garner:RNBP-26-0932",
+      "jurisdiction": "Garner",
+      "permit_number": "RNBP-26-0932",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "132 BULL BAY LN, GARNER, NC 27529",
+      "contractor": "MATTAMY HOMES LLC",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://twn-garner-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/aecaed86-6b7f-4565-9231-b4ff0114d076",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "garner:RNBP-26-0931",
+      "jurisdiction": "Garner",
+      "permit_number": "RNBP-26-0931",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "160 BULL BAY LN, GARNER, NC 27529",
+      "contractor": "MATTAMY HOMES LLC",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://twn-garner-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/a18fe0e2-e8b8-47c1-9f80-b4ff010607af",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "greensboro:202622021",
       "jurisdiction": "Greensboro",
       "permit_number": "202622021",

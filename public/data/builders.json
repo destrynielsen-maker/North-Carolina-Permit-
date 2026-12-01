@@ -40,15 +40,17 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 152,
+    "projects": 153,
     "valuation": 55594600.72,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
+      "Garner",
       "New Hanover County"
     ],
     "aliases": [
       "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+      "PULTE HOME COMPANY, LLC",
       "Pulte Home Company, LLC"
     ]
   },
@@ -66,15 +68,17 @@
     ]
   },
   {
-    "builder": "LENNAR CAROLINAS, LLC",
-    "projects": 139,
+    "builder": "LENNAR CAROLINAS LLC",
+    "projects": 140,
     "valuation": 57780056.74999999,
     "jurisdictions": [
       "Durham City and County",
+      "Garner",
       "Leland",
       "Raleigh"
     ],
     "aliases": [
+      "LENNAR CAROLINAS LLC",
       "LENNAR CAROLINAS, LLC",
       "Lennar Carolinas, LLC"
     ]
@@ -129,6 +133,19 @@
     ]
   },
   {
+    "builder": "MATTAMY HOMES LLC",
+    "projects": 58,
+    "valuation": 23209575.0,
+    "jurisdictions": [
+      "Garner",
+      "Harnett County"
+    ],
+    "aliases": [
+      "MATTAMY HOMES LLC",
+      "Mattamy Homes LLC"
+    ]
+  },
+  {
     "builder": "JORDAN, HAROLD K. CO., INC.",
     "projects": 56,
     "valuation": 36544036.0,
@@ -137,17 +154,6 @@
     ],
     "aliases": [
       "JORDAN, HAROLD K. CO., INC."
-    ]
-  },
-  {
-    "builder": "Mattamy Homes LLC",
-    "projects": 52,
-    "valuation": 23209575.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Mattamy Homes LLC"
     ]
   },
   {
