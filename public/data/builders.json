@@ -56,15 +56,17 @@
   },
   {
     "builder": "True Homes LLC",
-    "projects": 148,
+    "projects": 150,
     "valuation": 31931905.0,
     "jurisdictions": [
       "Greensboro",
-      "Harnett County"
+      "Harnett County",
+      "Union County"
     ],
     "aliases": [
       "True Homes LLC",
-      "TRUE HOMES, LLC"
+      "TRUE HOMES, LLC",
+      "True Homes, LLC"
     ]
   },
   {
@@ -110,13 +112,15 @@
     ]
   },
   {
-    "builder": "Dream Finders Homes, LLC",
-    "projects": 80,
+    "builder": "Dream Finders Homes LLC",
+    "projects": 81,
     "valuation": 30552425.0,
     "jurisdictions": [
-      "Harnett County"
+      "Harnett County",
+      "Union County"
     ],
     "aliases": [
+      "Dream Finders Homes LLC",
       "Dream Finders Homes, LLC"
     ]
   },
@@ -419,6 +423,21 @@
     ]
   },
   {
+    "builder": "DRB Group - North Carolina, LLC",
+    "projects": 17,
+    "valuation": 9356015.92,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County",
+      "Raleigh",
+      "Union County"
+    ],
+    "aliases": [
+      "DRB Group - North Carolina, LLC",
+      "DRB Group North Carolina, LLC"
+    ]
+  },
+  {
     "builder": "GARMAN HOMES, LLC",
     "projects": 17,
     "valuation": 4328700.0,
@@ -527,20 +546,6 @@
     ],
     "aliases": [
       "Taylor Morrison of Carolina"
-    ]
-  },
-  {
-    "builder": "DRB Group - North Carolina, LLC",
-    "projects": 14,
-    "valuation": 9356015.92,
-    "jurisdictions": [
-      "Durham City and County",
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "DRB Group - North Carolina, LLC",
-      "DRB Group North Carolina, LLC"
     ]
   },
   {
@@ -1279,6 +1284,17 @@
     ],
     "aliases": [
       "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)"
+    ]
+  },
+  {
+    "builder": "Stanley Martin Companies, LLC",
+    "projects": 5,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Stanley Martin Companies, LLC"
     ]
   },
   {
@@ -3322,6 +3338,17 @@
     ]
   },
   {
+    "builder": "Christopher M. Helms",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Christopher M. Helms"
+    ]
+  },
+  {
     "builder": "Christopher Wrenn",
     "projects": 1,
     "valuation": 614915.0,
@@ -3517,6 +3544,17 @@
     ],
     "aliases": [
       "CROSSTOWER BUILDERS, LLC"
+    ]
+  },
+  {
+    "builder": "D. B. Little Custom Homes, Inc.",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "D. B. Little Custom Homes, Inc."
     ]
   },
   {
@@ -3726,6 +3764,17 @@
     ],
     "aliases": [
       "Elton Claude Pridgen, Jr."
+    ]
+  },
+  {
+    "builder": "Emerald Pointe Realty and Construction II, Inc.",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Emerald Pointe Realty and Construction II, Inc."
     ]
   },
   {
@@ -4114,6 +4163,17 @@
     ]
   },
   {
+    "builder": "Ivan Prosanov",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Ivan Prosanov"
+    ]
+  },
+  {
     "builder": "J & G General Construction LLC",
     "projects": 1,
     "valuation": 0,
@@ -4345,6 +4405,17 @@
     ]
   },
   {
+    "builder": "KH Carolinas Homes, LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "KH Carolinas Homes, LLC"
+    ]
+  },
+  {
     "builder": "KING HOMES INC (LIC# 60541)",
     "projects": 1,
     "valuation": 154075.13,
@@ -4375,6 +4446,17 @@
     ],
     "aliases": [
       "KOURY CONSTRUCTION SERVICES"
+    ]
+  },
+  {
+    "builder": "Koval Builders, LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Koval Builders, LLC"
     ]
   },
   {
@@ -4950,6 +5032,17 @@
     ]
   },
   {
+    "builder": "Ron R Rushing Construction LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Ron R Rushing Construction LLC"
+    ]
+  },
+  {
     "builder": "Ronald Dawes",
     "projects": 1,
     "valuation": 1182215.0,
@@ -5156,6 +5249,17 @@
     ],
     "aliases": [
       "South Eastern General Contracting, Inc."
+    ]
+  },
+  {
+    "builder": "Southern Build & Design",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Southern Build & Design"
     ]
   },
   {
@@ -5519,6 +5623,17 @@
     ],
     "aliases": [
       "VALUE BUILD HOMES"
+    ]
+  },
+  {
+    "builder": "Vartanian Construction & Improvements, Inc.",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Vartanian Construction & Improvements, Inc."
     ]
   },
   {

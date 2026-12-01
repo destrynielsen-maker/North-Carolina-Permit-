@@ -1475,6 +1475,138 @@
         "confirm ground-up classification and building use",
         "confirm site address, contractor and valuation"
       ]
+    },
+    {
+      "id": "union_county:202607974",
+      "jurisdiction": "Union County",
+      "permit_number": "202607974",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "9229 Stonehenge Ct, Waxhaw",
+      "contractor": "Vartanian Construction & Improvements, Inc.",
+      "valuation": null,
+      "status": "Issued in county permit index",
+      "source_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "source_query_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "union_county:202607967",
+      "jurisdiction": "Union County",
+      "permit_number": "202607967",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "2010 Bull Dog Ln, Wingate",
+      "contractor": "Dream Finders Homes LLC",
+      "valuation": null,
+      "status": "Issued in county permit index",
+      "source_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "source_query_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "union_county:202607952",
+      "jurisdiction": "Union County",
+      "permit_number": "202607952",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3326 Grandiose Dr, Hemby",
+      "contractor": "DRB Group North Carolina, LLC",
+      "valuation": null,
+      "status": "Issued in county permit index",
+      "source_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "source_query_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "union_county:202607951",
+      "jurisdiction": "Union County",
+      "permit_number": "202607951",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3418 Grandiose Dr, Hemby",
+      "contractor": "DRB Group North Carolina, LLC",
+      "valuation": null,
+      "status": "Issued in county permit index",
+      "source_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "source_query_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "union_county:202607950",
+      "jurisdiction": "Union County",
+      "permit_number": "202607950",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3119 Grandiose Dr, Hemby",
+      "contractor": "DRB Group North Carolina, LLC",
+      "valuation": null,
+      "status": "Issued in county permit index",
+      "source_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "source_query_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "union_county:202607929",
+      "jurisdiction": "Union County",
+      "permit_number": "202607929",
+      "issued_date": "2026-11-25",
+      "category": "Single Family",
+      "address": "3403 Old Monroe Marshville Rd, Wingate",
+      "contractor": "Ivan Prosanov",
+      "valuation": null,
+      "status": "Issued in county permit index",
+      "source_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "source_query_url": "https://ucinspect.unioncountync.gov/evolvepublic/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
     }
   ]
 }
