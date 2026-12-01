@@ -23,7 +23,7 @@ async function main() {
   }
   const proxyUrl = process.env.HTTPS_PROXY || process.env.https_proxy;
   const browser = await chromium.launch({
-    executablePath: process.env.NC_REPORT_BROWSER || "/usr/bin/google-chrome",
+    executablePath: process.env.NC_REPORT_BROWSER || undefined,
     headless: true,
     proxy: proxyUrl ? { server: proxyUrl } : undefined,
   });

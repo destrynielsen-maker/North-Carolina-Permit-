@@ -433,6 +433,11 @@ Promise.all([
     (s.matched_official_spot_checks?" · "+s.matched_official_spot_checks+" spot-checked":"");
    div.appendChild(timeline);
   }
+  if(s.report_note){
+   var reportNote=document.createElement("div");
+   reportNote.textContent=s.report_note;
+   div.appendChild(reportNote);
+  }
   var link=document.createElement("a");
   link.href=s.collection_mode==="historic_snapshot"?"https://maps.mecklenburgcountync.gov/openmapping/data.html":s.source_url;
   link.target="_blank";link.rel="noopener noreferrer";

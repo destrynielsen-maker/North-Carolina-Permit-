@@ -19,10 +19,16 @@ def download_report(source, *args):
     script = Path(__file__).with_name('smartgov_report.cjs')
     try:
         pdf = subprocess.run(['node', str(script), source, *args], capture_output=True, timeout=60, check=True).stdout
-        return subprocess.run(['pdftotext', '-raw', '-bbox', '-', '-'], input=pdf,
-                              capture_output=True, timeout=12, check=True).stdout
     except (subprocess.SubprocessError, OSError) as exc:
         stderr = getattr(exc, 'stderr', None)
-        detail = stderr.decode(errors='replace').splitlines()[0][:120] if stderr else ''
-        raise RuntimeError('Public SmartGov report download or PDF conversion failed' +
-                           (f' ({detail})' if detail else '')) from exc
+        detail = stderr.decode(errors='replace').splitlines()[0][:120] if stderr else type(exc).__name__
+        raise RuntimeError(f'Public SmartGov report download failed ({detail})') from exc
+    if not pdf.startswith(b'%PDF-'):
+        raise RuntimeError('Public SmartGov report download returned no PDF')
+    try:
+        return subprocess.run(['pdftotext', '-raw', '-bbox', '-', '-'], input=pdf,
+                              capture_output=True, timeout=12, check=True).stdout
+    except FileNotFoundError as exc:
+        raise RuntimeError('PDF conversion tool pdftotext is unavailable') from exc
+    except (subprocess.SubprocessError, OSError) as exc:
+        raise RuntimeError(f'SmartGov PDF conversion failed ({type(exc).__name__})') from exc
