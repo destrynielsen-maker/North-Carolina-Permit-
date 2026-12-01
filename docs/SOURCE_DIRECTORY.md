@@ -24,9 +24,9 @@ Four Brunswick project/permit pairs (701993/1000, 701929/1000, 701925/1000, and 
 
 ## December 1 source checks
 
-Four Harnett records were checked by individual feature against the county layer. SFD2611-0024, SFD2610-0056, SFD2606-0046, and BRES2610-0020 matched issue date, address, permit type, contractor field, and job value. This checks the published mapping against the county's layer. The source does not separately identify a general contractor.
+Four Harnett records were checked by individual feature against the county layer. SFD2611-0024, SFD2610-0056, SFD2606-0046, and BRES2610-0020 matched issue date, address, permit type, contractor field, and job value. The name is shown under the county's listed contractor role.
 
-The Leland date search returned 107 residential matches spanning the 45-day window. The initial collector run requests up to 20 town detail pages, including bounded rechecks on subsequent days. Permits 20262724, 20262729, 20262730, and 20262738 showed explicit issue dates, new-home classifications, site addresses, General contact organizations, and construction costs. Permit status is dated to the last detail check. A current date index alone does not release an unchecked permit.
+The Leland date search returned 107 residential matches spanning the 45-day window. The collector requests up to 20 town detail pages per run, including rechecks on subsequent days. Permits 20262724, 20262729, 20262730, and 20262738 showed explicit issue dates, new-home classifications, site addresses, General contact organizations, and construction costs. Release requires a matching detail page. Permit status is dated to the last detail check.
 
 | Area | Official source checked | Result |
 |---|---|---|
