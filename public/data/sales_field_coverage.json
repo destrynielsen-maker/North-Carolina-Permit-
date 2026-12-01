@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-01T19:18:40.402803+00:00",
+  "as_of_utc": "2026-12-01T19:25:26.159300+00:00",
   "sources": [
     {
       "jurisdiction": "Brunswick County",
@@ -68,6 +68,29 @@
       "housing_units_available": 840,
       "source_record_url_available": 909,
       "permit_detail_url_available": 909,
+      "phone_or_email_available": 0,
+      "historical_snapshot_count": 0
+    },
+    {
+      "jurisdiction": "Johnston County",
+      "screened_permits": 156,
+      "contractor_available": 0,
+      "contractor_phone_available": 0,
+      "contractor_email_available": 0,
+      "contractor_license_available": 0,
+      "project_name_available": 0,
+      "project_number_available": 0,
+      "project_contact_available": 0,
+      "subdivision_available": 54,
+      "parcel_number_available": 0,
+      "project_phase_available": 0,
+      "square_feet_available": 24,
+      "stories_available": 0,
+      "heated_square_feet_available": 0,
+      "unheated_square_feet_available": 0,
+      "housing_units_available": 0,
+      "source_record_url_available": 156,
+      "permit_detail_url_available": 0,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
     },
