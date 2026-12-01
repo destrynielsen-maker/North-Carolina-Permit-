@@ -200,6 +200,15 @@ class QualificationTests(unittest.TestCase):
         a = make(R, issueddate=None, applieddate='2026-11-10')
         self.assertIsNone(nc.normalize(a, R, TODAY))
 
+    def test_certificate_date_distinguishes_completion_from_final_inspection(self):
+        fields = {'StatusCurrent': 'Final Inspection Made'}
+        inspected = nc.normalize(make(G, **fields), G, TODAY)
+        completed = nc.normalize(make(G, **fields, FinalCODate='2026-11-11'), G, TODAY)
+        conditional = nc.normalize(make(G, StatusCurrent='Cond. CO Issued', FinalCODate='2026-11-11'), G, TODAY)
+        self.assertEqual(inspected['record_stage'], 'final_inspection')
+        self.assertEqual(completed['record_stage'], 'completed')
+        self.assertEqual(conditional['record_stage'], 'final_inspection')
+
     def test_pending_excluded_even_with_issued_date(self):
         self.assertIsNone(nc.normalize(make(R, statuscurrent='Pending'), R, TODAY))
 

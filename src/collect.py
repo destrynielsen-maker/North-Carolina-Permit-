@@ -171,7 +171,8 @@ COMPLETED = re.compile(
     r'^(?:completed?|finaled|finalized|closed - certificate issued|co issued|certificate (?:of (?:occupancy|compliance)(?: \([A-Z]+\))? )?issued)$',
     re.I,
 )
-FINAL_INSPECTION = re.compile(r'^(?:final inspection made|cond\. co issued|temporary co issued)$', re.I)
+FINAL_INSPECTION = re.compile(r'^final inspection made$', re.I)
+CONDITIONAL_CO = re.compile(r'^(?:cond\. co issued|temporary co issued)$', re.I)
 CLOSED = re.compile(r'^(?:closed|inactive)$', re.I)
 BAD_STATUS = re.compile(r'\b(void\w*|cancel\w*|withdraw\w*|denied|rejected|expired|revoked|pending|applied|awaiting payment|not issued|under review|in review|incomplete|on hold|stop work(?: order)?)\b', re.I)
 
@@ -515,9 +516,10 @@ def normalize(a, source, today=None):
     completion = issue_date(value(a, source.get('completion')))
     inspection = inspection if inspection and issued <= inspection <= today else None
     completion = completion if completion and issued <= completion <= today else None
-    stage = ('final_inspection' if FINAL_INSPECTION.fullmatch(status.strip()) else
-             'completed' if completion or COMPLETED.fullmatch(status.strip()) else
-             'closed' if CLOSED.fullmatch(status.strip()) else 'issued')
+    stage = ('final_inspection' if CONDITIONAL_CO.fullmatch(status) else
+             'completed' if completion or COMPLETED.fullmatch(status) else
+             'final_inspection' if FINAL_INSPECTION.fullmatch(status) else
+             'closed' if CLOSED.fullmatch(status) else 'issued')
     is_raleigh = source.get('id') == 'raleigh'
     raleigh_contractor = is_raleigh and bool(contractor)
     is_new_hanover = source.get('id') == 'new_hanover'
@@ -710,7 +712,7 @@ def collect(source, today=None, diagnostics=None):
             diagnostics.update({
                 'scanned': scanned, 'qualified': len(rows),
                 'newest_raw_issue_date': newest_raw_issue_date,
-                'upstream_data_edit_date': iso_date(info.get('editingInfo', {}).get('dataLastEditDate')),
+                'upstream_data_edit_date': iso_date((info.get('editingInfo') or {}).get('dataLastEditDate')),
                 'work_types': dict(work_types.most_common(15)),
                 'permit_types': dict(permit_types.most_common(15)),
                 'statuses': dict(statuses.most_common(15)),
