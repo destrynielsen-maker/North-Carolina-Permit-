@@ -10,6 +10,7 @@
       ],
       "permit_count": 156,
       "valuation": 49992258.85,
+      "valued_permits": 156,
       "jurisdictions": [
         "Durham City and County",
         "Raleigh"
@@ -32,6 +33,7 @@
       ],
       "permit_count": 132,
       "valuation": 57119210.75,
+      "valued_permits": 132,
       "jurisdictions": [
         "Durham City and County",
         "Raleigh"
@@ -52,6 +54,7 @@
       ],
       "permit_count": 137,
       "valuation": 52879369.93,
+      "valued_permits": 137,
       "jurisdictions": [
         "Durham City and County",
         "Raleigh"
@@ -72,6 +75,7 @@
       ],
       "permit_count": 207,
       "valuation": 60933090.09,
+      "valued_permits": 207,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -92,6 +96,7 @@
       ],
       "permit_count": 56,
       "valuation": 36544036.0,
+      "valued_permits": 56,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -113,6 +118,7 @@
       ],
       "permit_count": 151,
       "valuation": 55594600.72,
+      "valued_permits": 151,
       "jurisdictions": [
         "Durham City and County",
         "New Hanover County"
@@ -135,6 +141,7 @@
       ],
       "permit_count": 179,
       "valuation": 34497055.0,
+      "valued_permits": 179,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -156,6 +163,7 @@
       ],
       "permit_count": 131,
       "valuation": 35575146.54,
+      "valued_permits": 130,
       "jurisdictions": [
         "Durham City and County",
         "Greensboro",
@@ -167,7 +175,7 @@
       "last_issued_date": "2026-11-18",
       "issued_last_30_days": 12,
       "issued_last_90_days": 37,
-      "average_valuation": 271566.0,
+      "average_valuation": 273654.97,
       "rank": 8
     },
     {
@@ -177,6 +185,7 @@
       ],
       "permit_count": 139,
       "valuation": 28091700.0,
+      "valued_permits": 139,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -196,6 +205,7 @@
       ],
       "permit_count": 33,
       "valuation": 17168448.0,
+      "valued_permits": 33,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -215,6 +225,7 @@
       ],
       "permit_count": 21,
       "valuation": 6873306.0,
+      "valued_permits": 21,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -234,6 +245,7 @@
       ],
       "permit_count": 20,
       "valuation": 3532415.0,
+      "valued_permits": 20,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -253,6 +265,7 @@
       ],
       "permit_count": 15,
       "valuation": 3899082.37,
+      "valued_permits": 15,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -272,6 +285,7 @@
       ],
       "permit_count": 15,
       "valuation": 3913528.8,
+      "valued_permits": 15,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -292,6 +306,7 @@
       ],
       "permit_count": 14,
       "valuation": 4798368.96,
+      "valued_permits": 14,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -311,6 +326,7 @@
       ],
       "permit_count": 12,
       "valuation": 4555183.38,
+      "valued_permits": 12,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -331,6 +347,7 @@
       ],
       "permit_count": 18,
       "valuation": 8218898.58,
+      "valued_permits": 18,
       "jurisdictions": [
         "Durham City and County",
         "Raleigh"
@@ -352,6 +369,7 @@
       ],
       "permit_count": 16,
       "valuation": 4643429.58,
+      "valued_permits": 16,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -372,6 +390,7 @@
       ],
       "permit_count": 11,
       "valuation": 37121749.0,
+      "valued_permits": 11,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -391,6 +410,7 @@
       ],
       "permit_count": 45,
       "valuation": 13414438.21,
+      "valued_permits": 44,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -400,7 +420,7 @@
       "last_issued_date": "2026-11-18",
       "issued_last_30_days": 1,
       "issued_last_90_days": 11,
-      "average_valuation": 298098.63,
+      "average_valuation": 304873.6,
       "rank": 20
     },
     {
@@ -410,6 +430,7 @@
       ],
       "permit_count": 43,
       "valuation": 8959085.0,
+      "valued_permits": 43,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -430,6 +451,7 @@
       ],
       "permit_count": 29,
       "valuation": 23326479.24,
+      "valued_permits": 29,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -450,6 +472,7 @@
       ],
       "permit_count": 32,
       "valuation": 8483506.8,
+      "valued_permits": 32,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -469,6 +492,7 @@
       ],
       "permit_count": 10,
       "valuation": 5496874.8,
+      "valued_permits": 10,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -488,6 +512,7 @@
       ],
       "permit_count": 13,
       "valuation": 7092494.8,
+      "valued_permits": 13,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -507,6 +532,7 @@
       ],
       "permit_count": 47,
       "valuation": 10493346.0,
+      "valued_permits": 47,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -526,6 +552,7 @@
       ],
       "permit_count": 24,
       "valuation": 35444630.0,
+      "valued_permits": 24,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -547,6 +574,7 @@
       ],
       "permit_count": 9,
       "valuation": 4144909.56,
+      "valued_permits": 9,
       "jurisdictions": [
         "Durham City and County",
         "Raleigh"
@@ -567,6 +595,7 @@
       ],
       "permit_count": 14,
       "valuation": 6225355.0,
+      "valued_permits": 14,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -586,6 +615,7 @@
       ],
       "permit_count": 9,
       "valuation": 20211301.0,
+      "valued_permits": 9,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -606,6 +636,7 @@
       ],
       "permit_count": 18,
       "valuation": 8294143.78,
+      "valued_permits": 18,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -625,6 +656,7 @@
       ],
       "permit_count": 20,
       "valuation": 8969444.54,
+      "valued_permits": 20,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -644,6 +676,7 @@
       ],
       "permit_count": 38,
       "valuation": 14843710.52,
+      "valued_permits": 37,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -653,7 +686,7 @@
       "last_issued_date": "2026-10-20",
       "issued_last_30_days": 0,
       "issued_last_90_days": 7,
-      "average_valuation": 390623.96,
+      "average_valuation": 401181.37,
       "rank": 33
     },
     {
@@ -663,6 +696,7 @@
       ],
       "permit_count": 7,
       "valuation": 1804278.0,
+      "valued_permits": 7,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -682,6 +716,7 @@
       ],
       "permit_count": 7,
       "valuation": 2478784.0,
+      "valued_permits": 7,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -701,6 +736,7 @@
       ],
       "permit_count": 7,
       "valuation": 3691396.83,
+      "valued_permits": 7,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -721,6 +757,7 @@
       ],
       "permit_count": 8,
       "valuation": 7619172.46,
+      "valued_permits": 8,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -740,6 +777,7 @@
       ],
       "permit_count": 7,
       "valuation": 3257320.0,
+      "valued_permits": 7,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -759,6 +797,7 @@
       ],
       "permit_count": 15,
       "valuation": 4576160.54,
+      "valued_permits": 15,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -778,6 +817,7 @@
       ],
       "permit_count": 10,
       "valuation": 5457936.0,
+      "valued_permits": 10,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -797,6 +837,7 @@
       ],
       "permit_count": 7,
       "valuation": 4557151.78,
+      "valued_permits": 7,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -818,6 +859,7 @@
       ],
       "permit_count": 6,
       "valuation": 4693865.92,
+      "valued_permits": 6,
       "jurisdictions": [
         "Durham City and County",
         "Raleigh"
@@ -839,6 +881,7 @@
       ],
       "permit_count": 6,
       "valuation": 2059224.59,
+      "valued_permits": 6,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -858,6 +901,7 @@
       ],
       "permit_count": 5,
       "valuation": 1744432.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -877,6 +921,7 @@
       ],
       "permit_count": 4,
       "valuation": 818100.0,
+      "valued_permits": 4,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -896,6 +941,7 @@
       ],
       "permit_count": 14,
       "valuation": 7549019.63,
+      "valued_permits": 14,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -915,6 +961,7 @@
       ],
       "permit_count": 35,
       "valuation": 9402063.0,
+      "valued_permits": 35,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -934,6 +981,7 @@
       ],
       "permit_count": 17,
       "valuation": 4328700.0,
+      "valued_permits": 17,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -953,6 +1001,7 @@
       ],
       "permit_count": 10,
       "valuation": 3034240.0,
+      "valued_permits": 10,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -972,6 +1021,7 @@
       ],
       "permit_count": 5,
       "valuation": 1358368.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -991,6 +1041,7 @@
       ],
       "permit_count": 4,
       "valuation": 564984.0,
+      "valued_permits": 4,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1011,6 +1062,7 @@
       ],
       "permit_count": 4,
       "valuation": 833799.5,
+      "valued_permits": 4,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1030,6 +1082,7 @@
       ],
       "permit_count": 3,
       "valuation": 1987402.56,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1050,6 +1103,7 @@
       ],
       "permit_count": 9,
       "valuation": 5402000.0,
+      "valued_permits": 9,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1069,6 +1123,7 @@
       ],
       "permit_count": 8,
       "valuation": 1129096.0,
+      "valued_permits": 8,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1089,6 +1144,7 @@
       ],
       "permit_count": 8,
       "valuation": 3981469.0,
+      "valued_permits": 8,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1108,6 +1164,7 @@
       ],
       "permit_count": 5,
       "valuation": 1143927.88,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1127,6 +1184,7 @@
       ],
       "permit_count": 5,
       "valuation": 3794736.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1146,6 +1204,7 @@
       ],
       "permit_count": 3,
       "valuation": 5300877.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1165,6 +1224,7 @@
       ],
       "permit_count": 3,
       "valuation": 1085508.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1184,6 +1244,7 @@
       ],
       "permit_count": 3,
       "valuation": 922040.13,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1203,6 +1264,7 @@
       ],
       "permit_count": 3,
       "valuation": 1695000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1222,6 +1284,7 @@
       ],
       "permit_count": 3,
       "valuation": 9194480.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1241,6 +1304,7 @@
       ],
       "permit_count": 19,
       "valuation": 4415519.21,
+      "valued_permits": 19,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1262,6 +1326,7 @@
       ],
       "permit_count": 9,
       "valuation": 46932312.12,
+      "valued_permits": 9,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1282,6 +1347,7 @@
       ],
       "permit_count": 7,
       "valuation": 1590822.96,
+      "valued_permits": 7,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1301,6 +1367,7 @@
       ],
       "permit_count": 5,
       "valuation": 725000.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1320,6 +1387,7 @@
       ],
       "permit_count": 3,
       "valuation": 523656.92,
+      "valued_permits": 3,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1339,6 +1407,7 @@
       ],
       "permit_count": 10,
       "valuation": 10023253.49,
+      "valued_permits": 10,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1360,6 +1429,7 @@
       ],
       "permit_count": 5,
       "valuation": 2788345.21,
+      "valued_permits": 5,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1379,6 +1449,7 @@
       ],
       "permit_count": 5,
       "valuation": 3529899.57,
+      "valued_permits": 5,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1398,6 +1469,7 @@
       ],
       "permit_count": 5,
       "valuation": 2521008.82,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1417,6 +1489,7 @@
       ],
       "permit_count": 5,
       "valuation": 6635000.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1437,6 +1510,7 @@
       ],
       "permit_count": 4,
       "valuation": 2173080.97,
+      "valued_permits": 4,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1456,6 +1530,7 @@
       ],
       "permit_count": 2,
       "valuation": 6000000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1475,6 +1550,7 @@
       ],
       "permit_count": 2,
       "valuation": 1102927.2,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1494,6 +1570,7 @@
       ],
       "permit_count": 21,
       "valuation": 11381865.0,
+      "valued_permits": 21,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1513,6 +1590,7 @@
       ],
       "permit_count": 18,
       "valuation": 4240849.0,
+      "valued_permits": 18,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1532,6 +1610,7 @@
       ],
       "permit_count": 10,
       "valuation": 3066588.34,
+      "valued_permits": 10,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1551,6 +1630,7 @@
       ],
       "permit_count": 7,
       "valuation": 1081944.9,
+      "valued_permits": 7,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1570,6 +1650,7 @@
       ],
       "permit_count": 4,
       "valuation": 3886855.07,
+      "valued_permits": 4,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1589,6 +1670,7 @@
       ],
       "permit_count": 4,
       "valuation": 8794220.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1598,7 +1680,7 @@
       "last_issued_date": "2026-09-03",
       "issued_last_30_days": 0,
       "issued_last_90_days": 2,
-      "average_valuation": 2198555.0,
+      "average_valuation": 4397110.0,
       "rank": 82
     },
     {
@@ -1608,6 +1690,7 @@
       ],
       "permit_count": 3,
       "valuation": 827376.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1627,6 +1710,7 @@
       ],
       "permit_count": 3,
       "valuation": 855000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1646,6 +1730,7 @@
       ],
       "permit_count": 2,
       "valuation": 480000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1665,6 +1750,7 @@
       ],
       "permit_count": 2,
       "valuation": 373000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1684,6 +1770,7 @@
       ],
       "permit_count": 2,
       "valuation": 641020.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1703,6 +1790,7 @@
       ],
       "permit_count": 2,
       "valuation": 46146347.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1722,6 +1810,7 @@
       ],
       "permit_count": 2,
       "valuation": 32800000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1741,6 +1830,7 @@
       ],
       "permit_count": 2,
       "valuation": 774400.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1760,6 +1850,7 @@
       ],
       "permit_count": 2,
       "valuation": 423240.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -1779,6 +1870,7 @@
       ],
       "permit_count": 3,
       "valuation": 13168184.82,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1788,7 +1880,7 @@
       "last_issued_date": "2026-11-24",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 4389394.94,
+      "average_valuation": 6584092.41,
       "rank": 92
     },
     {
@@ -1798,6 +1890,7 @@
       ],
       "permit_count": 3,
       "valuation": 2730969.78,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1819,6 +1912,7 @@
       ],
       "permit_count": 2,
       "valuation": 1768169.28,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1838,6 +1932,7 @@
       ],
       "permit_count": 2,
       "valuation": 3539455.5,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1857,6 +1952,7 @@
       ],
       "permit_count": 2,
       "valuation": 546928.11,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1866,7 +1962,7 @@
       "last_issued_date": "2026-11-25",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 273464.05,
+      "average_valuation": 546928.11,
       "rank": 96
     },
     {
@@ -1876,6 +1972,7 @@
       ],
       "permit_count": 2,
       "valuation": 2092641.8,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1895,6 +1992,7 @@
       ],
       "permit_count": 2,
       "valuation": 1141611.79,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -1914,6 +2012,7 @@
       ],
       "permit_count": 2,
       "valuation": 1652000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1933,6 +2032,7 @@
       ],
       "permit_count": 2,
       "valuation": 1045311.6,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1952,6 +2052,7 @@
       ],
       "permit_count": 1,
       "valuation": 3200000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -1971,6 +2072,7 @@
       ],
       "permit_count": 1,
       "valuation": 1145499.63,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1990,6 +2092,7 @@
       ],
       "permit_count": 1,
       "valuation": 193650.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2009,6 +2112,7 @@
       ],
       "permit_count": 1,
       "valuation": 454860.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2028,6 +2132,7 @@
       ],
       "permit_count": 1,
       "valuation": 194441.27,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2047,6 +2152,7 @@
       ],
       "permit_count": 1,
       "valuation": 718208.48,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2066,6 +2172,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2075,7 +2182,7 @@
       "last_issued_date": "2026-11-12",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 107
     },
     {
@@ -2085,6 +2192,7 @@
       ],
       "permit_count": 1,
       "valuation": 315617.28,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2104,6 +2212,7 @@
       ],
       "permit_count": 1,
       "valuation": 210000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2123,6 +2232,7 @@
       ],
       "permit_count": 1,
       "valuation": 887057.16,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2142,6 +2252,7 @@
       ],
       "permit_count": 1,
       "valuation": 15833653.92,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2161,6 +2272,7 @@
       ],
       "permit_count": 1,
       "valuation": 597292.36,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2180,6 +2292,7 @@
       ],
       "permit_count": 17,
       "valuation": 2329475.0,
+      "valued_permits": 17,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2199,6 +2312,7 @@
       ],
       "permit_count": 13,
       "valuation": 1780000.0,
+      "valued_permits": 12,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2208,7 +2322,7 @@
       "last_issued_date": "2026-10-16",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 136923.08,
+      "average_valuation": 148333.33,
       "rank": 114
     },
     {
@@ -2218,6 +2332,7 @@
       ],
       "permit_count": 9,
       "valuation": 3383772.63,
+      "valued_permits": 9,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2237,6 +2352,7 @@
       ],
       "permit_count": 8,
       "valuation": 4380498.22,
+      "valued_permits": 7,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2246,7 +2362,7 @@
       "last_issued_date": "2026-10-22",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 547562.28,
+      "average_valuation": 625785.46,
       "rank": 116
     },
     {
@@ -2256,6 +2372,7 @@
       ],
       "permit_count": 7,
       "valuation": 1127796.46,
+      "valued_permits": 7,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2275,6 +2392,7 @@
       ],
       "permit_count": 7,
       "valuation": 22124440.53,
+      "valued_permits": 7,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2295,6 +2413,7 @@
       ],
       "permit_count": 6,
       "valuation": 2686260.36,
+      "valued_permits": 6,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2314,6 +2433,7 @@
       ],
       "permit_count": 5,
       "valuation": 43123377.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2334,6 +2454,7 @@
       ],
       "permit_count": 5,
       "valuation": 1960861.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2353,6 +2474,7 @@
       ],
       "permit_count": 5,
       "valuation": 2343772.79,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2372,6 +2494,7 @@
       ],
       "permit_count": 4,
       "valuation": 2137971.65,
+      "valued_permits": 4,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2392,6 +2515,7 @@
       ],
       "permit_count": 4,
       "valuation": 26834305.53,
+      "valued_permits": 4,
       "jurisdictions": [
         "Durham City and County",
         "New Hanover County"
@@ -2412,6 +2536,7 @@
       ],
       "permit_count": 3,
       "valuation": 1775975.6,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2432,6 +2557,7 @@
       ],
       "permit_count": 3,
       "valuation": 2634406.07,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2451,6 +2577,7 @@
       ],
       "permit_count": 3,
       "valuation": 3143000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2471,6 +2598,7 @@
       ],
       "permit_count": 3,
       "valuation": 1289510.68,
+      "valued_permits": 3,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2490,6 +2618,7 @@
       ],
       "permit_count": 2,
       "valuation": 733318.21,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2509,6 +2638,7 @@
       ],
       "permit_count": 2,
       "valuation": 1113156.97,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2528,6 +2658,7 @@
       ],
       "permit_count": 2,
       "valuation": 4040108.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2547,6 +2678,7 @@
       ],
       "permit_count": 2,
       "valuation": 2720821.64,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2566,6 +2698,7 @@
       ],
       "permit_count": 2,
       "valuation": 2143329.9,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2585,6 +2718,7 @@
       ],
       "permit_count": 2,
       "valuation": 34150000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2604,6 +2738,7 @@
       ],
       "permit_count": 2,
       "valuation": 400000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2623,6 +2758,7 @@
       ],
       "permit_count": 2,
       "valuation": 412705.18,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2643,6 +2779,7 @@
       ],
       "permit_count": 2,
       "valuation": 2127520.57,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2662,6 +2799,7 @@
       ],
       "permit_count": 1,
       "valuation": 739604.74,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -2681,6 +2819,7 @@
       ],
       "permit_count": 1,
       "valuation": 834592.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2700,6 +2839,7 @@
       ],
       "permit_count": 1,
       "valuation": 693088.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2719,6 +2859,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2728,7 +2869,7 @@
       "last_issued_date": "2026-09-23",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 141
     },
     {
@@ -2738,6 +2879,7 @@
       ],
       "permit_count": 1,
       "valuation": 94197.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2757,6 +2899,7 @@
       ],
       "permit_count": 1,
       "valuation": 516952.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2776,6 +2919,7 @@
       ],
       "permit_count": 1,
       "valuation": 35335701.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2795,6 +2939,7 @@
       ],
       "permit_count": 1,
       "valuation": 93000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2814,6 +2959,7 @@
       ],
       "permit_count": 1,
       "valuation": 44900000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2833,6 +2979,7 @@
       ],
       "permit_count": 1,
       "valuation": 493649.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2852,6 +2999,7 @@
       ],
       "permit_count": 1,
       "valuation": 140000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -2871,6 +3019,7 @@
       ],
       "permit_count": 1,
       "valuation": 800702.52,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2890,6 +3039,7 @@
       ],
       "permit_count": 1,
       "valuation": 907399.68,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2909,6 +3059,7 @@
       ],
       "permit_count": 1,
       "valuation": 25909611.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2928,6 +3079,7 @@
       ],
       "permit_count": 1,
       "valuation": 398430.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -2947,6 +3099,7 @@
       ],
       "permit_count": 1,
       "valuation": 975133.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2966,6 +3119,7 @@
       ],
       "permit_count": 1,
       "valuation": 696413.25,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -2985,6 +3139,7 @@
       ],
       "permit_count": 1,
       "valuation": 928203.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3004,6 +3159,7 @@
       ],
       "permit_count": 1,
       "valuation": 226560.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3023,6 +3179,7 @@
       ],
       "permit_count": 1,
       "valuation": 398544.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3042,6 +3199,7 @@
       ],
       "permit_count": 1,
       "valuation": 296380.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3061,6 +3219,7 @@
       ],
       "permit_count": 1,
       "valuation": 268128.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3080,6 +3239,7 @@
       ],
       "permit_count": 1,
       "valuation": 14000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3099,6 +3259,7 @@
       ],
       "permit_count": 1,
       "valuation": 125000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3118,6 +3279,7 @@
       ],
       "permit_count": 1,
       "valuation": 115241263.5,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3137,6 +3299,7 @@
       ],
       "permit_count": 1,
       "valuation": 493000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3156,6 +3319,7 @@
       ],
       "permit_count": 1,
       "valuation": 2331500.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3175,6 +3339,7 @@
       ],
       "permit_count": 1,
       "valuation": 566368.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3194,6 +3359,7 @@
       ],
       "permit_count": 1,
       "valuation": 853923.51,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3213,6 +3379,7 @@
       ],
       "permit_count": 1,
       "valuation": 369709.89,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3232,6 +3399,7 @@
       ],
       "permit_count": 1,
       "valuation": 3208461.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3251,6 +3419,7 @@
       ],
       "permit_count": 1,
       "valuation": 175446.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3270,6 +3439,7 @@
       ],
       "permit_count": 1,
       "valuation": 406919.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3289,6 +3459,7 @@
       ],
       "permit_count": 1,
       "valuation": 532149.25,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3308,6 +3479,7 @@
       ],
       "permit_count": 1,
       "valuation": 540200.4,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3327,6 +3499,7 @@
       ],
       "permit_count": 1,
       "valuation": 7926314.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3346,6 +3519,7 @@
       ],
       "permit_count": 1,
       "valuation": 1151419.61,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3365,6 +3539,7 @@
       ],
       "permit_count": 1,
       "valuation": 1393000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3384,6 +3559,7 @@
       ],
       "permit_count": 1,
       "valuation": 924000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3403,6 +3579,7 @@
       ],
       "permit_count": 1,
       "valuation": 243025.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3422,6 +3599,7 @@
       ],
       "permit_count": 1,
       "valuation": 797031.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3441,6 +3619,7 @@
       ],
       "permit_count": 1,
       "valuation": 300256.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3460,6 +3639,7 @@
       ],
       "permit_count": 1,
       "valuation": 857472.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3479,6 +3659,7 @@
       ],
       "permit_count": 1,
       "valuation": 477661.44,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3498,6 +3679,7 @@
       ],
       "permit_count": 1,
       "valuation": 1101270.06,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3517,6 +3699,7 @@
       ],
       "permit_count": 1,
       "valuation": 842981.7,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3536,6 +3719,7 @@
       ],
       "permit_count": 1,
       "valuation": 841286.49,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3555,6 +3739,7 @@
       ],
       "permit_count": 1,
       "valuation": 154075.13,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3574,6 +3759,7 @@
       ],
       "permit_count": 1,
       "valuation": 231609.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3593,6 +3779,7 @@
       ],
       "permit_count": 1,
       "valuation": 144000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3612,6 +3799,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3621,7 +3809,7 @@
       "last_issued_date": "2026-10-27",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 188
     },
     {
@@ -3631,6 +3819,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3640,7 +3829,7 @@
       "last_issued_date": "2026-10-16",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 189
     },
     {
@@ -3650,6 +3839,7 @@
       ],
       "permit_count": 1,
       "valuation": 247380.47,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3669,6 +3859,7 @@
       ],
       "permit_count": 1,
       "valuation": 705207.36,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3688,6 +3879,7 @@
       ],
       "permit_count": 1,
       "valuation": 647649.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3707,6 +3899,7 @@
       ],
       "permit_count": 1,
       "valuation": 8139.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3726,6 +3919,7 @@
       ],
       "permit_count": 1,
       "valuation": 591474.18,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3745,6 +3939,7 @@
       ],
       "permit_count": 1,
       "valuation": 923678.75,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3764,6 +3959,7 @@
       ],
       "permit_count": 1,
       "valuation": 577456.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3783,6 +3979,7 @@
       ],
       "permit_count": 1,
       "valuation": 1258308.15,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3802,6 +3999,7 @@
       ],
       "permit_count": 1,
       "valuation": 572352.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3821,6 +4019,7 @@
       ],
       "permit_count": 1,
       "valuation": 709060.11,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3840,6 +4039,7 @@
       ],
       "permit_count": 1,
       "valuation": 272096.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3859,6 +4059,7 @@
       ],
       "permit_count": 1,
       "valuation": 5000000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -3878,6 +4079,7 @@
       ],
       "permit_count": 1,
       "valuation": 3434560.75,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3897,6 +4099,7 @@
       ],
       "permit_count": 1,
       "valuation": 552552.9,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3916,6 +4119,7 @@
       ],
       "permit_count": 1,
       "valuation": 458656.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -3935,6 +4139,7 @@
       ],
       "permit_count": 1,
       "valuation": 4804521.96,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -3954,6 +4159,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3963,7 +4169,7 @@
       "last_issued_date": "2026-10-08",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 206
     },
     {
@@ -3973,6 +4179,7 @@
       ],
       "permit_count": 1,
       "valuation": 97524.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -3992,6 +4199,7 @@
       ],
       "permit_count": 1,
       "valuation": 1258770.48,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4011,6 +4219,7 @@
       ],
       "permit_count": 1,
       "valuation": 648211.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4030,6 +4239,7 @@
       ],
       "permit_count": 1,
       "valuation": 1456129.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4049,6 +4259,7 @@
       ],
       "permit_count": 1,
       "valuation": 220028.55,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4068,6 +4279,7 @@
       ],
       "permit_count": 1,
       "valuation": 452004.63,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4087,6 +4299,7 @@
       ],
       "permit_count": 1,
       "valuation": 319000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4106,6 +4319,7 @@
       ],
       "permit_count": 1,
       "valuation": 1500.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4125,6 +4339,7 @@
       ],
       "permit_count": 1,
       "valuation": 1679348.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4144,6 +4359,7 @@
       ],
       "permit_count": 1,
       "valuation": 1019591.76,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4163,6 +4379,7 @@
       ],
       "permit_count": 1,
       "valuation": 595790.54,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4182,6 +4399,7 @@
       ],
       "permit_count": 1,
       "valuation": 1000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4201,6 +4419,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4210,7 +4429,7 @@
       "last_issued_date": "2026-09-28",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 219
     },
     {
@@ -4220,6 +4439,7 @@
       ],
       "permit_count": 1,
       "valuation": 1126048.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4239,6 +4459,7 @@
       ],
       "permit_count": 1,
       "valuation": 871200.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4258,6 +4479,7 @@
       ],
       "permit_count": 1,
       "valuation": 1282336.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4277,6 +4499,7 @@
       ],
       "permit_count": 27,
       "valuation": 3816430.0,
+      "valued_permits": 27,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4297,6 +4520,7 @@
       ],
       "permit_count": 19,
       "valuation": 7142218.52,
+      "valued_permits": 19,
       "jurisdictions": [
         "New Hanover County",
         "Raleigh"
@@ -4318,6 +4542,7 @@
       ],
       "permit_count": 18,
       "valuation": 5592144.16,
+      "valued_permits": 18,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4337,6 +4562,7 @@
       ],
       "permit_count": 14,
       "valuation": 4252002.4,
+      "valued_permits": 14,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4356,6 +4582,7 @@
       ],
       "permit_count": 13,
       "valuation": 2046420.0,
+      "valued_permits": 13,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4375,6 +4602,7 @@
       ],
       "permit_count": 11,
       "valuation": 1892073.2,
+      "valued_permits": 11,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4394,6 +4622,7 @@
       ],
       "permit_count": 10,
       "valuation": 2625500.0,
+      "valued_permits": 10,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4414,6 +4643,7 @@
       ],
       "permit_count": 10,
       "valuation": 5059275.0,
+      "valued_permits": 10,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4434,6 +4664,7 @@
       ],
       "permit_count": 8,
       "valuation": 1503250.0,
+      "valued_permits": 8,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4453,6 +4684,7 @@
       ],
       "permit_count": 8,
       "valuation": 4017253.89,
+      "valued_permits": 8,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4472,6 +4704,7 @@
       ],
       "permit_count": 8,
       "valuation": 86907880.0,
+      "valued_permits": 8,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4491,6 +4724,7 @@
       ],
       "permit_count": 8,
       "valuation": 1051200.0,
+      "valued_permits": 8,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4510,6 +4744,7 @@
       ],
       "permit_count": 7,
       "valuation": 21500000.0,
+      "valued_permits": 7,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4529,6 +4764,7 @@
       ],
       "permit_count": 7,
       "valuation": 896326.83,
+      "valued_permits": 7,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4548,6 +4784,7 @@
       ],
       "permit_count": 7,
       "valuation": 3124880.0,
+      "valued_permits": 7,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -4567,6 +4804,7 @@
       ],
       "permit_count": 7,
       "valuation": 2037772.8,
+      "valued_permits": 7,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4586,6 +4824,7 @@
       ],
       "permit_count": 6,
       "valuation": 1975624.77,
+      "valued_permits": 6,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4605,6 +4844,7 @@
       ],
       "permit_count": 6,
       "valuation": 1322046.23,
+      "valued_permits": 6,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4624,6 +4864,7 @@
       ],
       "permit_count": 5,
       "valuation": 3696100.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4643,6 +4884,7 @@
       ],
       "permit_count": 5,
       "valuation": 1418660.27,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4662,6 +4904,7 @@
       ],
       "permit_count": 5,
       "valuation": 1188926.2,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4681,6 +4924,7 @@
       ],
       "permit_count": 5,
       "valuation": 2347963.81,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4700,6 +4944,7 @@
       ],
       "permit_count": 5,
       "valuation": 1960000.0,
+      "valued_permits": 5,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4720,6 +4965,7 @@
       ],
       "permit_count": 5,
       "valuation": 2554095.82,
+      "valued_permits": 5,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4739,6 +4985,7 @@
       ],
       "permit_count": 4,
       "valuation": 2773924.0,
+      "valued_permits": 4,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4758,6 +5005,7 @@
       ],
       "permit_count": 4,
       "valuation": 26452297.08,
+      "valued_permits": 4,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4778,6 +5026,7 @@
       ],
       "permit_count": 4,
       "valuation": 732000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4788,7 +5037,7 @@
       "last_issued_date": "2026-09-01",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 183000.0,
+      "average_valuation": 244000.0,
       "rank": 249
     },
     {
@@ -4798,6 +5047,7 @@
       ],
       "permit_count": 4,
       "valuation": 490500.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4808,7 +5058,7 @@
       "last_issued_date": "2026-07-01",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 122625.0,
+      "average_valuation": 163500.0,
       "rank": 250
     },
     {
@@ -4818,6 +5068,7 @@
       ],
       "permit_count": 4,
       "valuation": 1061541.25,
+      "valued_permits": 4,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4837,6 +5088,7 @@
       ],
       "permit_count": 4,
       "valuation": 1743084.22,
+      "valued_permits": 4,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4856,6 +5108,7 @@
       ],
       "permit_count": 3,
       "valuation": 480000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4875,6 +5128,7 @@
       ],
       "permit_count": 3,
       "valuation": 1614204.44,
+      "valued_permits": 3,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4895,6 +5149,7 @@
       ],
       "permit_count": 3,
       "valuation": 510309.6,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4914,6 +5169,7 @@
       ],
       "permit_count": 3,
       "valuation": 1037718.61,
+      "valued_permits": 3,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -4933,6 +5189,7 @@
       ],
       "permit_count": 3,
       "valuation": 1202196.04,
+      "valued_permits": 3,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -4953,6 +5210,7 @@
       ],
       "permit_count": 3,
       "valuation": 390000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4972,6 +5230,7 @@
       ],
       "permit_count": 3,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -4981,7 +5240,7 @@
       "last_issued_date": "2026-08-25",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 259
     },
     {
@@ -4991,6 +5250,7 @@
       ],
       "permit_count": 3,
       "valuation": 542957.67,
+      "valued_permits": 3,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5010,6 +5270,7 @@
       ],
       "permit_count": 3,
       "valuation": 883700.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5029,6 +5290,7 @@
       ],
       "permit_count": 3,
       "valuation": 500000.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5048,6 +5310,7 @@
       ],
       "permit_count": 3,
       "valuation": 6234552.0,
+      "valued_permits": 3,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5067,6 +5330,7 @@
       ],
       "permit_count": 2,
       "valuation": 278055.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5086,6 +5350,7 @@
       ],
       "permit_count": 2,
       "valuation": 1177345.75,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5105,6 +5370,7 @@
       ],
       "permit_count": 2,
       "valuation": 611227.18,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5124,6 +5390,7 @@
       ],
       "permit_count": 2,
       "valuation": 1065330.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -5143,6 +5410,7 @@
       ],
       "permit_count": 2,
       "valuation": 1121318.43,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5162,6 +5430,7 @@
       ],
       "permit_count": 2,
       "valuation": 280000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5181,6 +5450,7 @@
       ],
       "permit_count": 2,
       "valuation": 578912.21,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5200,6 +5470,7 @@
       ],
       "permit_count": 2,
       "valuation": 595566.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5219,6 +5490,7 @@
       ],
       "permit_count": 2,
       "valuation": 9507010.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5238,6 +5510,7 @@
       ],
       "permit_count": 2,
       "valuation": 1472591.2,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5257,6 +5530,7 @@
       ],
       "permit_count": 2,
       "valuation": 787250.02,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5276,6 +5550,7 @@
       ],
       "permit_count": 2,
       "valuation": 764435.9,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5296,6 +5571,7 @@
       ],
       "permit_count": 2,
       "valuation": 404000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5315,6 +5591,7 @@
       ],
       "permit_count": 2,
       "valuation": 513289.66,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5334,6 +5611,7 @@
       ],
       "permit_count": 2,
       "valuation": 8086044.74,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5353,6 +5631,7 @@
       ],
       "permit_count": 2,
       "valuation": 1825078.92,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5372,6 +5651,7 @@
       ],
       "permit_count": 2,
       "valuation": 8186337.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5391,6 +5671,7 @@
       ],
       "permit_count": 2,
       "valuation": 397000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5400,7 +5681,7 @@
       "last_issued_date": "2026-04-08",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 198500.0,
+      "average_valuation": 397000.0,
       "rank": 281
     },
     {
@@ -5410,6 +5691,7 @@
       ],
       "permit_count": 2,
       "valuation": 550567.68,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5429,6 +5711,7 @@
       ],
       "permit_count": 2,
       "valuation": 590051.5,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5448,6 +5731,7 @@
       ],
       "permit_count": 2,
       "valuation": 10352587.89,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5467,6 +5751,7 @@
       ],
       "permit_count": 2,
       "valuation": 2605000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5486,6 +5771,7 @@
       ],
       "permit_count": 2,
       "valuation": 1988859.57,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5505,6 +5791,7 @@
       ],
       "permit_count": 2,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5514,7 +5801,7 @@
       "last_issued_date": "2026-03-30",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 287
     },
     {
@@ -5524,6 +5811,7 @@
       ],
       "permit_count": 2,
       "valuation": 35165338.56,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5543,6 +5831,7 @@
       ],
       "permit_count": 2,
       "valuation": 450000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5562,6 +5851,7 @@
       ],
       "permit_count": 2,
       "valuation": 38842093.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Durham City and County",
         "Greensboro"
@@ -5582,6 +5872,7 @@
       ],
       "permit_count": 2,
       "valuation": 2512470.48,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5601,6 +5892,7 @@
       ],
       "permit_count": 2,
       "valuation": 1279253.71,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5620,6 +5912,7 @@
       ],
       "permit_count": 2,
       "valuation": 433880.86,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5639,6 +5932,7 @@
       ],
       "permit_count": 2,
       "valuation": 9064000.0,
+      "valued_permits": 2,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5658,6 +5952,7 @@
       ],
       "permit_count": 2,
       "valuation": 636081.76,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5677,6 +5972,7 @@
       ],
       "permit_count": 2,
       "valuation": 1140637.16,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5696,6 +5992,7 @@
       ],
       "permit_count": 2,
       "valuation": 60064242.74,
+      "valued_permits": 2,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5715,6 +6012,7 @@
       ],
       "permit_count": 2,
       "valuation": 778867.98,
+      "valued_permits": 2,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5734,6 +6032,7 @@
       ],
       "permit_count": 1,
       "valuation": 160000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5753,6 +6052,7 @@
       ],
       "permit_count": 1,
       "valuation": 130000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5772,6 +6072,7 @@
       ],
       "permit_count": 1,
       "valuation": 637024.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5791,6 +6092,7 @@
       ],
       "permit_count": 1,
       "valuation": 1198808.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5810,6 +6112,7 @@
       ],
       "permit_count": 1,
       "valuation": 10000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5829,6 +6132,7 @@
       ],
       "permit_count": 1,
       "valuation": 432791.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5848,6 +6152,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5857,7 +6162,7 @@
       "last_issued_date": "2026-01-21",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 305
     },
     {
@@ -5867,6 +6172,7 @@
       ],
       "permit_count": 1,
       "valuation": 430903.03,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5886,6 +6192,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5895,7 +6202,7 @@
       "last_issued_date": "2025-12-09",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 307
     },
     {
@@ -5905,6 +6212,7 @@
       ],
       "permit_count": 1,
       "valuation": 943942.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -5924,6 +6232,7 @@
       ],
       "permit_count": 1,
       "valuation": 506940.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5943,6 +6252,7 @@
       ],
       "permit_count": 1,
       "valuation": 628873.58,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -5962,6 +6272,7 @@
       ],
       "permit_count": 1,
       "valuation": 607539.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -5981,6 +6292,7 @@
       ],
       "permit_count": 1,
       "valuation": 72000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6000,6 +6312,7 @@
       ],
       "permit_count": 1,
       "valuation": 235910.31,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6019,6 +6332,7 @@
       ],
       "permit_count": 1,
       "valuation": 308249031.38,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6038,6 +6352,7 @@
       ],
       "permit_count": 1,
       "valuation": 406630.4,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6057,6 +6372,7 @@
       ],
       "permit_count": 1,
       "valuation": 186610.68,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6076,6 +6392,7 @@
       ],
       "permit_count": 1,
       "valuation": 9766110.06,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6095,6 +6412,7 @@
       ],
       "permit_count": 1,
       "valuation": 470782.26,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6114,6 +6432,7 @@
       ],
       "permit_count": 1,
       "valuation": 110000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6133,6 +6452,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6142,7 +6462,7 @@
       "last_issued_date": "2026-06-17",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 320
     },
     {
@@ -6152,6 +6472,7 @@
       ],
       "permit_count": 1,
       "valuation": 363736.42,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6171,6 +6492,7 @@
       ],
       "permit_count": 1,
       "valuation": 530000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6190,6 +6512,7 @@
       ],
       "permit_count": 1,
       "valuation": 8438581.62,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6209,6 +6532,7 @@
       ],
       "permit_count": 1,
       "valuation": 206904.04,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6228,6 +6552,7 @@
       ],
       "permit_count": 1,
       "valuation": 665456.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -6247,6 +6572,7 @@
       ],
       "permit_count": 1,
       "valuation": 54157.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6266,6 +6592,7 @@
       ],
       "permit_count": 1,
       "valuation": 351180.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6285,6 +6612,7 @@
       ],
       "permit_count": 1,
       "valuation": 1378771.5,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6304,6 +6632,7 @@
       ],
       "permit_count": 1,
       "valuation": 578360.76,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6323,6 +6652,7 @@
       ],
       "permit_count": 1,
       "valuation": 750000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6342,6 +6672,7 @@
       ],
       "permit_count": 1,
       "valuation": 8300.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6361,6 +6692,7 @@
       ],
       "permit_count": 1,
       "valuation": 225000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6380,6 +6712,7 @@
       ],
       "permit_count": 1,
       "valuation": 110000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6399,6 +6732,7 @@
       ],
       "permit_count": 1,
       "valuation": 1224840.96,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6418,6 +6752,7 @@
       ],
       "permit_count": 1,
       "valuation": 512076.47,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6437,6 +6772,7 @@
       ],
       "permit_count": 1,
       "valuation": 759110.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6456,6 +6792,7 @@
       ],
       "permit_count": 1,
       "valuation": 2015000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -6475,6 +6812,7 @@
       ],
       "permit_count": 1,
       "valuation": 777449.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6494,6 +6832,7 @@
       ],
       "permit_count": 1,
       "valuation": 137531.63,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6513,6 +6852,7 @@
       ],
       "permit_count": 1,
       "valuation": 162236.59,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6532,6 +6872,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6541,7 +6882,7 @@
       "last_issued_date": "2026-04-17",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 341
     },
     {
@@ -6551,6 +6892,7 @@
       ],
       "permit_count": 1,
       "valuation": 224840.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6570,6 +6912,7 @@
       ],
       "permit_count": 1,
       "valuation": 1182202.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6589,6 +6932,7 @@
       ],
       "permit_count": 1,
       "valuation": 165000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6608,6 +6952,7 @@
       ],
       "permit_count": 1,
       "valuation": 947170.52,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6627,6 +6972,7 @@
       ],
       "permit_count": 1,
       "valuation": 615000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6646,6 +6992,7 @@
       ],
       "permit_count": 1,
       "valuation": 357229.31,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6665,6 +7012,7 @@
       ],
       "permit_count": 1,
       "valuation": 136852.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -6684,6 +7032,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6693,7 +7042,7 @@
       "last_issued_date": "2026-02-16",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 349
     },
     {
@@ -6703,6 +7052,7 @@
       ],
       "permit_count": 1,
       "valuation": 266791.51,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6722,6 +7072,7 @@
       ],
       "permit_count": 1,
       "valuation": 833043.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6741,6 +7092,7 @@
       ],
       "permit_count": 1,
       "valuation": 1067210.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -6760,6 +7112,7 @@
       ],
       "permit_count": 1,
       "valuation": 344215.09,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6779,6 +7132,7 @@
       ],
       "permit_count": 1,
       "valuation": 3711461.9,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6798,6 +7152,7 @@
       ],
       "permit_count": 1,
       "valuation": 209109.84,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6817,6 +7172,7 @@
       ],
       "permit_count": 1,
       "valuation": 1115788.63,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6836,6 +7192,7 @@
       ],
       "permit_count": 1,
       "valuation": 499046.4,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6855,6 +7212,7 @@
       ],
       "permit_count": 1,
       "valuation": 150000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6874,6 +7232,7 @@
       ],
       "permit_count": 1,
       "valuation": 999011.95,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6893,6 +7252,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -6902,7 +7262,7 @@
       "last_issued_date": "2026-01-30",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 360
     },
     {
@@ -6912,6 +7272,7 @@
       ],
       "permit_count": 1,
       "valuation": 542516.51,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6931,6 +7292,7 @@
       ],
       "permit_count": 1,
       "valuation": 6000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -6950,6 +7312,7 @@
       ],
       "permit_count": 1,
       "valuation": 149442.95,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6969,6 +7332,7 @@
       ],
       "permit_count": 1,
       "valuation": 622366.47,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -6988,6 +7352,7 @@
       ],
       "permit_count": 1,
       "valuation": 787557.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7007,6 +7372,7 @@
       ],
       "permit_count": 1,
       "valuation": 131250.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7026,6 +7392,7 @@
       ],
       "permit_count": 1,
       "valuation": 613360.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -7045,6 +7412,7 @@
       ],
       "permit_count": 1,
       "valuation": 145000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7064,6 +7432,7 @@
       ],
       "permit_count": 1,
       "valuation": 974632.73,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7083,6 +7452,7 @@
       ],
       "permit_count": 1,
       "valuation": 35000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7102,6 +7472,7 @@
       ],
       "permit_count": 1,
       "valuation": 873331.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7121,6 +7492,7 @@
       ],
       "permit_count": 1,
       "valuation": 2963704.04,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7140,6 +7512,7 @@
       ],
       "permit_count": 1,
       "valuation": 158817.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7159,6 +7532,7 @@
       ],
       "permit_count": 1,
       "valuation": 509980.96,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7178,6 +7552,7 @@
       ],
       "permit_count": 1,
       "valuation": 560560.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7197,6 +7572,7 @@
       ],
       "permit_count": 1,
       "valuation": 225000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7216,6 +7592,7 @@
       ],
       "permit_count": 1,
       "valuation": 973632.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7235,6 +7612,7 @@
       ],
       "permit_count": 1,
       "valuation": 183522.56,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7254,6 +7632,7 @@
       ],
       "permit_count": 1,
       "valuation": 10707090.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -7273,6 +7652,7 @@
       ],
       "permit_count": 1,
       "valuation": 71478.85,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7292,6 +7672,7 @@
       ],
       "permit_count": 1,
       "valuation": 1285737.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7311,6 +7692,7 @@
       ],
       "permit_count": 1,
       "valuation": 446773.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7330,6 +7712,7 @@
       ],
       "permit_count": 1,
       "valuation": 256975.7,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7349,6 +7732,7 @@
       ],
       "permit_count": 1,
       "valuation": 75872.94,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7368,6 +7752,7 @@
       ],
       "permit_count": 1,
       "valuation": 767919.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7387,6 +7772,7 @@
       ],
       "permit_count": 1,
       "valuation": 961270.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7406,6 +7792,7 @@
       ],
       "permit_count": 1,
       "valuation": 20000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -7425,6 +7812,7 @@
       ],
       "permit_count": 1,
       "valuation": 353148.58,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7444,6 +7832,7 @@
       ],
       "permit_count": 1,
       "valuation": 225000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7463,6 +7852,7 @@
       ],
       "permit_count": 1,
       "valuation": 412690.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7482,6 +7872,7 @@
       ],
       "permit_count": 1,
       "valuation": 501645.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7501,6 +7892,7 @@
       ],
       "permit_count": 1,
       "valuation": 246069.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -7520,6 +7912,7 @@
       ],
       "permit_count": 1,
       "valuation": 1127764.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7539,6 +7932,7 @@
       ],
       "permit_count": 1,
       "valuation": 583087.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7558,6 +7952,7 @@
       ],
       "permit_count": 1,
       "valuation": 100500.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7577,6 +7972,7 @@
       ],
       "permit_count": 1,
       "valuation": 461920.32,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7596,6 +7992,7 @@
       ],
       "permit_count": 1,
       "valuation": 692900.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -7615,6 +8012,7 @@
       ],
       "permit_count": 1,
       "valuation": 597117.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7634,6 +8032,7 @@
       ],
       "permit_count": 1,
       "valuation": 547853.6,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7653,6 +8052,7 @@
       ],
       "permit_count": 1,
       "valuation": 1039968.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7672,6 +8072,7 @@
       ],
       "permit_count": 1,
       "valuation": 220000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7691,6 +8092,7 @@
       ],
       "permit_count": 1,
       "valuation": 186610.68,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7710,6 +8112,7 @@
       ],
       "permit_count": 1,
       "valuation": 950000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7729,6 +8132,7 @@
       ],
       "permit_count": 1,
       "valuation": 789124.95,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7748,6 +8152,7 @@
       ],
       "permit_count": 1,
       "valuation": 343140.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7767,6 +8172,7 @@
       ],
       "permit_count": 1,
       "valuation": 68270181.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7786,6 +8192,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7795,7 +8202,7 @@
       "last_issued_date": "2025-12-01",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 407
     },
     {
@@ -7805,6 +8212,7 @@
       ],
       "permit_count": 1,
       "valuation": 385000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -7824,6 +8232,7 @@
       ],
       "permit_count": 1,
       "valuation": 235665.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7843,6 +8252,7 @@
       ],
       "permit_count": 1,
       "valuation": 567111.18,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7862,6 +8272,7 @@
       ],
       "permit_count": 1,
       "valuation": 751872.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Durham City and County"
       ],
@@ -7881,6 +8292,7 @@
       ],
       "permit_count": 1,
       "valuation": 110069.42,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7900,6 +8312,7 @@
       ],
       "permit_count": 1,
       "valuation": 440718.84,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7919,6 +8332,7 @@
       ],
       "permit_count": 1,
       "valuation": 743948.8,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7938,6 +8352,7 @@
       ],
       "permit_count": 1,
       "valuation": 16000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7957,6 +8372,7 @@
       ],
       "permit_count": 1,
       "valuation": 240211.62,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -7976,6 +8392,7 @@
       ],
       "permit_count": 1,
       "valuation": 456019.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -7995,6 +8412,7 @@
       ],
       "permit_count": 1,
       "valuation": 5528805.64,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -8014,6 +8432,7 @@
       ],
       "permit_count": 1,
       "valuation": 150000.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -8033,6 +8452,7 @@
       ],
       "permit_count": 1,
       "valuation": 969646.0,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -8052,6 +8472,7 @@
       ],
       "permit_count": 1,
       "valuation": 477224.83,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -8071,6 +8492,7 @@
       ],
       "permit_count": 1,
       "valuation": 485812.08,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -8090,6 +8512,7 @@
       ],
       "permit_count": 1,
       "valuation": 333737.54,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -8109,6 +8532,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -8118,7 +8542,7 @@
       "last_issued_date": "2026-06-29",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 424
     },
     {
@@ -8128,6 +8552,7 @@
       ],
       "permit_count": 1,
       "valuation": 684889.2,
+      "valued_permits": 1,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -8147,6 +8572,7 @@
       ],
       "permit_count": 1,
       "valuation": 15311.7,
+      "valued_permits": 1,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -8166,6 +8592,7 @@
       ],
       "permit_count": 1,
       "valuation": 0.0,
+      "valued_permits": 0,
       "jurisdictions": [
         "Greensboro"
       ],
@@ -8175,7 +8602,7 @@
       "last_issued_date": "2026-05-11",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 0.0,
+      "average_valuation": null,
       "rank": 427
     }
   ]

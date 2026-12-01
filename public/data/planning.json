@@ -1,6 +1,21 @@
 {
-  "last_attempt_utc": "2026-12-01T19:25:26.397974+00:00",
   "state": "collected",
+  "sources": {
+    "Cary": {
+      "state": "collected",
+      "last_attempt_utc": "2026-12-01T19:25:26.397974+00:00",
+      "last_success_utc": "2026-12-01T19:25:26.397974+00:00",
+      "detail": null,
+      "record_count": 312
+    },
+    "Chatham County": {
+      "last_attempt_utc": "2026-12-01T19:39:00.351323+00:00",
+      "state": "collected",
+      "last_success_utc": "2026-12-01T19:39:00.351323+00:00",
+      "detail": null,
+      "record_count": 7
+    }
+  },
   "records": [
     {
       "id": "cary-plan:27-DP-2298",
@@ -1442,6 +1457,16 @@
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2727-00001199%27&limit=5"
     },
     {
+      "id": "chatham-subdivision:b86cb996-46c1-47bf-a7ad-1afb7529f0b9",
+      "title": "LAIA HILLS",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Minor subdivision",
+      "original_development_date": "2026-07-24",
+      "dwellings_reported": 4.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7BB86CB996-46C1-47BF-A7AD-1AFB7529F0B9%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
+    },
+    {
       "id": "cary-application:27-00000775",
       "number": "27-00000775",
       "title": "608 WARREN AVE, CARY, NC, 275114016",
@@ -1559,6 +1584,16 @@
       "planned_units": null,
       "planned_square_feet": 3875.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2727-00000916%27&limit=5"
+    },
+    {
+      "id": "chatham-subdivision:70049872-c2a9-462f-9f54-99b952581a14",
+      "title": "CHAPEL ESTATES",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Minor subdivision",
+      "original_development_date": "2026-07-13",
+      "dwellings_reported": 4.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B70049872-C2A9-462F-9F54-99B952581A14%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
     },
     {
       "id": "cary-application:27-00000589",
@@ -2163,6 +2198,16 @@
       "planned_units": null,
       "planned_square_feet": 2694.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00010801%27&limit=5"
+    },
+    {
+      "id": "chatham-subdivision:6f39a358-1ccb-4b87-8f00-a40facc73b0f",
+      "title": "THE CONSERVANCY AT JORDAN LAKE",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Conservation subdivision",
+      "original_development_date": "2026-06-05",
+      "dwellings_reported": 174.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B6F39A358-1CCB-4B87-8F00-A40FACC73B0F%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
     },
     {
       "id": "cary-plan:26-DP-10394",
@@ -2790,6 +2835,16 @@
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00009043%27&limit=5"
     },
     {
+      "id": "chatham-subdivision:d687546a-1c32-4959-826e-9b3137b52ee5",
+      "title": "RIDGECREST ESTATES",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Major subdivision",
+      "original_development_date": "2026-04-16",
+      "dwellings_reported": 29.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7BD687546A-1C32-4959-826E-9B3137B52EE5%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
+    },
+    {
       "id": "cary-application:26-00009020",
       "number": "26-00009020",
       "title": "1817 CLYDNER DR, APEX, NC, 27523",
@@ -2805,6 +2860,16 @@
       "planned_units": null,
       "planned_square_feet": 3062.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00009020%27&limit=5"
+    },
+    {
+      "id": "chatham-subdivision:3b666efb-4001-4076-99d8-de1b3d215906",
+      "title": "SUMMIT TERRACE",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Major subdivision",
+      "original_development_date": "2026-04-13",
+      "dwellings_reported": 26.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B3B666EFB-4001-4076-99D8-DE1B3D215906%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
     },
     {
       "id": "cary-application:26-00008903",
@@ -4295,6 +4360,16 @@
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00006653%27&limit=5"
     },
     {
+      "id": "chatham-subdivision:18970435-ce27-4321-a47f-34cbec6dc477",
+      "title": "GRIFFIN FARM",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Major subdivision",
+      "original_development_date": "2026-02-03",
+      "dwellings_reported": 39.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B18970435-CE27-4321-A47F-34CBEC6DC477%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
+    },
+    {
       "id": "cary-application:26-00006537",
       "number": "26-00006537",
       "title": "2000 GARDEN FLOWER DR, APEX, NC, 27523",
@@ -4905,6 +4980,16 @@
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00005528%27&limit=5"
     },
     {
+      "id": "chatham-subdivision:3e138850-fad1-43c3-ac58-e89b9790c1a0",
+      "title": "THE HOLMESTEAD",
+      "record_stage": "recorded_subdivision",
+      "jurisdiction": "Chatham County",
+      "source_status": "Minor subdivision",
+      "original_development_date": "2025-12-17",
+      "dwellings_reported": 5.0,
+      "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B3E138850-FAD1-43C3-AC58-E89B9790C1A0%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false"
+    },
+    {
       "id": "cary-application:26-00005412",
       "number": "26-00005412",
       "title": "203 HIGH HOUSE RD, CARY, NC, 27513",
@@ -5259,7 +5344,5 @@
       "planned_square_feet": 3552.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00004887%27&limit=5"
     }
-  ],
-  "last_success_utc": "2026-12-01T19:25:26.397974+00:00",
-  "detail": null
+  ]
 }
