@@ -185,6 +185,18 @@ SOURCES = [
         'report_issue_status': 'Issued in city residential permit report',
         'validation': 'City-issued residential permits with explicit new dwelling scope and issue date',
     },
+    {
+        'id': 'catawba', 'name': 'Catawba County / Hickory', 'enabled': True,
+        'url': 'https://co-catawba-nc.smartgovcommunity.com/Public/ReportsView',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['work'], 'work_fields': ['work'], 'description_fields': ['description'],
+        'contractor': 'contractor', 'contractor_role': 'Primary contractor (county permit report)',
+        'valuation': 'amount', 'address_fields': ['address'], 'units': None,
+        'square_feet_field': 'area', 'days': 5, 'freshness_days': 14, 'check_interval_hours': 22,
+        'report_source': True, 'collector': 'catawba_reports',
+        'report_issue_status': 'Issued in county residential permit report',
+        'validation': 'County single-family permits from reports restricted to a single issue date',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -255,6 +267,8 @@ def category(a, source):
     if source['id'] == 'leland':
         # The portal distinguishes additions and trade permits from these two new dwelling codes.
         return 'Single Family' if typ in ('101 - New Single Family Dwelling', '102 - Townhouse') else None
+    if source['id'] == 'catawba':
+        return 'Single Family' if typ == 'Residential New Single Family Permit' else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -613,7 +627,7 @@ def normalize(a, source, today=None):
         'project_number': source_contact(a, 'projnum') if is_mecklenburg else project_number,
         'permit_reference': f'{project_number} / {number}' if is_brunswick else number,
         'subdivision': source_contact(a, 'subdiv') if is_mecklenburg else source_contact(a, 'subdivision')
-        if source['id'] == 'johnston' else '',
+        if source['id'] in ('johnston', 'catawba') else '',
         'lot': source_contact(a, 'corlotid') if is_raleigh else source_contact(a, 'lot'),
         'parcel_number': (
             source_contact(a, 'parcelnum') if is_mecklenburg
@@ -755,16 +769,19 @@ def collect(source, today=None, diagnostics=None):
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
-    if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports'):
+    if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
         elif source['collector'] == 'johnston_reports':
             from johnston_reports import collect_johnston
             scanned_rows, scanned, report_details = collect_johnston(today, issue_date, source['days'], source.get('prior_records', {}))
-        else:
+        elif source['collector'] == 'burlington_reports':
             from burlington_reports import collect_burlington
             scanned_rows, scanned, report_details = collect_burlington(today, issue_date)
+        else:
+            from catawba_reports import collect_catawba
+            scanned_rows, scanned, report_details = collect_catawba(today)
         rows = [record for attributes in scanned_rows if (record := normalize(attributes, source, today))]
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), screened_input_rows=len(scanned_rows),

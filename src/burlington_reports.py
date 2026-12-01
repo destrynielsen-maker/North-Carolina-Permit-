@@ -1,13 +1,10 @@
 """Read Burlington's public residential SmartGov report without retaining the PDF."""
 
 from datetime import timedelta
-from pathlib import Path
 import re
-import subprocess
-import xml.etree.ElementTree as ET
+from smartgov_pdf import download_report, report_pages
 
 REPORT_URL = 'https://ci-burlington-nc.smartgovcommunity.com/Public/ReportsView'
-NAMESPACE = '{http://www.w3.org/1999/xhtml}'
 NUMBER = re.compile(r'[A-Z]{2,5}-\d{2}-\d{3,7}')
 DATE = re.compile(r'\d{2}/\d{2}/\d{4}')
 HEADER = 'Permit Number Parcel Number Site Address Date Issued Project Description Owner Primary Contractor Value'
@@ -21,8 +18,7 @@ def issued_rows(xml, today, issue_date):
     scanned = 0
     report_end = None
     permit_type = ''
-    for page in ET.fromstring(xml).iter(NAMESPACE + 'page'):
-        words = [(float(word.get('xMin')), word.text or '') for word in page]
+    for words in report_pages(xml):
         text = ' '.join(word for _x, word in words)
         window = re.search(r'Newly Issued Residential Permits (\d{2}/\d{2}/\d{4}) - (\d{2}/\d{2}/\d{4})', text)
         if not window:
@@ -77,14 +73,7 @@ def issued_rows(xml, today, issue_date):
 
 
 def collect_burlington(today, issue_date):
-    script = Path(__file__).with_name('smartgov_report.cjs')
-    try:
-        pdf = subprocess.run(['node', str(script), 'burlington'], capture_output=True, timeout=55, check=True).stdout
-        xml = subprocess.run(['pdftotext', '-raw', '-bbox', '-', '-'], input=pdf,
-                             capture_output=True, timeout=12, check=True).stdout
-    except (subprocess.SubprocessError, OSError) as exc:
-        raise RuntimeError('Burlington public report download or PDF conversion failed') from exc
-    records, as_of, scanned = issued_rows(xml, today, issue_date)
+    records, as_of, scanned = issued_rows(download_report('burlington'), today, issue_date)
     return records, scanned, {
         'report_mode': 'City SmartGov issued residential permit report',
         'report_note': f'Official 30-day report through {as_of}. Current inspection and completion status require a permit lookup.',
