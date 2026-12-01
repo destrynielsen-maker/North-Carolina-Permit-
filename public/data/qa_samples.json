@@ -399,6 +399,138 @@
       ]
     },
     {
+      "id": "high_point:RC-26-0804",
+      "jurisdiction": "High Point",
+      "permit_number": "RC-26-0804",
+      "issued_date": "2026-11-23",
+      "category": "Single Family",
+      "address": "1321 FURLOUGH AV",
+      "contractor": "",
+      "valuation": 150000.0,
+      "status": "Permit Issued",
+      "source_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3",
+      "source_query_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3/query?f=pjson&where=OBJECTID+%3D+314585798&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "high_point:CC-26-0581",
+      "jurisdiction": "High Point",
+      "permit_number": "CC-26-0581",
+      "issued_date": "2026-11-25",
+      "category": "Commercial",
+      "address": "500 WASHINGTON ST",
+      "contractor": "",
+      "valuation": 12750000.0,
+      "status": "Permit Issued",
+      "source_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3",
+      "source_query_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3/query?f=pjson&where=OBJECTID+%3D+314556656&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "high_point:RC-26-0802",
+      "jurisdiction": "High Point",
+      "permit_number": "RC-26-0802",
+      "issued_date": "2026-11-23",
+      "category": "Single Family",
+      "address": "822 HILLTOP ST",
+      "contractor": "",
+      "valuation": 240000.0,
+      "status": "Permit Issued",
+      "source_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3",
+      "source_query_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3/query?f=pjson&where=OBJECTID+%3D+314585785&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "high_point:RC-26-0801",
+      "jurisdiction": "High Point",
+      "permit_number": "RC-26-0801",
+      "issued_date": "2026-11-23",
+      "category": "Single Family",
+      "address": "821 HILLTOP ST",
+      "contractor": "",
+      "valuation": 232000.0,
+      "status": "Permit Issued",
+      "source_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3",
+      "source_query_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3/query?f=pjson&where=OBJECTID+%3D+314550862&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "high_point:RC-26-0793",
+      "jurisdiction": "High Point",
+      "permit_number": "RC-26-0793",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "979 YANKFIELD LN",
+      "contractor": "",
+      "valuation": 455000.0,
+      "status": "Permit Issued",
+      "source_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3",
+      "source_query_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3/query?f=pjson&where=OBJECTID+%3D+314551274&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "high_point:RC-26-0785",
+      "jurisdiction": "High Point",
+      "permit_number": "RC-26-0785",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "300 WOODBURY ST",
+      "contractor": "",
+      "valuation": 150000.0,
+      "status": "Permit Issued",
+      "source_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3",
+      "source_query_url": "https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3/query?f=pjson&where=OBJECTID+%3D+314562926&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "johnston:235923",
       "jurisdiction": "Johnston County",
       "permit_number": "235923",
