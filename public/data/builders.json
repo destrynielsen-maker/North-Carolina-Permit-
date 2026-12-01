@@ -588,17 +588,6 @@
     ]
   },
   {
-    "builder": "HOMES BY DICKERSON INC",
-    "projects": 8,
-    "valuation": 6102480.58,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HOMES BY DICKERSON INC"
-    ]
-  },
-  {
     "builder": "ICG HOMES, LLC",
     "projects": 8,
     "valuation": 7619172.459999999,
@@ -739,6 +728,17 @@
     ],
     "aliases": [
       "BRIDGEWATER BUILDERS, INC. (LIC# 106967)"
+    ]
+  },
+  {
+    "builder": "HOMES BY DICKERSON INC",
+    "projects": 6,
+    "valuation": 4086656.58,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "HOMES BY DICKERSON INC"
     ]
   },
   {
@@ -1348,17 +1348,6 @@
     ]
   },
   {
-    "builder": "Annex Construction, LLC",
-    "projects": 2,
-    "valuation": 120520.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Annex Construction, LLC"
-    ]
-  },
-  {
     "builder": "BELL CUSTOM HOMES LLC (LIC# 76096)",
     "projects": 2,
     "valuation": 1121318.43,
@@ -1481,19 +1470,6 @@
     ]
   },
   {
-    "builder": "Hamel Builders Inc",
-    "projects": 2,
-    "valuation": 7926314.0,
-    "jurisdictions": [
-      "Greensboro",
-      "Raleigh"
-    ],
-    "aliases": [
-      "Hamel Builders Inc",
-      "HAMEL BUILDERS' INC"
-    ]
-  },
-  {
     "builder": "HHHUNT HOMES RALEIGH-DURHAM LLC (B) (LIC# 66021)",
     "projects": 2,
     "valuation": 787250.02,
@@ -1546,17 +1522,6 @@
     ],
     "aliases": [
       "KELLY C HODGES"
-    ]
-  },
-  {
-    "builder": "KEN HARVEY HOMES, L.L.C.",
-    "projects": 2,
-    "valuation": 1578702.8399999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "KEN HARVEY HOMES, L.L.C."
     ]
   },
   {
@@ -1989,6 +1954,17 @@
     ]
   },
   {
+    "builder": "Annex Construction, LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Annex Construction, LLC"
+    ]
+  },
+  {
     "builder": "ARCO Design/Build",
     "projects": 1,
     "valuation": 10000.0,
@@ -1997,17 +1973,6 @@
     ],
     "aliases": [
       "ARCO Design/Build"
-    ]
-  },
-  {
-    "builder": "ASI Signage",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ASI Signage"
     ]
   },
   {
@@ -2319,17 +2284,6 @@
     ]
   },
   {
-    "builder": "Carolina Signs And Wonders",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Carolina Signs And Wonders"
-    ]
-  },
-  {
     "builder": "CDI BUILDERS II, INC",
     "projects": 1,
     "valuation": 530000.0,
@@ -2382,17 +2336,6 @@
     ],
     "aliases": [
       "CJM CONTRACTING (LIC# 106554)"
-    ]
-  },
-  {
-    "builder": "CLANCY AND THEYS CONSTRUCTION Co.",
-    "projects": 1,
-    "valuation": 11395049.3,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "CLANCY AND THEYS CONSTRUCTION Co."
     ]
   },
   {
@@ -2550,17 +2493,6 @@
     ]
   },
   {
-    "builder": "DONE RIGHT THE FIRST TIME CONTRACTORS",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "DONE RIGHT THE FIRST TIME CONTRACTORS"
-    ]
-  },
-  {
     "builder": "DRB Group - North Carolina, LLC",
     "projects": 1,
     "valuation": 1300057.92,
@@ -2660,17 +2592,6 @@
     ]
   },
   {
-    "builder": "Essential Construction Maintenance Services, LLC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Essential Construction Maintenance Services, LLC"
-    ]
-  },
-  {
     "builder": "EXETER BUILDING COMPANY",
     "projects": 1,
     "valuation": 1182202.8,
@@ -2737,17 +2658,6 @@
     ]
   },
   {
-    "builder": "FORTIFIED SOLUTIONS INC",
-    "projects": 1,
-    "valuation": 1646986.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "FORTIFIED SOLUTIONS INC"
-    ]
-  },
-  {
     "builder": "Good Neighbor Fence Co",
     "projects": 1,
     "valuation": 406919.2,
@@ -2800,6 +2710,17 @@
     ],
     "aliases": [
       "H4SH LLC (GC) (LIC #102042)"
+    ]
+  },
+  {
+    "builder": "HAMEL BUILDERS' INC",
+    "projects": 1,
+    "valuation": 7926314.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "HAMEL BUILDERS' INC"
     ]
   },
   {
@@ -3045,14 +2966,14 @@
     ]
   },
   {
-    "builder": "Kearey Builders, Inc.",
+    "builder": "KEN HARVEY HOMES, L.L.C.",
     "projects": 1,
-    "valuation": 0,
+    "valuation": 841286.49,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "Kearey Builders, Inc."
+      "KEN HARVEY HOMES, L.L.C."
     ]
   },
   {
@@ -3111,17 +3032,6 @@
     ]
   },
   {
-    "builder": "LANDMARK MANAGEMENT PARTNERS,",
-    "projects": 1,
-    "valuation": 646137.85,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LANDMARK MANAGEMENT PARTNERS,"
-    ]
-  },
-  {
     "builder": "LAZZARI CONSTRUCTION INC",
     "projects": 1,
     "valuation": 2963704.04,
@@ -3163,17 +3073,6 @@
     ],
     "aliases": [
       "LINDLEY PARK CONTRACTING"
-    ]
-  },
-  {
-    "builder": "LIONS CONSTRUCTION INC",
-    "projects": 1,
-    "valuation": 1301990.51,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LIONS CONSTRUCTION INC"
     ]
   },
   {
@@ -3628,17 +3527,6 @@
     ]
   },
   {
-    "builder": "SIERRA STRUCTURES INC",
-    "projects": 1,
-    "valuation": 15161.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "SIERRA STRUCTURES INC"
-    ]
-  },
-  {
     "builder": "SMITH DESIGNBUILD INC.",
     "projects": 1,
     "valuation": 547853.6,
@@ -4021,17 +3909,6 @@
     ],
     "aliases": [
       "WILSON-COVINGTON CONSTRUCTION"
-    ]
-  },
-  {
-    "builder": "Woda Construction",
-    "projects": 1,
-    "valuation": 19000.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Woda Construction"
     ]
   },
   {
