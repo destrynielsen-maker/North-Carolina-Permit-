@@ -40,9 +40,10 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 151,
+    "projects": 152,
     "valuation": 55594600.72,
     "jurisdictions": [
+      "Burlington",
       "Durham City and County",
       "New Hanover County"
     ],
@@ -1393,6 +1394,17 @@
     ],
     "aliases": [
       "CAVINESS & CATES BUILDING AND"
+    ]
+  },
+  {
+    "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
+    "projects": 4,
+    "valuation": 0,
+    "jurisdictions": [
+      "Burlington"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc., T/A - Molly Frogge"
     ]
   },
   {
@@ -2864,6 +2876,17 @@
     ]
   },
   {
+    "builder": "Avery Builders LLC",
+    "projects": 1,
+    "valuation": 350000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Avery Builders LLC"
+    ]
+  },
+  {
     "builder": "B E VAUGHAN & SON, INC",
     "projects": 1,
     "valuation": 0,
@@ -3909,6 +3932,17 @@
     ]
   },
   {
+    "builder": "Henry Astul Segovia Crespo",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Burlington"
+    ],
+    "aliases": [
+      "Henry Astul Segovia Crespo"
+    ]
+  },
+  {
     "builder": "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)",
     "projects": 1,
     "valuation": 718208.48,
@@ -4071,6 +4105,17 @@
     ],
     "aliases": [
       "Irima General Contracting LLC"
+    ]
+  },
+  {
+    "builder": "J & G General Construction LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Burlington"
+    ],
+    "aliases": [
+      "J & G General Construction LLC"
     ]
   },
   {
