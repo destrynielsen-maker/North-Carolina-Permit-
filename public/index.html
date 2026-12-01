@@ -10,7 +10,7 @@
 header h1{margin:0 0 7px;font-size:28px}header p{margin:0;color:#c4d4e2}
 main{max-width:1280px;margin:auto;padding:24px}.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
 .metric,.panel{background:white;border:1px solid #dce5ed;border-radius:12px;padding:20px}.metric strong{font-size:30px;display:block}.metric span,.muted{font-size:13px;color:#637487}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+.filters[hidden]{display:none}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
 input,select,button{padding:10px 12px;border:1px solid #cbd7e2;border-radius:7px;background:white;font:inherit}
 input{flex:2;min-width:230px}select{flex:1;min-width:130px}button{background:#185c8d;color:white;cursor:pointer}
 .scroller{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{background:#f7f9fb;color:#546b7e;text-align:left;font-size:11px;text-transform:uppercase;white-space:nowrap}
@@ -50,6 +50,11 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <th data-key="issued_date">Issued ↕</th><th data-key="score">Score ↕</th><th>Type</th><th>Jurisdiction</th><th>Address / Description</th><th>Builder</th><th data-key="valuation">Value ↕</th><th>Permit details</th><th>Official source</th>
 </tr></thead><tbody id="rows"></tbody></table></div>
 <div id="empty" class="empty"></div>
+<div id="pages" class="filters" aria-label="Permit result pages" hidden>
+ <button id="previousPage" type="button">Previous</button>
+ <span id="pageStatus" class="muted" aria-live="polite"></span>
+ <button id="nextPage" type="button">Next</button>
+</div>
 </section>
 <section class="panel" style="margin-top:18px">
 <h2>Builder leaderboard — last 90 days</h2>
@@ -81,7 +86,7 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 </main><footer>Public-record research tool. Screened permits must be independently verified.</footer>
 <script>
 (function(){
-var all=[],order="issued_date",dir=-1;
+var all=[],order="issued_date",dir=-1,page=0,pageSize=150;
 function el(id){return document.getElementById(id)}
 function money(n){return n == null ? "Not reported" : new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n)}
 function isCurrent(p){return !p.collection_mode||p.collection_mode==="current_scan"}
@@ -166,7 +171,13 @@ function render(){
  el("mf").textContent=data.filter(function(p){return p.category==="Multifamily"}).length;
  el("co").textContent=data.filter(function(p){return p.category==="Commercial"}).length;
  el("empty").textContent=data.length?"":"No matching permits. Check source status or widen filters.";
- data.slice(0,2000).forEach(function(p){
+ page=Math.min(page,Math.max(0,Math.ceil(data.length/pageSize)-1));
+ var start=page*pageSize,end=Math.min(start+pageSize,data.length);
+ el("pages").hidden=data.length<=pageSize;
+ el("previousPage").disabled=page===0;
+ el("nextPage").disabled=end===data.length;
+ el("pageStatus").textContent=(start+1)+"–"+end+" of "+data.length;
+ data.slice(start,end).forEach(function(p){
   var tr=document.createElement("tr");textCell(tr,p.issued_date);textCell(tr,String(p.score));textCell(tr,p.category);
   textCell(tr,p.jurisdiction);var description=textCell(tr,p.address);var small=document.createElement("div");small.className="muted";small.textContent=(p.description||"").slice(0,160);description.appendChild(small);
   if(p.collection_mode==="historic_snapshot"){
@@ -240,11 +251,13 @@ function exportCsv(){
  a.href=url;a.download=historicOnly?"north-carolina-HISTORIC-snapshot-not-current-leads.csv":rows.some(function(p){return p.collection_mode==="historic_snapshot"})?"north-carolina-MIXED-current-and-historic-permits.csv":"north-carolina-permit-leads.csv";
  a.click();URL.revokeObjectURL(url);
 }
-["search","type","jur","days","score","contact","builderStatus","freshness"].forEach(function(id){el(id).addEventListener("input",render)});
-document.querySelectorAll("th[data-key]").forEach(function(th){th.addEventListener("click",function(){var key=th.dataset.key;dir=(key===order)?-dir:-1;order=key;render()})});
+["search","type","jur","days","score","contact","builderStatus","freshness"].forEach(function(id){el(id).addEventListener("input",function(){page=0;render()})});
+document.querySelectorAll("th[data-key]").forEach(function(th){th.addEventListener("click",function(){var key=th.dataset.key;dir=(key===order)?-dir:-1;order=key;page=0;render()})});
 el("export").addEventListener("click",exportCsv);
+el("previousPage").addEventListener("click",function(){page--;render()});
+el("nextPage").addEventListener("click",function(){page++;render()});
 el("top").addEventListener("click",function(){
- el("freshness").value="current";el("days").value="90";el("score").value="60";order="score";dir=-1;render();
+ el("freshness").value="current";el("days").value="90";el("score").value="60";order="score";dir=-1;page=0;render();
 });
 fetch("data/builder_rankings.json",{cache:"no-cache"}).then(function(r){
  if(!r.ok)throw Error("Builder rankings unavailable");
@@ -404,8 +417,9 @@ Promise.all([
   div.appendChild(document.createTextNode(s.state+" · "+counts+" · "+(s.detail||"")));
   if(s.download_check){
    var exportCheck=document.createElement("div");
-   exportCheck.textContent="Latest downloaded source issuance "+s.download_check.latest_official_issue_date+
-    " · "+s.download_check.detail;
+   exportCheck.textContent=(s.download_check.latest_official_issue_date?
+    "Latest downloaded source issuance "+s.download_check.latest_official_issue_date+" · ":"")+
+    (s.download_check.detail||"");
    div.appendChild(exportCheck);
   }
   if(s.last_attempt_utc){

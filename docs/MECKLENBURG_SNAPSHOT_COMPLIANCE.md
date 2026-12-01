@@ -67,7 +67,7 @@ Both dashboard scripts (`public/index.html` and `public/permit.html`) were separ
 
 The [City of Charlotte's official public CSV download](https://data.charlottenc.gov/api/download/v1/items/645eba06f0af44e5ac5d40ffc69d81e6/csv?layers=0) was processed offline. Its publication timestamp was October 26 and its newest issue date was October 23. The existing snapshot includes permits through November 10. The importer preserved the current snapshot and recorded the comparison in [public source diagnostics](../public/data/mecklenburg_download_check.json).
 
-For future official CSV downloads, run the local importer with the export's documented UTC publication timestamp.
+The scheduled workflow checks the published file at most once every 28 days using a conditional download. It imports the official CSV on disk. The local command also accepts a saved official export and its documented UTC publication timestamp.
 
 ```bash
 python src/import_mecklenburg.py /path/to/official-export.csv --published-at YYYY-MM-DD

@@ -1,4 +1,4 @@
-"""Collect Cary development and building applications as planning records."""
+"""Collect official planning, building-application, and subdivision records."""
 
 import datetime as dt
 import json
@@ -13,6 +13,8 @@ APPLICATIONS = 'permit-applications'
 PAGE_SIZE = 100
 MAX_PAGES = 12
 WINDOW_DAYS = 365
+CHATHAM_SUBDIVISIONS = ('https://gisservices.chathamcountync.gov/opendataagol/rest/services/'
+                        'Cadastral/Chatham_Subdivisions/MapServer/0')
 
 
 def read_cary(dataset, where, fields):
@@ -138,25 +140,75 @@ def collect_cary(today):
     return sorted(by_id.values(), key=lambda r: (r.get('action_date') or r['application_date'], r['id']), reverse=True)
 
 
+def collect_chatham(today):
+    cutoff = (today - dt.timedelta(days=WINDOW_DAYS)).isoformat()
+    result = get(CHATHAM_SUBDIVISIONS + '/query', {
+        'f': 'json', 'where': f"OriginalDevelopmentDate >= DATE '{cutoff}'",
+        'outFields': 'GlobalID,Subdivision_Name,SubdivisionType,OriginalDevelopmentDate,TotalDwellings',
+        'returnGeometry': 'false', 'orderByFields': 'OriginalDevelopmentDate DESC,OBJECTID DESC',
+        'resultRecordCount': 500,
+    })
+    if result.get('error') or result.get('exceededTransferLimit') or not isinstance(result.get('features'), list):
+        raise RuntimeError('Chatham subdivision layer did not return a complete dated result')
+    records = []
+    for feature in result['features']:
+        row = feature['attributes']
+        guid = str(row.get('GlobalID') or '')
+        developed = issue_date(row.get('OriginalDevelopmentDate'))
+        title = str(row.get('Subdivision_Name') or '').strip()
+        if (not re.fullmatch(r'\{[0-9A-Fa-f-]{36}\}', guid) or not developed
+                or developed > today or not title
+                or row.get('SubdivisionType') not in ('Major', 'Minor', 'Conservation')):
+            continue
+        query = urlencode({'f': 'pjson', 'where': f"GlobalID = '{guid}'",
+                           'outFields': 'Subdivision_Name,SubdivisionType,OriginalDevelopmentDate,TotalDwellings',
+                           'returnGeometry': 'false'})
+        records.append({
+            'id': f'chatham-subdivision:{guid[1:-1].lower()}', 'title': title,
+            'record_stage': 'recorded_subdivision', 'jurisdiction': 'Chatham County',
+            'source_status': row['SubdivisionType'] + ' subdivision',
+            'original_development_date': developed.isoformat(),
+            'dwellings_reported': optional_number(row.get('TotalDwellings')),
+            'source_record_url': CHATHAM_SUBDIVISIONS + '/query?' + query,
+        })
+    return records
+
+
 def main():
     path = OUT / 'planning.json'
     previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
     now = dt.datetime.now(dt.timezone.utc)
-    last_attempt = previous.get('last_attempt_utc')
-    if previous.get('state') == 'collected' and last_attempt:
-        if now - dt.datetime.fromisoformat(last_attempt) < dt.timedelta(hours=22):
-            return
-    report = {**previous, 'last_attempt_utc': now.isoformat()}
-    try:
-        rows = collect_cary(now.date())
-        report.update(state='collected', records=rows, last_success_utc=now.isoformat(), detail=None)
-    except Exception as exc:
-        report.update(state='retained', detail=str(exc)[:250])
-        report.setdefault('records', [])
+    previous_sources = previous.get('sources') or {'Cary': previous}
+    statuses = {}
+    output = []
+    for jurisdiction, interval, collector in [
+        ('Cary', 22, collect_cary), ('Chatham County', 7 * 24, collect_chatham),
+    ]:
+        prior = previous_sources.get(jurisdiction, {})
+        status = {key: prior[key] for key in ('state', 'last_attempt_utc', 'last_success_utc', 'detail') if key in prior}
+        records = [record for record in previous.get('records', []) if record.get('jurisdiction') == jurisdiction]
+        last_attempt = prior.get('last_attempt_utc')
+        fresh_check = last_attempt and now - dt.datetime.fromisoformat(last_attempt) < dt.timedelta(hours=interval)
+        if not (prior.get('state') == 'collected' and fresh_check):
+            status['last_attempt_utc'] = now.isoformat()
+            try:
+                records = collector(now.date())
+                status.update(state='collected', last_success_utc=now.isoformat(), detail=None)
+            except Exception as exc:
+                status.update(state='retained', detail=str(exc)[:250])
+        statuses[jurisdiction] = dict(status, record_count=len(records))
+        output.extend(records)
+    output.sort(key=lambda record: (
+        record.get('action_date') or record.get('application_date') or record['original_development_date'],
+        record['id']), reverse=True)
+    report = {
+        'state': 'collected' if all(status['state'] == 'collected' for status in statuses.values()) else 'partial',
+        'sources': statuses, 'records': output,
+    }
     temporary = path.with_suffix('.tmp')
     temporary.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     temporary.replace(path)
-    print(json.dumps({'cary_planning_rows': len(report['records']), 'state': report['state']}))
+    print(json.dumps({'planning_records': len(output), 'sources': statuses}))
 
 
 if __name__ == '__main__':

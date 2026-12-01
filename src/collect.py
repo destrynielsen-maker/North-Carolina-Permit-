@@ -300,14 +300,16 @@ def build_builder_rankings(permits, today=None):
         if not key or not issued or not (0 <= (today - issued).days <= DAYS_TO_KEEP):
             continue
         b = groups.setdefault(key, {'builder': name, 'aliases': set(),
-                                    'permit_count': 0, 'valuation': 0.0,
+                                    'permit_count': 0, 'valuation': 0.0, 'valued_permits': 0,
                                     'jurisdictions': set(), 'categories': Counter(),
                                     'last_issued_date': '',
                                     'issued_last_30_days': 0,
                                     'issued_last_90_days': 0})
         b['aliases'].add(name)
         b['permit_count'] += 1
-        b['valuation'] += float(p.get('valuation') or 0)
+        if amount := optional_number(p.get('valuation')):
+            b['valuation'] += amount
+            b['valued_permits'] += 1
         b['jurisdictions'].add(p.get('jurisdiction', ''))
         b['categories'][p.get('category', 'Unclassified')] += 1
         b['last_issued_date'] = max(b['last_issued_date'], issued.isoformat())
@@ -321,7 +323,8 @@ def build_builder_rankings(permits, today=None):
                      'jurisdictions': sorted(b['jurisdictions']),
                      'categories': dict(sorted(b['categories'].items())),
                      'valuation': round(b['valuation'], 2),
-                     'average_valuation': round(b['valuation'] / b['permit_count'], 2)})
+                     'average_valuation': (round(b['valuation'] / b['valued_permits'], 2)
+                                           if b['valued_permits'] else None)})
     rows.sort(key=lambda b: (-b['issued_last_90_days'], -b['issued_last_30_days'],
                              -b['permit_count'], b['builder'].casefold()))
     return [dict(b, rank=i+1) for i,b in enumerate(rows)]
@@ -493,7 +496,14 @@ def normalize(a, source, today=None):
         return None
     raw = value(a, source['valuation'])
     amount = optional_number(str(raw).replace(',', '').replace('$', ''))
-    contractor = str(value(a, source['contractor']) or '').strip()
+    contractor = source_contact(a, source['contractor'])
+    owner_build = source['id'] == 'greensboro' and source_contact(a, 'OwnerDoingWork').upper() in ('Y', 'YES')
+    placeholder = re.fullmatch(
+        r'(?:N/?A|NONE|UNKNOWN|TBD|SELF|HOME ?OWNER|OWNER ?BUILDER|OWNER|HOME OWNER/HOMEOWNER/OWNER)(?:\s*\(B\))?',
+        contractor, re.I,
+    )
+    if owner_build or placeholder:
+        contractor = ''
     description = parts(a, source['description_fields'])[:500]
     if source['id'] == 'wake':
         description = re.split(r',?\s+Note:', description, maxsplit=1, flags=re.I)[0]
@@ -509,6 +519,7 @@ def normalize(a, source, today=None):
              'completed' if completion or COMPLETED.fullmatch(status.strip()) else
              'closed' if CLOSED.fullmatch(status.strip()) else 'issued')
     is_raleigh = source.get('id') == 'raleigh'
+    raleigh_contractor = is_raleigh and bool(contractor)
     is_new_hanover = source.get('id') == 'new_hanover'
     is_mecklenburg = source.get('id') == 'mecklenburg'
     is_greensboro = source.get('id') == 'greensboro'
@@ -521,7 +532,8 @@ def normalize(a, source, today=None):
         'application_date': application.isoformat() if application and application <= issued else None,
         'last_inspection_date': inspection.isoformat() if inspection else None,
         'completion_date': completion.isoformat() if completion else None,
-        'contractor_role': source.get('contractor_role', '') if contractor else '',
+        'contractor_role': (source.get('contractor_role', '') if contractor
+                            else 'Owner performing work (permit field)' if owner_build else ''),
         'verification_status': 'screened_official_source',
         'verification': 'screened government record — not independently verified',
         'permit_detail_url': public_permit_detail_url(source, number),
@@ -572,13 +584,13 @@ def normalize(a, source, today=None):
                     else optional_number(value(a, 'NumStories')) if is_greensboro
                     else None),
         'housing_units': optional_number(value(a, source.get('units'))) if source.get('units') else None,
-        'contractor_phone': source_contact(a, 'contractorphone') if is_raleigh else '',
-        'contractor_email': source_contact(a, 'contractoremail') if is_raleigh else '',
-        'contractor_license': source_contact(a, 'contractorlicnum') if is_raleigh else '',
-        'contractor_dba': source_contact(a, 'contractordba') if is_raleigh else '',
+        'contractor_phone': source_contact(a, 'contractorphone') if raleigh_contractor else '',
+        'contractor_email': source_contact(a, 'contractoremail') if raleigh_contractor else '',
+        'contractor_license': source_contact(a, 'contractorlicnum') if raleigh_contractor else '',
+        'contractor_dba': source_contact(a, 'contractordba') if raleigh_contractor else '',
         'contractor_address': parts(a, [
             'contractoraddress1', 'contractorcity', 'contractorstate', 'contractorzip'
-        ])[:260] if is_raleigh else '',
+        ])[:260] if raleigh_contractor else '',
     }
     if source['id'] == 'wake':
         link = source_contact(a, 'LINK')
@@ -816,7 +828,7 @@ def preserve_historic_mecklenburg(records, as_of):
         item=dict(record)
         item['collection_mode']='historic_snapshot'
         item['verification_status']='historical_snapshot'
-        item['snapshot_as_of_utc']=as_of
+        item['snapshot_as_of_utc']=record.get('snapshot_as_of_utc') or as_of
         item['verification']='Historic Mecklenburg government GIS snapshot — not refreshed; verify current permit status with issuer'
         preserved.append(item)
     preserved.sort(key=lambda x:(str(x.get('issued_date') or ''),str(x.get('permit_number') or '')),reverse=True)

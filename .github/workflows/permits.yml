@@ -50,9 +50,13 @@ jobs:
           git add public/data/ci_test_status.json
           git diff --staged --quiet || git commit -m "Record NC CI test failure diagnostics"
           git push
+      - name: Check the published Mecklenburg CSV when due
+        run: python src/import_mecklenburg.py --refresh-official-download
+        timeout-minutes: 4
+        continue-on-error: true
       - name: Collect official municipal and county sources
         run: python src/collect.py
-      - name: Collect Cary development and permit applications
+      - name: Collect development applications and subdivision records
         run: python src/collect_planning.py
         continue-on-error: true
       - name: Commit refreshed data
@@ -60,6 +64,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data public/*.xml
+          if [ -f sources/mecklenburg-download.json ]; then
+            git add sources/mecklenburg-download.json
+          fi
           git diff --staged --quiet || git commit -m "Refresh NC public permit intelligence"
           git push
       - name: Configure GitHub Pages

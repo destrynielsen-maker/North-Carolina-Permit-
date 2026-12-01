@@ -14,6 +14,7 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | Durham City and County | Monthly reports plus GIS | Issued-building reports joined to the current Durham GIS by date and permit number |
 | Fayetteville | Source under review | City GIS has initiation and receipt dates |
 | Cary | Planning and application collector | Approved plans and applications have a separate pipeline view |
+| Chatham County | Recorded subdivision GIS entries | Shown in the planning pipeline. Building issuance data is still unavailable |
 | Johnston County | Published issuance exports | Recent residential permits with bounded details from county reports |
 | High Point | City-issued construction permits | Published new-structure records and certificate dates |
 | Brunswick County | Official active-building permits | County-issued residential scope. The published name is not a verified GC field |

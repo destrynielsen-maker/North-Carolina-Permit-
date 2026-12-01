@@ -25,7 +25,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
 <header><a href="./">← Construction opportunities</a><h1>Planning and subdivisions</h1></header>
 <main>
 <section aria-label="Official planning records">
-<p>Track Cary development proposals, subdivision plan approvals, and residential building applications. Lot and unit counts describe the plans filed with the town. Check the official records for permit issuance, construction activity, and purchasing status.</p>
+<p>Track Cary development proposals, subdivision plan approvals, and building applications alongside Chatham County’s recorded subdivision GIS entries. Reported lots and units describe the scope in each source. Check the official records for permit issuance, construction activity, and purchasing status.</p>
 <p class="muted" id="health" role="status">Loading official planning records…</p>
 <div class="controls">
 <label for="stage">Record type</label>
@@ -35,6 +35,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
  <option value="approved_subdivision">Approved subdivision plans</option>
  <option value="approved_development_plan">Other approved development plans</option>
  <option value="building_permit_application">Building permit applications</option>
+ <option value="recorded_subdivision">Recorded subdivision GIS entries</option>
 </select>
 <input id="search" type="search" aria-label="Search planning records" placeholder="Search project, address or case number">
 </div>
@@ -52,7 +53,8 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   planning_application:"Planning application",
   approved_subdivision:"Approved subdivision plan",
   approved_development_plan:"Approved development plan",
-  building_permit_application:"Building permit application"
+  building_permit_application:"Building permit application",
+  recorded_subdivision:"Recorded subdivision GIS entry"
  };
  let all=[];
  function line(parent,value,style){
@@ -64,7 +66,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
  function link(parent,url,label){
   if(!url)return;
   const target=new URL(url);
-  if(target.protocol!=="https:"||!["data.carync.gov","carync.box.com"].includes(target.hostname))return;
+  if(target.protocol!=="https:"||!["data.carync.gov","carync.box.com","gisservices.chathamcountync.gov"].includes(target.hostname))return;
   const a=document.createElement("a");a.href=target.href;a.textContent=label;
   a.target="_blank";a.rel="noopener noreferrer";
   const row=document.createElement("div");row.appendChild(a);parent.appendChild(row);
@@ -72,23 +74,26 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
  function render(){
   const stage=el("stage").value, search=el("search").value.toLowerCase().trim();
   const records=all.filter(record=>(!stage||record.record_stage===stage)&&
-   [record.title,record.number,record.address,record.description,record.contractor].join(" ").toLowerCase().includes(search));
+   [record.title,record.number,record.address,record.description,record.contractor,record.jurisdiction].join(" ").toLowerCase().includes(search));
   el("rows").replaceChildren();
   records.forEach(record=>{
    const row=el("rows").insertRow();
-   const project=row.insertCell();line(project,record.title,"badge");line(project,record.number,"muted");line(project,record.description);
+   const project=row.insertCell();line(project,record.title,"badge");line(project,[record.jurisdiction,record.number].filter(Boolean).join(" · "),"muted");line(project,record.description);
    const state=row.insertCell();line(state,labels[record.record_stage],"badge");line(state,record.source_status);
-   const dates=row.insertCell();line(dates,"Applied "+record.application_date);
+   const dates=row.insertCell();
+   if(record.application_date)line(dates,"Applied "+record.application_date);
+   if(record.original_development_date)line(dates,"Original development date "+record.original_development_date);
    if(record.action_date)line(dates,"Plan action "+record.action_date);
    if(record.reported_first_issuance_date)line(dates,"Application's first issuance "+record.reported_first_issuance_date);
    const scope=row.insertCell();
+   if(record.dwellings_reported)line(scope,record.dwellings_reported+" dwellings listed in county GIS");
    if(record.planned_lots)line(scope,record.planned_lots+" proposed lots");
    if(record.planned_units)line(scope,record.planned_units+" units in the application");
    if(record.planned_square_feet)line(scope,record.planned_square_feet.toLocaleString()+" sq ft in the application");
    if(record.contractor)line(scope,"Listed general contractor "+record.contractor);
    if(record.valuation)line(scope,"Reported cost "+record.valuation.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}));
    if(!scope.children.length)line(scope,"—");
-   const evidence=row.insertCell();link(evidence,record.source_record_url,"Official Cary record");
+   const evidence=row.insertCell();link(evidence,record.source_record_url,"Official "+record.jurisdiction+" record");
    link(evidence,record.official_action_url,"Town action document");
   });
   el("count").textContent=records.length?records.length+" matching records":"No matching planning records.";
@@ -99,10 +104,10 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   return response.json();
  }).then(data=>{
   all=data.records||[];
-  const days=(Date.now()-Date.parse(data.last_success_utc))/86400000;
-  el("health").textContent=(data.state==="collected"?"Official Cary open data":"Latest check failed. Retained records shown.")+
-   (data.last_success_utc?" · Last usable scan "+data.last_success_utc.slice(0,10):" · No usable scan")+
-   (days>3?" · Source check overdue":"");
+  const statuses=data.sources||{Cary:data};
+  el("health").textContent=Object.entries(statuses).map(([area,status])=>
+   area+" · "+(status.last_success_utc?"Checked "+status.last_success_utc.slice(0,10):"Awaiting a usable scan")+
+    (status.state==="collected"?"":" · Latest check failed")).join(" | ");
   render();
  }).catch(()=>{el("health").textContent="Planning data is currently unavailable.";});
 })();
