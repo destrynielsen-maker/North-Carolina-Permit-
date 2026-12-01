@@ -167,6 +167,7 @@ function trusted(url,kind){
   ))return u.href;
   if(kind==="report"&&u.hostname==="www.durhamnc.gov"&&/^\/Archive\/ViewFile\/Item\/\d+$/i.test(u.pathname))return u.href;
   if(kind==="report"&&u.hostname==="evolve-public.infovisionsoftware.com"&&u.pathname==="/leland/")return u.href;
+  if(kind==="report"&&u.hostname==="ucinspect.unioncountync.gov"&&u.pathname==="/evolvepublic/")return u.href;
   if(kind==="report"&&u.hostname==="ci-burlington-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
   if(kind==="report"&&u.hostname==="co-catawba-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
   if(u.hostname==="twn-garner-nc.smartgovcommunity.com"&&(
@@ -253,7 +254,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   else if(p.jurisdiction==="Garner")addLink("Official town permit",official,true);
   else addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);
-  if(p.jurisdiction==="Johnston County"||p.jurisdiction==="Leland")addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
+  if(["Johnston County","Leland","Union County"].includes(p.jurisdiction))addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
   if(p.jurisdiction==="Burlington")addLink("Official city issued-permit reports",trusted(p.source_record_url,"report"),true);
   if(p.jurisdiction==="Catawba County / Hickory")addLink("Official county issued-permit reports",trusted(p.source_record_url,"report"),true);
   addLink("Original issued-building report",trusted(p.source_report_url,"report"),false);

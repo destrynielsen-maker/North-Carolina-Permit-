@@ -1,4 +1,4 @@
-"""Collect dated residential permits from the Town of Leland's Evolve portal."""
+"""Collect dated residential permits from public Evolve date indexes and details."""
 
 from collections import Counter
 from datetime import timedelta
@@ -8,8 +8,6 @@ import re
 from urllib.parse import urlencode
 from urllib.request import HTTPCookieProcessor, Request, build_opener
 
-PORTAL = 'https://evolve-public.infovisionsoftware.com/leland/'
-WORK_TYPES = {'101 - New Single Family Dwelling', '102 - Townhouse'}
 DETAIL_LIMIT = 20
 RECHECK_LIMIT = 6
 RECHECK_AFTER_DAYS = 5
@@ -58,33 +56,33 @@ class PortalPage(HTMLParser):
         return {name: values.get(index, '') for index, name in self.span_values(prefix + 'Name_').items()}
 
 
-def fetch(opener, page=None, target='', fields=None, argument=''):
+def fetch(opener, portal, page=None, target='', fields=None, argument=''):
     params = (None if page is None else
               {**page.fields, '__EVENTTARGET': target, '__EVENTARGUMENT': argument, **(fields or {})})
-    request = Request(PORTAL, data=urlencode(params).encode() if params else None,
+    request = Request(portal, data=urlencode(params).encode() if params else None,
                       headers={'User-Agent': 'NCConstructionIntelligence/0.3'})
     limit = 6 * 1024 * 1024
     with opener.open(request, timeout=15) as response:
         body = response.read(limit + 1)
     if len(body) > limit:
-        raise RuntimeError('Leland portal response exceeded the size limit')
+        raise RuntimeError('Evolve portal response exceeded the size limit')
     return PortalPage(body.decode('utf-8', errors='replace'))
 
 
-def issued_index(page, start, today, issue_date):
+def issued_index(page, source, start, today, issue_date):
     types = page.span_values('ItemsList_LBT_ResultsLine2_')
     addresses = page.span_values('ItemsList_LBT_ResultsLine1_')
     identifiers = page.span_values('ItemsList_LBT_ResultsLine3_')
     # A mismatch means the portal may have paginated or changed its public report.
     total = re.fullmatch(r'([\d,]+) permits? listed\.', page.spans.get('LB_SearchItems', '').strip())
     if not total or int(total[1].replace(',', '')) != len(types) or types.keys() != identifiers.keys():
-        raise RuntimeError('Leland issued-date result count or format did not match')
+        raise RuntimeError('Evolve issued-date result count or format did not match')
     candidates = {}
     conflicts = set()
     for index, work in types.items():
-        if work not in WORK_TYPES:
+        if work not in source['evolve_new_homes']:
             continue
-        ref = re.fullmatch(r'(\d{8}) \(Issued (\d{2}/\d{2}/\d{4})\)', identifiers[index])
+        ref = re.fullmatch(fr"({source['evolve_permit_number']}) \(Issued (\d{{2}}/\d{{2}}/\d{{4}})\)", identifiers[index])
         address = addresses.get(index, '')
         if not ref or not re.match(r'^\d+\s+\S', address) or index not in page.detail_actions:
             continue
@@ -99,15 +97,17 @@ def issued_index(page, start, today, issue_date):
     return {key: row for key, row in candidates.items() if key not in conflicts}, len(types), len(conflicts)
 
 
-def permit_detail(page, row, today, issue_date):
+def permit_detail(page, source, row, today, issue_date):
     detail = page.detail_fields('Details')
     if any(detail.get(field) != row[key] for field, key in (
-        ('Permit Num', 'permit'), ('Site Address', 'address'), ('Issued', 'issued'), ('Report Code', 'work'),
+        ('Permit Num', 'permit'), ('Issued', 'issued'), ('Report Code', 'work'),
     )):
+        return None
+    if detail.get('Site Address', row['address'] if source.get('report_source') else None) != row['address']:
         return None
     status = detail.get('Permit Status', '')
     if status.casefold() not in ('issued', 'active', 'closed', 'finaled', 'completed', 'co issued',
-                                 'certificate of occupancy issued', 'final inspection made'):
+                                 'certificate of occupancy issued', 'final inspection made') and (status or not source.get('report_source')):
         return None
     roles = page.span_values('GV_PermitContacts_LBT_CreateContactType_')
     companies = page.span_values('GV_PermitContacts_LBT_CreateContactOrg_')
@@ -119,28 +119,35 @@ def permit_detail(page, row, today, issue_date):
                if results.get(index, '').casefold() in ('passed', 'failed', 'approved', 'disapproved')
                and (day := issue_date(raw)) and issue_date(row['issued']) <= day <= today]
     description = detail.get('Description', '')
-    lot = re.search(r'\blot\s*#?\s*(\d+[A-Z]?)\b', description, re.I)
-    return {**row, 'status': status, 'description': description, 'record_evidence': PORTAL,
-            'amount': detail.get('Cost of Construction'), 'heated': detail.get('Heated Sq. Ft.'),
-            'unheated': detail.get('Unheated/Covered Sq. Ft.'), 'stories': detail.get('Number of Stories'),
-            'parcel': page.detail_fields('GIS').get('Parcel ID', ''), 'lot': lot[1] if lot else '',
+    gis = page.detail_fields('GIS')
+    subdivision = gis.get('Subdivision', '')
+    lot = re.search(r'\blot\s*#?\s*(\d+[A-Z]?)\b', description + ' ' + subdivision, re.I)
+    area = gis.get('Jurisdiction', '')
+    return {**row, 'status': status, 'description': description, 'record_evidence': source['url'],
+            'amount': detail.get('Cost of Construction'), 'heated': detail.get('Heated Sq. Ft.') or detail.get('Heated SF'),
+            'unheated': detail.get('Unheated/Covered Sq. Ft.') or detail.get('Unheated SF'),
+            'stories': detail.get('Number of Stories') or detail.get('Stories'),
+            'parcel': gis.get('Parcel ID', ''), 'lot': lot[1] if lot else '', 'subdivision': subdivision,
+            'report_area': area if source.get('report_source') and area != source['name'] else '',
             'inspection': max(checked).isoformat() if checked else '',
             'contractor': next(iter(general_contractors)) if len(general_contractors) == 1 else '',
             'detail_checked_on': today.isoformat()}
 
 
-def collect_leland(today, issue_date, days, prior_records, normalize):
+def collect_evolve(source, today, issue_date, normalize):
     opener = build_opener(HTTPCookieProcessor(CookieJar()))
-    start = today - timedelta(days=days)
-    search = fetch(opener, fetch(opener), 'BL_Menu1', argument='1')
+    portal = source['url']
+    start = today - timedelta(days=source['days'])
+    search = fetch(opener, portal, fetch(opener, portal), 'BL_Menu1', argument='1')
     fields = {'DL_SearchType': 'Date Range'}
-    search = fetch(opener, search, 'DL_SearchType', fields)
+    search = fetch(opener, portal, search, 'DL_SearchType', fields)
     fields.update(TB_SearchText1=start.strftime('%m/%d/%Y'), TB_SearchText2=today.strftime('%m/%d/%Y'))
-    search = fetch(opener, search, 'BT_Search', fields)
-    candidates, scanned, conflicts = issued_index(search, start, today, issue_date)
+    search = fetch(opener, portal, search, 'BT_Search', fields)
+    candidates, scanned, conflicts = issued_index(search, source, start, today, issue_date)
+    prior_records = source.get('prior_records', {})
     previous = {}
     for number, row in candidates.items():
-        old = prior_records.get('leland:' + number, {})
+        old = prior_records.get(source['id'] + ':' + number, {})
         if (old.get('issued_date') == issue_date(row['issued']).isoformat()
                 and old.get('address') == row['address']
                 and old.get('permit_type') == row['work'] and issue_date(old.get('detail_checked_on'))
@@ -160,7 +167,7 @@ def collect_leland(today, issue_date, days, prior_records, normalize):
         attempts += 1
         row = candidates[number]
         try:
-            detail = permit_detail(fetch(opener, search, row['action'], fields), row, today, issue_date)
+            detail = permit_detail(fetch(opener, portal, search, row['action'], fields), source, row, today, issue_date)
         except (OSError, ValueError, RuntimeError):
             errors += 1
             if errors >= 3:
@@ -176,7 +183,7 @@ def collect_leland(today, issue_date, days, prior_records, normalize):
     newest = max((issue_date(row['issued']) for row in candidates.values()), default=None)
     return list(rows.values()), scanned, {
         'newest_raw_issue_date': newest.isoformat() if newest else None,
-        'report_mode': 'Town Evolve issued-date search with bounded per-permit detail checks',
+        'report_mode': 'Public Evolve issued-date search with bounded permit detail checks',
         'report_note': f'{len(rows)} permit details released out of {len(candidates)} residential date-index matches.',
         'residential_index_matches': len(candidates), 'detail_attempts': attempts, 'detail_errors': errors,
         'detail_held': held, 'conflicting_permit_numbers': conflicts,

@@ -170,8 +170,22 @@ SOURCES = [
         'contractor': 'contractor', 'contractor_role': 'General contractor (town permit contact role)',
         'valuation': 'amount', 'address_fields': ['address'], 'inspection': 'inspection',
         'units': None, 'days': 45, 'freshness_days': 14, 'check_interval_hours': 22,
-        'collector': 'leland_reports',
+        'collector': 'evolve_reports', 'evolve_permit_number': r'\d{8}',
+        'evolve_new_homes': ('101 - New Single Family Dwelling', '102 - Townhouse'),
         'validation': 'Town-issued residential permits matched to numbered permit details and status',
+    },
+    {
+        'id': 'union_county', 'name': 'Union County', 'enabled': True,
+        'url': 'https://ucinspect.unioncountync.gov/evolvepublic/',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['work'], 'work_fields': [], 'description_fields': ['description'],
+        'contractor': 'contractor', 'contractor_role': 'General contractor (county permit contact role)',
+        'valuation': 'amount', 'address_fields': ['address'], 'inspection': 'inspection',
+        'units': None, 'days': 30, 'freshness_days': 14, 'check_interval_hours': 22,
+        'collector': 'evolve_reports', 'evolve_permit_number': r'\d{9}',
+        'evolve_new_homes': ('500 - New Single Family',), 'report_source': True,
+        'report_issue_status': 'Issued in county permit index',
+        'validation': 'County Evolve new-home records matched by permit number, work code and issue date',
     },
     {
         'id': 'burlington', 'name': 'Burlington', 'enabled': True,
@@ -275,9 +289,8 @@ def category(a, source):
     typ = parts(a, source['type_fields'])
     work = parts(a, source['work_fields'])
     desc = parts(a, source['description_fields'])
-    if source['id'] == 'leland':
-        # The portal distinguishes additions and trade permits from these two new dwelling codes.
-        return 'Single Family' if typ in ('101 - New Single Family Dwelling', '102 - Townhouse') else None
+    if source.get('collector') == 'evolve_reports':
+        return 'Single Family' if typ in source['evolve_new_homes'] else None
     if source['id'] == 'catawba':
         return 'Single Family' if typ == 'Residential New Single Family Permit' else None
     if source['id'] == 'garner':
@@ -683,13 +696,14 @@ def normalize(a, source, today=None):
         if subdivision and ',' not in subdivision and subdivision.upper() not in ('NONE', 'N/A', 'UNKNOWN'):
             record['subdivision'] = subdivision
         record['project_phase'] = source_contact(a, 'DevelopmentPhaseName')
-    if source['id'] == 'leland':
+    if source.get('collector') == 'evolve_reports':
         record.update(
             parcel_number=source_contact(a, 'parcel'),
+            subdivision=source_contact(a, 'subdivision'),
             heated_square_feet=optional_number(value(a, 'heated')),
             unheated_square_feet=optional_number(value(a, 'unheated')),
             stories=optional_number(value(a, 'stories')),
-            valuation_basis='Town-reported cost of construction' if amount else '',
+            valuation_basis='Permit-reported cost of construction' if amount else '',
             detail_checked_on=a['detail_checked_on'],
         )
     if source['id'] == 'garner':
@@ -776,13 +790,15 @@ def collect(source, today=None, diagnostics=None):
     Pagination cap errors rather than falsely claiming a complete scan.
     """
     today = today or dt.datetime.now(dt.timezone.utc).date()
-    if source.get('collector') in ('leland_reports', 'garner_reports'):
-        if source['collector'] == 'leland_reports':
-            from leland_reports import collect_leland as collect_numbered_details
+    if source.get('collector') in ('evolve_reports', 'garner_reports'):
+        normalizer = lambda row, day: normalize(row, source, day)
+        if source['collector'] == 'evolve_reports':
+            from evolve_reports import collect_evolve
+            rows, scanned, report_details = collect_evolve(source, today, issue_date, normalizer)
         else:
-            from garner_reports import collect_garner as collect_numbered_details
-        rows, scanned, report_details = collect_numbered_details(
-            today, issue_date, source['days'], source.get('prior_records', {}), lambda row, day: normalize(row, source, day))
+            from garner_reports import collect_garner
+            rows, scanned, report_details = collect_garner(
+                today, issue_date, source['days'], source.get('prior_records', {}), normalizer)
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
@@ -1034,7 +1050,8 @@ def main():
                           newest_raw_issue_date=latest_previous)
             try:
                 source_diag = {}
-                collection_source = dict(source, prior_records=saved) if source['id'] in ('johnston', 'leland', 'garner') else source
+                collection_source = dict(source, prior_records=saved) if source.get('collector') in (
+                    'evolve_reports', 'johnston_reports', 'garner_reports') else source
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}
