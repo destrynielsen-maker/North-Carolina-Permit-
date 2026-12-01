@@ -71,9 +71,9 @@ def audit_readiness(ledger, statuses, issue_manifest, queue, sources):
     # A county listed as active in the production collector would demand
     # an explicit re-audit of the exclusion policy, not silent continuation.
     for source in sources.get('sources', []):
-        if source.get('id') == 'brunswick' and source.get('qualified_release_basis') == 'county_issued_residential':
-            # The issued-residential collector explicitly excludes project IDs
-            # held in the review manifest. This audit has its own release scope.
+        active_scopes = {'brunswick': 'county_issued_residential', 'wake': 'county_district_new_dwelling'}
+        if source.get('id') in active_scopes and source.get('qualified_release_basis') == active_scopes[source['id']]:
+            # The scoped collectors explicitly exclude the review manifest.
             continue
         if source.get('name') in ('Wake County', 'Brunswick County') and (
             source.get('qualified', 0) != 0 or

@@ -1,7 +1,9 @@
 """Offline qualification and ArcGIS pagination contract tests (synthetic records)."""
 import datetime as dt
 import importlib.util
+import json
 import pathlib
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -231,6 +233,33 @@ class QualificationTests(unittest.TestCase):
 
 
 class ApiTests(unittest.TestCase):
+    def test_stale_scan_preserves_existing_permit_without_new_feed_activity(self):
+        today = dt.datetime.now(dt.timezone.utc).date()
+        issued = (today - dt.timedelta(days=30)).isoformat()
+        old = nc.normalize(make(R, issueddate=issued), R, today)
+        stale_candidate = nc.normalize(make(R, issueddate=issued, permitnum='STALE-NEW'), R, today)
+        with tempfile.TemporaryDirectory() as folder:
+            out = pathlib.Path(folder)
+            (out / 'permits.json').write_text(json.dumps([old]))
+            feeds = {}
+
+            def stale_scan(_source, **kwargs):
+                kwargs['diagnostics']['newest_raw_issue_date'] = issued
+                return [stale_candidate], 1
+
+            def capture(_title, rows, filename):
+                feeds[filename] = rows
+
+            with patch.object(nc, 'OUT', out), patch.object(nc, 'SOURCES', [R, M]), \
+                    patch.object(nc, 'collect', side_effect=stale_scan), patch.object(nc, 'rss', side_effect=capture):
+                nc.main()
+            rows = json.loads((out / 'permits.json').read_text())
+            health = json.loads((out / 'sources.json').read_text())['sources'][0]
+            self.assertEqual([record['id'] for record in rows], [old['id']])
+            self.assertEqual(rows[0]['collection_mode'], 'retained_source_stale')
+            self.assertEqual(health['new_permits'], 0)
+            self.assertTrue(all(not records for records in feeds.values()))
+
     def test_schema_missing_issue_date_errors(self):
         info = {'fields': [{'name': x, 'type': 'esriFieldTypeString'} for x in
                             ['permitnum', 'statuscurrent', 'estprojectcost', 'permittypemapped', 'workclassmapped']],

@@ -107,9 +107,18 @@ SOURCES = [
         'validation': 'County-issued residential new construction screened from official active permit data; GC unavailable',
     },
     {
-        'id': 'wake', 'name': 'Wake County', 'enabled': False,
-        'url': 'https://maps.wake.gov/arcgis/rest/services/Inspections/Building_Permits/MapServer/0',
-        'reason': 'Legacy GIS returns service not found. A current official export and issuer/overlap checks are needed.',
+        'id': 'wake', 'name': 'Wake County', 'enabled': True,
+        'url': 'https://services1.arcgis.com/a7CWfuGP5ZnLYE7I/arcgis/rest/services/BuildingPermits/FeatureServer/0',
+        'date': 'ISSUE_DATE', 'number': 'PERMIT_NUMBER', 'status': 'PERMIT_STATUS',
+        'type_fields': ['PERMIT_TYPE'], 'work_fields': ['WORK_CLASS'],
+        'description_fields': ['DESCRIPTION'], 'contractor': None,
+        'valuation': 'VALUATION', 'address_fields': ['MAILING_ADDRESS', 'MAILING_CITY', 'MAILING_STATE', 'MAILING_POSTAL_CODE'],
+        'applied': 'APPLICATION_DATE', 'completion': 'FINALED_DATE', 'square_feet_field': 'SQUARE_FEET',
+        'units': None, 'days': 120, 'freshness_days': 14, 'check_interval_hours': 22,
+        'filter': ("DISTRICT = 'Wake County' AND PERMIT_TYPE = 'Residential Building' "
+                   "AND WORK_CLASS = 'New One- and Two-Family Dwelling'"),
+        'qualified_release_basis': 'county_district_new_dwelling',
+        'validation': 'County district new dwellings from the current Wake open-data catalog; contract municipalities excluded',
     },
     {
         'id': 'johnston', 'name': 'Johnston County', 'enabled': True,
@@ -123,6 +132,20 @@ SOURCES = [
         'report_source': True, 'collector': 'johnston_reports',
         'report_issue_status': 'Issued in county date report',
         'validation': 'Official issued-by-work-type exports with bounded detail checks; GC role unavailable',
+    },
+    {
+        'id': 'high_point', 'name': 'High Point', 'enabled': True,
+        'url': 'https://gisentapp01.highpointnc.gov/server/rest/services/Accela2GIS/MapServer/3',
+        'date': 'Permit_Issued_Date', 'number': 'RECNO', 'status': 'Record_Status',
+        'type_fields': ['Record_Type', 'Occupancy_Classification'],
+        'work_fields': ['Type_of_Work'], 'description_fields': ['Project_Name'],
+        'contractor': None, 'valuation': 'Job_Value', 'address_fields': ['Project_Address'],
+        'units': 'New_Dwelling_Units', 'square_feet_field': 'New_Construction_Area',
+        'applied': 'Open_Date', 'completion': 'CO_CC_Issued_Date',
+        'days': 180, 'freshness_days': 21, 'check_interval_hours': 22,
+        'filter': ("Record_Type IN ('Residential Construction Permit','Commercial Construction Permit') "
+                   "AND Type_of_Work = 'New Structure'"),
+        'validation': 'City Accela construction permits with explicit new-structure work and an issue date',
     },
 ]
 
@@ -145,7 +168,7 @@ MULTI = re.compile(r'\b(multi[ -]?family|apartment\w*|duplex|triplex|quadplex|fo
 COMMERCIAL = re.compile(r'\b(commercial|industrial|warehouse|office|retail|restaurant|hotel|school|educational|mercantile|mixed[ -]?use|business|factory)\b', re.I)
 SINGLE = re.compile(r'\b(single[ -]?family|sfr|(?<!non-)(?<!non )residen\w*|dwelling|house|home|detached)\b', re.I)
 COMPLETED = re.compile(
-    r'^(?:completed?|finaled|finalized|co issued|certificate (?:of (?:occupancy|compliance)(?: \([A-Z]+\))? )?issued)$',
+    r'^(?:completed?|finaled|finalized|closed - certificate issued|co issued|certificate (?:of (?:occupancy|compliance)(?: \([A-Z]+\))? )?issued)$',
     re.I,
 )
 FINAL_INSPECTION = re.compile(r'^(?:final inspection made|cond\. co issued|temporary co issued)$', re.I)
@@ -190,11 +213,24 @@ def category(a, source):
     typ = parts(a, source['type_fields'])
     work = parts(a, source['work_fields'])
     desc = parts(a, source['description_fields'])
+    if source['id'] == 'wake':
+        # The application description template repeats unchecked scope fields.
+        desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
     all_text = ' '.join((typ, work, desc))
     if BLOCKED.search(' '.join((typ, work))) or BLOCKED.search(desc):
         return None
     if not (NEW_BUILD.search(all_text) or re.search(r'\bnew\b', work, re.I)):
         return None
+    if source['id'] == 'high_point':
+        if not a.get('Project_Address') or re.search(r'\b(?:footings?|foundation permit|cell dialer)\b', desc, re.I):
+            return None
+        use_code = str(value(a, 'Type_of_Building') or '').strip()
+        units = optional_number(value(a, 'New_Dwelling_Units'))
+        if use_code in ('103', '104', '105') or (units and units > 1):
+            return 'Multifamily'
+        if 'Residential Construction Permit' in typ:
+            return 'Single Family' if use_code in ('101', '102') or units == 1 else None
+        return 'Commercial' if 'Commercial Construction Permit' in typ else None
     if MULTI.search(all_text):
         return 'Multifamily' if a.get('report_kind') != 'Non-Residential' else None
     if ATTACHED.search(all_text):
@@ -358,15 +394,16 @@ def public_permit_detail_url(source, permit_number):
 
 def public_record_query_url(source, a):
     """Link a unique GIS feature by layer OBJECTID; keep source_url separately."""
-    permit_guid = source_contact(a, 'PMPERMITID') if source['id'] == 'new_hanover' else ''
+    permit_guid = source_contact(a, 'PMPERMITID') if source['id'] in ('new_hanover', 'wake') else ''
     if re.fullmatch(r'[0-9a-f-]{36}', permit_guid, re.I):
         return source['url'] + '/query?' + urllib.parse.urlencode({
             'f': 'pjson', 'where': "PMPERMITID = '" + permit_guid + "'",
             'outFields': '*', 'returnGeometry': 'false'})
-    object_id = value(a, 'OBJECTID')
+    oid_name = source.get('oid_field', 'OBJECTID')
+    object_id = value(a, oid_name)
     if type(object_id) is int and 0 < object_id <= 2147483647:
         return source['url'] + '/query?' + urllib.parse.urlencode({
-            'f': 'pjson', 'where': 'OBJECTID = ' + str(object_id),
+            'f': 'pjson', 'where': f'{oid_name} = {object_id}',
             'outFields': '*', 'returnGeometry': 'false'})
     return ''
 
@@ -433,6 +470,8 @@ def normalize(a, source, today=None):
     issued = issue_date(date_value)
     is_brunswick = source['id'] == 'brunswick'
     native_number = number
+    if source['id'] == 'wake' and (number in source.get('held_permits', ()) or not number.startswith('RBPR-')):
+        return None
     project_number = ''
     if is_brunswick:
         project_number = source_contact(a, 'ProjectNumber')
@@ -456,7 +495,11 @@ def normalize(a, source, today=None):
     amount = optional_number(str(raw).replace(',', '').replace('$', ''))
     contractor = str(value(a, source['contractor']) or '').strip()
     description = parts(a, source['description_fields'])[:500]
+    if source['id'] == 'wake':
+        description = re.split(r',?\s+Note:', description, maxsplit=1, flags=re.I)[0]
     address = parts(a, source['address_fields'])
+    if source['id'] == 'wake' and not source_contact(a, 'MAILING_ADDRESS'):
+        return None
     application = issue_date(value(a, source.get('applied')))
     inspection = issue_date(value(a, source.get('inspection')))
     completion = issue_date(value(a, source.get('completion')))
@@ -495,6 +538,7 @@ def normalize(a, source, today=None):
             else source_contact(a, 'PROJECT') if is_new_hanover
             else source_contact(a, 'projname') if is_mecklenburg
             else source_contact(a, 'PROJECT_NAME') if source['id'] == 'durham'
+            else source_contact(a, 'Project_Name') if source['id'] == 'high_point'
             else ''
         ),
         'project_contact': source_contact(a, 'PROJECT_CONTACT') if is_new_hanover else '',
@@ -507,6 +551,8 @@ def normalize(a, source, today=None):
             source_contact(a, 'parcelnum') if is_mecklenburg
             else source_contact(a, 'PID') if is_new_hanover
             else source_contact(a, 'ParcelID') if is_brunswick
+            else source_contact(a, 'Parcel_Number') if source['id'] == 'high_point'
+            else source_contact(a, 'PIN') if source['id'] in ('raleigh', 'wake')
             else a.get('report_parcel', '')
         ),
         'tax_jurisdiction': source_contact(a, 'taxjuris') if is_mecklenburg else '',
@@ -534,6 +580,19 @@ def normalize(a, source, today=None):
             'contractoraddress1', 'contractorcity', 'contractorstate', 'contractorzip'
         ])[:260] if is_raleigh else '',
     }
+    if source['id'] == 'wake':
+        link = source_contact(a, 'LINK')
+        guid = source_contact(a, 'PMPERMITID')
+        if re.fullmatch(r'[0-9a-f-]{36}', guid, re.I) and (
+            link.lower() == f'https://wakecountync-energovpub.tylerhost.net/apps/selfservice#/permit/{guid.lower()}'
+        ):
+            record['permit_detail_url'] = link
+        site = re.match(r'^(?P<name>[^,]{2,140}),\s*Lot (?P<lot>[A-Za-z0-9-]+)\s*-', description, re.I)
+        if site:
+            phase = re.search(r'\bPH(?:ASE)?\s+([0-9A-Z.-]+)$', site['name'], re.I)
+            record['lot'] = site['lot']
+            record['subdivision'] = site['name'][:phase.start()].strip() if phase else site['name'].strip()
+            record['project_phase'] = phase[1] if phase else ''
     if is_brunswick:
         record['source_record_url'] = source['url'] + '/query?' + urllib.parse.urlencode({
             'f': 'pjson', 'where': f"ProjectNumber = '{project_number}' AND PermitNumber = '{number}'",
@@ -624,12 +683,11 @@ def collect(source, today=None, diagnostics=None):
     where = f"{source['date']} IS NOT NULL AND {source['date']} >= {date_keyword}'{cutoff.isoformat()}'"
     if source.get('filter'):
         where += ' AND (' + source['filter'] + ')'
-    if source['id'] == 'brunswick':
+    if source['id'] in ('brunswick', 'wake'):
         manifest = json.loads((OUT / 'verification_issues.json').read_text(encoding='utf-8'))
-        source = dict(source, held_projects={
-            row['project_number'] for row in manifest['entries']
-            if row['source'] == 'brunswick'
-        })
+        source = dict(source,
+            held_projects={row['project_number'] for row in manifest['entries'] if row['source'] == 'brunswick'},
+            held_permits={row['permit_number'] for row in manifest['entries'] if row['source'] == 'wake'})
     rows, scanned, offset = [], 0, 0
     object_ids = set()
     newest_raw_issue_date = None
@@ -792,6 +850,16 @@ def main():
         meck_source['snapshot_as_of_utc'])
     if not archived_file.exists() and archived:
         archived_file.write_text(json.dumps(archived, indent=2) + '\n', encoding='utf-8')
+    meck_download_path = ROOT / 'sources' / 'mecklenburg-download.json'
+    meck_download = json.loads(meck_download_path.read_text(encoding='utf-8')) if meck_download_path.exists() else {}
+    download_check_path = OUT / 'mecklenburg_download_check.json'
+    meck_download_check = json.loads(download_check_path.read_text(encoding='utf-8')) if download_check_path.exists() else {}
+    downloaded = preserve_historic_mecklenburg(
+        meck_download.get('records', []), meck_download.get('export_published_at_utc'))
+    if downloaded:
+        # A newly downloaded report can update the same ID while all older
+        # records remain available under their original links.
+        archived = list({record['id']: record for record in archived + downloaded}.values())
     permits = list(archived)
     current_permits = []
     for source in SOURCES:
@@ -804,7 +872,8 @@ def main():
         if source.get('snapshot_only'):
             status.update(state='historic snapshot - live API polling disabled', detail=source['reason'],
                           archived_count=len(archived), collection_mode='historic_snapshot',
-                          snapshot_as_of_utc=source['snapshot_as_of_utc'])
+                          snapshot_as_of_utc=meck_download.get('export_published_at_utc', source['snapshot_as_of_utc']),
+                          download_check=meck_download_check or None)
             continue
 
         previous = old_health.get(name, {})
@@ -839,6 +908,15 @@ def main():
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}
+                if source['id'] == 'wake':
+                    raleigh_parcels = {
+                        re.sub(r'[^0-9]', '', record.get('parcel_number', ''))
+                        for record in current_permits if record['id'].startswith('raleigh:')
+                    } - {''}
+                    overlaps = {key for key, record in observed.items()
+                                if re.sub(r'[^0-9]', '', record['parcel_number']) in raleigh_parcels}
+                    source_diag['city_parcel_overlap_held'] = len(overlaps)
+                    observed = {key: record for key, record in observed.items() if key not in overlaps}
                 latest = source_diag.get('newest_raw_issue_date')
                 latest_qualified = max((record['issued_date'] for record in observed.values()), default=None)
                 baseline = max((record['issued_date'] for record in saved.values()), default=None)
@@ -857,7 +935,7 @@ def main():
                             else source['validation']),
                     scanned=scanned, qualified=len(observed) if is_current else 0,
                     qualified_in_scan=len(observed),
-                    duplicate_permit_rows=len(rows) - len(observed),
+                    duplicate_permit_rows=len(rows) - len(observed) - source_diag.get('city_parcel_overlap_held', 0),
                     last_success_utc=checked_at if is_current else last_success,
                     newest_raw_issue_date=max(filter(None, (latest_previous, latest)), default=None),
                     scan_newest_raw_issue_date=latest, newest_qualified_issue_date=latest_qualified,

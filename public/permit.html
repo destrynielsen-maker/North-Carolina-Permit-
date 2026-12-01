@@ -159,13 +159,15 @@ function trusted(url,kind){
  try{
   var u=new URL(String(url||""));
   if(u.protocol!=="https:"||u.username||u.password)return "";
-  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com"];
+  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov"];
   if(kind==="gis"&&gis.includes(u.hostname))return u.href;
   if(kind==="report"&&u.hostname==="www.johnstonnc.gov"&&(
     u.pathname==="/insp/permit_by_apno.cfm"&&/^\d{5,9}$/.test(u.searchParams.get("PermitNum")||"")||
     u.pathname==="/insp/permitbydateonly.cfm"&&/^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("PermitDate")||"")
   ))return u.href;
   if(kind==="report"&&u.hostname==="www.durhamnc.gov"&&/^\/Archive\/ViewFile\/Item\/\d+$/i.test(u.pathname))return u.href;
+  if(kind==="permit"&&u.hostname==="wakecountync-energovpub.tylerhost.net"&&
+      u.pathname.toLowerCase()==="/apps/selfservice"&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
   if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;
  }catch(e){}
  return "";
@@ -200,7 +202,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  if(historic){
   var asOf=String(p.snapshot_as_of_utc||"2026-11-12").slice(0,10);
   el("recordfreshness").textContent="HISTORIC SNAPSHOT · not refreshed since "+asOf;
-  el("verificationnotice").textContent="Archived Mecklenburg permit data collected before the commercial live-service pause, dated "+asOf+". This is NOT a current permit status, newly issued lead, or independently verified construction project. Confirm the permit directly with Mecklenburg County before outreach.";
+  el("verificationnotice").textContent="Archived Mecklenburg permit data dated "+asOf+". This is NOT a current permit status, newly issued lead, or independently verified construction project. Confirm the permit directly with Mecklenburg County before outreach.";
  }
  if(!historic){
   var freshness={current_scan:"Seen in latest usable scan",retained_source_error:"Retained after source error",
@@ -239,7 +241,8 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   addLink("Mecklenburg open-data downloads","https://maps.mecklenburgcountync.gov/openmapping/data.html",true);
   addLink("Official county permit search (manual)","https://gis.mecklenburgcountync.gov/meck-accela/",false);
  }else{
-  addLink("Official city permit",official,true);
+  if(p.jurisdiction==="Wake County")addLink("Official county permit",official,true);
+  else addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);
   if(p.jurisdiction==="Johnston County")addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
   addLink("Original issued-building report",trusted(p.source_report_url,"report"),false);

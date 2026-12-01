@@ -10,14 +10,15 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | New Hanover County | Collector configured | Published issue-date/work-class schema; GIS monthly refresh |
 | Mecklenburg County / Charlotte | **Historical snapshot only — live API polling disabled** | 701 preserved records as of Nov 12, 2026; County commercial open-data policy requires locally hosted downloads |
 | Greensboro | Collecting | 879 screened candidates from the November 12 refresh |
-| Wake County | Paused | Legacy GIS endpoint is unavailable. Issuer and Raleigh overlap require confirmation |
+| Wake County | Scoped county collector with freshness hold | Uses the replacement official feed. Current source cutoff determines publication |
 | Durham City and County | Monthly reports plus GIS | Issued-building reports joined to the current Durham GIS by date and permit number |
 | Fayetteville | Source under review | City GIS has initiation and receipt dates |
 | Cary | Planning and application collector | Approved plans and applications have a separate pipeline view |
-| Johnston County | Published daily issuance reports | Recent residential permits from published issued-by-date reports |
+| Johnston County | Published issuance exports | Recent residential permits with bounded details from county reports |
+| High Point | City-issued construction permits | Published new-structure records and certificate dates |
 | Brunswick County | Official active-building permits | County-issued residential scope. The published name is not a verified GC field |
 
-**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, Greensboro, Durham City and County, Brunswick County, and Johnston County. Cary plans and building applications appear on the [planning and subdivision page](public/planning.html). Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
+**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, Greensboro, Durham City and County, Brunswick County, Johnston County, and High Point. The scoped Wake County collector publishes when its issue dates meet the freshness threshold. Cary plans and building applications appear on the [planning and subdivision page](public/planning.html). Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
 
 ## Local development
 

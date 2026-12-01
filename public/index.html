@@ -402,6 +402,12 @@ Promise.all([
    (s.qualified||0)+" current / "+(s.scanned||0)+" scanned"+
    (s.retained_count?" · "+s.retained_count+" retained":"");
   div.appendChild(document.createTextNode(s.state+" · "+counts+" · "+(s.detail||"")));
+  if(s.download_check){
+   var exportCheck=document.createElement("div");
+   exportCheck.textContent="Latest downloaded source issuance "+s.download_check.latest_official_issue_date+
+    " · "+s.download_check.detail;
+   div.appendChild(exportCheck);
+  }
   if(s.last_attempt_utc){
    var timeline=document.createElement("div");
    timeline.textContent="Last usable scan "+(s.last_success_utc||"unavailable")+

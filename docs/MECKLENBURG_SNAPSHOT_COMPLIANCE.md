@@ -61,3 +61,16 @@ The historical archive is present at `public/data/mecklenburg_snapshot.json`. Cu
 Both dashboard scripts (`public/index.html` and `public/permit.html`) were separately syntax-checked after the changes; the latest GitHub Pages browser rendering was not independently verified. The collector test suite includes archiving, non-polling, RSS exclusion, snapshot immutability and historical display tests.
 
 **Release conclusion:** Commercial-use compliance safeguard implemented. Next implement the local downloadable Mecklenburg Accela Building Permits importer after an actual official dataset file is available. Do not revert to periodic live API polling.
+
+
+## December 1, 2026 download check
+
+The [City of Charlotte's official public CSV download](https://data.charlottenc.gov/api/download/v1/items/645eba06f0af44e5ac5d40ffc69d81e6/csv?layers=0) was processed offline. Its publication timestamp was October 26 and its newest issue date was October 23. The existing snapshot includes permits through November 10. The importer preserved the current snapshot and recorded the comparison in [public source diagnostics](../public/data/mecklenburg_download_check.json).
+
+For future official CSV downloads, run the local importer with the export's documented UTC publication timestamp.
+
+```bash
+python src/import_mecklenburg.py /path/to/official-export.csv --published-at YYYY-MM-DD
+```
+
+The importer preserves old permit IDs and accepts a new snapshot when the export contains newer qualifying records. The scheduled collector reads the locally stored result. Mecklenburg snapshot records stay out of current feeds and builder rankings.

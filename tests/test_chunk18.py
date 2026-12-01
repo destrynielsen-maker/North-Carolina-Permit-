@@ -72,6 +72,7 @@ class ReleaseReadinessTests(unittest.TestCase):
         changed=copy.deepcopy(self.sources)
         for s in changed['sources']:
             if s['name']=='Wake County':
+                s.pop('qualified_release_basis', None)
                 s.update({'qualified':12,'state':'collected - sample verification pending'})
         with self.assertRaisesRegex(ValueError,'unexpectedly present in production'):
             self.run_audit(sources=changed)

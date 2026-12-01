@@ -1,0 +1,11 @@
+{
+  "download_url": "https://data.charlottenc.gov/api/download/v1/items/645eba06f0af44e5ac5d40ffc69d81e6/csv?layers=0",
+  "export_published_at_utc": "2026-10-26T16:16:39+00:00",
+  "latest_official_issue_date": "2026-10-23",
+  "scanned": 482251,
+  "qualified": 591,
+  "checked_utc": "2026-12-01T19:31:00.295381+00:00",
+  "baseline_latest_issue_date": "2026-11-10",
+  "state": "older_than_published_snapshot",
+  "detail": "Official download has no issuance newer than the preserved snapshot"
+}
