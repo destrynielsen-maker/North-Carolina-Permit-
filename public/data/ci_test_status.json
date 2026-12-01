@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-01T20:26:44.519450+00:00",
+  "checked_at_utc": "2026-12-01T20:29:21.489560+00:00",
   "result": "passed",
   "tests_run": 129,
   "failure_count": 0,
   "failed_tests": [],
   "error_excerpt": "",
-  "reported_commit": "d177104a67e62a50e3ebb1c2f0eb08c5bee217c6",
+  "reported_commit": "5302018ae907ca5ece6e59f510aec566746ae81c",
   "note": "CI test result only; no permit or sales lead is validated by test success."
 }
