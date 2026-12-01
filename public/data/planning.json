@@ -9,8 +9,8 @@
       "record_count": 312
     },
     "Chatham County": {
-      "last_attempt_utc": "2026-12-01T19:39:00.351323+00:00",
       "state": "collected",
+      "last_attempt_utc": "2026-12-01T19:39:00.351323+00:00",
       "last_success_utc": "2026-12-01T19:39:00.351323+00:00",
       "detail": null,
       "record_count": 7
