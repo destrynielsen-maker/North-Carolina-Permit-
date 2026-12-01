@@ -159,7 +159,7 @@ function trusted(url,kind){
  try{
   var u=new URL(String(url||""));
   if(u.protocol!=="https:"||u.username||u.password)return "";
-  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov"];
+  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov","gis.harnett.org"];
   if(kind==="gis"&&gis.includes(u.hostname))return u.href;
   if(kind==="report"&&u.hostname==="www.johnstonnc.gov"&&(
     u.pathname==="/insp/permit_by_apno.cfm"&&/^\d{5,9}$/.test(u.searchParams.get("PermitNum")||"")||

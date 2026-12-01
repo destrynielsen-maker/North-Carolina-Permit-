@@ -147,6 +147,21 @@ SOURCES = [
                    "AND Type_of_Work = 'New Structure'"),
         'validation': 'City Accela construction permits with explicit new-structure work and an issue date',
     },
+    {
+        'id': 'harnett', 'name': 'Harnett County', 'enabled': True,
+        'url': 'https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0',
+        'date': 'Issued_Date', 'number': 'PERMIT_NO', 'status': 'STATUS',
+        'type_fields': ['PermitType'], 'work_fields': ['PermitSubType'],
+        'description_fields': ['DESCRIPTION'], 'contractor': 'CONTRACTOR_NAME',
+        'valuation': 'JOBVALUE2', 'address_fields': ['FullAddress'], 'units': 'NO_UNITS',
+        'square_feet_field': 'SQFT', 'applied': 'Applied_Date', 'completion': 'Finaled_Date',
+        'contractor_role': 'Contractor (county permit field)',
+        'days': 120, 'freshness_days': 14, 'check_interval_hours': 22,
+        'filter': ("STATUS IN ('ISSUED','FINALED') AND "
+                   "(PermitType = 'SINGLE FAMILY DWELLING' OR "
+                   "(PermitType = 'BUILDING RESIDENTIAL' AND PermitSubType = 'TOWNHOUSE'))"),
+        'validation': 'County-issued single-family and townhouse permits; county-reported contractor role',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -219,6 +234,15 @@ def category(a, source):
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
     all_text = ' '.join((typ, work, desc))
     if BLOCKED.search(' '.join((typ, work))) or BLOCKED.search(desc):
+        return None
+    if source['id'] == 'harnett':
+        if not parts(a, ['FullAddress']) or parts(a, ['STATUS']) not in ('ISSUED', 'FINALED'):
+            return None
+        if typ == 'SINGLE FAMILY DWELLING' and work in ('SFD MONO', 'SFD CRAWL', 'SFD STEM WALL', 'SFD BASEMENT'):
+            return 'Single Family'
+        if typ == 'BUILDING RESIDENTIAL' and work == 'TOWNHOUSE':
+            units = optional_number(value(a, source['units']))
+            return 'Multifamily' if units and units > 1 else 'Single Family'
         return None
     if not (NEW_BUILD.search(all_text) or re.search(r'\bnew\b', work, re.I)):
         return None
@@ -525,6 +549,7 @@ def normalize(a, source, today=None):
     is_new_hanover = source.get('id') == 'new_hanover'
     is_mecklenburg = source.get('id') == 'mecklenburg'
     is_greensboro = source.get('id') == 'greensboro'
+    is_harnett = source.get('id') == 'harnett'
     record = {
         'id': source['id'] + ':' + native_number, 'jurisdiction': source['name'],
         'permit_number': number, 'issued_date': issued.isoformat(), 'category': kind,
@@ -543,7 +568,8 @@ def normalize(a, source, today=None):
         'source_report_url': a.get('report_url', ''),
         'valuation_basis': (
             'GIS building cost' if source['id'] == 'durham' and amount else
-            'County estimated retail value' if is_brunswick and amount else ''
+            'County estimated retail value' if is_brunswick and amount else
+            'County-reported job value' if is_harnett and amount else ''
         ),
         'issuing_area': a.get('report_area', ''),
         'report_status_only': bool(report_status_only),
@@ -566,6 +592,7 @@ def normalize(a, source, today=None):
             else source_contact(a, 'PID') if is_new_hanover
             else source_contact(a, 'ParcelID') if is_brunswick
             else source_contact(a, 'Parcel_Number') if source['id'] == 'high_point'
+            else source_contact(a, 'PID') if is_harnett
             else source_contact(a, 'PIN') if source['id'] in ('raleigh', 'wake')
             else a.get('report_parcel', '')
         ),
@@ -594,6 +621,12 @@ def normalize(a, source, today=None):
             'contractoraddress1', 'contractorcity', 'contractorstate', 'contractorzip'
         ])[:260] if raleigh_contractor else '',
     }
+    if is_harnett:
+        # The layer prepends one or more internal development IDs to the public site name.
+        subdivision = re.sub(r'^(?:DS-\d+-\d+-\d+[, ]*)+', '', source_contact(a, 'TK_Site_Subdivision')).strip()
+        if subdivision and ',' not in subdivision and subdivision.upper() not in ('NONE', 'N/A', 'UNKNOWN'):
+            record['subdivision'] = subdivision
+        record['project_phase'] = source_contact(a, 'DevelopmentPhaseName')
     if source['id'] == 'wake':
         link = source_contact(a, 'LINK')
         guid = source_contact(a, 'PMPERMITID')
