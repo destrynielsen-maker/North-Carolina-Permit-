@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 196,
-    "valuation": 58005662.62,
+    "projects": 207,
+    "valuation": 60933090.089999996,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -12,8 +12,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 187,
-    "valuation": 36022055.0,
+    "projects": 179,
+    "valuation": 34497055.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -23,8 +23,8 @@
   },
   {
     "builder": "TRUE HOMES, LLC",
-    "projects": 145,
-    "valuation": 28985775.0,
+    "projects": 139,
+    "valuation": 28091700.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -34,8 +34,8 @@
   },
   {
     "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 116,
-    "valuation": 30139560.46000001,
+    "projects": 128,
+    "valuation": 34234493.54000001,
     "jurisdictions": [
       "Greensboro",
       "Raleigh"
@@ -59,7 +59,7 @@
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
     "projects": 76,
-    "valuation": 21739499.74,
+    "valuation": 21474031.71,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -68,20 +68,9 @@
     ]
   },
   {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 60,
-    "valuation": 15962868.450000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes"
-    ]
-  },
-  {
     "builder": "LENNAR CAROLINAS, LLC",
     "projects": 58,
-    "valuation": 19989889.41,
+    "valuation": 19667421.75,
     "jurisdictions": [
       "Raleigh"
     ],
@@ -90,9 +79,20 @@
     ]
   },
   {
+    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
+    "projects": 55,
+    "valuation": 14543560.85,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc. T/A Emerald Homes"
+    ]
+  },
+  {
     "builder": "EASTWOOD CONSTRUCTION CO, INC",
-    "projects": 46,
-    "valuation": 10247871.0,
+    "projects": 47,
+    "valuation": 10493346.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -103,7 +103,7 @@
   {
     "builder": "KB Home Raleigh-Durham Inc.",
     "projects": 45,
-    "valuation": 13405412.670000004,
+    "valuation": 13414438.210000003,
     "jurisdictions": [
       "Raleigh"
     ],
@@ -124,35 +124,13 @@
   },
   {
     "builder": "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)",
-    "projects": 41,
-    "valuation": 15894002.189999994,
+    "projects": 38,
+    "valuation": 14843710.519999996,
     "jurisdictions": [
       "New Hanover County"
     ],
     "aliases": [
       "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)"
-    ]
-  },
-  {
-    "builder": "Front Street Construction Services, LLC",
-    "projects": 39,
-    "valuation": 20010790.959999997,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Front Street Construction Services, LLC"
-    ]
-  },
-  {
-    "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
-    "projects": 36,
-    "valuation": 9356121.280000001,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
     ]
   },
   {
@@ -164,6 +142,28 @@
     ],
     "aliases": [
       "ROYAL HOMES OF NC"
+    ]
+  },
+  {
+    "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
+    "projects": 32,
+    "valuation": 8483506.8,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
+    ]
+  },
+  {
+    "builder": "Front Street Construction Services, LLC",
+    "projects": 29,
+    "valuation": 23326479.24,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Front Street Construction Services, LLC"
     ]
   },
   {
@@ -179,8 +179,8 @@
   },
   {
     "builder": "KEYSTONE GROUP, INC",
-    "projects": 23,
-    "valuation": 35231075.0,
+    "projects": 24,
+    "valuation": 35444630.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -189,20 +189,53 @@
     ]
   },
   {
-    "builder": "Toll Brothers",
-    "projects": 22,
-    "valuation": 9215941.63,
+    "builder": "Center Park Builder Services NC, LLC",
+    "projects": 21,
+    "valuation": 6873305.999999998,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "Toll Brothers"
+      "Center Park Builder Services NC, LLC"
+    ]
+  },
+  {
+    "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
+    "projects": 20,
+    "valuation": 8969444.540000001,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
+    ]
+  },
+  {
+    "builder": "CLAYTON PROPERTIES INC",
+    "projects": 20,
+    "valuation": 3532415.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "CLAYTON PROPERTIES INC"
+    ]
+  },
+  {
+    "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
+    "projects": 19,
+    "valuation": 4415519.21,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)"
     ]
   },
   {
     "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 21,
-    "valuation": 7982051.609999999,
+    "projects": 19,
+    "valuation": 7142218.519999999,
     "jurisdictions": [
       "New Hanover County",
       "Raleigh"
@@ -210,17 +243,6 @@
     "aliases": [
       "ROBUCK HOMES TRIANGLE LLC",
       "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
-    ]
-  },
-  {
-    "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
-    "projects": 19,
-    "valuation": 8555967.33,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
     ]
   },
   {
@@ -246,25 +268,14 @@
     ]
   },
   {
-    "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
+    "builder": "Toll Brothers",
     "projects": 18,
-    "valuation": 4180101.2899999996,
+    "valuation": 8294143.780000001,
     "jurisdictions": [
-      "New Hanover County"
+      "Raleigh"
     ],
     "aliases": [
-      "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)"
-    ]
-  },
-  {
-    "builder": "HONDON LLC",
-    "projects": 18,
-    "valuation": 2459475.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "HONDON LLC"
+      "Toll Brothers"
     ]
   },
   {
@@ -279,25 +290,14 @@
     ]
   },
   {
-    "builder": "Center Park Builder Services NC, LLC",
-    "projects": 16,
-    "valuation": 5237120.129999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Center Park Builder Services NC, LLC"
-    ]
-  },
-  {
-    "builder": "CLAYTON PROPERTIES INC",
-    "projects": 16,
-    "valuation": 2854825.0,
+    "builder": "HONDON LLC",
+    "projects": 17,
+    "valuation": 2329475.0,
     "jurisdictions": [
       "Greensboro"
     ],
     "aliases": [
-      "CLAYTON PROPERTIES INC"
+      "HONDON LLC"
     ]
   },
   {
@@ -312,6 +312,17 @@
     ]
   },
   {
+    "builder": "HAGOOD HOMES INC (B) (LIC# 36868)",
+    "projects": 15,
+    "valuation": 3899082.370000001,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "HAGOOD HOMES INC (B) (LIC# 36868)"
+    ]
+  },
+  {
     "builder": "Havenn Homes, LLC",
     "projects": 15,
     "valuation": 3913528.799999999,
@@ -320,17 +331,6 @@
     ],
     "aliases": [
       "Havenn Homes, LLC"
-    ]
-  },
-  {
-    "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
-    "projects": 15,
-    "valuation": 8117785.16,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
     ]
   },
   {
@@ -345,17 +345,6 @@
     ]
   },
   {
-    "builder": "HAGOOD HOMES INC (B) (LIC# 36868)",
-    "projects": 14,
-    "valuation": 3316640.880000001,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "HAGOOD HOMES INC (B) (LIC# 36868)"
-    ]
-  },
-  {
     "builder": "M I HOMES OF RALEIGH",
     "projects": 14,
     "valuation": 4252002.400000001,
@@ -364,6 +353,17 @@
     ],
     "aliases": [
       "M I HOMES OF RALEIGH"
+    ]
+  },
+  {
+    "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
+    "projects": 14,
+    "valuation": 7549019.63,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
     ]
   },
   {
@@ -401,25 +401,25 @@
     ]
   },
   {
+    "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
+    "projects": 13,
+    "valuation": 7092494.8,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "WILLIAMS REALTY & BUILDING COMPANY INC."
+    ]
+  },
+  {
     "builder": "Concept 8, LLC",
     "projects": 12,
-    "valuation": 3846014.659999999,
+    "valuation": 4555183.379999999,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
       "Concept 8, LLC"
-    ]
-  },
-  {
-    "builder": "Smoot Custom Homes, LLC",
-    "projects": 12,
-    "valuation": 2064631.2000000004,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Smoot Custom Homes, LLC"
     ]
   },
   {
@@ -434,14 +434,14 @@
     ]
   },
   {
-    "builder": "D STONE BUILDERS, INC",
+    "builder": "Smoot Custom Homes, LLC",
     "projects": 11,
-    "valuation": 6212000.0,
+    "valuation": 1892073.2000000004,
     "jurisdictions": [
-      "Greensboro"
+      "Raleigh"
     ],
     "aliases": [
-      "D STONE BUILDERS, INC"
+      "Smoot Custom Homes, LLC"
     ]
   },
   {
@@ -453,17 +453,6 @@
     ],
     "aliases": [
       "FACT Construction Company"
-    ]
-  },
-  {
-    "builder": "LEGACY CUSTOM HOMES",
-    "projects": 10,
-    "valuation": 3611287.28,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LEGACY CUSTOM HOMES"
     ]
   },
   {
@@ -500,39 +489,6 @@
     ]
   },
   {
-    "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
-    "projects": 10,
-    "valuation": 4347143.92,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
-    ]
-  },
-  {
-    "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
-    "projects": 10,
-    "valuation": 5625535.199999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "WILLIAMS REALTY & BUILDING COMPANY INC."
-    ]
-  },
-  {
-    "builder": "WINDSOR CONTRACTING, LLC",
-    "projects": 10,
-    "valuation": 24266181.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "WINDSOR CONTRACTING, LLC"
-    ]
-  },
-  {
     "builder": "BEAZER HOMES CORP, T/A",
     "projects": 9,
     "valuation": 3383772.6300000004,
@@ -544,47 +500,25 @@
     ]
   },
   {
-    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
+    "builder": "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)",
     "projects": 9,
-    "valuation": 4567329.48,
+    "valuation": 46932312.120000005,
     "jurisdictions": [
       "New Hanover County"
     ],
     "aliases": [
-      "COLEMAN FINE HOMES LLC (LIC# 79419)"
+      "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)"
     ]
   },
   {
-    "builder": "CONTR - CHOATE CONSTRUCTION CO.",
+    "builder": "D STONE BUILDERS, INC",
     "projects": 9,
-    "valuation": 14130616.899999997,
+    "valuation": 5402000.0,
     "jurisdictions": [
-      "Raleigh"
+      "Greensboro"
     ],
     "aliases": [
-      "CONTR - CHOATE CONSTRUCTION CO."
-    ]
-  },
-  {
-    "builder": "Haven Build",
-    "projects": 9,
-    "valuation": 1527174.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Haven Build"
-    ]
-  },
-  {
-    "builder": "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)",
-    "projects": 9,
-    "valuation": 2465202.0800000005,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
+      "D STONE BUILDERS, INC"
     ]
   },
   {
@@ -599,6 +533,28 @@
     ]
   },
   {
+    "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
+    "projects": 9,
+    "valuation": 3151316.1699999995,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
+    ]
+  },
+  {
+    "builder": "WINDSOR CONTRACTING, LLC",
+    "projects": 9,
+    "valuation": 20211301.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "WINDSOR CONTRACTING, LLC"
+    ]
+  },
+  {
     "builder": "*** OWNER ***",
     "projects": 8,
     "valuation": 1129096.0,
@@ -610,14 +566,14 @@
     ]
   },
   {
-    "builder": "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)",
+    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
     "projects": 8,
-    "valuation": 30000642.96,
+    "valuation": 3981468.9999999995,
     "jurisdictions": [
       "New Hanover County"
     ],
     "aliases": [
-      "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)"
+      "COLEMAN FINE HOMES LLC (LIC# 79419)"
     ]
   },
   {
@@ -654,14 +610,14 @@
     ]
   },
   {
-    "builder": "MURDOCK GANNON CONSTRUCTION, I",
+    "builder": "ICG HOMES, LLC",
     "projects": 8,
-    "valuation": 5160166.180000001,
+    "valuation": 7619172.460000001,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "MURDOCK GANNON CONSTRUCTION, I"
+      "ICG HOMES, LLC"
     ]
   },
   {
@@ -742,17 +698,6 @@
     ]
   },
   {
-    "builder": "ICG HOMES, LLC",
-    "projects": 7,
-    "valuation": 6587714.229999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ICG HOMES, LLC"
-    ]
-  },
-  {
     "builder": "Legacy Custom Homes NC, Inc",
     "projects": 7,
     "valuation": 3691396.83,
@@ -761,6 +706,28 @@
     ],
     "aliases": [
       "Legacy Custom Homes NC, Inc"
+    ]
+  },
+  {
+    "builder": "MURDOCK GANNON CONSTRUCTION, I",
+    "projects": 7,
+    "valuation": 4557151.78,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "MURDOCK GANNON CONSTRUCTION, I"
+    ]
+  },
+  {
+    "builder": "ROLINA HOMES NC LLC (LIC# 86936)",
+    "projects": 7,
+    "valuation": 1590822.96,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "ROLINA HOMES NC LLC (LIC# 86936)"
     ]
   },
   {
@@ -786,17 +753,6 @@
     ]
   },
   {
-    "builder": "COLLINS & GALYON GEN CONTRS",
-    "projects": 6,
-    "valuation": 7920000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "COLLINS & GALYON GEN CONTRS"
-    ]
-  },
-  {
     "builder": "Meritage Homes",
     "projects": 6,
     "valuation": 2686260.3600000003,
@@ -805,17 +761,6 @@
     ],
     "aliases": [
       "Meritage Homes"
-    ]
-  },
-  {
-    "builder": "ROLINA HOMES NC LLC (LIC# 86936)",
-    "projects": 6,
-    "valuation": 1373882.5299999998,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "ROLINA HOMES NC LLC (LIC# 86936)"
     ]
   },
   {
@@ -841,14 +786,14 @@
     ]
   },
   {
-    "builder": "DJF BUILDERS, INC.",
+    "builder": "CCH RDU, LLC",
     "projects": 5,
-    "valuation": 5017073.87,
+    "valuation": 3529899.5700000003,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "DJF BUILDERS, INC."
+      "CCH RDU, LLC"
     ]
   },
   {
@@ -907,6 +852,17 @@
     ]
   },
   {
+    "builder": "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)",
+    "projects": 5,
+    "valuation": 1188926.2000000002,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
+    ]
+  },
+  {
     "builder": "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)",
     "projects": 5,
     "valuation": 2347963.81,
@@ -915,17 +871,6 @@
     ],
     "aliases": [
       "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)"
-    ]
-  },
-  {
-    "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
-    "projects": 5,
-    "valuation": 1495311.82,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)"
     ]
   },
   {
@@ -951,6 +896,28 @@
     ]
   },
   {
+    "builder": "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)",
+    "projects": 5,
+    "valuation": 2521008.82,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)"
+    ]
+  },
+  {
+    "builder": "WOLFE CONSTRUCTION, INC",
+    "projects": 5,
+    "valuation": 6635000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "WOLFE CONSTRUCTION, INC"
+    ]
+  },
+  {
     "builder": "A & M Ventures, Inc. T/A Habitech Builders",
     "projects": 4,
     "valuation": 2773924.0,
@@ -973,25 +940,25 @@
     ]
   },
   {
-    "builder": "Cardinal Civil Contracting",
+    "builder": "BLUE RIDGE ATLANTIC CONSTRUCTION LLC (LIC# 99270)",
     "projects": 4,
-    "valuation": 14467932.680000002,
+    "valuation": 26452297.08,
     "jurisdictions": [
-      "Raleigh"
+      "New Hanover County"
     ],
     "aliases": [
-      "Cardinal Civil Contracting"
+      "BLUE RIDGE ATLANTIC CONSTRUCTION LLC (LIC# 99270)"
     ]
   },
   {
-    "builder": "CCH RDU, LLC",
+    "builder": "Caruso Homes",
     "projects": 4,
-    "valuation": 2795893.44,
+    "valuation": 2173080.97,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "CCH RDU, LLC"
+      "Caruso Homes"
     ]
   },
   {
@@ -1003,6 +970,17 @@
     ],
     "aliases": [
       "DANIEL KERR TOLLENS (B) (LIC# 104094)"
+    ]
+  },
+  {
+    "builder": "DJF BUILDERS, INC.",
+    "projects": 4,
+    "valuation": 3886855.0700000003,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "DJF BUILDERS, INC."
     ]
   },
   {
@@ -1028,17 +1006,6 @@
     ]
   },
   {
-    "builder": "Kaye House",
-    "projects": 4,
-    "valuation": 1384796.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Kaye House"
-    ]
-  },
-  {
     "builder": "LEWIS3JS LLC",
     "projects": 4,
     "valuation": 490500.0,
@@ -1047,6 +1014,17 @@
     ],
     "aliases": [
       "LEWIS3JS LLC"
+    ]
+  },
+  {
+    "builder": "MCKINNEY AND SONS CONST LLC",
+    "projects": 4,
+    "valuation": 818100.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "MCKINNEY AND SONS CONST LLC"
     ]
   },
   {
@@ -1061,25 +1039,14 @@
     ]
   },
   {
-    "builder": "Ravenscape Construction, LLC",
+    "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
     "projects": 4,
-    "valuation": 2459132.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Ravenscape Construction, LLC"
-    ]
-  },
-  {
-    "builder": "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)",
-    "projects": 4,
-    "valuation": 1945074.44,
+    "valuation": 1061541.25,
     "jurisdictions": [
       "New Hanover County"
     ],
     "aliases": [
-      "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)"
+      "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)"
     ]
   },
   {
@@ -1094,25 +1061,14 @@
     ]
   },
   {
-    "builder": "WOLFE CONSTRUCTION, INC",
-    "projects": 4,
-    "valuation": 6600000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "WOLFE CONSTRUCTION, INC"
-    ]
-  },
-  {
-    "builder": "Annex Construction, LLC",
+    "builder": "ALLURE HOMES, LLC",
     "projects": 3,
-    "valuation": 5230334.5,
+    "valuation": 1987402.56,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "Annex Construction, LLC"
+      "ALLURE HOMES, LLC"
     ]
   },
   {
@@ -1127,14 +1083,14 @@
     ]
   },
   {
-    "builder": "Caruso Homes",
+    "builder": "C HERMAN CONSTRUCTION, LLC",
     "projects": 3,
-    "valuation": 1619671.96,
+    "valuation": 13168184.82,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "Caruso Homes"
+      "C HERMAN CONSTRUCTION, LLC"
     ]
   },
   {
@@ -1160,6 +1116,17 @@
     ]
   },
   {
+    "builder": "Haven Build",
+    "projects": 3,
+    "valuation": 510309.60000000003,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Haven Build"
+    ]
+  },
+  {
     "builder": "HOME LIFE INC (GC) (LIC # 38767)",
     "projects": 3,
     "valuation": 1037718.6099999999,
@@ -1168,6 +1135,28 @@
     ],
     "aliases": [
       "HOME LIFE INC (GC) (LIC # 38767)"
+    ]
+  },
+  {
+    "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
+    "projects": 3,
+    "valuation": 523656.92,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "IVEY CUSTOM BUILDERS LLC (LIC# 77240)"
+    ]
+  },
+  {
+    "builder": "LEGACY CUSTOM HOMES",
+    "projects": 3,
+    "valuation": 1202196.04,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "LEGACY CUSTOM HOMES"
     ]
   },
   {
@@ -1226,14 +1215,14 @@
     ]
   },
   {
-    "builder": "RALEIGH CUSTOM HOMES",
+    "builder": "Ravenscape Construction, LLC",
     "projects": 3,
-    "valuation": 3117602.55,
+    "valuation": 1775975.6,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "RALEIGH CUSTOM HOMES"
+      "Ravenscape Construction, LLC"
     ]
   },
   {
@@ -1278,6 +1267,17 @@
     ],
     "aliases": [
       "TA SQUARED"
+    ]
+  },
+  {
+    "builder": "TRI Pointe Homes Holdings, Inc",
+    "projects": 3,
+    "valuation": 1263085.56,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "TRI Pointe Homes Holdings, Inc"
     ]
   },
   {
@@ -1348,6 +1348,17 @@
     ]
   },
   {
+    "builder": "Annex Construction, LLC",
+    "projects": 2,
+    "valuation": 120520.0,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Annex Construction, LLC"
+    ]
+  },
+  {
     "builder": "BELL CUSTOM HOMES LLC (LIC# 76096)",
     "projects": 2,
     "valuation": 1121318.43,
@@ -1359,25 +1370,26 @@
     ]
   },
   {
-    "builder": "C HERMAN CONSTRUCTION, LLC",
+    "builder": "BLANTON BUILDING INC (LIC# 37481)",
     "projects": 2,
-    "valuation": 13168184.82,
+    "valuation": 1768169.28,
     "jurisdictions": [
-      "Raleigh"
+      "New Hanover County"
     ],
     "aliases": [
-      "C HERMAN CONSTRUCTION, LLC"
+      "BLANTON BUILDING INC (LIC# 37481)",
+      "Blanton Building, Inc."
     ]
   },
   {
-    "builder": "CAMBRIDGE CLASSIC HOMES LLC",
+    "builder": "COLLINS & GALYON GEN CONTRS",
     "projects": 2,
-    "valuation": 1789260.4,
+    "valuation": 6000000.0,
     "jurisdictions": [
-      "Raleigh"
+      "Greensboro"
     ],
     "aliases": [
-      "CAMBRIDGE CLASSIC HOMES LLC"
+      "COLLINS & GALYON GEN CONTRS"
     ]
   },
   {
@@ -1414,17 +1426,6 @@
     ]
   },
   {
-    "builder": "Dixon/Kirby & Company, Inc.",
-    "projects": 2,
-    "valuation": 1874600.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Dixon/Kirby & Company, Inc."
-    ]
-  },
-  {
     "builder": "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)",
     "projects": 2,
     "valuation": 578912.21,
@@ -1433,17 +1434,6 @@
     ],
     "aliases": [
       "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)"
-    ]
-  },
-  {
-    "builder": "DSW HOMES LLC (B) (LIC# 77881)",
-    "projects": 2,
-    "valuation": 275945.58,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "DSW HOMES LLC (B) (LIC# 77881)"
     ]
   },
   {
@@ -1466,17 +1456,6 @@
     ],
     "aliases": [
       "ENVIRONMENTS UNLIMITED INC (B) (LIC# 68071)"
-    ]
-  },
-  {
-    "builder": "FEP CONSTRUCTION LLC",
-    "projects": 2,
-    "valuation": 1040835.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "FEP CONSTRUCTION LLC"
     ]
   },
   {
@@ -1515,17 +1494,6 @@
     ]
   },
   {
-    "builder": "Haven Build, LLC AKA: Haven Design/Build Haven Bui",
-    "projects": 2,
-    "valuation": 336307.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Haven Build, LLC AKA: Haven Design/Build Haven Bui"
-    ]
-  },
-  {
     "builder": "HHHUNT HOMES RALEIGH-DURHAM LLC (B) (LIC# 66021)",
     "projects": 2,
     "valuation": 787250.02,
@@ -1556,28 +1524,6 @@
     ],
     "aliases": [
       "HUGH P LATHAM JR"
-    ]
-  },
-  {
-    "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
-    "projects": 2,
-    "valuation": 338369.72,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "IVEY CUSTOM BUILDERS LLC (LIC# 77240)"
-    ]
-  },
-  {
-    "builder": "J. D. Beam, Inc.",
-    "projects": 2,
-    "valuation": 10634085.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "J. D. Beam, Inc."
     ]
   },
   {
@@ -1680,6 +1626,17 @@
     ]
   },
   {
+    "builder": "Mangum Design-Build, Inc.",
+    "projects": 2,
+    "valuation": 2143329.9,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Mangum Design-Build, Inc."
+    ]
+  },
+  {
     "builder": "MCKINLEY BUILDING CORP (B) (LIC# 30896)",
     "projects": 2,
     "valuation": 10352587.89,
@@ -1721,17 +1678,6 @@
     ],
     "aliases": [
       "PANORAMA COMPANIES, LLC"
-    ]
-  },
-  {
-    "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
-    "projects": 2,
-    "valuation": 1111647.31,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "REDEEMING DEVELOPMENT GROUP LLC."
     ]
   },
   {
@@ -1779,6 +1725,28 @@
     ]
   },
   {
+    "builder": "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)",
+    "projects": 2,
+    "valuation": 546928.11,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)"
+    ]
+  },
+  {
+    "builder": "schumacher homes",
+    "projects": 2,
+    "valuation": 2092641.7999999998,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "schumacher homes"
+    ]
+  },
+  {
     "builder": "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)",
     "projects": 2,
     "valuation": 2512470.48,
@@ -1801,14 +1769,14 @@
     ]
   },
   {
-    "builder": "SMITH DESIGNBUILD INC.",
+    "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
     "projects": 2,
-    "valuation": 1421473.6,
+    "valuation": 1141611.79,
     "jurisdictions": [
-      "Raleigh"
+      "New Hanover County"
     ],
     "aliases": [
-      "SMITH DESIGNBUILD INC."
+      "SHORELINE HOME BUILDERS LLC (LIC# 106052)"
     ]
   },
   {
@@ -1853,17 +1821,6 @@
     ],
     "aliases": [
       "THE HASKELL COMPANY"
-    ]
-  },
-  {
-    "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 2,
-    "valuation": 895224.99,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TRI Pointe Homes Holdings, Inc"
     ]
   },
   {
@@ -1922,6 +1879,28 @@
     ]
   },
   {
+    "builder": "WENCO HOMES, INC",
+    "projects": 2,
+    "valuation": 1652000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "WENCO HOMES, INC"
+    ]
+  },
+  {
+    "builder": "Williams Realty and Building Company Inc.",
+    "projects": 2,
+    "valuation": 1045311.6,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Williams Realty and Building Company Inc."
+    ]
+  },
+  {
     "builder": "16 POINTE PROPERTIES LLC (B) (LIC# 64649)",
     "projects": 1,
     "valuation": 739604.74,
@@ -1977,17 +1956,6 @@
     ]
   },
   {
-    "builder": "ALLURE HOMES, LLC",
-    "projects": 1,
-    "valuation": 774248.64,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ALLURE HOMES, LLC"
-    ]
-  },
-  {
     "builder": "AMERICA'S HOME PLACE",
     "projects": 1,
     "valuation": 637024.0,
@@ -2007,28 +1975,6 @@
     ],
     "aliases": [
       "ANGE CONSTRUCTION COMPANY"
-    ]
-  },
-  {
-    "builder": "ANNIS MANGRUM LLC  dba SUNDANCE SIGNATURE HOMES",
-    "projects": 1,
-    "valuation": 870587.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ANNIS MANGRUM LLC  dba SUNDANCE SIGNATURE HOMES"
-    ]
-  },
-  {
-    "builder": "Arcadia Construction Company",
-    "projects": 1,
-    "valuation": 636515.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Arcadia Construction Company"
     ]
   },
   {
@@ -2120,6 +2066,17 @@
     ]
   },
   {
+    "builder": "Baker Fleming LLC",
+    "projects": 1,
+    "valuation": 516952.0,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Baker Fleming LLC"
+    ]
+  },
+  {
     "builder": "BARKER AND CANADY CUSTOM HOMES, INC",
     "projects": 1,
     "valuation": 628873.58,
@@ -2128,6 +2085,17 @@
     ],
     "aliases": [
       "BARKER AND CANADY CUSTOM HOMES, INC"
+    ]
+  },
+  {
+    "builder": "BARNHILL BUILDING GROUP, LLC (GC) (LIC# 101040)",
+    "projects": 1,
+    "valuation": 193650.6,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "BARNHILL BUILDING GROUP, LLC (GC) (LIC# 101040)"
     ]
   },
   {
@@ -2142,17 +2110,6 @@
     ]
   },
   {
-    "builder": "BENNETT CONSTRUCTION GROUP NC, LLC (LIC# 88138)",
-    "projects": 1,
-    "valuation": 286312.84,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "BENNETT CONSTRUCTION GROUP NC, LLC (LIC# 88138)"
-    ]
-  },
-  {
     "builder": "BLACKSTONE RENOVATIONS, LLC",
     "projects": 1,
     "valuation": 140000.0,
@@ -2164,17 +2121,6 @@
     ]
   },
   {
-    "builder": "Blanton Building, Inc.",
-    "projects": 1,
-    "valuation": 842725.89,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "Blanton Building, Inc."
-    ]
-  },
-  {
     "builder": "Bliss homes",
     "projects": 1,
     "valuation": 800702.52,
@@ -2183,17 +2129,6 @@
     ],
     "aliases": [
       "Bliss homes"
-    ]
-  },
-  {
-    "builder": "BLUEWATER CONSTRUCTION LLC (LIC#49996)",
-    "projects": 1,
-    "valuation": 417158.82,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "BLUEWATER CONSTRUCTION LLC (LIC#49996)"
     ]
   },
   {
@@ -2296,6 +2231,17 @@
     ]
   },
   {
+    "builder": "CAMBRIDGE CLASSIC HOMES LLC",
+    "projects": 1,
+    "valuation": 975133.2,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "CAMBRIDGE CLASSIC HOMES LLC"
+    ]
+  },
+  {
     "builder": "Candito Construction",
     "projects": 1,
     "valuation": 696413.25,
@@ -2337,6 +2283,17 @@
     ],
     "aliases": [
       "CAROLINA MOUNTAINS TO COAST HOMES, LLC (LIC# 100273)"
+    ]
+  },
+  {
+    "builder": "Carolina Signs And Wonders",
+    "projects": 1,
+    "valuation": 0.0,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Carolina Signs And Wonders"
     ]
   },
   {
@@ -2392,17 +2349,6 @@
     ],
     "aliases": [
       "CJM CONTRACTING (LIC# 106554)"
-    ]
-  },
-  {
-    "builder": "Clancy & Theys Construction Company",
-    "projects": 1,
-    "valuation": 0.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Clancy & Theys Construction Company"
     ]
   },
   {
@@ -2549,6 +2495,17 @@
     ]
   },
   {
+    "builder": "Dixon/Kirby & Company, Inc.",
+    "projects": 1,
+    "valuation": 759110.8,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Dixon/Kirby & Company, Inc."
+    ]
+  },
+  {
     "builder": "DONE RIGHT THE FIRST TIME CONTRACTORS",
     "projects": 1,
     "valuation": 0.0,
@@ -2579,6 +2536,17 @@
     ],
     "aliases": [
       "DREES HOME"
+    ]
+  },
+  {
+    "builder": "DSW HOMES LLC (B) (LIC# 77881)",
+    "projects": 1,
+    "valuation": 137531.63,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "DSW HOMES LLC (B) (LIC# 77881)"
     ]
   },
   {
@@ -2736,28 +2704,6 @@
     ]
   },
   {
-    "builder": "GFD BUILDERS LLC",
-    "projects": 1,
-    "valuation": 128800.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "GFD BUILDERS LLC"
-    ]
-  },
-  {
-    "builder": "GITTO ENTERPRISES",
-    "projects": 1,
-    "valuation": 1388203.56,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "GITTO ENTERPRISES"
-    ]
-  },
-  {
     "builder": "Good Neighbor Fence Co",
     "projects": 1,
     "valuation": 406919.2,
@@ -2802,25 +2748,14 @@
     ]
   },
   {
-    "builder": "GURU CONSTRUCTION, LLC",
+    "builder": "H4SH LLC (GC) (LIC #102042)",
     "projects": 1,
-    "valuation": 900000.0,
+    "valuation": 194441.27,
     "jurisdictions": [
-      "Greensboro"
+      "New Hanover County"
     ],
     "aliases": [
-      "GURU CONSTRUCTION, LLC"
-    ]
-  },
-  {
-    "builder": "HANK MORRIS - H.J. MORRIS CONSTR",
-    "projects": 1,
-    "valuation": 707560.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HANK MORRIS - H.J. MORRIS CONSTR"
+      "H4SH LLC (GC) (LIC #102042)"
     ]
   },
   {
@@ -2843,6 +2778,17 @@
     ],
     "aliases": [
       "HAYES BARTON HOMES"
+    ]
+  },
+  {
+    "builder": "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)",
+    "projects": 1,
+    "valuation": 718208.48,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)"
     ]
   },
   {
@@ -2912,39 +2858,6 @@
     ]
   },
   {
-    "builder": "HOMESTEAD BUILDING COMPANY",
-    "projects": 1,
-    "valuation": 1029427.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HOMESTEAD BUILDING COMPANY"
-    ]
-  },
-  {
-    "builder": "HONEYCUTT CONSTRUCTION SERVICES INC (B) (LIC# 73372)",
-    "projects": 1,
-    "valuation": 683920.0,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "HONEYCUTT CONSTRUCTION SERVICES INC (B) (LIC# 73372)"
-    ]
-  },
-  {
-    "builder": "Hoss Builders, Inc",
-    "projects": 1,
-    "valuation": 723732.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Hoss Builders, Inc"
-    ]
-  },
-  {
     "builder": "IA1 PROPERTIES LLC",
     "projects": 1,
     "valuation": 150000.0,
@@ -2975,17 +2888,6 @@
     ],
     "aliases": [
       "Irima General Contracting LLC"
-    ]
-  },
-  {
-    "builder": "JAMES R VANNOY & SONS CONST CO INC (LIC#03810)",
-    "projects": 1,
-    "valuation": 26813700.0,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "JAMES R VANNOY & SONS CONST CO INC (LIC#03810)"
     ]
   },
   {
@@ -3052,17 +2954,6 @@
     ],
     "aliases": [
       "JOHN CHARLES HYATT (B) (LIC # 68411)"
-    ]
-  },
-  {
-    "builder": "JOHN HODGIN CONST CO, INC",
-    "projects": 1,
-    "valuation": 800000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "JOHN HODGIN CONST CO, INC"
     ]
   },
   {
@@ -3275,17 +3166,6 @@
     ]
   },
   {
-    "builder": "Mangum Design-Build, Inc.",
-    "projects": 1,
-    "valuation": 717812.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Mangum Design-Build, Inc."
-    ]
-  },
-  {
     "builder": "MAZZARONE CONSTRUCTION CO LLC (LIC# 85283)",
     "projects": 1,
     "valuation": 183522.56,
@@ -3327,17 +3207,6 @@
     ],
     "aliases": [
       "MIDTOWN CUSTOM HOMES LLC"
-    ]
-  },
-  {
-    "builder": "MILES E KATH (B) (LIC# 100796)",
-    "projects": 1,
-    "valuation": 248593.66,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MILES E KATH (B) (LIC# 100796)"
     ]
   },
   {
@@ -3429,17 +3298,6 @@
     ]
   },
   {
-    "builder": "Norsouth Construction Company of Georgia, Inc.",
-    "projects": 1,
-    "valuation": 7040185.74,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Norsouth Construction Company of Georgia, Inc."
-    ]
-  },
-  {
     "builder": "Oakmere Development Group",
     "projects": 1,
     "valuation": 591474.18,
@@ -3506,17 +3364,6 @@
     ]
   },
   {
-    "builder": "PRAYLOR CONSTRUCTION CO",
-    "projects": 1,
-    "valuation": 300000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "PRAYLOR CONSTRUCTION CO"
-    ]
-  },
-  {
     "builder": "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)",
     "projects": 1,
     "valuation": 412690.2,
@@ -3550,6 +3397,28 @@
     ]
   },
   {
+    "builder": "RALEIGH CUSTOM HOMES",
+    "projects": 1,
+    "valuation": 1258308.15,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "RALEIGH CUSTOM HOMES"
+    ]
+  },
+  {
+    "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
+    "projects": 1,
+    "valuation": 709060.11,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "REDEEMING DEVELOPMENT GROUP LLC."
+    ]
+  },
+  {
     "builder": "RENLEY CONSTRUCTION LLC",
     "projects": 1,
     "valuation": 5000000.0,
@@ -3558,6 +3427,17 @@
     ],
     "aliases": [
       "RENLEY CONSTRUCTION LLC"
+    ]
+  },
+  {
+    "builder": "Right Build International",
+    "projects": 1,
+    "valuation": 315617.28,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Right Build International"
     ]
   },
   {
@@ -3583,6 +3463,17 @@
     ]
   },
   {
+    "builder": "ROCAPE, INC",
+    "projects": 1,
+    "valuation": 210000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "ROCAPE, INC"
+    ]
+  },
+  {
     "builder": "RONALD JAMES BARNELLO II (B) (LIC# 87739)",
     "projects": 1,
     "valuation": 552552.9,
@@ -3602,6 +3493,17 @@
     ],
     "aliases": [
       "ROUTH CONSTRUCTION, CO"
+    ]
+  },
+  {
+    "builder": "RUFTY HOMES",
+    "projects": 1,
+    "valuation": 887057.16,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "RUFTY HOMES"
     ]
   },
   {
@@ -3638,28 +3540,6 @@
     ]
   },
   {
-    "builder": "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)",
-    "projects": 1,
-    "valuation": 546928.11,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)"
-    ]
-  },
-  {
-    "builder": "schumacher homes",
-    "projects": 1,
-    "valuation": 1208050.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "schumacher homes"
-    ]
-  },
-  {
     "builder": "SCHUMACHER HOMES OF NC",
     "projects": 1,
     "valuation": 597117.0,
@@ -3693,17 +3573,6 @@
     ]
   },
   {
-    "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
-    "projects": 1,
-    "valuation": 547038.4,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SHORELINE HOME BUILDERS LLC (LIC# 106052)"
-    ]
-  },
-  {
     "builder": "SIERRA STRUCTURES INC",
     "projects": 1,
     "valuation": 15161.0,
@@ -3712,6 +3581,17 @@
     ],
     "aliases": [
       "SIERRA STRUCTURES INC"
+    ]
+  },
+  {
+    "builder": "SMITH DESIGNBUILD INC.",
+    "projects": 1,
+    "valuation": 547853.6,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "SMITH DESIGNBUILD INC."
     ]
   },
   {
@@ -3803,28 +3683,6 @@
     ]
   },
   {
-    "builder": "TBD CONTRACTOR \u2013 DO NOT CHANGE THIS NAME!!",
-    "projects": 1,
-    "valuation": 5125315.3,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TBD CONTRACTOR \u2013 DO NOT CHANGE THIS NAME!!"
-    ]
-  },
-  {
-    "builder": "TEEITUP VENTURES LLC T/A LIBERTY HOMES",
-    "projects": 1,
-    "valuation": 557846.82,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "TEEITUP VENTURES LLC T/A LIBERTY HOMES"
-    ]
-  },
-  {
     "builder": "THE CATAMOUNT GROUP LLC (LIC# 103860)",
     "projects": 1,
     "valuation": 343140.0,
@@ -3866,6 +3724,17 @@
     ],
     "aliases": [
       "THOMAS JAMES CONSTRUCTION"
+    ]
+  },
+  {
+    "builder": "THOMPSON DESIGN BUILD (LIC# 80094)",
+    "projects": 1,
+    "valuation": 220028.55,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "THOMPSON DESIGN BUILD (LIC# 80094)"
     ]
   },
   {
@@ -3979,17 +3848,6 @@
     ]
   },
   {
-    "builder": "VRL BUILDERS GROUP LLC (B) (LIC# 83014)",
-    "projects": 1,
-    "valuation": 609462.54,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "VRL BUILDERS GROUP LLC (B) (LIC# 83014)"
-    ]
-  },
-  {
     "builder": "W. H. Bass, Inc.",
     "projects": 1,
     "valuation": 456019.2,
@@ -3998,6 +3856,17 @@
     ],
     "aliases": [
       "W. H. Bass, Inc."
+    ]
+  },
+  {
+    "builder": "Wallick Communities",
+    "projects": 1,
+    "valuation": 15833653.92,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Wallick Communities"
     ]
   },
   {
@@ -4034,14 +3903,14 @@
     ]
   },
   {
-    "builder": "WENCO HOMES, INC",
+    "builder": "WESTMORELAND BUILDERS LLC (GC) (#87947)",
     "projects": 1,
-    "valuation": 830000.0,
+    "valuation": 597292.36,
     "jurisdictions": [
-      "Greensboro"
+      "New Hanover County"
     ],
     "aliases": [
-      "WENCO HOMES, INC"
+      "WESTMORELAND BUILDERS LLC (GC) (#87947)"
     ]
   },
   {
@@ -4075,17 +3944,6 @@
     ],
     "aliases": [
       "Williams Realty & Building Company"
-    ]
-  },
-  {
-    "builder": "Williams Realty and Building Company Inc.",
-    "projects": 1,
-    "valuation": 553629.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Williams Realty and Building Company Inc."
     ]
   },
   {

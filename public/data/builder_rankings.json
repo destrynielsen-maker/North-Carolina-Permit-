@@ -1,26 +1,26 @@
 {
   "method": "Ranked by issued permit candidates in last 90 days, then 30 days, then all screened permits; never unique projects",
-  "as_of_utc_date": "2026-11-13",
+  "as_of_utc_date": "2026-12-01",
   "builders": [
     {
       "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
       "aliases": [
         "CLAYTON PROPERTIES GROUP INC (LIC# 81396)"
       ],
-      "permit_count": 196,
-      "valuation": 58005662.62,
+      "permit_count": 207,
+      "valuation": 60933090.09,
       "jurisdictions": [
         "New Hanover County"
       ],
       "categories": {
         "Commercial": 2,
-        "Multifamily": 140,
-        "Single Family": 54
+        "Multifamily": 152,
+        "Single Family": 53
       },
-      "last_issued_date": "2026-10-27",
-      "issued_last_30_days": 21,
-      "issued_last_90_days": 67,
-      "average_valuation": 295947.26,
+      "last_issued_date": "2026-11-25",
+      "issued_last_30_days": 12,
+      "issued_last_90_days": 57,
+      "average_valuation": 294362.75,
       "rank": 1
     },
     {
@@ -38,8 +38,8 @@
         "Single Family": 61
       },
       "last_issued_date": "2026-11-10",
-      "issued_last_30_days": 36,
-      "issued_last_90_days": 62,
+      "issued_last_30_days": 13,
+      "issued_last_90_days": 56,
       "average_valuation": 399087.91,
       "rank": 2
     },
@@ -48,20 +48,20 @@
       "aliases": [
         "D R HORTON, INC"
       ],
-      "permit_count": 187,
-      "valuation": 36022055.0,
+      "permit_count": 179,
+      "valuation": 34497055.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
         "Commercial": 1,
         "Multifamily": 45,
-        "Single Family": 141
+        "Single Family": 133
       },
-      "last_issued_date": "2026-11-09",
-      "issued_last_30_days": 24,
-      "issued_last_90_days": 46,
-      "average_valuation": 192631.31,
+      "last_issued_date": "2026-11-24",
+      "issued_last_30_days": 21,
+      "issued_last_90_days": 40,
+      "average_valuation": 192720.98,
       "rank": 3
     },
     {
@@ -70,20 +70,20 @@
         "STANLEY MARTIN HOMES LLC",
         "Stanley Martin Homes, LLC"
       ],
-      "permit_count": 116,
-      "valuation": 30139560.46,
+      "permit_count": 128,
+      "valuation": 34234493.54,
       "jurisdictions": [
         "Greensboro",
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 104,
+        "Multifamily": 116,
         "Single Family": 12
       },
-      "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 10,
-      "issued_last_90_days": 42,
-      "average_valuation": 259823.8,
+      "last_issued_date": "2026-11-18",
+      "issued_last_30_days": 12,
+      "issued_last_90_days": 37,
+      "average_valuation": 267456.98,
       "rank": 4
     },
     {
@@ -91,19 +91,19 @@
       "aliases": [
         "TRUE HOMES, LLC"
       ],
-      "permit_count": 145,
-      "valuation": 28985775.0,
+      "permit_count": 139,
+      "valuation": 28091700.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
-        "Multifamily": 62,
-        "Single Family": 83
+        "Multifamily": 58,
+        "Single Family": 81
       },
-      "last_issued_date": "2026-11-06",
-      "issued_last_30_days": 18,
-      "issued_last_90_days": 38,
-      "average_valuation": 199901.9,
+      "last_issued_date": "2026-11-18",
+      "issued_last_30_days": 17,
+      "issued_last_90_days": 36,
+      "average_valuation": 202098.56,
       "rank": 5
     },
     {
@@ -111,38 +111,37 @@
       "aliases": [
         "D.R. Horton, Inc. T/A Emerald Homes"
       ],
-      "permit_count": 60,
-      "valuation": 15962868.45,
+      "permit_count": 55,
+      "valuation": 14543560.85,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 60
+        "Multifamily": 55
       },
       "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 6,
-      "issued_last_90_days": 38,
-      "average_valuation": 266047.81,
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 29,
+      "average_valuation": 264428.38,
       "rank": 6
     },
     {
-      "builder": "KB Home Raleigh-Durham Inc.",
+      "builder": "Center Park Builder Services NC, LLC",
       "aliases": [
-        "KB Home Raleigh-Durham Inc."
+        "Center Park Builder Services NC, LLC"
       ],
-      "permit_count": 45,
-      "valuation": 13405412.67,
+      "permit_count": 21,
+      "valuation": 6873306.0,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 21,
-        "Single Family": 24
+        "Multifamily": 21
       },
-      "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 7,
+      "last_issued_date": "2026-11-16",
+      "issued_last_30_days": 21,
       "issued_last_90_days": 21,
-      "average_valuation": 297898.06,
+      "average_valuation": 327300.29,
       "rank": 7
     },
     {
@@ -151,56 +150,57 @@
         "LENNAR CAROLINAS, LLC"
       ],
       "permit_count": 58,
-      "valuation": 19989889.41,
+      "valuation": 19667421.75,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 43,
-        "Single Family": 15
+        "Multifamily": 48,
+        "Single Family": 10
       },
-      "last_issued_date": "2026-11-05",
-      "issued_last_30_days": 6,
-      "issued_last_90_days": 20,
-      "average_valuation": 344653.27,
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 8,
+      "issued_last_90_days": 21,
+      "average_valuation": 339093.48,
       "rank": 8
-    },
-    {
-      "builder": "Center Park Builder Services NC, LLC",
-      "aliases": [
-        "Center Park Builder Services NC, LLC"
-      ],
-      "permit_count": 16,
-      "valuation": 5237120.13,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 16
-      },
-      "last_issued_date": "2026-11-10",
-      "issued_last_30_days": 16,
-      "issued_last_90_days": 16,
-      "average_valuation": 327320.01,
-      "rank": 9
     },
     {
       "builder": "CLAYTON PROPERTIES INC",
       "aliases": [
         "CLAYTON PROPERTIES INC"
       ],
-      "permit_count": 16,
-      "valuation": 2854825.0,
+      "permit_count": 20,
+      "valuation": 3532415.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
-        "Multifamily": 16
+        "Multifamily": 20
       },
-      "last_issued_date": "2026-10-21",
-      "issued_last_30_days": 9,
-      "issued_last_90_days": 16,
-      "average_valuation": 178426.56,
+      "last_issued_date": "2026-11-23",
+      "issued_last_30_days": 4,
+      "issued_last_90_days": 20,
+      "average_valuation": 176620.75,
+      "rank": 9
+    },
+    {
+      "builder": "HAGOOD HOMES INC (B) (LIC# 36868)",
+      "aliases": [
+        "HAGOOD HOMES INC (B) (LIC# 36868)"
+      ],
+      "permit_count": 15,
+      "valuation": 3899082.37,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Multifamily": 14,
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-27",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 15,
+      "average_valuation": 259938.82,
       "rank": 10
     },
     {
@@ -217,29 +217,10 @@
         "Multifamily": 15
       },
       "last_issued_date": "2026-10-21",
-      "issued_last_30_days": 2,
+      "issued_last_30_days": 0,
       "issued_last_90_days": 15,
       "average_valuation": 260901.92,
       "rank": 11
-    },
-    {
-      "builder": "HAGOOD HOMES INC (B) (LIC# 36868)",
-      "aliases": [
-        "HAGOOD HOMES INC (B) (LIC# 36868)"
-      ],
-      "permit_count": 14,
-      "valuation": 3316640.88,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Multifamily": 14
-      },
-      "last_issued_date": "2026-10-21",
-      "issued_last_30_days": 14,
-      "issued_last_90_days": 14,
-      "average_valuation": 236902.92,
-      "rank": 12
     },
     {
       "builder": "TM BTR OF CAROLINAS, LLC",
@@ -256,71 +237,29 @@
         "Multifamily": 14
       },
       "last_issued_date": "2026-11-06",
-      "issued_last_30_days": 7,
+      "issued_last_30_days": 3,
       "issued_last_90_days": 14,
       "average_valuation": 342740.64,
-      "rank": 13
+      "rank": 12
     },
     {
-      "builder": "Front Street Construction Services, LLC",
+      "builder": "Concept 8, LLC",
       "aliases": [
-        "Front Street Construction Services, LLC"
+        "Concept 8, LLC"
       ],
-      "permit_count": 39,
-      "valuation": 20010790.96,
+      "permit_count": 12,
+      "valuation": 4555183.38,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 16,
-        "Single Family": 23
+        "Multifamily": 12
       },
-      "last_issued_date": "2026-11-09",
-      "issued_last_30_days": 4,
-      "issued_last_90_days": 14,
-      "average_valuation": 513097.2,
-      "rank": 14
-    },
-    {
-      "builder": "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)",
-      "aliases": [
-        "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)"
-      ],
-      "permit_count": 41,
-      "valuation": 15894002.19,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Multifamily": 11,
-        "Single Family": 30
-      },
-      "last_issued_date": "2026-10-20",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 13,
-      "average_valuation": 387658.59,
-      "rank": 15
-    },
-    {
-      "builder": "PULTE HOME CORP.",
-      "aliases": [
-        "PULTE HOME CORP."
-      ],
-      "permit_count": 43,
-      "valuation": 8959085.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Multifamily": 38,
-        "Single Family": 4
-      },
-      "last_issued_date": "2026-09-23",
-      "issued_last_30_days": 0,
+      "last_issued_date": "2026-11-24",
+      "issued_last_30_days": 11,
       "issued_last_90_days": 12,
-      "average_valuation": 208350.81,
-      "rank": 16
+      "average_valuation": 379598.61,
+      "rank": 13
     },
     {
       "builder": "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)",
@@ -340,7 +279,7 @@
       "issued_last_30_days": 11,
       "issued_last_90_days": 11,
       "average_valuation": 290214.35,
-      "rank": 17
+      "rank": 14
     },
     {
       "builder": "BLUE RIDGE GENERAL CONTRACTORS",
@@ -359,26 +298,27 @@
       "issued_last_30_days": 10,
       "issued_last_90_days": 11,
       "average_valuation": 3374704.45,
-      "rank": 18
+      "rank": 15
     },
     {
-      "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
+      "builder": "KB Home Raleigh-Durham Inc.",
       "aliases": [
-        "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
+        "KB Home Raleigh-Durham Inc."
       ],
-      "permit_count": 36,
-      "valuation": 9356121.28,
+      "permit_count": 45,
+      "valuation": 13414438.21,
       "jurisdictions": [
-        "New Hanover County"
+        "Raleigh"
       ],
       "categories": {
-        "Single Family": 36
+        "Multifamily": 21,
+        "Single Family": 24
       },
-      "last_issued_date": "2026-11-09",
-      "issued_last_30_days": 7,
-      "issued_last_90_days": 10,
-      "average_valuation": 259892.26,
-      "rank": 19
+      "last_issued_date": "2026-11-18",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 11,
+      "average_valuation": 298098.63,
+      "rank": 16
     },
     {
       "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
@@ -386,7 +326,7 @@
         "PULTE HOME COMPANY LLC (B) (LIC# 19311)"
       ],
       "permit_count": 76,
-      "valuation": 21739499.74,
+      "valuation": 21474031.71,
       "jurisdictions": [
         "New Hanover County"
       ],
@@ -395,10 +335,70 @@
         "Multifamily": 19,
         "Single Family": 56
       },
-      "last_issued_date": "2026-10-22",
-      "issued_last_30_days": 3,
+      "last_issued_date": "2026-10-30",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 11,
+      "average_valuation": 282553.05,
+      "rank": 17
+    },
+    {
+      "builder": "PULTE HOME CORP.",
+      "aliases": [
+        "PULTE HOME CORP."
+      ],
+      "permit_count": 43,
+      "valuation": 8959085.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Commercial": 1,
+        "Multifamily": 38,
+        "Single Family": 4
+      },
+      "last_issued_date": "2026-09-23",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 11,
+      "average_valuation": 208350.81,
+      "rank": 18
+    },
+    {
+      "builder": "Front Street Construction Services, LLC",
+      "aliases": [
+        "Front Street Construction Services, LLC"
+      ],
+      "permit_count": 29,
+      "valuation": 23326479.24,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 18,
+        "Single Family": 11
+      },
+      "last_issued_date": "2026-11-19",
+      "issued_last_30_days": 5,
       "issued_last_90_days": 10,
-      "average_valuation": 286046.05,
+      "average_valuation": 804361.35,
+      "rank": 19
+    },
+    {
+      "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
+      "aliases": [
+        "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
+      ],
+      "permit_count": 32,
+      "valuation": 8483506.8,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 32
+      },
+      "last_issued_date": "2026-11-09",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 10,
+      "average_valuation": 265109.59,
       "rank": 20
     },
     {
@@ -421,145 +421,162 @@
       "rank": 21
     },
     {
-      "builder": "WINDSOR CONTRACTING, LLC",
-      "aliases": [
-        "WINDSOR CONTRACTING, LLC"
-      ],
-      "permit_count": 10,
-      "valuation": 24266181.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Multifamily": 6,
-        "Single Family": 3
-      },
-      "last_issued_date": "2026-10-27",
-      "issued_last_30_days": 9,
-      "issued_last_90_days": 9,
-      "average_valuation": 2426618.1,
-      "rank": 22
-    },
-    {
       "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
       "aliases": [
         "WILLIAMS REALTY & BUILDING COMPANY INC."
       ],
-      "permit_count": 10,
-      "valuation": 5625535.2,
+      "permit_count": 13,
+      "valuation": 7092494.8,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 9,
+        "Multifamily": 12,
         "Single Family": 1
       },
-      "last_issued_date": "2026-11-09",
-      "issued_last_30_days": 6,
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 7,
       "issued_last_90_days": 9,
-      "average_valuation": 562553.52,
-      "rank": 23
-    },
-    {
-      "builder": "Concept 8, LLC",
-      "aliases": [
-        "Concept 8, LLC"
-      ],
-      "permit_count": 12,
-      "valuation": 3846014.66,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 12
-      },
-      "last_issued_date": "2026-11-02",
-      "issued_last_30_days": 8,
-      "issued_last_90_days": 8,
-      "average_valuation": 320501.22,
-      "rank": 24
-    },
-    {
-      "builder": "BEAZER HOMES CORP, T/A",
-      "aliases": [
-        "BEAZER HOMES CORP, T/A"
-      ],
-      "permit_count": 9,
-      "valuation": 3383772.63,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 8,
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-10-21",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 8,
-      "average_valuation": 375974.74,
-      "rank": 25
+      "average_valuation": 545576.52,
+      "rank": 22
     },
     {
       "builder": "EASTWOOD CONSTRUCTION CO, INC",
       "aliases": [
         "EASTWOOD CONSTRUCTION CO, INC"
       ],
-      "permit_count": 46,
-      "valuation": 10247871.0,
+      "permit_count": 47,
+      "valuation": 10493346.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
         "Multifamily": 4,
-        "Single Family": 42
+        "Single Family": 43
       },
-      "last_issued_date": "2026-09-08",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 8,
-      "average_valuation": 222779.8,
-      "rank": 26
+      "last_issued_date": "2026-11-25",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 9,
+      "average_valuation": 223262.68,
+      "rank": 23
     },
     {
       "builder": "KEYSTONE GROUP, INC",
       "aliases": [
         "KEYSTONE GROUP, INC"
       ],
-      "permit_count": 23,
-      "valuation": 35231075.0,
+      "permit_count": 24,
+      "valuation": 35444630.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
         "Multifamily": 7,
-        "Single Family": 16
+        "Single Family": 17
       },
-      "last_issued_date": "2026-10-12",
+      "last_issued_date": "2026-11-30",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 9,
+      "average_valuation": 1476859.58,
+      "rank": 24
+    },
+    {
+      "builder": "WINDSOR CONTRACTING, LLC",
+      "aliases": [
+        "WINDSOR CONTRACTING, LLC"
+      ],
+      "permit_count": 9,
+      "valuation": 20211301.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Multifamily": 6,
+        "Single Family": 3
+      },
+      "last_issued_date": "2026-10-27",
       "issued_last_30_days": 0,
+      "issued_last_90_days": 9,
+      "average_valuation": 2245700.11,
+      "rank": 25
+    },
+    {
+      "builder": "Toll Brothers",
+      "aliases": [
+        "Toll Brothers"
+      ],
+      "permit_count": 18,
+      "valuation": 8294143.78,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 18
+      },
+      "last_issued_date": "2026-11-19",
+      "issued_last_30_days": 2,
       "issued_last_90_days": 8,
-      "average_valuation": 1531785.87,
-      "rank": 27
+      "average_valuation": 460785.77,
+      "rank": 26
     },
     {
       "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
       "aliases": [
         "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
       ],
-      "permit_count": 10,
-      "valuation": 4347143.92,
+      "permit_count": 9,
+      "valuation": 3151316.17,
       "jurisdictions": [
         "New Hanover County"
       ],
       "categories": {
-        "Commercial": 1,
         "Multifamily": 5,
         "Single Family": 4
       },
       "last_issued_date": "2026-09-25",
       "issued_last_30_days": 0,
       "issued_last_90_days": 8,
-      "average_valuation": 434714.39,
+      "average_valuation": 350146.24,
+      "rank": 27
+    },
+    {
+      "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
+      "aliases": [
+        "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
+      ],
+      "permit_count": 20,
+      "valuation": 8969444.54,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 20
+      },
+      "last_issued_date": "2026-11-18",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 7,
+      "average_valuation": 448472.23,
       "rank": 28
+    },
+    {
+      "builder": "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)",
+      "aliases": [
+        "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)"
+      ],
+      "permit_count": 38,
+      "valuation": 14843710.52,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Multifamily": 9,
+        "Single Family": 29
+      },
+      "last_issued_date": "2026-10-20",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 7,
+      "average_valuation": 390623.96,
+      "rank": 29
     },
     {
       "builder": "Legacy Custom Homes NC, Inc",
@@ -576,28 +593,9 @@
         "Single Family": 3
       },
       "last_issued_date": "2026-10-27",
-      "issued_last_30_days": 5,
+      "issued_last_30_days": 0,
       "issued_last_90_days": 7,
       "average_valuation": 527342.4,
-      "rank": 29
-    },
-    {
-      "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
-      "aliases": [
-        "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
-      ],
-      "permit_count": 19,
-      "valuation": 8555967.33,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 19
-      },
-      "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 3,
-      "issued_last_90_days": 6,
-      "average_valuation": 450314.07,
       "rank": 30
     },
     {
@@ -605,154 +603,19 @@
       "aliases": [
         "ICG HOMES, LLC"
       ],
-      "permit_count": 7,
-      "valuation": 6587714.23,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 7
-      },
-      "last_issued_date": "2026-10-28",
-      "issued_last_30_days": 3,
-      "issued_last_90_days": 6,
-      "average_valuation": 941102.03,
-      "rank": 31
-    },
-    {
-      "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
-      "aliases": [
-        "COLEMAN FINE HOMES LLC (LIC# 79419)"
-      ],
-      "permit_count": 9,
-      "valuation": 4567329.48,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 9
-      },
-      "last_issued_date": "2026-11-02",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 6,
-      "average_valuation": 507481.05,
-      "rank": 32
-    },
-    {
-      "builder": "MURDOCK GANNON CONSTRUCTION, I",
-      "aliases": [
-        "MURDOCK GANNON CONSTRUCTION, I"
-      ],
       "permit_count": 8,
-      "valuation": 5160166.18,
+      "valuation": 7619172.46,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 2,
-        "Single Family": 6
+        "Single Family": 8
       },
-      "last_issued_date": "2026-10-14",
+      "last_issued_date": "2026-11-24",
       "issued_last_30_days": 1,
       "issued_last_90_days": 6,
-      "average_valuation": 645020.77,
-      "rank": 33
-    },
-    {
-      "builder": "Toll Brothers",
-      "aliases": [
-        "Toll Brothers"
-      ],
-      "permit_count": 22,
-      "valuation": 9215941.63,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 22
-      },
-      "last_issued_date": "2026-10-09",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 6,
-      "average_valuation": 418906.44,
-      "rank": 34
-    },
-    {
-      "builder": "SMITH DOUGLAS HOMES",
-      "aliases": [
-        "SMITH DOUGLAS HOMES"
-      ],
-      "permit_count": 10,
-      "valuation": 3066588.34,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 10
-      },
-      "last_issued_date": "2026-09-23",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 6,
-      "average_valuation": 306658.83,
-      "rank": 35
-    },
-    {
-      "builder": "D STONE BUILDERS, INC",
-      "aliases": [
-        "D STONE BUILDERS, INC"
-      ],
-      "permit_count": 11,
-      "valuation": 6212000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Multifamily": 9,
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-11-12",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 5,
-      "average_valuation": 564727.27,
-      "rank": 36
-    },
-    {
-      "builder": "ROYAL HOMES OF NC",
-      "aliases": [
-        "ROYAL HOMES OF NC"
-      ],
-      "permit_count": 35,
-      "valuation": 9402063.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 35
-      },
-      "last_issued_date": "2026-10-27",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 5,
-      "average_valuation": 268630.37,
-      "rank": 37
-    },
-    {
-      "builder": "GARMAN HOMES, LLC",
-      "aliases": [
-        "GARMAN HOMES, LLC"
-      ],
-      "permit_count": 17,
-      "valuation": 4328700.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 17
-      },
-      "last_issued_date": "2026-10-08",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 5,
-      "average_valuation": 254629.41,
-      "rank": 38
+      "average_valuation": 952396.56,
+      "rank": 31
     },
     {
       "builder": "Taylor Morrison of Carolina",
@@ -771,64 +634,103 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 5,
       "average_valuation": 305077.37,
-      "rank": 39
+      "rank": 32
     },
     {
-      "builder": "P4 CONSTRUCTION, LLC",
+      "builder": "MURDOCK GANNON CONSTRUCTION, I",
       "aliases": [
-        "P4 CONSTRUCTION, LLC"
+        "MURDOCK GANNON CONSTRUCTION, I"
       ],
-      "permit_count": 8,
-      "valuation": 1051200.0,
+      "permit_count": 7,
+      "valuation": 4557151.78,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 2,
+        "Single Family": 5
+      },
+      "last_issued_date": "2026-10-14",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 5,
+      "average_valuation": 651021.68,
+      "rank": 33
+    },
+    {
+      "builder": "MCKINNEY AND SONS CONST LLC",
+      "aliases": [
+        "MCKINNEY AND SONS CONST LLC"
+      ],
+      "permit_count": 4,
+      "valuation": 818100.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
-        "Multifamily": 8
+        "Multifamily": 4
       },
-      "last_issued_date": "2026-08-28",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 5,
-      "average_valuation": 131400.0,
-      "rank": 40
+      "last_issued_date": "2026-11-30",
+      "issued_last_30_days": 4,
+      "issued_last_90_days": 4,
+      "average_valuation": 204525.0,
+      "rank": 34
     },
     {
       "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
       "aliases": [
         "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
       ],
-      "permit_count": 15,
-      "valuation": 8117785.16,
+      "permit_count": 14,
+      "valuation": 7549019.63,
       "jurisdictions": [
         "New Hanover County"
       ],
       "categories": {
-        "Single Family": 15
+        "Single Family": 14
       },
       "last_issued_date": "2026-11-10",
       "issued_last_30_days": 2,
       "issued_last_90_days": 4,
-      "average_valuation": 541185.68,
-      "rank": 41
+      "average_valuation": 539215.69,
+      "rank": 35
     },
     {
-      "builder": "HOMES BY DICKERSON INC",
+      "builder": "ROYAL HOMES OF NC",
       "aliases": [
-        "HOMES BY DICKERSON INC"
+        "ROYAL HOMES OF NC"
       ],
-      "permit_count": 8,
-      "valuation": 6102480.58,
+      "permit_count": 35,
+      "valuation": 9402063.0,
       "jurisdictions": [
-        "Raleigh"
+        "Greensboro"
       ],
       "categories": {
-        "Single Family": 8
+        "Single Family": 35
       },
-      "last_issued_date": "2026-10-22",
-      "issued_last_30_days": 1,
+      "last_issued_date": "2026-10-27",
+      "issued_last_30_days": 0,
       "issued_last_90_days": 4,
-      "average_valuation": 762810.07,
-      "rank": 42
+      "average_valuation": 268630.37,
+      "rank": 36
+    },
+    {
+      "builder": "GARMAN HOMES, LLC",
+      "aliases": [
+        "GARMAN HOMES, LLC"
+      ],
+      "permit_count": 17,
+      "valuation": 4328700.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 17
+      },
+      "last_issued_date": "2026-10-08",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 4,
+      "average_valuation": 254629.41,
+      "rank": 37
     },
     {
       "builder": "McMurphy Homes",
@@ -847,7 +749,66 @@
       "issued_last_30_days": 3,
       "issued_last_90_days": 3,
       "average_valuation": 208449.88,
-      "rank": 43
+      "rank": 38
+    },
+    {
+      "builder": "ALLURE HOMES, LLC",
+      "aliases": [
+        "ALLURE HOMES, LLC"
+      ],
+      "permit_count": 3,
+      "valuation": 1987402.56,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 2,
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 3,
+      "issued_last_90_days": 3,
+      "average_valuation": 662467.52,
+      "rank": 39
+    },
+    {
+      "builder": "D STONE BUILDERS, INC",
+      "aliases": [
+        "D STONE BUILDERS, INC"
+      ],
+      "permit_count": 9,
+      "valuation": 5402000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Multifamily": 7,
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 3,
+      "average_valuation": 600222.22,
+      "rank": 40
+    },
+    {
+      "builder": "TRI Pointe Homes Holdings, Inc",
+      "aliases": [
+        "TRI Pointe Homes Holdings, Inc"
+      ],
+      "permit_count": 3,
+      "valuation": 1263085.56,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 3
+      },
+      "last_issued_date": "2026-11-24",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 3,
+      "average_valuation": 421028.52,
+      "rank": 41
     },
     {
       "builder": "*** OWNER ***",
@@ -864,29 +825,48 @@
         "Single Family": 6
       },
       "last_issued_date": "2026-10-16",
-      "issued_last_30_days": 2,
+      "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 141137.0,
-      "rank": 44
+      "rank": 42
     },
     {
-      "builder": "Blue Heel Construction",
+      "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
       "aliases": [
-        "Blue Heel Construction"
+        "COLEMAN FINE HOMES LLC (LIC# 79419)"
       ],
-      "permit_count": 5,
-      "valuation": 2788345.21,
+      "permit_count": 8,
+      "valuation": 3981469.0,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 8
+      },
+      "last_issued_date": "2026-10-28",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 3,
+      "average_valuation": 497683.62,
+      "rank": 43
+    },
+    {
+      "builder": "HOMES BY DICKERSON INC",
+      "aliases": [
+        "HOMES BY DICKERSON INC"
+      ],
+      "permit_count": 8,
+      "valuation": 6102480.58,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 5
+        "Single Family": 8
       },
-      "last_issued_date": "2026-11-04",
-      "issued_last_30_days": 2,
+      "last_issued_date": "2026-10-22",
+      "issued_last_30_days": 0,
       "issued_last_90_days": 3,
-      "average_valuation": 557669.04,
-      "rank": 45
+      "average_valuation": 762810.07,
+      "rank": 44
     },
     {
       "builder": "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)",
@@ -902,10 +882,10 @@
         "Single Family": 5
       },
       "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 1,
+      "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 228785.58,
-      "rank": 46
+      "rank": 45
     },
     {
       "builder": "Eastwood Construction Partners, LLC",
@@ -924,7 +904,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 307346.71,
-      "rank": 47
+      "rank": 46
     },
     {
       "builder": "PARC CONSTRUCTION LLC",
@@ -943,26 +923,67 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 3064826.67,
+      "rank": 47
+    },
+    {
+      "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
+      "aliases": [
+        "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)"
+      ],
+      "permit_count": 19,
+      "valuation": 4415519.21,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Commercial": 1,
+        "Multifamily": 13,
+        "Single Family": 5
+      },
+      "last_issued_date": "2026-11-20",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 2,
+      "average_valuation": 232395.75,
       "rank": 48
     },
     {
-      "builder": "PREMIER GENERAL CONTR LLP",
+      "builder": "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)",
       "aliases": [
-        "PREMIER GENERAL CONTR LLP"
+        "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)"
       ],
-      "permit_count": 3,
-      "valuation": 0.0,
+      "permit_count": 9,
+      "valuation": 46932312.12,
       "jurisdictions": [
-        "Greensboro"
+        "New Hanover County"
       ],
       "categories": {
-        "Single Family": 3
+        "Commercial": 1,
+        "Multifamily": 8
       },
-      "last_issued_date": "2026-08-25",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 3,
-      "average_valuation": 0.0,
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 2,
+      "average_valuation": 5214701.35,
       "rank": 49
+    },
+    {
+      "builder": "ROLINA HOMES NC LLC (LIC# 86936)",
+      "aliases": [
+        "ROLINA HOMES NC LLC (LIC# 86936)"
+      ],
+      "permit_count": 7,
+      "valuation": 1590822.96,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 7
+      },
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 2,
+      "average_valuation": 227260.42,
+      "rank": 50
     },
     {
       "builder": "JOHNSON CONSTRUCTION MGMT, INC",
@@ -981,103 +1002,26 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 145000.0,
-      "rank": 50
-    },
-    {
-      "builder": "KEN HARVEY HOMES, L.L.C.",
-      "aliases": [
-        "KEN HARVEY HOMES, L.L.C."
-      ],
-      "permit_count": 2,
-      "valuation": 1578702.84,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 2,
-      "average_valuation": 789351.42,
       "rank": 51
     },
     {
-      "builder": "STEVE SYPHER DESIGNS INC",
+      "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
       "aliases": [
-        "STEVE SYPHER DESIGNS INC"
+        "IVEY CUSTOM BUILDERS LLC (LIC# 77240)"
       ],
-      "permit_count": 2,
-      "valuation": 1102927.2,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-11-10",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 2,
-      "average_valuation": 551463.6,
-      "rank": 52
-    },
-    {
-      "builder": "TRI Pointe Homes Holdings, Inc",
-      "aliases": [
-        "TRI Pointe Homes Holdings, Inc"
-      ],
-      "permit_count": 2,
-      "valuation": 895224.99,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-10-20",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 2,
-      "average_valuation": 447612.49,
-      "rank": 53
-    },
-    {
-      "builder": "ALARIS HOMES",
-      "aliases": [
-        "ALARIS HOMES"
-      ],
-      "permit_count": 18,
-      "valuation": 4240849.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 18
-      },
-      "last_issued_date": "2026-10-30",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 2,
-      "average_valuation": 235602.72,
-      "rank": 54
-    },
-    {
-      "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
-      "aliases": [
-        "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)"
-      ],
-      "permit_count": 18,
-      "valuation": 4180101.29,
+      "permit_count": 3,
+      "valuation": 523656.92,
       "jurisdictions": [
         "New Hanover County"
       ],
       "categories": {
-        "Multifamily": 13,
-        "Single Family": 5
+        "Single Family": 3
       },
-      "last_issued_date": "2026-11-05",
-      "issued_last_30_days": 1,
+      "last_issued_date": "2026-11-24",
+      "issued_last_30_days": 2,
       "issued_last_90_days": 2,
-      "average_valuation": 232227.85,
-      "rank": 55
+      "average_valuation": 174552.31,
+      "rank": 52
     },
     {
       "builder": "PBC BUILDING CORPORATION (B) (LIC# 100860)",
@@ -1098,64 +1042,179 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 2,
       "average_valuation": 1002325.35,
-      "rank": 56
+      "rank": 53
     },
     {
-      "builder": "COLLINS & GALYON GEN CONTRS",
+      "builder": "Blue Heel Construction",
       "aliases": [
-        "COLLINS & GALYON GEN CONTRS"
-      ],
-      "permit_count": 6,
-      "valuation": 7920000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Multifamily": 6
-      },
-      "last_issued_date": "2026-11-03",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 2,
-      "average_valuation": 1320000.0,
-      "rank": 57
-    },
-    {
-      "builder": "DJF BUILDERS, INC.",
-      "aliases": [
-        "DJF BUILDERS, INC."
+        "Blue Heel Construction"
       ],
       "permit_count": 5,
-      "valuation": 5017073.87,
+      "valuation": 2788345.21,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
         "Single Family": 5
       },
-      "last_issued_date": "2026-10-15",
+      "last_issued_date": "2026-11-04",
       "issued_last_30_days": 1,
       "issued_last_90_days": 2,
-      "average_valuation": 1003414.77,
-      "rank": 58
+      "average_valuation": 557669.04,
+      "rank": 54
     },
     {
-      "builder": "FEP CONSTRUCTION LLC",
+      "builder": "CCH RDU, LLC",
       "aliases": [
-        "FEP CONSTRUCTION LLC"
+        "CCH RDU, LLC"
       ],
-      "permit_count": 2,
-      "valuation": 1040835.2,
+      "permit_count": 5,
+      "valuation": 3529899.57,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 2
+        "Single Family": 5
       },
-      "last_issued_date": "2026-10-20",
+      "last_issued_date": "2026-11-16",
       "issued_last_30_days": 1,
       "issued_last_90_days": 2,
-      "average_valuation": 520417.6,
+      "average_valuation": 705979.91,
+      "rank": 55
+    },
+    {
+      "builder": "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)",
+      "aliases": [
+        "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)"
+      ],
+      "permit_count": 5,
+      "valuation": 2521008.82,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 5
+      },
+      "last_issued_date": "2026-11-25",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 2,
+      "average_valuation": 504201.76,
+      "rank": 56
+    },
+    {
+      "builder": "WOLFE CONSTRUCTION, INC",
+      "aliases": [
+        "WOLFE CONSTRUCTION, INC"
+      ],
+      "permit_count": 5,
+      "valuation": 6635000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Commercial": 1,
+        "Single Family": 4
+      },
+      "last_issued_date": "2026-11-25",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 2,
+      "average_valuation": 1327000.0,
+      "rank": 57
+    },
+    {
+      "builder": "Caruso Homes",
+      "aliases": [
+        "Caruso Homes"
+      ],
+      "permit_count": 4,
+      "valuation": 2173080.97,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 4
+      },
+      "last_issued_date": "2026-11-24",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 2,
+      "average_valuation": 543270.24,
+      "rank": 58
+    },
+    {
+      "builder": "COLLINS & GALYON GEN CONTRS",
+      "aliases": [
+        "COLLINS & GALYON GEN CONTRS"
+      ],
+      "permit_count": 2,
+      "valuation": 6000000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Multifamily": 2
+      },
+      "last_issued_date": "2026-11-03",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 2,
+      "average_valuation": 3000000.0,
       "rank": 59
+    },
+    {
+      "builder": "STEVE SYPHER DESIGNS INC",
+      "aliases": [
+        "STEVE SYPHER DESIGNS INC"
+      ],
+      "permit_count": 2,
+      "valuation": 1102927.2,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-11-10",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 2,
+      "average_valuation": 551463.6,
+      "rank": 60
+    },
+    {
+      "builder": "ALARIS HOMES",
+      "aliases": [
+        "ALARIS HOMES"
+      ],
+      "permit_count": 18,
+      "valuation": 4240849.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 18
+      },
+      "last_issued_date": "2026-10-30",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 2,
+      "average_valuation": 235602.72,
+      "rank": 61
+    },
+    {
+      "builder": "SMITH DOUGLAS HOMES",
+      "aliases": [
+        "SMITH DOUGLAS HOMES"
+      ],
+      "permit_count": 10,
+      "valuation": 3066588.34,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 10
+      },
+      "last_issued_date": "2026-09-23",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 2,
+      "average_valuation": 306658.83,
+      "rank": 62
     },
     {
       "builder": "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)",
@@ -1174,7 +1233,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 2,
       "average_valuation": 154563.56,
-      "rank": 60
+      "rank": 63
+    },
+    {
+      "builder": "DJF BUILDERS, INC.",
+      "aliases": [
+        "DJF BUILDERS, INC."
+      ],
+      "permit_count": 4,
+      "valuation": 3886855.07,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 4
+      },
+      "last_issued_date": "2026-10-15",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 2,
+      "average_valuation": 971713.77,
+      "rank": 64
     },
     {
       "builder": "H H HUNT OF NC, INC",
@@ -1193,35 +1271,15 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 2,
       "average_valuation": 2198555.0,
-      "rank": 61
+      "rank": 65
     },
     {
       "builder": "Annex Construction, LLC",
       "aliases": [
         "Annex Construction, LLC"
       ],
-      "permit_count": 3,
-      "valuation": 5230334.5,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-10-01",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 2,
-      "average_valuation": 1743444.83,
-      "rank": 62
-    },
-    {
-      "builder": "Hicaps",
-      "aliases": [
-        "Hicaps"
-      ],
       "permit_count": 2,
-      "valuation": 764435.9,
+      "valuation": 120520.0,
       "jurisdictions": [
         "Raleigh"
       ],
@@ -1229,11 +1287,30 @@
         "Commercial": 1,
         "Single Family": 1
       },
-      "last_issued_date": "2026-08-19",
+      "last_issued_date": "2026-10-01",
       "issued_last_30_days": 0,
       "issued_last_90_days": 2,
-      "average_valuation": 382217.95,
-      "rank": 63
+      "average_valuation": 60260.0,
+      "rank": 66
+    },
+    {
+      "builder": "KEN HARVEY HOMES, L.L.C.",
+      "aliases": [
+        "KEN HARVEY HOMES, L.L.C."
+      ],
+      "permit_count": 2,
+      "valuation": 1578702.84,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-10-29",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 2,
+      "average_valuation": 789351.42,
+      "rank": 67
     },
     {
       "builder": "NEW SOUTH CONSTRUCTION LLC",
@@ -1252,141 +1329,27 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 2,
       "average_valuation": 23073173.5,
-      "rank": 64
-    },
-    {
-      "builder": "ROYALCREST BUILDERS, LLC",
-      "aliases": [
-        "ROYALCREST BUILDERS, LLC"
-      ],
-      "permit_count": 2,
-      "valuation": 400000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-09-02",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 2,
-      "average_valuation": 200000.0,
-      "rank": 65
-    },
-    {
-      "builder": "LAT BUILDERS",
-      "aliases": [
-        "LAT BUILDERS"
-      ],
-      "permit_count": 13,
-      "valuation": 1780000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 13
-      },
-      "last_issued_date": "2026-10-16",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 136923.08,
-      "rank": 66
-    },
-    {
-      "builder": "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)",
-      "aliases": [
-        "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)"
-      ],
-      "permit_count": 8,
-      "valuation": 30000642.96,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Multifamily": 7
-      },
-      "last_issued_date": "2026-11-05",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 3750080.37,
-      "rank": 67
-    },
-    {
-      "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
-      "aliases": [
-        "TILYOU HOMES LLC (B) (LIC# 86593)"
-      ],
-      "permit_count": 8,
-      "valuation": 4380498.22,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 8
-      },
-      "last_issued_date": "2026-10-22",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 547562.28,
       "rank": 68
     },
     {
-      "builder": "ROLINA HOMES NC LLC (LIC# 86936)",
+      "builder": "C HERMAN CONSTRUCTION, LLC",
       "aliases": [
-        "ROLINA HOMES NC LLC (LIC# 86936)"
+        "C HERMAN CONSTRUCTION, LLC"
       ],
-      "permit_count": 6,
-      "valuation": 1373882.53,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 6
-      },
-      "last_issued_date": "2026-11-04",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 228980.42,
-      "rank": 69
-    },
-    {
-      "builder": "CCH RDU, LLC",
-      "aliases": [
-        "CCH RDU, LLC"
-      ],
-      "permit_count": 4,
-      "valuation": 2795893.44,
+      "permit_count": 3,
+      "valuation": 13168184.82,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 4
+        "Multifamily": 2,
+        "Single Family": 1
       },
-      "last_issued_date": "2026-10-22",
+      "last_issued_date": "2026-11-24",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 698973.36,
-      "rank": 70
-    },
-    {
-      "builder": "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)",
-      "aliases": [
-        "VENTURE HOMES CONSTRUCTION LLC (B) (LIC# 81685)"
-      ],
-      "permit_count": 4,
-      "valuation": 1945074.44,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 4
-      },
-      "last_issued_date": "2026-10-15",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 486268.61,
-      "rank": 71
+      "average_valuation": 4389394.94,
+      "rank": 69
     },
     {
       "builder": "OakTowne Builders",
@@ -1406,83 +1369,27 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
       "average_valuation": 910323.26,
-      "rank": 72
+      "rank": 70
     },
     {
-      "builder": "RALEIGH CUSTOM HOMES",
+      "builder": "BLANTON BUILDING INC (LIC# 37481)",
       "aliases": [
-        "RALEIGH CUSTOM HOMES"
-      ],
-      "permit_count": 3,
-      "valuation": 3117602.55,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 3
-      },
-      "last_issued_date": "2026-10-28",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 1039200.85,
-      "rank": 73
-    },
-    {
-      "builder": "CAMBRIDGE CLASSIC HOMES LLC",
-      "aliases": [
-        "CAMBRIDGE CLASSIC HOMES LLC"
+        "BLANTON BUILDING INC (LIC# 37481)",
+        "Blanton Building, Inc."
       ],
       "permit_count": 2,
-      "valuation": 1789260.4,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-10-21",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 894630.2,
-      "rank": 74
-    },
-    {
-      "builder": "DELANEYS COASTAL CONSTRUCTION LLC (LIC# 86286)",
-      "aliases": [
-        "DELANEYS COASTAL CONSTRUCTION LLC (LIC# 86286)"
-      ],
-      "permit_count": 2,
-      "valuation": 733318.21,
+      "valuation": 1768169.28,
       "jurisdictions": [
         "New Hanover County"
       ],
       "categories": {
         "Single Family": 2
       },
-      "last_issued_date": "2026-10-23",
+      "last_issued_date": "2026-11-19",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 366659.1,
-      "rank": 75
-    },
-    {
-      "builder": "DENNIS MOELLER CUSTOM HOMES INC (LIC# 42807)",
-      "aliases": [
-        "DENNIS MOELLER CUSTOM HOMES INC (LIC# 42807)"
-      ],
-      "permit_count": 2,
-      "valuation": 1113156.97,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-10-20",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 556578.48,
-      "rank": 76
+      "average_valuation": 884084.64,
+      "rank": 71
     },
     {
       "builder": "ENVIRONMENTS UNLIMITED INC (B) (LIC# 68071)",
@@ -1501,45 +1408,102 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
       "average_valuation": 1769727.75,
-      "rank": 77
+      "rank": 72
     },
     {
-      "builder": "RHNC BUILDERS LLC",
+      "builder": "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)",
       "aliases": [
-        "RHNC BUILDERS LLC"
+        "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)"
       ],
       "permit_count": 2,
-      "valuation": 34150000.0,
+      "valuation": 546928.11,
       "jurisdictions": [
-        "Greensboro"
+        "New Hanover County"
       ],
       "categories": {
-        "Multifamily": 2
+        "Single Family": 2
       },
-      "last_issued_date": "2026-10-21",
+      "last_issued_date": "2026-11-25",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 17075000.0,
-      "rank": 78
+      "average_valuation": 273464.05,
+      "rank": 73
     },
     {
-      "builder": "Upright Builders, Inc.",
+      "builder": "schumacher homes",
       "aliases": [
-        "Upright Builders, Inc."
+        "schumacher homes"
       ],
       "permit_count": 2,
-      "valuation": 2127520.57,
+      "valuation": 2092641.8,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
         "Single Family": 2
       },
-      "last_issued_date": "2026-10-27",
+      "last_issued_date": "2026-11-18",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 1063760.28,
-      "rank": 79
+      "average_valuation": 1046320.9,
+      "rank": 74
+    },
+    {
+      "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
+      "aliases": [
+        "SHORELINE HOME BUILDERS LLC (LIC# 106052)"
+      ],
+      "permit_count": 2,
+      "valuation": 1141611.79,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-11-23",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 1,
+      "average_valuation": 570805.9,
+      "rank": 75
+    },
+    {
+      "builder": "WENCO HOMES, INC",
+      "aliases": [
+        "WENCO HOMES, INC"
+      ],
+      "permit_count": 2,
+      "valuation": 1652000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-11-17",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 1,
+      "average_valuation": 826000.0,
+      "rank": 76
+    },
+    {
+      "builder": "Williams Realty and Building Company Inc.",
+      "aliases": [
+        "Williams Realty and Building Company Inc."
+      ],
+      "permit_count": 2,
+      "valuation": 1045311.6,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 2
+      },
+      "last_issued_date": "2026-11-12",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 1,
+      "average_valuation": 522655.8,
+      "rank": 77
     },
     {
       "builder": "A & M CONSTRUCTION SERVICES",
@@ -1558,7 +1522,7 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
       "average_valuation": 3200000.0,
-      "rank": 80
+      "rank": 78
     },
     {
       "builder": "Abode Contracting LLC",
@@ -1577,83 +1541,26 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
       "average_valuation": 1145499.63,
-      "rank": 81
+      "rank": 79
     },
     {
-      "builder": "ALLURE HOMES, LLC",
+      "builder": "BARNHILL BUILDING GROUP, LLC (GC) (LIC# 101040)",
       "aliases": [
-        "ALLURE HOMES, LLC"
+        "BARNHILL BUILDING GROUP, LLC (GC) (LIC# 101040)"
       ],
       "permit_count": 1,
-      "valuation": 774248.64,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-11-10",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 774248.64,
-      "rank": 82
-    },
-    {
-      "builder": "BEAUTIFUL INVESTMENTS",
-      "aliases": [
-        "BEAUTIFUL INVESTMENTS"
-      ],
-      "permit_count": 1,
-      "valuation": 93000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-10-15",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 93000.0,
-      "rank": 83
-    },
-    {
-      "builder": "Bliss homes",
-      "aliases": [
-        "Bliss homes"
-      ],
-      "permit_count": 1,
-      "valuation": 800702.52,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-10-20",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 800702.52,
-      "rank": 84
-    },
-    {
-      "builder": "CIVIL WORKS CONTRACTING LLC (B) (LIC# 71885)",
-      "aliases": [
-        "CIVIL WORKS CONTRACTING LLC (B) (LIC# 71885)"
-      ],
-      "permit_count": 1,
-      "valuation": 296380.8,
+      "valuation": 193650.6,
       "jurisdictions": [
         "New Hanover County"
       ],
       "categories": {
         "Commercial": 1
       },
-      "last_issued_date": "2026-10-21",
+      "last_issued_date": "2026-11-25",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 296380.8,
-      "rank": 85
+      "average_valuation": 193650.6,
+      "rank": 80
     },
     {
       "builder": "CLEAR CONSTRUCTION GROUP LLC",
@@ -1672,140 +1579,45 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
       "average_valuation": 454860.0,
-      "rank": 86
+      "rank": 81
     },
     {
-      "builder": "Consigli Construction",
+      "builder": "H4SH LLC (GC) (LIC #102042)",
       "aliases": [
-        "Consigli Construction"
+        "H4SH LLC (GC) (LIC #102042)"
       ],
       "permit_count": 1,
-      "valuation": 115241263.5,
+      "valuation": 194441.27,
       "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Commercial": 1
-      },
-      "last_issued_date": "2026-10-29",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 115241263.5,
-      "rank": 87
-    },
-    {
-      "builder": "East Coast Construction",
-      "aliases": [
-        "East Coast Construction"
-      ],
-      "permit_count": 1,
-      "valuation": 853923.51,
-      "jurisdictions": [
-        "Raleigh"
+        "New Hanover County"
       ],
       "categories": {
         "Single Family": 1
       },
-      "last_issued_date": "2026-10-29",
+      "last_issued_date": "2026-11-24",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 853923.51,
-      "rank": 88
+      "average_valuation": 194441.27,
+      "rank": 82
     },
     {
-      "builder": "HJB CONSTRUCTION, INC",
+      "builder": "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)",
       "aliases": [
-        "HJB CONSTRUCTION, INC"
+        "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)"
       ],
       "permit_count": 1,
-      "valuation": 1151419.61,
+      "valuation": 718208.48,
       "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Commercial": 1
-      },
-      "last_issued_date": "2026-10-22",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 1151419.61,
-      "rank": 89
-    },
-    {
-      "builder": "JOHLCO",
-      "aliases": [
-        "JOHLCO"
-      ],
-      "permit_count": 1,
-      "valuation": 477661.44,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 1
-      },
-      "last_issued_date": "2026-10-20",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 477661.44,
-      "rank": 90
-    },
-    {
-      "builder": "LINDLEY PARK CONTRACTING",
-      "aliases": [
-        "LINDLEY PARK CONTRACTING"
-      ],
-      "permit_count": 1,
-      "valuation": 144000.0,
-      "jurisdictions": [
-        "Greensboro"
+        "New Hanover County"
       ],
       "categories": {
         "Single Family": 1
       },
-      "last_issued_date": "2026-10-26",
+      "last_issued_date": "2026-11-23",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 144000.0,
-      "rank": 91
-    },
-    {
-      "builder": "McCrory Construction",
-      "aliases": [
-        "McCrory Construction"
-      ],
-      "permit_count": 1,
-      "valuation": 0.0,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Commercial": 1
-      },
-      "last_issued_date": "2026-10-16",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 0.0,
-      "rank": 92
-    },
-    {
-      "builder": "Oakmere Development Group",
-      "aliases": [
-        "Oakmere Development Group"
-      ],
-      "permit_count": 1,
-      "valuation": 591474.18,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 1
-      },
-      "last_issued_date": "2026-10-16",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 591474.18,
-      "rank": 93
+      "average_valuation": 718208.48,
+      "rank": 83
     },
     {
       "builder": "PIEDMONT HOME CONTRACTORS",
@@ -1824,102 +1636,179 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
       "average_valuation": 0.0,
-      "rank": 94
+      "rank": 84
     },
     {
-      "builder": "ST. CLAIR CONSTRUCTION GROUP,",
+      "builder": "Right Build International",
       "aliases": [
-        "ST. CLAIR CONSTRUCTION GROUP,"
+        "Right Build International"
       ],
       "permit_count": 1,
-      "valuation": 1456129.6,
+      "valuation": 315617.28,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 1
+      },
+      "last_issued_date": "2026-11-16",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 1,
+      "average_valuation": 315617.28,
+      "rank": 85
+    },
+    {
+      "builder": "ROCAPE, INC",
+      "aliases": [
+        "ROCAPE, INC"
+      ],
+      "permit_count": 1,
+      "valuation": 210000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-11-16",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 1,
+      "average_valuation": 210000.0,
+      "rank": 86
+    },
+    {
+      "builder": "RUFTY HOMES",
+      "aliases": [
+        "RUFTY HOMES"
+      ],
+      "permit_count": 1,
+      "valuation": 887057.16,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
         "Single Family": 1
       },
-      "last_issued_date": "2026-10-29",
+      "last_issued_date": "2026-11-19",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 1456129.6,
-      "rank": 95
+      "average_valuation": 887057.16,
+      "rank": 87
     },
     {
-      "builder": "TMA Enterprise, LLC",
+      "builder": "Wallick Communities",
       "aliases": [
-        "TMA Enterprise, LLC"
+        "Wallick Communities"
       ],
       "permit_count": 1,
-      "valuation": 452004.63,
+      "valuation": 15833653.92,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 1
+        "Multifamily": 1
       },
-      "last_issued_date": "2026-10-26",
+      "last_issued_date": "2026-11-18",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 452004.63,
-      "rank": 96
+      "average_valuation": 15833653.92,
+      "rank": 88
     },
     {
-      "builder": "URBAN BUILDING SOLUTIONS LLC",
+      "builder": "WESTMORELAND BUILDERS LLC (GC) (#87947)",
       "aliases": [
-        "URBAN BUILDING SOLUTIONS LLC"
+        "WESTMORELAND BUILDERS LLC (GC) (#87947)"
       ],
       "permit_count": 1,
-      "valuation": 1019591.76,
+      "valuation": 597292.36,
       "jurisdictions": [
-        "Raleigh"
+        "New Hanover County"
       ],
       "categories": {
-        "Single Family": 1
+        "Commercial": 1
       },
-      "last_issued_date": "2026-10-28",
+      "last_issued_date": "2026-11-16",
       "issued_last_30_days": 1,
       "issued_last_90_days": 1,
-      "average_valuation": 1019591.76,
-      "rank": 97
-    },
-    {
-      "builder": "Woda Construction",
-      "aliases": [
-        "Woda Construction"
-      ],
-      "permit_count": 1,
-      "valuation": 19000.0,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-10-26",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 1,
-      "average_valuation": 19000.0,
-      "rank": 98
+      "average_valuation": 597292.36,
+      "rank": 89
     },
     {
       "builder": "HONDON LLC",
       "aliases": [
         "HONDON LLC"
       ],
-      "permit_count": 18,
-      "valuation": 2459475.0,
+      "permit_count": 17,
+      "valuation": 2329475.0,
       "jurisdictions": [
         "Greensboro"
       ],
       "categories": {
-        "Single Family": 18
+        "Single Family": 17
       },
       "last_issued_date": "2026-10-08",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 136637.5,
-      "rank": 99
+      "average_valuation": 137027.94,
+      "rank": 90
+    },
+    {
+      "builder": "LAT BUILDERS",
+      "aliases": [
+        "LAT BUILDERS"
+      ],
+      "permit_count": 13,
+      "valuation": 1780000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 13
+      },
+      "last_issued_date": "2026-10-16",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 136923.08,
+      "rank": 91
+    },
+    {
+      "builder": "BEAZER HOMES CORP, T/A",
+      "aliases": [
+        "BEAZER HOMES CORP, T/A"
+      ],
+      "permit_count": 9,
+      "valuation": 3383772.63,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 8,
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-21",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 375974.74,
+      "rank": 92
+    },
+    {
+      "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
+      "aliases": [
+        "TILYOU HOMES LLC (B) (LIC# 86593)"
+      ],
+      "permit_count": 8,
+      "valuation": 4380498.22,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 8
+      },
+      "last_issued_date": "2026-10-22",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 547562.28,
+      "rank": 93
     },
     {
       "builder": "HABITAT FOR HUMANITY OF WAKE COUNTY",
@@ -1939,7 +1828,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 161113.78,
-      "rank": 100
+      "rank": 94
     },
     {
       "builder": "HAROLD K JORDAN AND CO INC (B) (LIC# 26431)",
@@ -1959,7 +1848,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 3160634.36,
-      "rank": 101
+      "rank": 95
     },
     {
       "builder": "Meritage Homes",
@@ -1978,7 +1867,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 447710.06,
-      "rank": 102
+      "rank": 96
     },
     {
       "builder": "KIRK PIGFORD HOMES LLC (B) (LIC# 66732)",
@@ -1997,26 +1886,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 468754.56,
-      "rank": 103
-    },
-    {
-      "builder": "VAHUE CUSTOM HOMES INC (B) (LIC# 83504)",
-      "aliases": [
-        "VAHUE CUSTOM HOMES INC (B) (LIC# 83504)"
-      ],
-      "permit_count": 5,
-      "valuation": 2554095.82,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 5
-      },
-      "last_issued_date": "2026-08-24",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 510819.16,
-      "rank": 104
+      "rank": 97
     },
     {
       "builder": "AWK INC - KENT HOMES & ASSOCIATES (LIC# 36337)",
@@ -2035,85 +1905,27 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 534492.91,
-      "rank": 105
-    },
-    {
-      "builder": "HOLLADAY CONSTRUCTION",
-      "aliases": [
-        "HOLLADAY CONSTRUCTION"
-      ],
-      "permit_count": 4,
-      "valuation": 732000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Multifamily": 2,
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-09-01",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 183000.0,
-      "rank": 106
+      "rank": 98
     },
     {
       "builder": "Ravenscape Construction, LLC",
       "aliases": [
         "Ravenscape Construction, LLC"
       ],
-      "permit_count": 4,
-      "valuation": 2459132.0,
+      "permit_count": 3,
+      "valuation": 1775975.6,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
         "Multifamily": 1,
-        "Single Family": 3
+        "Single Family": 2
       },
       "last_issued_date": "2026-09-24",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 614783.0,
-      "rank": 107
-    },
-    {
-      "builder": "WOLFE CONSTRUCTION, INC",
-      "aliases": [
-        "WOLFE CONSTRUCTION, INC"
-      ],
-      "permit_count": 4,
-      "valuation": 6600000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 4
-      },
-      "last_issued_date": "2026-09-15",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 1650000.0,
-      "rank": 108
-    },
-    {
-      "builder": "Caruso Homes",
-      "aliases": [
-        "Caruso Homes"
-      ],
-      "permit_count": 3,
-      "valuation": 1619671.96,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 3
-      },
-      "last_issued_date": "2026-09-17",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 539890.65,
-      "rank": 109
+      "average_valuation": 591991.87,
+      "rank": 99
     },
     {
       "builder": "ROCK CREEK BUILDERS INC",
@@ -2132,7 +1944,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 878135.36,
-      "rank": 110
+      "rank": 100
     },
     {
       "builder": "WALRAVEN SIGNATURE HOMES, LLC",
@@ -2151,7 +1963,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 1047666.67,
-      "rank": 111
+      "rank": 101
     },
     {
       "builder": "WELLS CONSTRUCTION CORP",
@@ -2171,7 +1983,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 429836.89,
-      "rank": 112
+      "rank": 102
+    },
+    {
+      "builder": "DELANEYS COASTAL CONSTRUCTION LLC (LIC# 86286)",
+      "aliases": [
+        "DELANEYS COASTAL CONSTRUCTION LLC (LIC# 86286)"
+      ],
+      "permit_count": 2,
+      "valuation": 733318.21,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-10-23",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 366659.1,
+      "rank": 103
+    },
+    {
+      "builder": "DENNIS MOELLER CUSTOM HOMES INC (LIC# 42807)",
+      "aliases": [
+        "DENNIS MOELLER CUSTOM HOMES INC (LIC# 42807)"
+      ],
+      "permit_count": 2,
+      "valuation": 1113156.97,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-10-20",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 556578.48,
+      "rank": 104
     },
     {
       "builder": "Hamel Builders Inc",
@@ -2193,7 +2043,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 3963157.0,
-      "rank": 113
+      "rank": 105
     },
     {
       "builder": "LOYD BUILDERS, LLC",
@@ -2212,45 +2062,64 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 1360410.82,
-      "rank": 114
+      "rank": 106
     },
     {
-      "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
+      "builder": "Mangum Design-Build, Inc.",
       "aliases": [
-        "REDEEMING DEVELOPMENT GROUP LLC."
+        "Mangum Design-Build, Inc."
       ],
       "permit_count": 2,
-      "valuation": 1111647.31,
+      "valuation": 2143329.9,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
         "Single Family": 2
       },
-      "last_issued_date": "2026-09-08",
+      "last_issued_date": "2026-10-23",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 555823.66,
-      "rank": 115
+      "average_valuation": 1071664.95,
+      "rank": 107
     },
     {
-      "builder": "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)",
+      "builder": "RHNC BUILDERS LLC",
       "aliases": [
-        "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)"
+        "RHNC BUILDERS LLC"
       ],
       "permit_count": 2,
-      "valuation": 2512470.48,
+      "valuation": 34150000.0,
       "jurisdictions": [
-        "New Hanover County"
+        "Greensboro"
       ],
       "categories": {
-        "Commercial": 2
+        "Multifamily": 2
       },
-      "last_issued_date": "2026-08-26",
+      "last_issued_date": "2026-10-21",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 1256235.24,
-      "rank": 116
+      "average_valuation": 17075000.0,
+      "rank": 108
+    },
+    {
+      "builder": "ROYALCREST BUILDERS, LLC",
+      "aliases": [
+        "ROYALCREST BUILDERS, LLC"
+      ],
+      "permit_count": 2,
+      "valuation": 400000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-09-02",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 200000.0,
+      "rank": 109
     },
     {
       "builder": "SHELTER ROCK BUILDERS LLC (LIC# 87938)",
@@ -2270,45 +2139,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 206352.59,
-      "rank": 117
+      "rank": 110
     },
     {
-      "builder": "THE HASKELL COMPANY",
+      "builder": "Upright Builders, Inc.",
       "aliases": [
-        "THE HASKELL COMPANY"
+        "Upright Builders, Inc."
       ],
       "permit_count": 2,
-      "valuation": 9064000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Commercial": 2
-      },
-      "last_issued_date": "2026-08-27",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 4532000.0,
-      "rank": 118
-    },
-    {
-      "builder": "W.M. Jordan Company, Inc.",
-      "aliases": [
-        "W.M. Jordan Company, Inc."
-      ],
-      "permit_count": 2,
-      "valuation": 60064242.74,
+      "valuation": 2127520.57,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 2
+        "Single Family": 2
       },
-      "last_issued_date": "2026-08-25",
+      "last_issued_date": "2026-10-27",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 30032121.37,
-      "rank": 119
+      "average_valuation": 1063760.28,
+      "rank": 111
     },
     {
       "builder": "16 POINTE PROPERTIES LLC (B) (LIC# 64649)",
@@ -2327,45 +2177,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 739604.74,
-      "rank": 120
+      "rank": 112
     },
     {
-      "builder": "B Elliott Enterprise Inc",
+      "builder": "Baker Fleming LLC",
       "aliases": [
-        "B Elliott Enterprise Inc"
+        "Baker Fleming LLC"
       ],
       "permit_count": 1,
-      "valuation": 943942.8,
+      "valuation": 516952.0,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
         "Single Family": 1
       },
-      "last_issued_date": "2026-08-20",
+      "last_issued_date": "2026-09-04",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 943942.8,
-      "rank": 121
+      "average_valuation": 516952.0,
+      "rank": 113
     },
     {
-      "builder": "BAER CONSTRUCTION GROUP LLC (LIC# 107384)",
+      "builder": "BEAUTIFUL INVESTMENTS",
       "aliases": [
-        "BAER CONSTRUCTION GROUP LLC (LIC# 107384)"
+        "BEAUTIFUL INVESTMENTS"
       ],
       "permit_count": 1,
-      "valuation": 506940.0,
+      "valuation": 93000.0,
       "jurisdictions": [
-        "New Hanover County"
+        "Greensboro"
       ],
       "categories": {
-        "Commercial": 1
+        "Single Family": 1
       },
-      "last_issued_date": "2026-08-19",
+      "last_issued_date": "2026-10-15",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 506940.0,
-      "rank": 122
+      "average_valuation": 93000.0,
+      "rank": 114
     },
     {
       "builder": "BLACKSTONE RENOVATIONS, LLC",
@@ -2384,7 +2234,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 140000.0,
-      "rank": 123
+      "rank": 115
+    },
+    {
+      "builder": "Bliss homes",
+      "aliases": [
+        "Bliss homes"
+      ],
+      "permit_count": 1,
+      "valuation": 800702.52,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-20",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 800702.52,
+      "rank": 116
     },
     {
       "builder": "Boney Building & Realty Company",
@@ -2403,7 +2272,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 907399.68,
-      "rank": 124
+      "rank": 117
+    },
+    {
+      "builder": "CAMBRIDGE CLASSIC HOMES LLC",
+      "aliases": [
+        "CAMBRIDGE CLASSIC HOMES LLC"
+      ],
+      "permit_count": 1,
+      "valuation": 975133.2,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-21",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 975133.2,
+      "rank": 118
     },
     {
       "builder": "Candito Construction",
@@ -2422,7 +2310,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 696413.25,
-      "rank": 125
+      "rank": 119
     },
     {
       "builder": "Capstone Builders, LLC",
@@ -2441,26 +2329,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 928203.2,
-      "rank": 126
-    },
-    {
-      "builder": "CDI BUILDERS II, INC",
-      "aliases": [
-        "CDI BUILDERS II, INC"
-      ],
-      "permit_count": 1,
-      "valuation": 530000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-09-01",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 530000.0,
-      "rank": 127
+      "rank": 120
     },
     {
       "builder": "Champion Custom Homes",
@@ -2479,7 +2348,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 398544.0,
-      "rank": 128
+      "rank": 121
+    },
+    {
+      "builder": "CIVIL WORKS CONTRACTING LLC (B) (LIC# 71885)",
+      "aliases": [
+        "CIVIL WORKS CONTRACTING LLC (B) (LIC# 71885)"
+      ],
+      "permit_count": 1,
+      "valuation": 296380.8,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Commercial": 1
+      },
+      "last_issued_date": "2026-10-21",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 296380.8,
+      "rank": 122
     },
     {
       "builder": "COMER SHUFORD LLC",
@@ -2498,26 +2386,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 125000.0,
-      "rank": 129
+      "rank": 123
     },
     {
-      "builder": "DONE RIGHT THE FIRST TIME CONTRACTORS",
+      "builder": "Consigli Construction",
       "aliases": [
-        "DONE RIGHT THE FIRST TIME CONTRACTORS"
+        "Consigli Construction"
       ],
       "permit_count": 1,
-      "valuation": 0.0,
+      "valuation": 115241263.5,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 1
+        "Commercial": 1
       },
-      "last_issued_date": "2026-08-20",
+      "last_issued_date": "2026-10-29",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 0.0,
-      "rank": 130
+      "average_valuation": 115241263.5,
+      "rank": 124
     },
     {
       "builder": "DRB Group - North Carolina, LLC",
@@ -2536,7 +2424,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 1300057.92,
-      "rank": 131
+      "rank": 125
     },
     {
       "builder": "DUNBAR & SMITH, INC",
@@ -2555,7 +2443,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 2331500.0,
-      "rank": 132
+      "rank": 126
+    },
+    {
+      "builder": "East Coast Construction",
+      "aliases": [
+        "East Coast Construction"
+      ],
+      "permit_count": 1,
+      "valuation": 853923.51,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-29",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 853923.51,
+      "rank": 127
     },
     {
       "builder": "Eastwood Homes of Raleigh, LLC DBA IBEX HC",
@@ -2574,7 +2481,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 369709.89,
-      "rank": 133
+      "rank": 128
     },
     {
       "builder": "Family Building Company II LLC",
@@ -2593,26 +2500,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 175446.0,
-      "rank": 134
-    },
-    {
-      "builder": "FOGLEMAN & ASSOCIATES OF NC IN",
-      "aliases": [
-        "FOGLEMAN & ASSOCIATES OF NC IN"
-      ],
-      "permit_count": 1,
-      "valuation": 615000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-28",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 615000.0,
-      "rank": 135
+      "rank": 129
     },
     {
       "builder": "Good Neighbor Fence Co",
@@ -2631,7 +2519,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 406919.2,
-      "rank": 136
+      "rank": 130
     },
     {
       "builder": "GRANDER CONSTRUCTION GROUP LLC(#105199)",
@@ -2650,7 +2538,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 532149.25,
-      "rank": 137
+      "rank": 131
     },
     {
       "builder": "GUPTON BUILT LLC",
@@ -2669,7 +2557,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 540200.4,
-      "rank": 138
+      "rank": 132
+    },
+    {
+      "builder": "HJB CONSTRUCTION, INC",
+      "aliases": [
+        "HJB CONSTRUCTION, INC"
+      ],
+      "permit_count": 1,
+      "valuation": 1151419.61,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Commercial": 1
+      },
+      "last_issued_date": "2026-10-22",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 1151419.61,
+      "rank": 133
     },
     {
       "builder": "Irima General Contracting LLC",
@@ -2688,26 +2595,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 243025.2,
-      "rank": 139
+      "rank": 134
     },
     {
-      "builder": "JAMES R VANNOY & SONS CONST CO INC (LIC#03810)",
+      "builder": "JOHLCO",
       "aliases": [
-        "JAMES R VANNOY & SONS CONST CO INC (LIC#03810)"
+        "JOHLCO"
       ],
       "permit_count": 1,
-      "valuation": 26813700.0,
+      "valuation": 477661.44,
       "jurisdictions": [
-        "New Hanover County"
+        "Raleigh"
       ],
       "categories": {
-        "Commercial": 1
+        "Multifamily": 1
       },
-      "last_issued_date": "2026-10-09",
+      "last_issued_date": "2026-10-20",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 26813700.0,
-      "rank": 140
+      "average_valuation": 477661.44,
+      "rank": 135
     },
     {
       "builder": "John C. Sanders & Company",
@@ -2726,7 +2633,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 1101270.06,
-      "rank": 141
+      "rank": 136
     },
     {
       "builder": "K J CONSTRUCTION",
@@ -2745,45 +2652,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 842981.7,
-      "rank": 142
-    },
-    {
-      "builder": "KBY GROUP INC",
-      "aliases": [
-        "KBY GROUP INC"
-      ],
-      "permit_count": 1,
-      "valuation": 131250.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-20",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 131250.0,
-      "rank": 143
-    },
-    {
-      "builder": "Kearey Builders, Inc.",
-      "aliases": [
-        "Kearey Builders, Inc."
-      ],
-      "permit_count": 1,
-      "valuation": 0.0,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-24",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 0.0,
-      "rank": 144
+      "rank": 137
     },
     {
       "builder": "KING HOMES INC (LIC# 60541)",
@@ -2802,7 +2671,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 154075.13,
-      "rank": 145
+      "rank": 138
     },
     {
       "builder": "LANDMARK MANAGEMENT PARTNERS,",
@@ -2821,7 +2690,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 646137.85,
-      "rank": 146
+      "rank": 139
     },
     {
       "builder": "LIGHTNING LABOR CONSTRUCTION SERVICES LLC (LIC #100531)",
@@ -2840,26 +2709,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 231609.0,
-      "rank": 147
+      "rank": 140
     },
     {
-      "builder": "LYNNDALE, INC. ((GC) LIC # 11727)",
+      "builder": "LINDLEY PARK CONTRACTING",
       "aliases": [
-        "LYNNDALE, INC. ((GC) LIC # 11727)"
+        "LINDLEY PARK CONTRACTING"
       ],
       "permit_count": 1,
-      "valuation": 973632.0,
+      "valuation": 144000.0,
       "jurisdictions": [
-        "New Hanover County"
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-26",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 144000.0,
+      "rank": 141
+    },
+    {
+      "builder": "McCrory Construction",
+      "aliases": [
+        "McCrory Construction"
+      ],
+      "permit_count": 1,
+      "valuation": 0.0,
+      "jurisdictions": [
+        "Raleigh"
       ],
       "categories": {
         "Commercial": 1
       },
-      "last_issued_date": "2026-08-25",
+      "last_issued_date": "2026-10-16",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 973632.0,
-      "rank": 148
+      "average_valuation": 0.0,
+      "rank": 142
     },
     {
       "builder": "MITCHELL HOMES, INC. (LIC# 76127)",
@@ -2878,7 +2766,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 247380.47,
-      "rank": 149
+      "rank": 143
     },
     {
       "builder": "MONTEREY BAY CONSTRUCTION RALEIGH LLC",
@@ -2897,26 +2785,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 705207.36,
-      "rank": 150
-    },
-    {
-      "builder": "Murdock & Gannon Construction, Inc.",
-      "aliases": [
-        "Murdock & Gannon Construction, Inc."
-      ],
-      "permit_count": 1,
-      "valuation": 446773.6,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-25",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 446773.6,
-      "rank": 151
+      "rank": 144
     },
     {
       "builder": "N C A OF THE CAROLINAS",
@@ -2935,26 +2804,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 647649.0,
-      "rank": 152
+      "rank": 145
     },
     {
-      "builder": "NCDP LLC",
+      "builder": "Oakmere Development Group",
       "aliases": [
-        "NCDP LLC"
+        "Oakmere Development Group"
       ],
       "permit_count": 1,
-      "valuation": 256975.7,
+      "valuation": 591474.18,
       "jurisdictions": [
-        "New Hanover County"
+        "Raleigh"
       ],
       "categories": {
-        "Single Family": 1
+        "Multifamily": 1
       },
-      "last_issued_date": "2026-08-19",
+      "last_issued_date": "2026-10-16",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 256975.7,
-      "rank": 153
+      "average_valuation": 591474.18,
+      "rank": 146
     },
     {
       "builder": "OLD FORT LLC (GC) (LIC# 52105)",
@@ -2973,7 +2842,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 923678.75,
-      "rank": 154
+      "rank": 147
+    },
+    {
+      "builder": "RALEIGH CUSTOM HOMES",
+      "aliases": [
+        "RALEIGH CUSTOM HOMES"
+      ],
+      "permit_count": 1,
+      "valuation": 1258308.15,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-28",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 1258308.15,
+      "rank": 148
+    },
+    {
+      "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
+      "aliases": [
+        "REDEEMING DEVELOPMENT GROUP LLC."
+      ],
+      "permit_count": 1,
+      "valuation": 709060.11,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-09-08",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 709060.11,
+      "rank": 149
     },
     {
       "builder": "RENLEY CONSTRUCTION LLC",
@@ -2992,7 +2899,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 5000000.0,
-      "rank": 155
+      "rank": 150
     },
     {
       "builder": "ROBERT HIGH DEVELOPMENT LLC (B) (LIC# 70647)",
@@ -3011,7 +2918,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 3434560.75,
-      "rank": 156
+      "rank": 151
     },
     {
       "builder": "RONALD JAMES BARNELLO II (B) (LIC# 87739)",
@@ -3030,7 +2937,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 552552.9,
-      "rank": 157
+      "rank": 152
     },
     {
       "builder": "Sambrick",
@@ -3049,7 +2956,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 4804521.96,
-      "rank": 158
+      "rank": 153
     },
     {
       "builder": "SEPTEMBER SIGNS & GRAPHICS LLC (LIC# 82749)",
@@ -3068,7 +2975,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 0.0,
-      "rank": 159
+      "rank": 154
     },
     {
       "builder": "SHIPSHAPE BUILDING LLC (LIC# 87646)",
@@ -3087,26 +2994,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 97524.0,
-      "rank": 160
-    },
-    {
-      "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
-      "aliases": [
-        "SHORELINE HOME BUILDERS LLC (LIC# 106052)"
-      ],
-      "permit_count": 1,
-      "valuation": 547038.4,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-21",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 1,
-      "average_valuation": 547038.4,
-      "rank": 161
+      "rank": 155
     },
     {
       "builder": "Solid Rock Renovations LLC",
@@ -3125,7 +3013,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 1258770.48,
-      "rank": 162
+      "rank": 156
     },
     {
       "builder": "Speight Built LLC",
@@ -3144,7 +3032,83 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 648211.6,
-      "rank": 163
+      "rank": 157
+    },
+    {
+      "builder": "ST. CLAIR CONSTRUCTION GROUP,",
+      "aliases": [
+        "ST. CLAIR CONSTRUCTION GROUP,"
+      ],
+      "permit_count": 1,
+      "valuation": 1456129.6,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-29",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 1456129.6,
+      "rank": 158
+    },
+    {
+      "builder": "THOMPSON DESIGN BUILD (LIC# 80094)",
+      "aliases": [
+        "THOMPSON DESIGN BUILD (LIC# 80094)"
+      ],
+      "permit_count": 1,
+      "valuation": 220028.55,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Multifamily": 1
+      },
+      "last_issued_date": "2026-10-28",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 220028.55,
+      "rank": 159
+    },
+    {
+      "builder": "TMA Enterprise, LLC",
+      "aliases": [
+        "TMA Enterprise, LLC"
+      ],
+      "permit_count": 1,
+      "valuation": 452004.63,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-26",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 452004.63,
+      "rank": 160
+    },
+    {
+      "builder": "URBAN BUILDING SOLUTIONS LLC",
+      "aliases": [
+        "URBAN BUILDING SOLUTIONS LLC"
+      ],
+      "permit_count": 1,
+      "valuation": 1019591.76,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-10-28",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 1,
+      "average_valuation": 1019591.76,
+      "rank": 161
     },
     {
       "builder": "VERICON CONSTRUCTION",
@@ -3163,7 +3127,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 595790.54,
-      "rank": 164
+      "rank": 162
     },
     {
       "builder": "WALT CONSTRUCTION, INC",
@@ -3182,26 +3146,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
       "average_valuation": 0.0,
-      "rank": 165
+      "rank": 163
     },
     {
-      "builder": "Williams Realty and Building Company Inc.",
+      "builder": "Woda Construction",
       "aliases": [
-        "Williams Realty and Building Company Inc."
+        "Woda Construction"
       ],
       "permit_count": 1,
-      "valuation": 553629.6,
+      "valuation": 19000.0,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Multifamily": 1
+        "Single Family": 1
       },
-      "last_issued_date": "2026-08-20",
+      "last_issued_date": "2026-10-26",
       "issued_last_30_days": 0,
       "issued_last_90_days": 1,
-      "average_valuation": 553629.6,
-      "rank": 166
+      "average_valuation": 19000.0,
+      "rank": 164
     },
     {
       "builder": "WJH, LLC",
@@ -3220,7 +3184,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 141349.26,
-      "rank": 167
+      "rank": 165
     },
     {
       "builder": "ROBUCK HOMES TRIANGLE LLC",
@@ -3228,21 +3192,21 @@
         "ROBUCK HOMES TRIANGLE LLC",
         "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
       ],
-      "permit_count": 21,
-      "valuation": 7982051.61,
+      "permit_count": 19,
+      "valuation": 7142218.52,
       "jurisdictions": [
         "New Hanover County",
         "Raleigh"
       ],
       "categories": {
         "Multifamily": 2,
-        "Single Family": 19
+        "Single Family": 17
       },
       "last_issued_date": "2026-08-13",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 380097.7,
-      "rank": 168
+      "average_valuation": 375906.24,
+      "rank": 166
     },
     {
       "builder": "HARDISON HOMES LLC (LIC# 72498)",
@@ -3261,7 +3225,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 310674.68,
-      "rank": 169
+      "rank": 167
     },
     {
       "builder": "M I HOMES OF RALEIGH",
@@ -3280,7 +3244,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 303714.46,
-      "rank": 170
+      "rank": 168
     },
     {
       "builder": "RAM HOMES, INC",
@@ -3299,46 +3263,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 157416.92,
-      "rank": 171
+      "rank": 169
     },
     {
       "builder": "Smoot Custom Homes, LLC",
       "aliases": [
         "Smoot Custom Homes, LLC"
       ],
-      "permit_count": 12,
-      "valuation": 2064631.2,
+      "permit_count": 11,
+      "valuation": 1892073.2,
       "jurisdictions": [
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 12
+        "Single Family": 11
       },
       "last_issued_date": "2026-07-15",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 172052.6,
-      "rank": 172
-    },
-    {
-      "builder": "LEGACY CUSTOM HOMES",
-      "aliases": [
-        "LEGACY CUSTOM HOMES"
-      ],
-      "permit_count": 10,
-      "valuation": 3611287.28,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 9,
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-07-24",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 361128.73,
-      "rank": 173
+      "average_valuation": 172006.65,
+      "rank": 170
     },
     {
       "builder": "PENN CONSTRUCTION LLC",
@@ -3358,65 +3302,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 505927.5,
-      "rank": 174
-    },
-    {
-      "builder": "CONTR - CHOATE CONSTRUCTION CO.",
-      "aliases": [
-        "CONTR - CHOATE CONSTRUCTION CO."
-      ],
-      "permit_count": 9,
-      "valuation": 14130616.9,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Multifamily": 8
-      },
-      "last_issued_date": "2026-05-22",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 1570068.54,
-      "rank": 175
-    },
-    {
-      "builder": "Haven Build",
-      "aliases": [
-        "Haven Build"
-      ],
-      "permit_count": 9,
-      "valuation": 1527174.4,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 9
-      },
-      "last_issued_date": "2026-06-17",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 169686.04,
-      "rank": 176
-    },
-    {
-      "builder": "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)",
-      "aliases": [
-        "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
-      ],
-      "permit_count": 9,
-      "valuation": 2465202.08,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 9
-      },
-      "last_issued_date": "2026-08-03",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 273911.34,
-      "rank": 177
+      "rank": 171
     },
     {
       "builder": "MAWA, LLC",
@@ -3435,7 +3321,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 160000.0,
-      "rank": 178
+      "rank": 172
     },
     {
       "builder": "HABITAT FOR HUMANITY",
@@ -3454,7 +3340,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 187906.25,
-      "rank": 179
+      "rank": 173
     },
     {
       "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
@@ -3473,7 +3359,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 502156.74,
-      "rank": 180
+      "rank": 174
+    },
+    {
+      "builder": "P4 CONSTRUCTION, LLC",
+      "aliases": [
+        "P4 CONSTRUCTION, LLC"
+      ],
+      "permit_count": 8,
+      "valuation": 1051200.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Multifamily": 8
+      },
+      "last_issued_date": "2026-08-28",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 131400.0,
+      "rank": 175
     },
     {
       "builder": "COMET BUILDERS, LLC",
@@ -3492,7 +3397,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 3071428.57,
-      "rank": 181
+      "rank": 176
     },
     {
       "builder": "GWATHMEY RESIDENTIAL GROUP LLC (B) (LIC# 77174)",
@@ -3511,7 +3416,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 128046.69,
-      "rank": 182
+      "rank": 177
     },
     {
       "builder": "SBM HOMES LLC",
@@ -3530,7 +3435,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 291110.4,
-      "rank": 183
+      "rank": 178
     },
     {
       "builder": "BRIDGEWATER BUILDERS, INC. (LIC# 106967)",
@@ -3550,7 +3455,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 329270.79,
-      "rank": 184
+      "rank": 179
     },
     {
       "builder": "TRUE HOME LLC AKA TRIBUTE HOMES TRUE HOMES LLC T/A (B) (LIC#67353)",
@@ -3570,7 +3475,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 220341.04,
-      "rank": 185
+      "rank": 180
     },
     {
       "builder": "GRANVILLE HOMES LLC",
@@ -3589,7 +3494,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 739220.0,
-      "rank": 186
+      "rank": 181
     },
     {
       "builder": "IRONWOOD LLC (B) (LIC# 79479)",
@@ -3609,7 +3514,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 283732.05,
-      "rank": 187
+      "rank": 182
+    },
+    {
+      "builder": "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)",
+      "aliases": [
+        "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
+      ],
+      "permit_count": 5,
+      "valuation": 1188926.2,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 5
+      },
+      "last_issued_date": "2026-08-03",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 237785.24,
+      "rank": 183
     },
     {
       "builder": "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)",
@@ -3628,26 +3552,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 469592.76,
-      "rank": 188
-    },
-    {
-      "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
-      "aliases": [
-        "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)"
-      ],
-      "permit_count": 5,
-      "valuation": 1495311.82,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 5
-      },
-      "last_issued_date": "2026-07-29",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 299062.36,
-      "rank": 189
+      "rank": 184
     },
     {
       "builder": "TRINITY CONSTRUCTION & DEVELOP",
@@ -3667,7 +3572,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 392000.0,
-      "rank": 190
+      "rank": 185
+    },
+    {
+      "builder": "VAHUE CUSTOM HOMES INC (B) (LIC# 83504)",
+      "aliases": [
+        "VAHUE CUSTOM HOMES INC (B) (LIC# 83504)"
+      ],
+      "permit_count": 5,
+      "valuation": 2554095.82,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 5
+      },
+      "last_issued_date": "2026-08-24",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 510819.16,
+      "rank": 186
     },
     {
       "builder": "A & M Ventures, Inc. T/A Habitech Builders",
@@ -3686,26 +3610,27 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 693481.0,
-      "rank": 191
+      "rank": 187
     },
     {
-      "builder": "Cardinal Civil Contracting",
+      "builder": "BLUE RIDGE ATLANTIC CONSTRUCTION LLC (LIC# 99270)",
       "aliases": [
-        "Cardinal Civil Contracting"
+        "BLUE RIDGE ATLANTIC CONSTRUCTION LLC (LIC# 99270)"
       ],
       "permit_count": 4,
-      "valuation": 14467932.68,
+      "valuation": 26452297.08,
       "jurisdictions": [
-        "Raleigh"
+        "New Hanover County"
       ],
       "categories": {
-        "Single Family": 4
+        "Commercial": 1,
+        "Multifamily": 3
       },
-      "last_issued_date": "2026-05-27",
+      "last_issued_date": "2026-01-12",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 3616983.17,
-      "rank": 192
+      "average_valuation": 6613074.27,
+      "rank": 188
     },
     {
       "builder": "DANIEL KERR TOLLENS (B) (LIC# 104094)",
@@ -3724,26 +3649,27 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 406280.79,
-      "rank": 193
+      "rank": 189
     },
     {
-      "builder": "Kaye House",
+      "builder": "HOLLADAY CONSTRUCTION",
       "aliases": [
-        "Kaye House"
+        "HOLLADAY CONSTRUCTION"
       ],
       "permit_count": 4,
-      "valuation": 1384796.0,
+      "valuation": 732000.0,
       "jurisdictions": [
-        "Raleigh"
+        "Greensboro"
       ],
       "categories": {
-        "Multifamily": 4
+        "Multifamily": 2,
+        "Single Family": 2
       },
-      "last_issued_date": "2026-05-19",
+      "last_issued_date": "2026-09-01",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 346199.0,
-      "rank": 194
+      "average_valuation": 183000.0,
+      "rank": 190
     },
     {
       "builder": "LEWIS3JS LLC",
@@ -3763,7 +3689,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 122625.0,
-      "rank": 195
+      "rank": 191
+    },
+    {
+      "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
+      "aliases": [
+        "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)"
+      ],
+      "permit_count": 4,
+      "valuation": 1061541.25,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 4
+      },
+      "last_issued_date": "2026-07-29",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 265385.31,
+      "rank": 192
     },
     {
       "builder": "WIMCO CORP (B) LIC# 03478)",
@@ -3782,7 +3727,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 435771.05,
-      "rank": 196
+      "rank": 193
     },
     {
       "builder": "BLUE OCEAN DEV LLC",
@@ -3802,7 +3747,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 160000.0,
-      "rank": 197
+      "rank": 194
     },
     {
       "builder": "COPPER BUILDERS LLC (LIC# 73657)",
@@ -3822,7 +3767,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 538068.15,
-      "rank": 198
+      "rank": 195
+    },
+    {
+      "builder": "Haven Build",
+      "aliases": [
+        "Haven Build"
+      ],
+      "permit_count": 3,
+      "valuation": 510309.6,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 3
+      },
+      "last_issued_date": "2026-06-17",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 170103.2,
+      "rank": 196
     },
     {
       "builder": "HOME LIFE INC (GC) (LIC # 38767)",
@@ -3841,7 +3805,27 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 345906.2,
-      "rank": 199
+      "rank": 197
+    },
+    {
+      "builder": "LEGACY CUSTOM HOMES",
+      "aliases": [
+        "LEGACY CUSTOM HOMES"
+      ],
+      "permit_count": 3,
+      "valuation": 1202196.04,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 2,
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-07-24",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 400732.01,
+      "rank": 198
     },
     {
       "builder": "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
@@ -3860,7 +3844,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 4412777.84,
-      "rank": 200
+      "rank": 199
     },
     {
       "builder": "NINTH CONSTRUCTION INC",
@@ -3879,6 +3863,25 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 130000.0,
+      "rank": 200
+    },
+    {
+      "builder": "PREMIER GENERAL CONTR LLP",
+      "aliases": [
+        "PREMIER GENERAL CONTR LLP"
+      ],
+      "permit_count": 3,
+      "valuation": 0.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 3
+      },
+      "last_issued_date": "2026-08-25",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 0.0,
       "rank": 201
     },
     {
@@ -4034,26 +4037,6 @@
       "rank": 209
     },
     {
-      "builder": "C HERMAN CONSTRUCTION, LLC",
-      "aliases": [
-        "C HERMAN CONSTRUCTION, LLC"
-      ],
-      "permit_count": 2,
-      "valuation": 13168184.82,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 1,
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-07-13",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 6584092.41,
-      "rank": 210
-    },
-    {
       "builder": "DELTA DEVELOPMENT GROUP, LLC",
       "aliases": [
         "DELTA DEVELOPMENT GROUP, LLC"
@@ -4070,26 +4053,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 140000.0,
-      "rank": 211
-    },
-    {
-      "builder": "Dixon/Kirby & Company, Inc.",
-      "aliases": [
-        "Dixon/Kirby & Company, Inc."
-      ],
-      "permit_count": 2,
-      "valuation": 1874600.8,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-07-16",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 937300.4,
-      "rank": 212
+      "rank": 210
     },
     {
       "builder": "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)",
@@ -4108,26 +4072,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 289456.1,
-      "rank": 213
-    },
-    {
-      "builder": "DSW HOMES LLC (B) (LIC# 77881)",
-      "aliases": [
-        "DSW HOMES LLC (B) (LIC# 77881)"
-      ],
-      "permit_count": 2,
-      "valuation": 275945.58,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2026-04-23",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 137972.79,
-      "rank": 214
+      "rank": 211
     },
     {
       "builder": "EASTERN HOME AND PROPERTY LLC (LIC# 81476)",
@@ -4146,7 +4091,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 297783.0,
-      "rank": 215
+      "rank": 212
     },
     {
       "builder": "FOURTH ELM CONSTRUCTION, LLC",
@@ -4165,7 +4110,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 4753505.0,
-      "rank": 216
+      "rank": 213
     },
     {
       "builder": "H.J. MORRIS CONSTRUCTION, INC.",
@@ -4184,26 +4129,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 736295.6,
-      "rank": 217
-    },
-    {
-      "builder": "Haven Build, LLC AKA: Haven Design/Build Haven Bui",
-      "aliases": [
-        "Haven Build, LLC AKA: Haven Design/Build Haven Bui"
-      ],
-      "permit_count": 2,
-      "valuation": 336307.6,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 2
-      },
-      "last_issued_date": "2026-05-22",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 168153.8,
-      "rank": 218
+      "rank": 214
     },
     {
       "builder": "HHHUNT HOMES RALEIGH-DURHAM LLC (B) (LIC# 66021)",
@@ -4222,7 +4148,27 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 393625.01,
-      "rank": 219
+      "rank": 215
+    },
+    {
+      "builder": "Hicaps",
+      "aliases": [
+        "Hicaps"
+      ],
+      "permit_count": 2,
+      "valuation": 764435.9,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Commercial": 1,
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-19",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 382217.95,
+      "rank": 216
     },
     {
       "builder": "HUGH P LATHAM JR",
@@ -4241,46 +4187,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 202000.0,
-      "rank": 220
-    },
-    {
-      "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
-      "aliases": [
-        "IVEY CUSTOM BUILDERS LLC (LIC# 77240)"
-      ],
-      "permit_count": 2,
-      "valuation": 338369.72,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 2
-      },
-      "last_issued_date": "2025-12-03",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 169184.86,
-      "rank": 221
-    },
-    {
-      "builder": "J. D. Beam, Inc.",
-      "aliases": [
-        "J. D. Beam, Inc."
-      ],
-      "permit_count": 2,
-      "valuation": 10634085.2,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Commercial": 1,
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-28",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 5317042.6,
-      "rank": 222
+      "rank": 217
     },
     {
       "builder": "JACOBS REDEVELOPMENT LLC (B) (LIC# 88121)",
@@ -4299,7 +4206,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 256644.83,
-      "rank": 223
+      "rank": 218
     },
     {
       "builder": "KELLY C HODGES",
@@ -4318,7 +4225,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 4043022.37,
-      "rank": 224
+      "rank": 219
     },
     {
       "builder": "KONRADY & SON CONSTRUCTION LLC (LIC# 69050)",
@@ -4337,7 +4244,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 912539.46,
-      "rank": 225
+      "rank": 220
     },
     {
       "builder": "LANDMARK BUILDERS, INC",
@@ -4356,7 +4263,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 4093168.5,
-      "rank": 226
+      "rank": 221
     },
     {
       "builder": "LEGACY HOMES & CONST LLC",
@@ -4375,7 +4282,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 198500.0,
-      "rank": 227
+      "rank": 222
     },
     {
       "builder": "Leo Construction and Development LLC (GC) (LIC#108263)",
@@ -4395,7 +4302,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 275283.84,
-      "rank": 228
+      "rank": 223
     },
     {
       "builder": "LIBERTY COASTAL INC (GC) (LIC# 104875)",
@@ -4414,7 +4321,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 295025.75,
-      "rank": 229
+      "rank": 224
     },
     {
       "builder": "MCKINLEY BUILDING CORP (B) (LIC# 30896)",
@@ -4433,7 +4340,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 5176293.95,
-      "rank": 230
+      "rank": 225
     },
     {
       "builder": "NORTH STATE CUSTOM BUILDERS AKA NORTH STATE PARTNERS CONSTRUCTION LLC (LIC# 70046)",
@@ -4452,7 +4359,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 994429.79,
-      "rank": 231
+      "rank": 226
     },
     {
       "builder": "PANORAMA COMPANIES, LLC",
@@ -4471,7 +4378,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 232
+      "rank": 227
     },
     {
       "builder": "ROERS GENERAL CONTRACTING LLC",
@@ -4490,7 +4397,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 17582669.28,
-      "rank": 233
+      "rank": 228
     },
     {
       "builder": "SALVADOR SANCHEZ-MILIAN",
@@ -4509,26 +4416,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 234
+      "rank": 229
     },
     {
-      "builder": "SMITH DESIGNBUILD INC.",
+      "builder": "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)",
       "aliases": [
-        "SMITH DESIGNBUILD INC."
+        "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)"
       ],
       "permit_count": 2,
-      "valuation": 1421473.6,
+      "valuation": 2512470.48,
       "jurisdictions": [
-        "Raleigh"
+        "New Hanover County"
       ],
       "categories": {
-        "Single Family": 2
+        "Commercial": 2
       },
-      "last_issued_date": "2026-07-31",
+      "last_issued_date": "2026-08-26",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 710736.8,
-      "rank": 235
+      "average_valuation": 1256235.24,
+      "rank": 230
     },
     {
       "builder": "STIER CONSTRUCTION COMPANY INC",
@@ -4547,7 +4454,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 639626.85,
-      "rank": 236
+      "rank": 231
     },
     {
       "builder": "SWAN SONG PROPERTIES LLC (LIC# 75686)",
@@ -4566,7 +4473,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 216940.43,
-      "rank": 237
+      "rank": 232
+    },
+    {
+      "builder": "THE HASKELL COMPANY",
+      "aliases": [
+        "THE HASKELL COMPANY"
+      ],
+      "permit_count": 2,
+      "valuation": 9064000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Commercial": 2
+      },
+      "last_issued_date": "2026-08-27",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 4532000.0,
+      "rank": 233
     },
     {
       "builder": "URBAN BUILDING & DEVELOPMENT LLC (B) (LIC# 81731)",
@@ -4585,7 +4511,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 318040.88,
-      "rank": 238
+      "rank": 234
     },
     {
       "builder": "VENTURE CONSTRUCTION COMPANY (B) (LIC# 06934)",
@@ -4604,7 +4530,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 570318.58,
-      "rank": 239
+      "rank": 235
+    },
+    {
+      "builder": "W.M. Jordan Company, Inc.",
+      "aliases": [
+        "W.M. Jordan Company, Inc."
+      ],
+      "permit_count": 2,
+      "valuation": 60064242.74,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Multifamily": 2
+      },
+      "last_issued_date": "2026-08-25",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 30032121.37,
+      "rank": 236
     },
     {
       "builder": "W3 BUILT LLC (B) (LIC# 84763)",
@@ -4624,7 +4569,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 389433.99,
-      "rank": 240
+      "rank": 237
     },
     {
       "builder": "3 PILLARS HOMES, LLC",
@@ -4643,7 +4588,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 160000.0,
-      "rank": 241
+      "rank": 238
     },
     {
       "builder": "A SANCHEZ CONSTRUCTION LLC",
@@ -4662,7 +4607,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 130000.0,
-      "rank": 242
+      "rank": 239
     },
     {
       "builder": "AMERICA'S HOME PLACE",
@@ -4681,7 +4626,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 637024.0,
-      "rank": 243
+      "rank": 240
     },
     {
       "builder": "ANGE CONSTRUCTION COMPANY",
@@ -4700,45 +4645,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1198808.8,
-      "rank": 244
-    },
-    {
-      "builder": "ANNIS MANGRUM LLC  dba SUNDANCE SIGNATURE HOMES",
-      "aliases": [
-        "ANNIS MANGRUM LLC  dba SUNDANCE SIGNATURE HOMES"
-      ],
-      "permit_count": 1,
-      "valuation": 870587.6,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-06-02",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 870587.6,
-      "rank": 245
-    },
-    {
-      "builder": "Arcadia Construction Company",
-      "aliases": [
-        "Arcadia Construction Company"
-      ],
-      "permit_count": 1,
-      "valuation": 636515.2,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-21",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 636515.2,
-      "rank": 246
+      "rank": 241
     },
     {
       "builder": "ARCO Design/Build",
@@ -4757,7 +4664,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 10000.0,
-      "rank": 247
+      "rank": 242
     },
     {
       "builder": "ASI Signage",
@@ -4776,7 +4683,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 248
+      "rank": 243
     },
     {
       "builder": "ASJ WILSON CONSTRUCTION",
@@ -4795,7 +4702,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 432791.0,
-      "rank": 249
+      "rank": 244
     },
     {
       "builder": "ASL SIGNS",
@@ -4814,7 +4721,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 250
+      "rank": 245
     },
     {
       "builder": "ATLANTIC BUILDING COMPANY NC LLC (B) (LIC# 102235)",
@@ -4833,7 +4740,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 430903.03,
-      "rank": 251
+      "rank": 246
     },
     {
       "builder": "B E VAUGHAN & SON, INC",
@@ -4852,7 +4759,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 252
+      "rank": 247
+    },
+    {
+      "builder": "B Elliott Enterprise Inc",
+      "aliases": [
+        "B Elliott Enterprise Inc"
+      ],
+      "permit_count": 1,
+      "valuation": 943942.8,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-20",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 943942.8,
+      "rank": 248
+    },
+    {
+      "builder": "BAER CONSTRUCTION GROUP LLC (LIC# 107384)",
+      "aliases": [
+        "BAER CONSTRUCTION GROUP LLC (LIC# 107384)"
+      ],
+      "permit_count": 1,
+      "valuation": 506940.0,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Commercial": 1
+      },
+      "last_issued_date": "2026-08-19",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 506940.0,
+      "rank": 249
     },
     {
       "builder": "BARKER AND CANADY CUSTOM HOMES, INC",
@@ -4871,64 +4816,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 628873.58,
-      "rank": 253
-    },
-    {
-      "builder": "BENNETT CONSTRUCTION GROUP NC, LLC (LIC# 88138)",
-      "aliases": [
-        "BENNETT CONSTRUCTION GROUP NC, LLC (LIC# 88138)"
-      ],
-      "permit_count": 1,
-      "valuation": 286312.84,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-06-04",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 286312.84,
-      "rank": 254
-    },
-    {
-      "builder": "Blanton Building, Inc.",
-      "aliases": [
-        "Blanton Building, Inc."
-      ],
-      "permit_count": 1,
-      "valuation": 842725.89,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-05",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 842725.89,
-      "rank": 255
-    },
-    {
-      "builder": "BLUEWATER CONSTRUCTION LLC (LIC#49996)",
-      "aliases": [
-        "BLUEWATER CONSTRUCTION LLC (LIC#49996)"
-      ],
-      "permit_count": 1,
-      "valuation": 417158.82,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Commercial": 1
-      },
-      "last_issued_date": "2025-11-25",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 417158.82,
-      "rank": 256
+      "rank": 250
     },
     {
       "builder": "BOLENS HOME IMPROVEMENT",
@@ -4947,7 +4835,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 72000.0,
-      "rank": 257
+      "rank": 251
     },
     {
       "builder": "BOSTIC BUILDING CORPORATION (B) (LIC# 55725)",
@@ -4966,7 +4854,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 235910.31,
-      "rank": 258
+      "rank": 252
     },
     {
       "builder": "BRASFIELD & GORRIE, L.L.C.",
@@ -4985,7 +4873,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 308249031.38,
-      "rank": 259
+      "rank": 253
     },
     {
       "builder": "Bridges Construction, LLC",
@@ -5004,7 +4892,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 406630.4,
-      "rank": 260
+      "rank": 254
     },
     {
       "builder": "BTM CONSTRUCTION, LLC (LIC# 80317)",
@@ -5023,7 +4911,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 186610.68,
-      "rank": 261
+      "rank": 255
     },
     {
       "builder": "C Herman Construction",
@@ -5042,7 +4930,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 9766110.06,
-      "rank": 262
+      "rank": 256
     },
     {
       "builder": "C4 BUILDERS LLC (LIC# 73522)",
@@ -5061,7 +4949,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 470782.26,
-      "rank": 263
+      "rank": 257
     },
     {
       "builder": "CALDERON CONST & REMODEL INC",
@@ -5080,7 +4968,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 110000.0,
-      "rank": 264
+      "rank": 258
     },
     {
       "builder": "CAROLINA BUILDERS AND DESIGN",
@@ -5099,7 +4987,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 265
+      "rank": 259
     },
     {
       "builder": "CAROLINA MOUNTAINS TO COAST HOMES, LLC (LIC# 100273)",
@@ -5118,7 +5006,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 363736.42,
-      "rank": 266
+      "rank": 260
+    },
+    {
+      "builder": "Carolina Signs And Wonders",
+      "aliases": [
+        "Carolina Signs And Wonders"
+      ],
+      "permit_count": 1,
+      "valuation": 0.0,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-14",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 0.0,
+      "rank": 261
+    },
+    {
+      "builder": "CDI BUILDERS II, INC",
+      "aliases": [
+        "CDI BUILDERS II, INC"
+      ],
+      "permit_count": 1,
+      "valuation": 530000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-09-01",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 530000.0,
+      "rank": 262
     },
     {
       "builder": "Charles W. Hughes Construction, LLC",
@@ -5137,7 +5063,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 8438581.62,
-      "rank": 267
+      "rank": 263
     },
     {
       "builder": "CJM CONTRACTING (LIC# 106554)",
@@ -5156,26 +5082,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 206904.04,
-      "rank": 268
-    },
-    {
-      "builder": "Clancy & Theys Construction Company",
-      "aliases": [
-        "Clancy & Theys Construction Company"
-      ],
-      "permit_count": 1,
-      "valuation": 0.0,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-06-03",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 0.0,
-      "rank": 269
+      "rank": 264
     },
     {
       "builder": "CLANCY AND THEYS CONSTRUCTION Co.",
@@ -5194,7 +5101,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 11395049.3,
-      "rank": 270
+      "rank": 265
     },
     {
       "builder": "CLAYTON HOMES GREENSBORO",
@@ -5213,7 +5120,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 54157.0,
-      "rank": 271
+      "rank": 266
     },
     {
       "builder": "CLAYTON HOMES OF RALEIGH",
@@ -5232,7 +5139,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 351180.8,
-      "rank": 272
+      "rank": 267
     },
     {
       "builder": "CMC BUILDING INC (LIC# 52920)",
@@ -5251,7 +5158,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1378771.5,
-      "rank": 273
+      "rank": 268
     },
     {
       "builder": "COASTAL CYPRESS BUILDERS LLC  (GC) (LIC # 108542)",
@@ -5270,7 +5177,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 578360.76,
-      "rank": 274
+      "rank": 269
     },
     {
       "builder": "COOKE CONTRACTING, INC",
@@ -5289,7 +5196,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 750000.0,
-      "rank": 275
+      "rank": 270
     },
     {
       "builder": "Coral Construction Com LLC",
@@ -5308,7 +5215,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 8300.0,
-      "rank": 276
+      "rank": 271
     },
     {
       "builder": "CRISTAL BUILD LLC",
@@ -5327,7 +5234,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 277
+      "rank": 272
     },
     {
       "builder": "CROSSTOWER BUILDERS, LLC",
@@ -5346,7 +5253,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 110000.0,
-      "rank": 278
+      "rank": 273
     },
     {
       "builder": "DAE BUILDING INC (B) (LIC# 78264)",
@@ -5365,7 +5272,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1224840.96,
-      "rank": 279
+      "rank": 274
+    },
+    {
+      "builder": "Dixon/Kirby & Company, Inc.",
+      "aliases": [
+        "Dixon/Kirby & Company, Inc."
+      ],
+      "permit_count": 1,
+      "valuation": 759110.8,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-07-16",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 759110.8,
+      "rank": 275
+    },
+    {
+      "builder": "DONE RIGHT THE FIRST TIME CONTRACTORS",
+      "aliases": [
+        "DONE RIGHT THE FIRST TIME CONTRACTORS"
+      ],
+      "permit_count": 1,
+      "valuation": 0.0,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-20",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 0.0,
+      "rank": 276
     },
     {
       "builder": "DREES HOME",
@@ -5384,7 +5329,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 777449.6,
-      "rank": 280
+      "rank": 277
+    },
+    {
+      "builder": "DSW HOMES LLC (B) (LIC# 77881)",
+      "aliases": [
+        "DSW HOMES LLC (B) (LIC# 77881)"
+      ],
+      "permit_count": 1,
+      "valuation": 137531.63,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-04-23",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 137531.63,
+      "rank": 278
     },
     {
       "builder": "EASTERN ADU LLC (B) (LIC #104507)",
@@ -5403,7 +5367,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 162236.59,
-      "rank": 281
+      "rank": 279
     },
     {
       "builder": "EDWARD ALEXANDER REAVES",
@@ -5422,7 +5386,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 282
+      "rank": 280
     },
     {
       "builder": "ELITE QUALITY CONSTRUCTION INC",
@@ -5441,7 +5405,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 224840.0,
-      "rank": 283
+      "rank": 281
     },
     {
       "builder": "Essential Construction Maintenance Services, LLC",
@@ -5460,7 +5424,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 284
+      "rank": 282
     },
     {
       "builder": "EXETER BUILDING COMPANY",
@@ -5479,7 +5443,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1182202.8,
-      "rank": 285
+      "rank": 283
     },
     {
       "builder": "F2 CONSTRUCTION & DEV LLC",
@@ -5498,7 +5462,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 165000.0,
-      "rank": 286
+      "rank": 284
     },
     {
       "builder": "FIGURED SERVICES, LLC (LIC# 86065)",
@@ -5517,7 +5481,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 947170.52,
-      "rank": 287
+      "rank": 285
+    },
+    {
+      "builder": "FOGLEMAN & ASSOCIATES OF NC IN",
+      "aliases": [
+        "FOGLEMAN & ASSOCIATES OF NC IN"
+      ],
+      "permit_count": 1,
+      "valuation": 615000.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-28",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 615000.0,
+      "rank": 286
     },
     {
       "builder": "FORREST CONSTRUCTION UNLIMITED LLC ((GC) LIC# 109008)",
@@ -5536,7 +5519,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 357229.31,
-      "rank": 288
+      "rank": 287
     },
     {
       "builder": "FORTIFIED SOLUTIONS INC",
@@ -5555,45 +5538,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1646986.0,
-      "rank": 289
-    },
-    {
-      "builder": "GFD BUILDERS LLC",
-      "aliases": [
-        "GFD BUILDERS LLC"
-      ],
-      "permit_count": 1,
-      "valuation": 128800.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2025-11-13",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 128800.0,
-      "rank": 290
-    },
-    {
-      "builder": "GITTO ENTERPRISES",
-      "aliases": [
-        "GITTO ENTERPRISES"
-      ],
-      "permit_count": 1,
-      "valuation": 1388203.56,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-28",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 1388203.56,
-      "rank": 291
+      "rank": 288
     },
     {
       "builder": "GREGORY A GUNTHER",
@@ -5612,45 +5557,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 292
-    },
-    {
-      "builder": "GURU CONSTRUCTION, LLC",
-      "aliases": [
-        "GURU CONSTRUCTION, LLC"
-      ],
-      "permit_count": 1,
-      "valuation": 900000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Commercial": 1
-      },
-      "last_issued_date": "2025-11-26",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 900000.0,
-      "rank": 293
-    },
-    {
-      "builder": "HANK MORRIS - H.J. MORRIS CONSTR",
-      "aliases": [
-        "HANK MORRIS - H.J. MORRIS CONSTR"
-      ],
-      "permit_count": 1,
-      "valuation": 707560.0,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-28",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 707560.0,
-      "rank": 294
+      "rank": 289
     },
     {
       "builder": "HAPPINESS CONSTRUCTION SERVICES LLC (B) (LIC# 101641)",
@@ -5669,7 +5576,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 266791.51,
-      "rank": 295
+      "rank": 290
     },
     {
       "builder": "HAYES BARTON HOMES",
@@ -5688,7 +5595,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 833043.6,
-      "rank": 296
+      "rank": 291
     },
     {
       "builder": "HIGHLAND COMPANY OF EASTERN NORTH CAROLINA, LLC (LIC# 58057)",
@@ -5707,7 +5614,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 344215.09,
-      "rank": 297
+      "rank": 292
     },
     {
       "builder": "HKJ",
@@ -5726,7 +5633,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 3711461.9,
-      "rank": 298
+      "rank": 293
     },
     {
       "builder": "HKS CONSTRUCTION INC (LIC# 76976)",
@@ -5745,7 +5652,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 209109.84,
-      "rank": 299
+      "rank": 294
     },
     {
       "builder": "Holtsclaw Construction Company, LLC",
@@ -5764,7 +5671,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1115788.63,
-      "rank": 300
+      "rank": 295
     },
     {
       "builder": "Homes by Hatteras",
@@ -5783,64 +5690,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 499046.4,
-      "rank": 301
-    },
-    {
-      "builder": "HOMESTEAD BUILDING COMPANY",
-      "aliases": [
-        "HOMESTEAD BUILDING COMPANY"
-      ],
-      "permit_count": 1,
-      "valuation": 1029427.6,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-19",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 1029427.6,
-      "rank": 302
-    },
-    {
-      "builder": "HONEYCUTT CONSTRUCTION SERVICES INC (B) (LIC# 73372)",
-      "aliases": [
-        "HONEYCUTT CONSTRUCTION SERVICES INC (B) (LIC# 73372)"
-      ],
-      "permit_count": 1,
-      "valuation": 683920.0,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Commercial": 1
-      },
-      "last_issued_date": "2025-11-21",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 683920.0,
-      "rank": 303
-    },
-    {
-      "builder": "Hoss Builders, Inc",
-      "aliases": [
-        "Hoss Builders, Inc"
-      ],
-      "permit_count": 1,
-      "valuation": 723732.8,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-28",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 723732.8,
-      "rank": 304
+      "rank": 296
     },
     {
       "builder": "IA1 PROPERTIES LLC",
@@ -5859,7 +5709,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 150000.0,
-      "rank": 305
+      "rank": 297
     },
     {
       "builder": "INSEA MARINE LLC (B) (LIC# 105679)",
@@ -5878,7 +5728,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 999011.95,
-      "rank": 306
+      "rank": 298
     },
     {
       "builder": "JAMIE POLICZ, T/A (LIC# 63008)",
@@ -5897,7 +5747,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 542516.51,
-      "rank": 307
+      "rank": 299
     },
     {
       "builder": "JBC MOBILE TRANSPORT",
@@ -5916,7 +5766,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 6000.0,
-      "rank": 308
+      "rank": 300
     },
     {
       "builder": "JESSIE HOWIE T/A (B) (LIC# 51630)",
@@ -5935,7 +5785,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 149442.95,
-      "rank": 309
+      "rank": 301
     },
     {
       "builder": "JOHN CHARLES HYATT (B) (LIC # 68411)",
@@ -5954,26 +5804,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 622366.47,
-      "rank": 310
-    },
-    {
-      "builder": "JOHN HODGIN CONST CO, INC",
-      "aliases": [
-        "JOHN HODGIN CONST CO, INC"
-      ],
-      "permit_count": 1,
-      "valuation": 800000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2025-11-14",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 800000.0,
-      "rank": 311
+      "rank": 302
     },
     {
       "builder": "JW2 BUILDING COMPANY",
@@ -5992,7 +5823,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 787557.6,
-      "rank": 312
+      "rank": 303
+    },
+    {
+      "builder": "KBY GROUP INC",
+      "aliases": [
+        "KBY GROUP INC"
+      ],
+      "permit_count": 1,
+      "valuation": 131250.0,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-20",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 131250.0,
+      "rank": 304
+    },
+    {
+      "builder": "Kearey Builders, Inc.",
+      "aliases": [
+        "Kearey Builders, Inc."
+      ],
+      "permit_count": 1,
+      "valuation": 0.0,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-24",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 0.0,
+      "rank": 305
     },
     {
       "builder": "KENNETH RENARD CANION",
@@ -6011,7 +5880,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 145000.0,
-      "rank": 313
+      "rank": 306
     },
     {
       "builder": "KINGPOST DESIGN & CONSTRUCTION INC (LIC# 52564)",
@@ -6030,7 +5899,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 974632.73,
-      "rank": 314
+      "rank": 307
     },
     {
       "builder": "KOURY CONSTRUCTION SERVICES",
@@ -6049,7 +5918,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 35000.0,
-      "rank": 315
+      "rank": 308
     },
     {
       "builder": "L AND L OF RALEIGH INC",
@@ -6068,7 +5937,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 873331.2,
-      "rank": 316
+      "rank": 309
     },
     {
       "builder": "LAZZARI CONSTRUCTION INC",
@@ -6087,7 +5956,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 2963704.04,
-      "rank": 317
+      "rank": 310
     },
     {
       "builder": "LEGACY BUILDING GROUP, INC (L.104243)",
@@ -6106,7 +5975,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 158817.6,
-      "rank": 318
+      "rank": 311
     },
     {
       "builder": "LIONS CONSTRUCTION INC",
@@ -6125,7 +5994,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1301990.51,
-      "rank": 319
+      "rank": 312
     },
     {
       "builder": "LOGAN DEVELOPERS INC T/A LOGAN HOMES (B) (LIC# 34408)",
@@ -6144,7 +6013,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 509980.96,
-      "rank": 320
+      "rank": 313
     },
     {
       "builder": "LTB CONSTRUCTION LLC",
@@ -6163,7 +6032,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 560560.8,
-      "rank": 321
+      "rank": 314
     },
     {
       "builder": "LUGANO RESIDENTIAL LLC",
@@ -6182,26 +6051,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 322
+      "rank": 315
     },
     {
-      "builder": "Mangum Design-Build, Inc.",
+      "builder": "LYNNDALE, INC. ((GC) LIC # 11727)",
       "aliases": [
-        "Mangum Design-Build, Inc."
+        "LYNNDALE, INC. ((GC) LIC # 11727)"
       ],
       "permit_count": 1,
-      "valuation": 717812.4,
+      "valuation": 973632.0,
       "jurisdictions": [
-        "Raleigh"
+        "New Hanover County"
       ],
       "categories": {
-        "Single Family": 1
+        "Commercial": 1
       },
-      "last_issued_date": "2026-07-09",
+      "last_issued_date": "2026-08-25",
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
-      "average_valuation": 717812.4,
-      "rank": 323
+      "average_valuation": 973632.0,
+      "rank": 316
     },
     {
       "builder": "MAZZARONE CONSTRUCTION CO LLC (LIC# 85283)",
@@ -6220,7 +6089,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 183522.56,
-      "rank": 324
+      "rank": 317
     },
     {
       "builder": "MIDDLEBURG CONSTRUCTION LLC (B) (LIC# 81228)",
@@ -6239,7 +6108,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 71478.85,
-      "rank": 325
+      "rank": 318
     },
     {
       "builder": "MIDTOWN CUSTOM HOMES LLC",
@@ -6258,26 +6127,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1285737.6,
-      "rank": 326
-    },
-    {
-      "builder": "MILES E KATH (B) (LIC# 100796)",
-      "aliases": [
-        "MILES E KATH (B) (LIC# 100796)"
-      ],
-      "permit_count": 1,
-      "valuation": 248593.66,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2025-11-21",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 248593.66,
-      "rank": 327
+      "rank": 319
     },
     {
       "builder": "MINGLE CONTRACTING, INC",
@@ -6296,7 +6146,45 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 2300000.0,
-      "rank": 328
+      "rank": 320
+    },
+    {
+      "builder": "Murdock & Gannon Construction, Inc.",
+      "aliases": [
+        "Murdock & Gannon Construction, Inc."
+      ],
+      "permit_count": 1,
+      "valuation": 446773.6,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-25",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 446773.6,
+      "rank": 321
+    },
+    {
+      "builder": "NCDP LLC",
+      "aliases": [
+        "NCDP LLC"
+      ],
+      "permit_count": 1,
+      "valuation": 256975.7,
+      "jurisdictions": [
+        "New Hanover County"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-08-19",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 256975.7,
+      "rank": 322
     },
     {
       "builder": "NELLA CONSTRUCTORS INC",
@@ -6315,7 +6203,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 75872.94,
-      "rank": 329
+      "rank": 323
     },
     {
       "builder": "NextGen Custom Builders LLC",
@@ -6334,26 +6222,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 767919.2,
-      "rank": 330
-    },
-    {
-      "builder": "Norsouth Construction Company of Georgia, Inc.",
-      "aliases": [
-        "Norsouth Construction Company of Georgia, Inc."
-      ],
-      "permit_count": 1,
-      "valuation": 7040185.74,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Multifamily": 1
-      },
-      "last_issued_date": "2026-05-19",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 7040185.74,
-      "rank": 331
+      "rank": 324
     },
     {
       "builder": "PARAGON BUILDING GROUP",
@@ -6372,7 +6241,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 961270.8,
-      "rank": 332
+      "rank": 325
     },
     {
       "builder": "PETERSON BUILDERS FRAMING CONTRACTORS LLC (GC) (LIC # 83382)",
@@ -6391,7 +6260,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 353148.58,
-      "rank": 333
+      "rank": 326
     },
     {
       "builder": "PG BRADSHAW & CO",
@@ -6410,26 +6279,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 334
-    },
-    {
-      "builder": "PRAYLOR CONSTRUCTION CO",
-      "aliases": [
-        "PRAYLOR CONSTRUCTION CO"
-      ],
-      "permit_count": 1,
-      "valuation": 300000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2025-11-17",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 300000.0,
-      "rank": 335
+      "rank": 327
     },
     {
       "builder": "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)",
@@ -6448,7 +6298,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 412690.2,
-      "rank": 336
+      "rank": 328
     },
     {
       "builder": "Prewitt-Douglas Custom Homes",
@@ -6467,7 +6317,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 501645.6,
-      "rank": 337
+      "rank": 329
     },
     {
       "builder": "R. Stewart Homes, LLC",
@@ -6486,7 +6336,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1127764.0,
-      "rank": 338
+      "rank": 330
     },
     {
       "builder": "ROBUCK PARTNERS LLC",
@@ -6505,7 +6355,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 583087.2,
-      "rank": 339
+      "rank": 331
     },
     {
       "builder": "ROUTH CONSTRUCTION, CO",
@@ -6524,7 +6374,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 100500.0,
-      "rank": 340
+      "rank": 332
     },
     {
       "builder": "SALT ROCK BUILDERS LLC (B) (LIC# 60508)",
@@ -6543,7 +6393,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 461920.32,
-      "rank": 341
+      "rank": 333
     },
     {
       "builder": "SAMET CORPORATION",
@@ -6562,45 +6412,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 25605694.0,
-      "rank": 342
-    },
-    {
-      "builder": "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)",
-      "aliases": [
-        "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)"
-      ],
-      "permit_count": 1,
-      "valuation": 546928.11,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-06-11",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 546928.11,
-      "rank": 343
-    },
-    {
-      "builder": "schumacher homes",
-      "aliases": [
-        "schumacher homes"
-      ],
-      "permit_count": 1,
-      "valuation": 1208050.4,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-07-16",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 1208050.4,
-      "rank": 344
+      "rank": 334
     },
     {
       "builder": "SCHUMACHER HOMES OF NC",
@@ -6619,7 +6431,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 597117.0,
-      "rank": 345
+      "rank": 335
     },
     {
       "builder": "SIERRA STRUCTURES INC",
@@ -6638,7 +6450,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 15161.0,
-      "rank": 346
+      "rank": 336
+    },
+    {
+      "builder": "SMITH DESIGNBUILD INC.",
+      "aliases": [
+        "SMITH DESIGNBUILD INC."
+      ],
+      "permit_count": 1,
+      "valuation": 547853.6,
+      "jurisdictions": [
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 1
+      },
+      "last_issued_date": "2026-07-31",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 547853.6,
+      "rank": 337
     },
     {
       "builder": "SNYDER-HANKINS CUSTOM HOMES",
@@ -6657,7 +6488,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1039968.8,
-      "rank": 347
+      "rank": 338
     },
     {
       "builder": "SOSA DEVELOPMENTS LLC",
@@ -6676,7 +6507,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 220000.0,
-      "rank": 348
+      "rank": 339
     },
     {
       "builder": "STEWART BUILDING COMPANY LLC",
@@ -6695,7 +6526,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 186610.68,
-      "rank": 349
+      "rank": 340
     },
     {
       "builder": "STONEWOOD HOMES",
@@ -6714,7 +6545,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 950000.0,
-      "rank": 350
+      "rank": 341
     },
     {
       "builder": "STRONGLAST BUILDERS LLC (LIC# 103610)",
@@ -6733,45 +6564,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 789124.95,
-      "rank": 351
-    },
-    {
-      "builder": "TBD CONTRACTOR \u2013 DO NOT CHANGE THIS NAME!!",
-      "aliases": [
-        "TBD CONTRACTOR \u2013 DO NOT CHANGE THIS NAME!!"
-      ],
-      "permit_count": 1,
-      "valuation": 5125315.3,
-      "jurisdictions": [
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-05-27",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 5125315.3,
-      "rank": 352
-    },
-    {
-      "builder": "TEEITUP VENTURES LLC T/A LIBERTY HOMES",
-      "aliases": [
-        "TEEITUP VENTURES LLC T/A LIBERTY HOMES"
-      ],
-      "permit_count": 1,
-      "valuation": 557846.82,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2025-11-13",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 557846.82,
-      "rank": 353
+      "rank": 342
     },
     {
       "builder": "THE CATAMOUNT GROUP LLC (LIC# 103860)",
@@ -6790,7 +6583,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 343140.0,
-      "rank": 354
+      "rank": 343
     },
     {
       "builder": "THE CHRISTMAN COMPANY",
@@ -6809,7 +6602,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 68270181.0,
-      "rank": 355
+      "rank": 344
     },
     {
       "builder": "THOMAS HOBSON BUILDER, INC",
@@ -6828,7 +6621,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 356
+      "rank": 345
     },
     {
       "builder": "THOMAS JAMES CONSTRUCTION",
@@ -6847,7 +6640,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 385000.0,
-      "rank": 357
+      "rank": 346
     },
     {
       "builder": "TIDAL WAVE HOMES LLC (B) (LIC # 79581)",
@@ -6866,7 +6659,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 235665.0,
-      "rank": 358
+      "rank": 347
     },
     {
       "builder": "TOO CONSTRUCTION COMPANY INC (B) (LIC# 83867)",
@@ -6885,7 +6678,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 567111.18,
-      "rank": 359
+      "rank": 348
     },
     {
       "builder": "TURNER-DUNN CONSTRUCTION, LLC ((GC) LIC# 102411)",
@@ -6904,7 +6697,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 110069.42,
-      "rank": 360
+      "rank": 349
     },
     {
       "builder": "UNIQUE HOMES/BUILDER DESIGNER INC (B) (LIC# 51627)",
@@ -6923,7 +6716,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 440718.84,
-      "rank": 361
+      "rank": 350
     },
     {
       "builder": "Upton & Co., Inc.",
@@ -6942,7 +6735,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 743948.8,
-      "rank": 362
+      "rank": 351
     },
     {
       "builder": "UTILITY PARTNERS OF AMERICA LLC T/A (B) (LIC# 70752)",
@@ -6961,7 +6754,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 16000.0,
-      "rank": 363
+      "rank": 352
     },
     {
       "builder": "VILERRA HOMES, LLC (LIC# 105621)",
@@ -6980,26 +6773,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 240211.62,
-      "rank": 364
-    },
-    {
-      "builder": "VRL BUILDERS GROUP LLC (B) (LIC# 83014)",
-      "aliases": [
-        "VRL BUILDERS GROUP LLC (B) (LIC# 83014)"
-      ],
-      "permit_count": 1,
-      "valuation": 609462.54,
-      "jurisdictions": [
-        "New Hanover County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2025-11-25",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 609462.54,
-      "rank": 365
+      "rank": 353
     },
     {
       "builder": "W. H. Bass, Inc.",
@@ -7018,7 +6792,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 456019.2,
-      "rank": 366
+      "rank": 354
     },
     {
       "builder": "WALLICK CONSTRUCTION LLC (GC) (LIC #88330)",
@@ -7037,7 +6811,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 5528805.64,
-      "rank": 367
+      "rank": 355
     },
     {
       "builder": "WD CUSTOM HOMES",
@@ -7056,26 +6830,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 150000.0,
-      "rank": 368
-    },
-    {
-      "builder": "WENCO HOMES, INC",
-      "aliases": [
-        "WENCO HOMES, INC"
-      ],
-      "permit_count": 1,
-      "valuation": 830000.0,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-02-06",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 830000.0,
-      "rank": 369
+      "rank": 356
     },
     {
       "builder": "WILKS BUILDERS INC",
@@ -7094,7 +6849,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 969646.0,
-      "rank": 370
+      "rank": 357
     },
     {
       "builder": "WILLIAM BRADLEY HAMILTON, T/A (LIC 81155)",
@@ -7113,7 +6868,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 477224.83,
-      "rank": 371
+      "rank": 358
     },
     {
       "builder": "Williams Realty & Building Company",
@@ -7132,7 +6887,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 485812.08,
-      "rank": 372
+      "rank": 359
     },
     {
       "builder": "WILMINGTON BUILDING COMPANY LLC (LIC# 100834)",
@@ -7151,7 +6906,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 333737.54,
-      "rank": 373
+      "rank": 360
     },
     {
       "builder": "WILSON-COVINGTON CONSTRUCTION",
@@ -7170,7 +6925,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 374
+      "rank": 361
     },
     {
       "builder": "Woodard Builders of the Triangle, LLC",
@@ -7189,7 +6944,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 684889.2,
-      "rank": 375
+      "rank": 362
     },
     {
       "builder": "WXZ CONSTRUCTION/SE, LLC (LIC# 68602)",
@@ -7208,7 +6963,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 15311.7,
-      "rank": 376
+      "rank": 363
     },
     {
       "builder": "WYNNEFIELD PROPERTIES, INC",
@@ -7227,7 +6982,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 0.0,
-      "rank": 377
+      "rank": 364
     }
   ]
 }
