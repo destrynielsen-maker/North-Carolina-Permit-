@@ -22,23 +22,24 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
 </style>
 </head>
 <body>
-<header><a href="./">← Construction opportunities</a><h1>Planning and subdivisions</h1></header>
+<header><a href="./">← Construction opportunities</a><h1>Planning and project activity</h1></header>
 <main>
-<section aria-label="Official planning records">
-<p>Browse Cary applications and plan approvals, Chatham County subdivision entries, and Fayetteville weekly building reports. Fayetteville reports show a reporting period. Check the issuing agency for each permit’s issue date and status.</p>
-<p class="muted" id="health" role="status">Loading official planning records…</p>
+<section aria-label="Official project activity">
+<p>Browse plan applications, approvals, subdivision records, Fayetteville weekly reports, and Apex residential occupancy certificates. Issued building permits are listed on the construction opportunities dashboard.</p>
+<p class="muted" id="health" role="status">Loading official records…</p>
 <div class="controls">
 <label for="stage">Record type</label>
 <select id="stage">
- <option value="">All planning records</option>
+ <option value="">All record types</option>
  <option value="planning_application">Planning applications in review</option>
  <option value="approved_subdivision">Approved subdivision plans</option>
  <option value="approved_development_plan">Other approved development plans</option>
  <option value="building_permit_application">Building permit applications</option>
  <option value="recorded_subdivision">Recorded subdivision GIS entries</option>
  <option value="building_report_entry">Fayetteville building reports</option>
+ <option value="occupancy_certificate">Residential occupancy certificates</option>
 </select>
-<input id="search" type="search" aria-label="Search planning records" placeholder="Search project, address or case number">
+<input id="search" type="search" aria-label="Search project activity" placeholder="Search project, address or case number">
 </div>
 <div class="scroller">
 <table><thead><tr><th>Project / application</th><th>Stage</th><th>Key dates</th><th>Reported scope</th><th>Government evidence</th></tr></thead>
@@ -56,7 +57,8 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   approved_development_plan:"Approved development plan",
   building_permit_application:"Building permit application",
   recorded_subdivision:"Recorded subdivision GIS entry",
-  building_report_entry:"Weekly building report entry"
+  building_report_entry:"Weekly building report entry",
+  occupancy_certificate:"Residential occupancy certificate"
  };
  let all=[];
  function line(parent,value,style){
@@ -68,7 +70,10 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
  function link(parent,url,label){
   if(!url)return;
   const target=new URL(url);
-  if(target.protocol!=="https:"||!["data.carync.gov","carync.box.com","gisservices.chathamcountync.gov","www.fayettevillenc.gov"].includes(target.hostname))return;
+  if(target.protocol!=="https:"||target.username||target.password)return;
+  const apexLayer=target.hostname==="services1.arcgis.com"&&/^\/nry3yyvaEfskMEXA\/arcgis\/rest\/services\/(?:Development|CO_Layer_FY2122)\/FeatureServer\/0\/query$/.test(target.pathname);
+  const apexDocument=target.hostname==="www.apexnc.org"&&/^\/DocumentCenter\/View\/\d+(?:\/[A-Za-z0-9_-]+)?$/.test(target.pathname);
+  if(!apexLayer&&!apexDocument&&!["data.carync.gov","carync.box.com","gisservices.chathamcountync.gov","www.fayettevillenc.gov"].includes(target.hostname))return;
   const a=document.createElement("a");a.href=target.href;a.textContent=label;
   a.target="_blank";a.rel="noopener noreferrer";
   const row=document.createElement("div");row.appendChild(a);parent.appendChild(row);
@@ -89,6 +94,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    if(record.action_date)line(dates,"Plan action "+record.action_date);
    if(record.reported_first_issuance_date)line(dates,"Application's first issuance "+record.reported_first_issuance_date);
    if(record.report_period_end)line(dates,"Report period "+record.report_period_start+" to "+record.report_period_end);
+   if(record.certificate_date)line(dates,"Certificate issued "+record.certificate_date);
    const scope=row.insertCell();
    if(record.dwellings_reported)line(scope,record.dwellings_reported+" dwellings listed in county GIS");
    if(record.planned_lots)line(scope,record.planned_lots+" proposed lots");
@@ -96,6 +102,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    if(record.planned_square_feet)line(scope,record.planned_square_feet.toLocaleString()+" sq ft in the application");
    if(record.reported_lot)line(scope,"Reported lot "+record.reported_lot);
    if(record.reported_units)line(scope,record.reported_units+" reported units");
+   if(record.certified_units)line(scope,record.certified_units+" units on the certificate");
    if(record.reported_square_feet)line(scope,record.reported_square_feet.toLocaleString()+" sq ft reported");
    if(record.contractor)line(scope,(record.contractor_role||"Listed general contractor")+" · "+record.contractor);
    if(record.valuation)line(scope,"Reported cost "+record.valuation.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}));
@@ -103,7 +110,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    const evidence=row.insertCell();link(evidence,record.source_record_url,"Official "+record.jurisdiction+" record");
    link(evidence,record.official_action_url,"Town action document");
   });
-  el("count").textContent=records.length?records.length+" matching records":"No matching planning records.";
+  el("count").textContent=records.length?records.length+" matching records":"No matching records.";
  }
  el("stage").addEventListener("input",render);el("search").addEventListener("input",render);
  fetch("data/planning.json",{cache:"no-cache"}).then(response=>{
@@ -115,9 +122,10 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   el("health").textContent=Object.entries(statuses).map(([area,status])=>
    area+" · "+(status.last_success_utc?"Checked "+status.last_success_utc.slice(0,10):"Awaiting a usable scan")+
     (status.latest_report_period_end?" · Reports shown through "+status.latest_report_period_end:"")+
+    (status.latest_certificate_date?" · Latest certificate "+status.latest_certificate_date:"")+
     (status.state==="collected"?"":" · Latest check failed")).join(" | ");
   render();
- }).catch(()=>{el("health").textContent="Planning data is currently unavailable.";});
+ }).catch(()=>{el("health").textContent="Project activity data is currently unavailable.";});
 })();
 </script>
 </body>

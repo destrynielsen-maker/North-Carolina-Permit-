@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlencode, urlsplit
 
 from collect import OUT, get, issue_date, optional_number
+from apex_activity import collect_apex
 from fayetteville_reports import collect_fayetteville
 
 CATALOG = 'https://data.carync.gov/api/explore/v2.1/catalog/datasets/'
@@ -184,7 +185,7 @@ def main():
     output = []
     for jurisdiction, interval, collector in [
         ('Cary', 22, collect_cary), ('Chatham County', 7 * 24, collect_chatham),
-        ('Fayetteville', 46, collect_fayetteville),
+        ('Fayetteville', 46, collect_fayetteville), ('Apex', 22, collect_apex),
     ]:
         prior = previous_sources.get(jurisdiction, {})
         status = {key: prior[key] for key in ('state', 'last_attempt_utc', 'last_success_utc', 'detail') if key in prior}
@@ -205,11 +206,14 @@ def main():
         period_ends = [record['report_period_end'] for record in records if record.get('report_period_end')]
         if period_ends:
             status['latest_report_period_end'] = max(period_ends)
+        certificate_dates = [record['certificate_date'] for record in records if record.get('certificate_date')]
+        if certificate_dates:
+            status['latest_certificate_date'] = max(certificate_dates)
         statuses[jurisdiction] = dict(status, record_count=len(records))
         output.extend(records)
     output.sort(key=lambda record: (
         record.get('action_date') or record.get('application_date') or record.get('report_period_end')
-        or record['original_development_date'],
+        or record.get('certificate_date') or record['original_development_date'],
         record['id']), reverse=True)
     report = {
         'state': 'collected' if all(status['state'] == 'collected' for status in statuses.values()) else 'partial',
