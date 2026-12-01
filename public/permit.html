@@ -79,7 +79,7 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
     <div><div class="f-label">Construction type</div><div id="workclass" class="f-value"></div></div>
     <div><div class="f-label">Permit type</div><div id="permittype" class="f-value"></div></div>
     <div><div class="f-label">Housing units</div><div id="units" class="f-value"></div></div>
-    <div><div class="f-label">Total square footage</div><div id="sqft" class="f-value"></div></div>
+    <div><div class="f-label" id="sqftbasis">Total square footage</div><div id="sqft" class="f-value"></div></div>
     <div><div class="f-label">Heated square footage</div><div id="heated_sqft" class="f-value"></div></div>
     <div><div class="f-label">Unheated square footage</div><div id="unheated_sqft" class="f-value"></div></div>
     <div><div class="f-label">Subdivision</div><div id="subdivision" class="f-value"></div></div>
@@ -159,7 +159,7 @@ function trusted(url,kind){
  try{
   var u=new URL(String(url||""));
   if(u.protocol!=="https:"||u.username||u.password)return "";
-  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov"];
+  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com"];
   if(kind==="gis"&&gis.includes(u.hostname))return u.href;
   if(kind==="report"&&u.hostname==="www.durhamnc.gov"&&/^\/Archive\/ViewFile\/Item\/\d+$/i.test(u.pathname))return u.href;
   if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;
@@ -191,7 +191,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  var p=records.find(function(record){return record.id===id;});
  if(!p)throw Error("No such permit");
  document.title=(p.permit_number||"Permit")+" | North Carolina Construction Intelligence";
- text("crumb",p.permit_number);text("jurisdiction",p.jurisdiction+(p.issuing_area?" · "+p.issuing_area:""));
+ text("crumb",p.permit_reference||p.permit_number);text("jurisdiction",p.jurisdiction+(p.issuing_area?" · "+p.issuing_area:""));
  var historic=p.collection_mode==="historic_snapshot";
  if(historic){
   var asOf=String(p.snapshot_as_of_utc||"2026-11-12").slice(0,10);
@@ -212,7 +212,8 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  text("projectname",p.project_name);text("projectnumber",p.project_number);
  text("projectcontact",p.project_contact);text("workclass",p.work_class);
  text("permittype",p.permit_type);text("units",qty(p.housing_units));
- text("sqft",qty(p.square_feet));text("stories",qty(p.stories));
+ text("sqft",qty(p.square_feet));
+ if(p.square_feet_basis)text("sqftbasis",p.square_feet_basis);text("stories",qty(p.stories));
  text("heated_sqft",qty(p.heated_square_feet));text("unheated_sqft",qty(p.unheated_square_feet));
  text("subdivision",p.subdivision);text("lot",p.lot);text("projectphase",p.project_phase);
  text("application",p.application_date);text("inspection",p.last_inspection_date);text("completion",p.completion_date);

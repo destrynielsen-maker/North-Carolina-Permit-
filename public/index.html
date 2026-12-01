@@ -154,7 +154,7 @@ function filtered(){
    &&(!days||Math.floor((now-Date.parse(p.issued_date+"T00:00:00Z"))/86400000)<=days)
    &&[p.address,p.contractor,p.contractor_dba,p.contractor_license,
       p.contractor_phone,p.contractor_email,p.project_name,p.project_number,
-      p.description,p.permit_number,p.jurisdiction].join(" ").toLowerCase().includes(q);
+      p.description,p.permit_reference,p.permit_number,p.jurisdiction].join(" ").toLowerCase().includes(q);
  }).sort(function(a,b){return (((a[order]>b[order])?1:(a[order]<b[order])?-1:0)*dir)||b.issued_date.localeCompare(a.issued_date)||a.id.localeCompare(b.id)});
 }
 function render(){
@@ -197,7 +197,7 @@ function render(){
   }
   textCell(tr,money(p.valuation));
   var cell=document.createElement("td"),a=document.createElement("a");
-  a.textContent=p.permit_number;a.href=detailUrl(p);a.title="View sales-friendly permit details";
+  a.textContent=p.permit_reference||p.permit_number;a.href=detailUrl(p);a.title="View sales-friendly permit details";
   cell.appendChild(a);tr.appendChild(cell);
   var sourceCell=document.createElement("td"),sourceLink=document.createElement("a");
   var isHistoric=p.collection_mode==="historic_snapshot";
@@ -215,7 +215,7 @@ function render(){
  });
 }
 function exportCsv(){
- var cols=["issued_date","application_date","last_inspection_date","completion_date","record_stage","purchasing_stage","score","category","jurisdiction","address","contractor","contractor_role","valuation","valuation_basis","permit_number","description","project_name","project_number","subdivision","lot","project_phase","parcel_number","square_feet","housing_units","stories","heated_square_feet","unheated_square_feet","contractor_phone","contractor_email","contractor_license","collection_mode","snapshot_as_of_utc","first_seen_utc","last_seen_utc","lead_verification_status","record_verification_url","issuing_area","source_report_url","sales_detail_url","official_source_navigation_url","permit_detail_url","source_record_url","source_url"];
+ var cols=["issued_date","application_date","last_inspection_date","completion_date","record_stage","purchasing_stage","score","category","jurisdiction","address","contractor","contractor_role","valuation","valuation_basis","permit_number","description","project_name","project_number","subdivision","lot","project_phase","parcel_number","square_feet","square_feet_basis","housing_units","stories","heated_square_feet","unheated_square_feet","contractor_phone","contractor_email","contractor_license","collection_mode","snapshot_as_of_utc","first_seen_utc","last_seen_utc","lead_verification_status","record_verification_url","issuing_area","source_report_url","sales_detail_url","official_source_navigation_url","permit_detail_url","source_record_url","source_url"];
  // Government-supplied text may be interpreted as a formula by Excel or Sheets.
  // Prefix dangerous leading formula operators, including after whitespace.
  function quote(x){
@@ -405,6 +405,7 @@ Promise.all([
    var timeline=document.createElement("div");
    timeline.textContent="Last usable scan "+(s.last_success_utc||"unavailable")+
     " · Latest source issuance "+(s.scan_newest_raw_issue_date||s.newest_raw_issue_date||"unavailable")+
+    (s.report_mode==="downloaded_reports"?" · Downloaded report index with live GIS check":"")+
     (s.upstream_data_edit_date?" · Source data edited "+s.upstream_data_edit_date:"")+
     (typeof s.new_permits==="number"?" · "+s.new_permits+" first seen in this scan":"")+
     (s.initial_backfill_count?" · "+s.initial_backfill_count+" loaded in initial backfill":"")+

@@ -10,11 +10,12 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | New Hanover County | Collector configured | Published issue-date/work-class schema; GIS monthly refresh |
 | Mecklenburg County / Charlotte | **Historical snapshot only — live API polling disabled** | 701 preserved records as of Nov 12, 2026; County commercial open-data policy requires locally hosted downloads |
 | Greensboro | Collecting | 879 screened candidates from the November 12 refresh |
-| Wake County | Paused | Need to validate schema and Raleigh overlap |
+| Wake County | Paused | Legacy GIS endpoint is unavailable. Issuer and Raleigh overlap require confirmation |
 | Durham City and County | Monthly reports plus GIS | Issued-building reports joined to the current Durham GIS by date and permit number |
 | Fayetteville | Source under review | City GIS has initiation and receipt dates |
+| Brunswick County | Official active-building permits | County-issued residential scope. The published name is not a verified GC field |
 
-**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, Greensboro, and Durham City and County. Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
+**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, Greensboro, Durham City and County, and Brunswick County. Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
 
 ## Local development
 
@@ -37,6 +38,8 @@ Every successful refresh writes `public/data/diagnostics.json`, aggregated work 
 Source health reports the last attempt, last usable scan, most recent source issuance, and counts of first-seen records. A successful HTTP request does not refresh a source's issuance date. Records missing from a scan, retained after a failure, or held in the Mecklenburg snapshot remain accessible through their permit links and historical filters. They stay out of the current opportunities and feeds.
 
 The recent feeds use official issue dates and link to the sales detail page. Each item retains an official source reference. Top Opportunities ranks recently issued projects by recency, source-reported construction progress, project size or valuation, and listed contractor information. Completed and closed permits and records with a final inspection have their own filter. The purchasing-stage indicators describe the evidence available for outreach timing.
+
+The Durham City-County collector uses published reports for site and contractor and checks agency GIS for issue date, status and building cost. If the reports are inaccessible from Actions, collection falls back to the [downloaded report index](sources/durham-report-index.json). Refresh the index with `python src/durham_reports.py` from an environment with ordinary access when Durham publishes new reports. Source health reports the latest report issuance date.
 
 The [December 1 official-record spot checks](public/data/record_verifications.json) cover four permits each for Raleigh, Greensboro, and New Hanover County. The check compares permit number, issue date, construction classification, contractor field, address, issuing-agency status, and valuation. A spot-check status applies only to the labeled record fields. It does not certify a contractor license or establish purchase commitments.
 
@@ -63,7 +66,7 @@ The new `src/validate_chunk10.py` reads a bounded sample of Wake issued new-dwel
 
 Wake's GIS permit links reference an older EnerGov host, while current county instructions use `https://wakecountync-energovpub.tylerhost.net/apps/selfservice`. The project **does not** rewrite old permit-specific URLs without independently verifying the corresponding record. The dashboard now links to the current official public search.
 
-Brunswick's mapped source exposes `SubContractor`, not a confirmed prime/general contractor. Do not add those names to builder rankings. The dashboard now links to the official Brunswick portal and new-home permit reports for manual research.
+Brunswick's mapped source exposes `SubContractor`, not a confirmed prime/general contractor. Do not add those names to builder rankings. The dashboard links to the official Brunswick portal and new-home permit reports for manual research.
 
 The [Chunk 12 validation report](docs/CHUNK_12_VALIDATION.md) describes the safeguards. A read-only `public/data/chunk12_validation.json` report will summarize Wake URL shapes (without permit IDs) and Brunswick GIS field evidence after a successful workflow refresh.
 
@@ -71,7 +74,7 @@ The [Chunk 12 validation report](docs/CHUNK_12_VALIDATION.md) describes the safe
 
 The dashboard includes a separate **County research queue — NOT published leads** table. It shows a bounded set of Wake and Brunswick candidate permit numbers with government GIS exact-permit queries plus the current official public search sites. It does not convert older Wake links into unverified new portal deep links or assign Brunswick subcontractors as primary homebuilders.
 
-The queue is created in `public/data/chunk13_review_queue.json` by `src/review_chunk13.py` when the workflow runs successfully. All rows have `included_in_sales_leads=false` and require separate manual issuer, date and prime-builder verification. The production dashboard and RSS draw current permits from the enabled sources. See [Chunk 13 notes](docs/CHUNK_13_VALIDATION.md).
+The queue is created in `public/data/chunk13_review_queue.json` by `src/review_chunk13.py` when the workflow runs successfully. All rows have `included_in_sales_leads=false` and require separate manual issuer, date and prime-builder verification. The production dashboard and RSS draw current permits from the enabled sources. The separate Brunswick residential collector excludes projects held in the issue-backed review queue. See [Chunk 13 notes](docs/CHUNK_13_VALIDATION.md).
 
 ## Chunk 15 — manual verification issue drafts
 

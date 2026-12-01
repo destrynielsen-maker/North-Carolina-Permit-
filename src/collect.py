@@ -92,9 +92,18 @@ SOURCES = [
         'reason': 'City GIS exposes initiation and receipt dates. An official permit issuance date is needed.',
     },
     {
-        'id': 'brunswick', 'name': 'Brunswick County', 'enabled': False,
-        'url': 'https://brunswickcountync.gov/195/Permit-Reports',
-        'reason': 'Monthly issuance archive available. Current status and contractor attribution are under review.',
+        'id': 'brunswick', 'name': 'Brunswick County', 'enabled': True,
+        'url': 'https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0',
+        'date': 'DateIssued', 'text_issue_date': True, 'number': 'PermitNumber', 'status': 'PermitStatus',
+        'type_fields': ['ProjectType', 'PermitType'], 'work_fields': ['ProjectCategory'],
+        'description_fields': ['Description'], 'contractor': None,
+        'valuation': 'EstimatedRetailValue', 'address_fields': ['ParcelAddress'],
+        'units': None, 'days': 120, 'freshness_days': 22, 'check_interval_hours': 22,
+        'filter': ("Jurisdiction = 'BRUNSWICK COUNTY' AND PemitProjectStatus = 'Current' "
+                   "AND PermitStatus = 'Active' AND ProjectType = 'Residential' "
+                   "AND PermitType IN ('NEW HOME','TOWNHOME','RESIDENTIAL MODULAR')"),
+        'qualified_release_basis': 'county_issued_residential',
+        'validation': 'County-issued residential new construction screened from official active permit data; GC unavailable',
     },
     {
         'id': 'wake', 'name': 'Wake County', 'enabled': False,
@@ -295,8 +304,9 @@ def manual_qa_samples(permits, sources, failed=(), per_source=6):
                 seen.add(p['id'])
         for p in picked[:per_source]:
             permit_number = str(p['permit_number']).replace("'", "''")
-            where = f"{source['number']} = '{permit_number}'"
-            query_url = (source['url'] + '/query?' + urllib.parse.urlencode({
+            literal = permit_number if source['id'] == 'greensboro' and permit_number.isdigit() else f"'{permit_number}'"
+            where = f"{source['number']} = {literal}"
+            query_url = (p.get('source_record_url') or source['url'] + '/query?' + urllib.parse.urlencode({
                 'f':'json', 'where':where, 'outFields':'*', 'returnGeometry':'false'
             }))
             queue.append({
@@ -402,7 +412,21 @@ def opportunity(record, today):
 def normalize(a, source, today=None):
     today = today or dt.datetime.now(dt.timezone.utc).date()
     number = str(value(a, source['number']) or '').strip()
-    issued = issue_date(value(a, source['date']))
+    date_value = value(a, source['date'])
+    if source.get('text_issue_date') and not re.fullmatch(
+            r'\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}(?:\.\d+)?', str(date_value)):
+        return None
+    issued = issue_date(date_value)
+    is_brunswick = source['id'] == 'brunswick'
+    native_number = number
+    project_number = ''
+    if is_brunswick:
+        project_number = source_contact(a, 'ProjectNumber')
+        if (not re.fullmatch(r'[0-9]{4,12}', project_number)
+                or not re.fullmatch(r'[0-9]{1,8}', number)
+                or project_number in source.get('held_projects', ())):
+            return None
+        native_number = f'{project_number}-{number}'
     if not number or issued is None or not (0 <= (today - issued).days <= DAYS_TO_KEEP):
         return None
     status = str(value(a, source['status']) or '').strip()
@@ -432,7 +456,7 @@ def normalize(a, source, today=None):
     is_mecklenburg = source.get('id') == 'mecklenburg'
     is_greensboro = source.get('id') == 'greensboro'
     record = {
-        'id': source['id'] + ':' + number, 'jurisdiction': source['name'],
+        'id': source['id'] + ':' + native_number, 'jurisdiction': source['name'],
         'permit_number': number, 'issued_date': issued.isoformat(), 'category': kind,
         'address': address, 'contractor': contractor, 'description': description,
         'status': status.strip(), 'valuation': amount, 'source_url': source['url'],
@@ -446,7 +470,10 @@ def normalize(a, source, today=None):
         'permit_detail_url': public_permit_detail_url(source, number),
         'source_record_url': a.get('record_evidence') or public_record_query_url(source, a),
         'source_report_url': a.get('report_url', ''),
-        'valuation_basis': 'GIS building cost' if source['id'] == 'durham' and amount else '',
+        'valuation_basis': (
+            'GIS building cost' if source['id'] == 'durham' and amount else
+            'County estimated retail value' if is_brunswick and amount else ''
+        ),
         'issuing_area': a.get('report_area', ''),
         'report_status_only': bool(report_status_only),
         'project_name': (
@@ -457,12 +484,14 @@ def normalize(a, source, today=None):
             else ''
         ),
         'project_contact': source_contact(a, 'PROJECT_CONTACT') if is_new_hanover else '',
-        'project_number': source_contact(a, 'projnum') if is_mecklenburg else '',
+        'project_number': source_contact(a, 'projnum') if is_mecklenburg else project_number,
+        'permit_reference': f'{project_number} / {number}' if is_brunswick else number,
         'subdivision': source_contact(a, 'subdiv') if is_mecklenburg else '',
         'lot': source_contact(a, 'corlotid') if is_raleigh else '',
         'parcel_number': (
             source_contact(a, 'parcelnum') if is_mecklenburg
             else source_contact(a, 'PID') if is_new_hanover
+            else source_contact(a, 'ParcelID') if is_brunswick
             else a.get('report_parcel', '')
         ),
         'tax_jurisdiction': source_contact(a, 'taxjuris') if is_mecklenburg else '',
@@ -490,6 +519,16 @@ def normalize(a, source, today=None):
             'contractoraddress1', 'contractorcity', 'contractorstate', 'contractorzip'
         ])[:260] if is_raleigh else '',
     }
+    if is_brunswick:
+        record['source_record_url'] = source['url'] + '/query?' + urllib.parse.urlencode({
+            'f': 'pjson', 'where': f"ProjectNumber = '{project_number}' AND PermitNumber = '{number}'",
+            'outFields': '*', 'returnGeometry': 'false',
+        })
+        under_roof = re.search(r'Sq\. Ft\. Under Roof:\s*([0-9,]+)', description, re.I)
+        stories = re.search(r'Stories:\s*([0-9]+)', description, re.I)
+        record['square_feet'] = optional_number(under_roof[1].replace(',', '')) if under_roof else None
+        record['square_feet_basis'] = 'Area under roof reported in permit description' if under_roof else ''
+        record['stories'] = optional_number(stories[1]) if stories else None
     record['score'], record['purchasing_stage'] = opportunity(record, today)
     return record
 
@@ -551,18 +590,27 @@ def collect(source, today=None, diagnostics=None):
     today = today or dt.datetime.now(dt.timezone.utc).date()
     if source.get('report_source'):
         from durham_reports import collect_durham
-        scanned_rows, scanned, latest = collect_durham(source, get, issue_date, today)
+        scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
         rows = [record for attributes in scanned_rows if (record := normalize(attributes, source, today))]
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), joined_report_records=len(scanned_rows),
-                               newest_raw_issue_date=latest)
+                               **report_details)
         return rows, scanned
     info = get(source['url'], {'f': 'json'})
     oid = check_schema(info, source)
     count = min(2000, max(1, int(info.get('maxRecordCount') or 1000)))
     lookback = min(source['days'], DAYS_TO_KEEP)
     cutoff = today - dt.timedelta(days=lookback)
-    where = f"{source['date']} IS NOT NULL AND {source['date']} >= DATE '{cutoff.isoformat()}'"
+    date_keyword = '' if source.get('text_issue_date') else 'DATE '
+    where = f"{source['date']} IS NOT NULL AND {source['date']} >= {date_keyword}'{cutoff.isoformat()}'"
+    if source.get('filter'):
+        where += ' AND (' + source['filter'] + ')'
+    if source['id'] == 'brunswick':
+        manifest = json.loads((OUT / 'verification_issues.json').read_text(encoding='utf-8'))
+        source = dict(source, held_projects={
+            row['project_number'] for row in manifest['entries']
+            if row['source'] == 'brunswick'
+        })
     rows, scanned, offset = [], 0, 0
     object_ids = set()
     newest_raw_issue_date = None
@@ -633,7 +681,7 @@ def rss(title, records, path):
         lambda p: (-issue_date(p['issued_date']).toordinal(), p['id']))
     for p in sorted(records, key=order)[:100]:
         item = ET.SubElement(channel, 'item')
-        ET.SubElement(item, 'title').text = f"{p['category']} · {p['jurisdiction']} · {p['permit_number']}"
+        ET.SubElement(item, 'title').text = f"{p['category']} · {p['jurisdiction']} · {p.get('permit_reference') or p['permit_number']}"
         evidence = p.get('permit_detail_url') or p.get('source_record_url') or p['source_url']
         valuation = f"${p['valuation']:,.0f}" if p.get('valuation') else 'Valuation unavailable'
         ET.SubElement(item, 'description').text = (
@@ -732,6 +780,8 @@ def main():
         status = {'id': source['id'], 'name': name, 'source_url': source['url'],
                   'scanned': 0, 'qualified': 0}
         health.append(status)
+        if source.get('qualified_release_basis'):
+            status['qualified_release_basis'] = source['qualified_release_basis']
         if source.get('snapshot_only'):
             status.update(state='historic snapshot - live API polling disabled', detail=source['reason'],
                           archived_count=len(archived), collection_mode='historic_snapshot',
@@ -746,7 +796,7 @@ def main():
         latest_previous = previous.get('newest_raw_issue_date')
         last_attempt = previous.get('last_attempt_utc')
         interval = source.get('check_interval_hours', 0)
-        if source['enabled'] and interval and last_attempt and (
+        if source['enabled'] and interval and last_attempt and previous.get('state') == 'collected' and (
                 now - dt.datetime.fromisoformat(last_attempt)).total_seconds() < interval * 3600:
             status.update(previous)
             status.update(new_permits=0, new_permits_after_prior_issue_date=0, initial_backfill_count=0)
@@ -798,6 +848,8 @@ def main():
                         observed[key]['issued_date'] > baseline for key in first_seen
                     ) if is_current and baseline else 0,
                 )
+                if source_diag.get('report_mode'):
+                    status.update(report_mode=source_diag['report_mode'], report_note=source_diag.get('report_note'))
                 diagnostics_by_source.append({'source': name, 'checked_utc': checked_at, **source_diag})
                 if not is_current:
                     observed = {}

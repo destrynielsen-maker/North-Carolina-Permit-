@@ -3,12 +3,16 @@
 from collections import defaultdict
 from datetime import datetime
 from html.parser import HTMLParser
+import json
+from pathlib import Path
 import re
 import subprocess
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from urllib.error import URLError
 
 REPORTS = 'https://www.durhamnc.gov'
+FALLBACK = Path(__file__).resolve().parents[1] / 'sources' / 'durham-report-index.json'
 ARCHIVES = {44: ('City', 'Non-Residential'), 45: ('City', 'Residential'),
             50: ('County', 'Non-Residential'), 51: ('County', 'Residential')}
 MAX_DOWNLOAD = 12 * 1024 * 1024
@@ -94,25 +98,47 @@ def parse_report(text, report_url, area, kind):
     return rows
 
 
-def collect_durham(source, get, issue_date, today):
-    pdf_rows = defaultdict(list)
+def fetch_report_rows():
+    rows = []
     for archive, (area, kind) in ARCHIVES.items():
-        paths = ReportLinks(download(f'{REPORTS}/Archive/{archive}').decode('utf-8')).paths
-        if not paths:
-            raise RuntimeError(f'No Durham building reports found in archive {archive}')
-        # The archive orders its report links newest first. Three reports cover
-        # the displayed opportunity window and recover when a month is delayed.
-        for path in paths[:3]:
-            url = REPORTS + path
-            pdf = download(url)
-            if not pdf.startswith(b'%PDF-'):
-                raise RuntimeError(f'Durham report is not a PDF: {path}')
-            output = subprocess.run(
-                ['pdftotext', '-layout', '-', '-'], input=pdf, check=True,
-                capture_output=True, timeout=20)
-            for row in parse_report(output.stdout.decode('utf-8'), url, area, kind):
-                if 0 <= (today - row['report_date']).days <= source['days']:
-                    pdf_rows[row['PermitNum']].append(row)
+        url = f'{REPORTS}/Archive/{archive}'
+        try:
+            paths = ReportLinks(download(url).decode('utf-8')).paths
+            if not paths:
+                raise RuntimeError('No building report links found')
+            # The archive orders its report links newest first.
+            for path in paths[:3]:
+                url = REPORTS + path
+                pdf = download(url)
+                if not pdf.startswith(b'%PDF-'):
+                    raise RuntimeError('Report is not a PDF')
+                output = subprocess.run(
+                    ['pdftotext', '-layout', '-', '-'], input=pdf, check=True,
+                    capture_output=True, timeout=20)
+                rows.extend(parse_report(output.stdout.decode('utf-8'), url, area, kind))
+        except (URLError, TimeoutError, OSError, RuntimeError, subprocess.SubprocessError) as exc:
+            raise RuntimeError(f'Durham archive request or parse failed at {url}: {exc}') from exc
+    return rows
+
+
+def collect_durham(source, get, issue_date, today):
+    try:
+        report_rows = fetch_report_rows()
+        report_mode = 'live_reports'
+        report_note = None
+    except RuntimeError as exc:
+        if not FALLBACK.exists():
+            raise
+        report_mode = 'downloaded_reports'
+        report_note = str(exc)
+        report_rows = json.loads(FALLBACK.read_text(encoding='utf-8'))
+        for row in report_rows:
+            row['report_date'] = datetime.fromisoformat(row['report_date']).date()
+
+    pdf_rows = defaultdict(list)
+    for row in report_rows:
+        if 0 <= (today - row['report_date']).days <= source['days']:
+            pdf_rows[row['PermitNum']].append(row)
     if not pdf_rows:
         raise RuntimeError('Durham reports returned no dated permit rows in the scan window')
 
@@ -120,8 +146,11 @@ def collect_durham(source, get, issue_date, today):
     numbers = sorted(pdf_rows)
     for start in range(0, len(numbers), 100):
         where = "PermitNum IN (" + ','.join(f"'{number}'" for number in numbers[start:start+100]) + ')'
-        payload = get(source['url'] + '/query', {
-            'f': 'json', 'where': where, 'outFields': GIS_FIELDS, 'returnGeometry': 'false'})
+        try:
+            payload = get(source['url'] + '/query', {
+                'f': 'json', 'where': where, 'outFields': GIS_FIELDS, 'returnGeometry': 'false'})
+        except (URLError, TimeoutError) as exc:
+            raise RuntimeError(f'Durham GIS permit lookup failed: {exc}; report mode: {report_mode}') from exc
         if payload.get('error') or payload.get('exceededTransferLimit') or not isinstance(payload.get('features'), list):
             raise RuntimeError('Durham GIS did not return a complete permit lookup')
         for feature in payload['features']:
@@ -146,4 +175,15 @@ def collect_durham(source, get, issue_date, today):
     if not matches:
         raise RuntimeError('No Durham report records matched GIS building permits by number and issue date')
     latest = max(row['report_date'] for candidates in pdf_rows.values() for row in candidates)
-    return matches, len(numbers), latest.isoformat()
+    return matches, len(numbers), {
+        'newest_raw_issue_date': latest.isoformat(),
+        'report_mode': report_mode, 'report_note': report_note,
+    }
+
+
+if __name__ == '__main__':
+    # Run from an environment with normal access to the official archives.
+    rows = fetch_report_rows()
+    FALLBACK.parent.mkdir(parents=True, exist_ok=True)
+    FALLBACK.write_text(json.dumps(rows, default=str, separators=(',', ':')) + '\n', encoding='utf-8')
+    print(f'Indexed {len(rows)} official report rows in {FALLBACK}')
