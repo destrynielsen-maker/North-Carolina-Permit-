@@ -8,6 +8,7 @@ from urllib.parse import urlencode, urlsplit
 from collect import OUT, get, issue_date, optional_number
 from apex_activity import collect_apex
 from fayetteville_reports import collect_fayetteville
+from wake_forest_activity import collect_wake_forest
 
 CATALOG = 'https://data.carync.gov/api/explore/v2.1/catalog/datasets/'
 DEVELOPMENTS = 'developments'
@@ -99,7 +100,7 @@ def normalize_application(row, today):
     address = ', '.join(str(row[field]).strip()
                         for field in ('originaladdress1', 'originalcity', 'originalstate', 'originalzip')
                         if row.get(field))
-    return {
+    record = {
         'id': f'cary-application:{number}', 'number': number,
         'title': address or row.get('permittypedesc') or number,
         'record_stage': 'building_permit_application', 'source_status': stage_status,
@@ -113,10 +114,20 @@ def normalize_application(row, today):
         'planned_square_feet': optional_number(row.get('totalsqft')),
         'source_record_url': evidence_url(APPLICATIONS, 'permitnum', number),
     }
+    certificate = issue_date(row.get('coissueddate'))
+    if (certificate and max(applied, today - dt.timedelta(days=120)) <= certificate <= today
+            and row.get('jurisdiction') == 'TC' and row.get('statuscurrentmapped') in ('Occupancy', 'Permit Finaled')):
+        record.update(
+            record_stage='construction_certificate',
+            source_status='Town-reported certificate of occupancy or compliance',
+            certificate_date=certificate.isoformat(),
+        )
+    return record
 
 
 def collect_cary(today):
     date_filter = f"date'{today - dt.timedelta(days=WINDOW_DAYS)}'"
+    certificate_filter = f"date'{today - dt.timedelta(days=120)}'"
     developments = read_cary(DEVELOPMENTS, (
         f"(actiondate >= {date_filter} or applicationdate >= {date_filter}) and reviewtype = 'New plan'"
     ), (
@@ -125,10 +136,11 @@ def collect_cary(today):
         'totalunits', 'totalsqft', 'last_edited_date',
     ))
     applications = read_cary(APPLICATIONS, (
-        f"applieddate >= {date_filter} and permittypemapped = 'Building' and workclassmapped = 'New' "
+        f"(applieddate >= {date_filter} or coissueddate >= {certificate_filter}) "
+        "and permittypemapped = 'Building' and workclassmapped = 'New' "
         "and permittype IN ('B101','B102','B103','B104','B105')"
     ), (
-        'permitnum', 'applieddate', 'issuedate', 'statuscurrent', 'statuscurrentmapped',
+        'permitnum', 'applieddate', 'issuedate', 'coissueddate', 'jurisdiction', 'statuscurrent', 'statuscurrentmapped',
         'permittypedesc', 'description', 'originaladdress1', 'originalcity', 'originalstate', 'originalzip',
         'contractorcompanyname', 'contractortrademapped', 'projectcost', 'totalsqft', 'housingunits',
     ))
@@ -186,13 +198,15 @@ def main():
     for jurisdiction, interval, collector in [
         ('Cary', 22, collect_cary), ('Chatham County', 7 * 24, collect_chatham),
         ('Fayetteville', 46, collect_fayetteville), ('Apex', 22, collect_apex),
+        ('Wake Forest', 22, collect_wake_forest),
     ]:
         prior = previous_sources.get(jurisdiction, {})
-        status = {key: prior[key] for key in ('state', 'last_attempt_utc', 'last_success_utc', 'detail') if key in prior}
+        status = {key: prior[key] for key in ('state', 'last_attempt_utc', 'last_success_utc', 'detail', 'schema_version') if key in prior}
         records = [record for record in previous.get('records', []) if record.get('jurisdiction') == jurisdiction]
         last_attempt = prior.get('last_attempt_utc')
         fresh_check = last_attempt and now - dt.datetime.fromisoformat(last_attempt) < dt.timedelta(hours=interval)
-        if not (prior.get('state') == 'collected' and fresh_check):
+        schema_current = jurisdiction != 'Cary' or prior.get('schema_version') == 2
+        if not (prior.get('state') == 'collected' and fresh_check and schema_current):
             status['last_attempt_utc'] = now.isoformat()
             try:
                 latest = collector(now.date())
@@ -201,6 +215,8 @@ def main():
                 else:
                     records = latest
                 status.update(state='collected', last_success_utc=now.isoformat(), detail=None)
+                if jurisdiction == 'Cary':
+                    status['schema_version'] = 2
             except Exception as exc:
                 status.update(state='retained', detail=str(exc)[:250])
         period_ends = [record['report_period_end'] for record in records if record.get('report_period_end')]
@@ -209,11 +225,14 @@ def main():
         certificate_dates = [record['certificate_date'] for record in records if record.get('certificate_date')]
         if certificate_dates:
             status['latest_certificate_date'] = max(certificate_dates)
+        map_dates = [record['map_updated_date'] for record in records if record.get('map_updated_date')]
+        if map_dates:
+            status['latest_map_update_date'] = max(map_dates)
         statuses[jurisdiction] = dict(status, record_count=len(records))
         output.extend(records)
     output.sort(key=lambda record: (
-        record.get('action_date') or record.get('application_date') or record.get('report_period_end')
-        or record.get('certificate_date') or record['original_development_date'],
+        record.get('certificate_date') or record.get('action_date') or record.get('application_date')
+        or record.get('report_period_end') or record.get('map_updated_date') or record['original_development_date'],
         record['id']), reverse=True)
     report = {
         'state': 'collected' if all(status['state'] == 'collected' for status in statuses.values()) else 'partial',

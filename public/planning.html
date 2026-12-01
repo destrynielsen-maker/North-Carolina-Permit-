@@ -25,7 +25,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
 <header><a href="./">← Construction opportunities</a><h1>Planning and project activity</h1></header>
 <main>
 <section aria-label="Official project activity">
-<p>Browse plan applications, approvals, subdivision records, Fayetteville weekly reports, and Apex residential occupancy certificates. Issued building permits are listed on the construction opportunities dashboard.</p>
+<p>Browse plan applications, approvals, subdivision records, project map updates, weekly building reports, and completion certificates. Issued building permits are listed on the construction opportunities dashboard.</p>
 <p class="muted" id="health" role="status">Loading official records…</p>
 <div class="controls">
 <label for="stage">Record type</label>
@@ -38,6 +38,8 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
  <option value="recorded_subdivision">Recorded subdivision GIS entries</option>
  <option value="building_report_entry">Fayetteville building reports</option>
  <option value="occupancy_certificate">Residential occupancy certificates</option>
+ <option value="construction_certificate">Cary occupancy or compliance certificates</option>
+ <option value="development_map_entry">Wake Forest development map</option>
 </select>
 <input id="search" type="search" aria-label="Search project activity" placeholder="Search project, address or case number">
 </div>
@@ -58,7 +60,9 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   building_permit_application:"Building permit application",
   recorded_subdivision:"Recorded subdivision GIS entry",
   building_report_entry:"Weekly building report entry",
-  occupancy_certificate:"Residential occupancy certificate"
+  occupancy_certificate:"Residential occupancy certificate",
+  construction_certificate:"Occupancy or compliance certificate",
+  development_map_entry:"Town development map entry"
  };
  let all=[];
  function line(parent,value,style){
@@ -72,8 +76,9 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   const target=new URL(url);
   if(target.protocol!=="https:"||target.username||target.password)return;
   const apexLayer=target.hostname==="services1.arcgis.com"&&/^\/nry3yyvaEfskMEXA\/arcgis\/rest\/services\/(?:Development|CO_Layer_FY2122)\/FeatureServer\/0\/query$/.test(target.pathname);
+  const wakeForestLayer=target.hostname==="services1.arcgis.com"&&target.pathname==="/gqTCvanrwF2z2HEu/arcgis/rest/services/Active_Developments_2026/FeatureServer/0/query";
   const apexDocument=target.hostname==="www.apexnc.org"&&/^\/DocumentCenter\/View\/\d+(?:\/[A-Za-z0-9_-]+)?$/.test(target.pathname);
-  if(!apexLayer&&!apexDocument&&!["data.carync.gov","carync.box.com","gisservices.chathamcountync.gov","www.fayettevillenc.gov"].includes(target.hostname))return;
+  if(!apexLayer&&!wakeForestLayer&&!apexDocument&&!["data.carync.gov","carync.box.com","gisservices.chathamcountync.gov","www.fayettevillenc.gov"].includes(target.hostname))return;
   const a=document.createElement("a");a.href=target.href;a.textContent=label;
   a.target="_blank";a.rel="noopener noreferrer";
   const row=document.createElement("div");row.appendChild(a);parent.appendChild(row);
@@ -95,6 +100,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    if(record.reported_first_issuance_date)line(dates,"Application's first issuance "+record.reported_first_issuance_date);
    if(record.report_period_end)line(dates,"Report period "+record.report_period_start+" to "+record.report_period_end);
    if(record.certificate_date)line(dates,"Certificate issued "+record.certificate_date);
+   if(record.map_updated_date)line(dates,"Map record updated "+record.map_updated_date);
    const scope=row.insertCell();
    if(record.dwellings_reported)line(scope,record.dwellings_reported+" dwellings listed in county GIS");
    if(record.planned_lots)line(scope,record.planned_lots+" proposed lots");
@@ -123,6 +129,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    area+" · "+(status.last_success_utc?"Checked "+status.last_success_utc.slice(0,10):"Awaiting a usable scan")+
     (status.latest_report_period_end?" · Reports shown through "+status.latest_report_period_end:"")+
     (status.latest_certificate_date?" · Latest certificate "+status.latest_certificate_date:"")+
+    (status.latest_map_update_date?" · Latest map update "+status.latest_map_update_date:"")+
     (status.state==="collected"?"":" · Latest check failed")).join(" | ");
   render();
  }).catch(()=>{el("health").textContent="Project activity data is currently unavailable.";});
