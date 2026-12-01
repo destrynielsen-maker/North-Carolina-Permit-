@@ -12,7 +12,7 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | Greensboro | Collecting | 879 screened candidates from the November 12 refresh |
 | Wake County | Scoped county collector with freshness hold | Uses the replacement official feed. Current source cutoff determines publication |
 | Durham City and County | Monthly reports plus GIS | Issued-building reports joined to the current Durham GIS by date and permit number |
-| Fayetteville | Source under review | City GIS has initiation and receipt dates |
+| Fayetteville | Weekly building report view | City CSV scope, cost, and report periods. Individual issue dates are unavailable |
 | Cary | Planning and application collector | Approved plans and applications have a separate pipeline view |
 | Chatham County | Recorded subdivision GIS entries | Shown in the planning pipeline. Building issuance data is still unavailable |
 | Johnston County | Published issuance exports | Recent residential permits with bounded details from county reports |

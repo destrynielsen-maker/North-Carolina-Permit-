@@ -38,6 +38,16 @@ Four Brunswick project/permit pairs (701993/1000, 701929/1000, 701925/1000, and 
 
 The Wake county collector restricts the district to `Wake County`, uses the county-published permit ID and record link, and holds matching Raleigh parcels. The issue-backed research record remains excluded. The county describes its role in unincorporated areas and under interlocal agreements in its [county inspections budget](https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/documents/2022-05/Wake%20County%20FY23%20Recommended%20Budget_0.pdf#page=148).
 
+## December 1 access rechecks
+
+- **Fayetteville.** The city posted eight recent weekly CSV editions containing 31 distinct ground-up building entries through the week ending November 21. The planning view preserves the reporting window. The guest portal redirected to the city landing page and presented the guest prompt again on public-project lookup, so the individual issue dates could not be corroborated. [City report index](https://www.fayettevillenc.gov/City-Departments/Development-Services/Permitting-Inspections) · [City guest lookup](https://fayetteville.idtplans.com/secure/client/public-projects)
+- **Wake County.** The county district query screened 94 of 109 rows. Its newest qualifying issuance was November 13. The collector kept these rows outside the current permit feed. [Wake County permit layer](https://services1.arcgis.com/a7CWfuGP5ZnLYE7I/arcgis/rest/services/BuildingPermits/FeatureServer/0)
+- **Durham.** The latest City and County reports available in the archive extended through October. The production runner continues to use the saved official report index with the live GIS match. A successful live archive scan now refreshes the stored index. [Durham reports](https://www.durhamnc.gov/308/Monthly-Construction-Activity-Reports)
+- **Chatham County.** The county’s permit portal redirected to OpenGov’s service interruption page. The source for the seven recorded subdivision entries remained available. [County permit portal](https://chathamcountync.portal.opengov.com/) · [OpenGov status](https://www.opengovstatus.com/)
+- **Winston-Salem / Forsyth.** BuildIT guest access requires hCaptcha. The separate county GIS reviewed earlier ends in 2021. [BuildIT guest access](https://buildit.cityofws.org/wsfcpermit/GuestAccess/Index)
+- **Cabarrus / Concord.** The county’s PermitClerks GIS service exposes an APF Subdivisions layer. A current bulk issuance source is still needed. [County PermitClerks GIS](https://location.cabarruscounty.us/arcgisservices/rest/services/views/PermitClerks/MapServer)
+- **Onslow.** The county’s linked Self Service addresses were both unreachable from this runtime. The public weekly archive and residential permit GIS reviewed earlier contained historical records. [County permit applications](https://www.onslowcountync.gov/171/Applications-Forms) · [Weekly archive](https://www.onslowcountync.gov/Archive/42)
+
 ## Chunk 7 investigation: additional sources (not live)
 
 | Area | Official evidence | Status | Hold reason |
