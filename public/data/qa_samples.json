@@ -795,6 +795,138 @@
       ]
     },
     {
+      "id": "leland:20262738",
+      "jurisdiction": "Leland",
+      "permit_number": "20262738",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3040 HIDDEN MARSH CIR",
+      "contractor": "Atlantic Building Company",
+      "valuation": 625000.0,
+      "status": "Issued",
+      "source_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "source_query_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "leland:20262732",
+      "jurisdiction": "Leland",
+      "permit_number": "20262732",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3036 HIDDEN MARSH CIR",
+      "contractor": "Kent Homes & Associates",
+      "valuation": 687860.0,
+      "status": "Issued",
+      "source_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "source_query_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "leland:20262730",
+      "jurisdiction": "Leland",
+      "permit_number": "20262730",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "4824 SCAUP WAY",
+      "contractor": "Pulte Homes",
+      "valuation": 134500.0,
+      "status": "Issued",
+      "source_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "source_query_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "leland:20262729",
+      "jurisdiction": "Leland",
+      "permit_number": "20262729",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3207 FALSE FOX LOOP",
+      "contractor": "Pulte Homes",
+      "valuation": 185000.0,
+      "status": "Issued",
+      "source_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "source_query_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "leland:20262728",
+      "jurisdiction": "Leland",
+      "permit_number": "20262728",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3177 BUTTERFLY GINGER ST",
+      "contractor": "D.R. Horton",
+      "valuation": 206514.0,
+      "status": "Issued",
+      "source_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "source_query_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "leland:20262727",
+      "jurisdiction": "Leland",
+      "permit_number": "20262727",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "3159 FALSE FOX LOOP",
+      "contractor": "Pulte Homes",
+      "valuation": 187000.0,
+      "status": "Issued",
+      "source_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "source_query_url": "https://evolve-public.infovisionsoftware.com/leland/",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "new_hanover:26-018010",
       "jurisdiction": "New Hanover County",
       "permit_number": "26-018010",

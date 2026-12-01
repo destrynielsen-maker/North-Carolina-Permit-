@@ -65,6 +65,20 @@
     ]
   },
   {
+    "builder": "LENNAR CAROLINAS, LLC",
+    "projects": 139,
+    "valuation": 57780056.74999999,
+    "jurisdictions": [
+      "Durham City and County",
+      "Leland",
+      "Raleigh"
+    ],
+    "aliases": [
+      "LENNAR CAROLINAS, LLC",
+      "Lennar Carolinas, LLC"
+    ]
+  },
+  {
     "builder": "Meritage Homes of the Carolinas, Inc.",
     "projects": 137,
     "valuation": 52879369.93,
@@ -74,19 +88,6 @@
     ],
     "aliases": [
       "Meritage Homes of the Carolinas, Inc."
-    ]
-  },
-  {
-    "builder": "LENNAR CAROLINAS, LLC",
-    "projects": 132,
-    "valuation": 57119210.74999999,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "LENNAR CAROLINAS, LLC",
-      "Lennar Carolinas, LLC"
     ]
   },
   {
@@ -1230,6 +1231,17 @@
     ]
   },
   {
+    "builder": "Logan Homes",
+    "projects": 5,
+    "valuation": 728218.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Logan Homes"
+    ]
+  },
+  {
     "builder": "McKee Homes LLC",
     "projects": 5,
     "valuation": 3794736.0,
@@ -1749,6 +1761,17 @@
     ]
   },
   {
+    "builder": "Pulte Homes",
+    "projects": 3,
+    "valuation": 506500.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Pulte Homes"
+    ]
+  },
+  {
     "builder": "Ravenscape Construction, LLC",
     "projects": 3,
     "valuation": 1775975.6,
@@ -2188,6 +2211,17 @@
     ],
     "aliases": [
       "Ken Harvey Homes, LLC"
+    ]
+  },
+  {
+    "builder": "Kent Homes & Associates",
+    "projects": 2,
+    "valuation": 1294347.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Kent Homes & Associates"
     ]
   },
   {
@@ -2805,6 +2839,17 @@
     ],
     "aliases": [
       "ASL SIGNS"
+    ]
+  },
+  {
+    "builder": "Atlantic Building Company",
+    "projects": 1,
+    "valuation": 625000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Atlantic Building Company"
     ]
   },
   {
@@ -3443,6 +3488,17 @@
     ],
     "aliases": [
       "CROSSTOWER BUILDERS, LLC"
+    ]
+  },
+  {
+    "builder": "D.R. Horton",
+    "projects": 1,
+    "valuation": 206514.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "D.R. Horton"
     ]
   },
   {
