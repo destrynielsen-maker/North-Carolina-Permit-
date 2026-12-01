@@ -173,6 +173,18 @@ SOURCES = [
         'collector': 'leland_reports',
         'validation': 'Town-issued residential permits matched to numbered permit details and status',
     },
+    {
+        'id': 'burlington', 'name': 'Burlington', 'enabled': True,
+        'url': 'https://ci-burlington-nc.smartgovcommunity.com/Public/ReportsView',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['work'], 'work_fields': ['work'], 'description_fields': ['description'],
+        'contractor': 'contractor', 'contractor_role': 'Primary contractor (city permit report)',
+        'valuation': 'amount', 'address_fields': ['address'], 'units': None,
+        'days': 30, 'freshness_days': 14, 'check_interval_hours': 22,
+        'report_source': True, 'collector': 'burlington_reports',
+        'report_issue_status': 'Issued in city residential permit report',
+        'validation': 'City-issued residential permits with explicit new dwelling scope and issue date',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -249,6 +261,8 @@ def category(a, source):
     all_text = ' '.join((typ, work, desc))
     if BLOCKED.search(' '.join((typ, work))) or BLOCKED.search(desc):
         return None
+    if source['id'] == 'burlington':
+        return a.get('kind')
     if source['id'] == 'harnett':
         if not parts(a, ['FullAddress']) or parts(a, ['STATUS']) not in ('ISSUED', 'FINALED'):
             return None
@@ -607,6 +621,7 @@ def normalize(a, source, today=None):
             else source_contact(a, 'ParcelID') if is_brunswick
             else source_contact(a, 'Parcel_Number') if source['id'] == 'high_point'
             else source_contact(a, 'PID') if is_harnett
+            else source_contact(a, 'parcel') if source['id'] == 'burlington'
             else source_contact(a, 'PIN') if source['id'] in ('raleigh', 'wake')
             else a.get('report_parcel', '')
         ),
@@ -740,13 +755,16 @@ def collect(source, today=None, diagnostics=None):
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
-    if source.get('collector') in ('durham_reports', 'johnston_reports'):
+    if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
-        else:
+        elif source['collector'] == 'johnston_reports':
             from johnston_reports import collect_johnston
             scanned_rows, scanned, report_details = collect_johnston(today, issue_date, source['days'], source.get('prior_records', {}))
+        else:
+            from burlington_reports import collect_burlington
+            scanned_rows, scanned, report_details = collect_burlington(today, issue_date)
         rows = [record for attributes in scanned_rows if (record := normalize(attributes, source, today))]
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), screened_input_rows=len(scanned_rows),

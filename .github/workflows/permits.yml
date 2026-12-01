@@ -54,8 +54,12 @@ jobs:
         run: python src/import_mecklenburg.py --refresh-official-download
         timeout-minutes: 4
         continue-on-error: true
+      - name: Install public report browser driver
+        run: npm install --no-save --prefix "$RUNNER_TEMP/nc-report-tools" playwright-core@1.62.1
+        timeout-minutes: 2
+        continue-on-error: true
       - name: Collect official municipal and county sources
-        run: python src/collect.py
+        run: NODE_PATH="$RUNNER_TEMP/nc-report-tools/node_modules" python src/collect.py
       - name: Collect development applications and subdivision records
         run: python src/collect_planning.py
         continue-on-error: true
