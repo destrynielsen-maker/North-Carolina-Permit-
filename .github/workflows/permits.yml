@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      research:
+        description: Run bounded research checks and attach diagnostics
+        type: boolean
+        default: false
   schedule:
     - cron: '17 */6 * * *'
 
@@ -18,13 +23,17 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Python
         uses: actions/setup-python@v5
         with:
@@ -42,6 +51,34 @@ jobs:
           git push
       - name: Collect official municipal and county sources
         run: python src/collect.py
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data public/*.xml
+          git diff --staged --quiet || git commit -m "Refresh NC public permit intelligence"
+          git push
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - name: Deploy GitHub Pages
+        uses: actions/deploy-pages@v4
+        id: deployment
+
+  research:
+    if: github.event_name == 'workflow_dispatch' && inputs.research
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Probe additional official source schemas (read-only)
         run: python src/probe_sources.py
       - name: Read-only Wake/Brunswick pilot and official-source permit rechecks
@@ -60,19 +97,14 @@ jobs:
         run: python src/compile_reviews.py
       - name: Audit per-record release readiness without source promotion
         run: python src/audit_release_readiness.py
-      - name: Commit refreshed data
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data public/*.xml
-          git diff --staged --quiet || git commit -m "Refresh NC public permit intelligence"
-          git push
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Attach research diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-          path: public
-      - name: Deploy GitHub Pages
-        uses: actions/deploy-pages@v4
-        id: deployment
+          name: official-source-research
+          path: |
+            public/data/source_probes.json
+            public/data/chunk*_validation.json
+            public/data/chunk13_review_queue.json
+            public/data/review_status.json
+            public/data/release_readiness.json

@@ -31,7 +31,13 @@ def audit_readiness(ledger, statuses, issue_manifest, queue, sources):
     # or a generic portal URL must never pass the release-readiness audit.
     expected = validate_and_compile(ledger, issue_manifest, queue)
     published = statuses.get('reviews', [])
-    if published != expected['reviews'] or statuses.get('counts') != expected['counts']:
+    # Older persisted reports predate the queue-presence field.
+    comparable = [
+        dict(r, in_current_research_queue=r.get(
+            'in_current_research_queue', True))
+        for r in published
+    ]
+    if comparable != expected['reviews'] or statuses.get('counts') != expected['counts']:
         raise ValueError('Compiled review status is stale or inconsistent')
     entries = ledger.get('decisions', [])
     issue_entries = issue_manifest.get('entries', [])
@@ -59,7 +65,7 @@ def audit_readiness(ledger, statuses, issue_manifest, queue, sources):
         for record in bundle.get('candidates', [])
     ], 'research queue')
 
-    if set(d) != set(p) or set(d) != set(m) or not set(d).issubset(set(q)):
+    if set(d) != set(p) or set(d) != set(m):
         raise ValueError('Stale or mismatched curated review, manifest, or research queue')
 
     # A county listed as active in the production collector would demand
@@ -79,17 +85,19 @@ def audit_readiness(ledger, statuses, issue_manifest, queue, sources):
         review = d[k]
         state = p[k]
         issue = m[k]
-        original = q[k]
+        original = q.get(k)
         if (state.get('decision') != review.get('decision') or
                 state.get('issue_url') != issue.get('issue_url') or
                 review.get('issue_number') != issue.get('issue_number') or
-                issue.get('permit_number') != original.get('permit_number') or
-                (k[0] == 'brunswick' and issue.get('project_number') != original.get('project_number')) or
+                (original and (issue.get('permit_number') != original.get('permit_number') or
+                 (k[0] == 'brunswick' and issue.get('project_number') != original.get('project_number')))) or
                 state.get('included_in_sales_leads') is not False or
                 state.get('release_status') != 'held_research_only'):
             raise ValueError('Review status, issue and research record disagree: ' + str(k))
 
         blockers = []
+        if not original:
+            blockers.append('missing_from_current_research_queue')
         if review.get('decision') != 'confirmed':
             blockers.append('review_not_confirmed')
         if not review.get('official_evidence_url'):
@@ -113,7 +121,7 @@ def audit_readiness(ledger, statuses, issue_manifest, queue, sources):
         result.append({
             'source': k[0],
             'gis_object_id': k[1],
-            'reference_label': original.get('reference_label'),
+            'reference_label': state.get('reference_label'),
             'issue_url': issue.get('issue_url'),
             'curated_decision': review.get('decision'),
             'evidence_complete_for_review': (

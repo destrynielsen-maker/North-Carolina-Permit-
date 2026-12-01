@@ -25,7 +25,7 @@ python -m http.server --directory public 8000
 
 ## GitHub Actions / Pages
 
-The [permit refresh workflow](.github/workflows/permits.yml) runs on pushes to `main`, manual dispatch and every six hours at minute 17 UTC. It checks the offline test suite, queries official collection services, probes disabled source metadata without adding permit records, commits the refreshed data and deploys the `public/` folder.
+The [permit refresh workflow](.github/workflows/permits.yml) runs on pushes to `main`, manual dispatch and every six hours at minute 17 UTC. It checks the offline test suite, queries the production sources, commits the refreshed data and deploys the `public/` folder. To run the bounded research probes, manually dispatch the same workflow with the research option enabled. The results are attached to the run as the official-source-research artifact.
 
 **Enable Pages:** Repository → **Settings** → **Pages** → **Build and deployment** → **Source: GitHub Actions**. After enabling, use the **Actions** tab to run `North Carolina permit refresh and deploy` if the initial push didn't deploy.
 

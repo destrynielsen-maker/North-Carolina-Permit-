@@ -103,9 +103,9 @@ def validate_and_compile(decisions_document, manifest, queue, today=None):
             continue
         seen.add(key)
         issue = index.get(key)
-        candidate = queue_index.get(key)
-        if not issue or not candidate:
-            errors.append('Review does not match the issue manifest and current research queue: '+str(key))
+        candidate = queue_index.get(key, {})
+        if not issue:
+            errors.append('Review does not match the issue manifest: '+str(key))
             continue
         if row.get('issue_number') != issue.get('issue_number'):
             errors.append('Issue number mismatch: '+str(key))
@@ -150,7 +150,8 @@ def validate_and_compile(decisions_document, manifest, queue, today=None):
             # a separate, explicit release process exists and is authorized.
         reviews.append({
             'source': source, 'gis_object_id': oid,
-            'reference_label': candidate.get('reference_label') or candidate.get('permit_number'),
+            'reference_label': candidate.get('reference_label') or issue.get('permit_number'),
+            'in_current_research_queue': bool(candidate),
             'decision': decision, 'issue_url': issue['issue_url'],
             'evidence_recorded': decision == 'confirmed',
             'independently_verified_by_automation': False,

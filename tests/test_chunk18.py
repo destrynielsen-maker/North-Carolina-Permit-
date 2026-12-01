@@ -47,6 +47,15 @@ class ReleaseReadinessTests(unittest.TestCase):
             self.assertIn('source_not_approved_for_live_collection',r['blocked_reasons'])
             self.assertIn('separate_manual_release_authorization_required',r['blocked_reasons'])
 
+    def test_missing_rolling_candidates_keep_issue_backed_reviews_on_hold(self):
+        queue = {'sources': {}}
+        status = validate_and_compile(self.decisions, self.manifest, queue)
+        result = self.run_audit(status=status, queue=queue)
+        self.assertEqual(result['counts']['research_records_audited'], 2)
+        for row in result['reviews']:
+            self.assertIn('missing_from_current_research_queue', row['blocked_reasons'])
+            self.assertFalse(row['included_in_sales_leads'])
+
     def test_stale_compiled_status_is_rejected(self):
         bogus=copy.deepcopy(self.status)
         bogus['reviews'][0]['decision']='confirmed'
