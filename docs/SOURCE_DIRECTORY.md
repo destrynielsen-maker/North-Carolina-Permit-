@@ -9,7 +9,8 @@ Field schema verification does not prove live query success or record accuracy.
 | Mecklenburg / Charlotte | [Building permits](https://meckgis.mecklenburgcountync.gov/server/rest/services/BuildingPermits/FeatureServer/0) | Mapped | Contractor not in chosen layer |
 | Greensboro | [Building Permits Dashboard GIS layer](https://gis.greensboro-nc.gov/arcgis/rest/services/EngineeringInspections/BuildingPermits_MS/MapServer/6) | Collector enabled; new record verification pending | `IssuedDate`, `ApplicationType`, `OccupancyDesc`, `Contractor`, `TotalCost`; conservative screening, no source-record QA yet |
 | Wake County | [Open data](https://data-wake.opendata.arcgis.com/datasets/Wake::building-permits) | Paused | Schema/overlap testing |
-| Durham | [Monthly construction activity reports](https://www.durhamnc.gov/308/Monthly-Construction-Activity-Reports) | Paused | Current GIS layer has no issue-date field |
+| Durham City and County | [Monthly construction activity reports](https://www.durhamnc.gov/308/Monthly-Construction-Activity-Reports) and [official permit GIS](https://webgis.durhamnc.gov/server/rest/services/PublicServices/Inspections/MapServer/12) | Enabled | Matches official report and GIS by permit number and issue date; GIS cost is labeled separately from report cost |
+| Fayetteville | [City permit GIS](https://gismaps.ci.fayetteville.nc.us/opendata/rest/services/DevelopmentServices/SPA_Dashboard_Permits/MapServer/0) and [E-Development Portal](https://fayetteville.idtplans.com/secure/) | Research only | GIS exposes initiation and receipt dates, not issuance. The portal link leads to sign-in. |
 
 ## Chunk 7 investigation: additional sources (not live)
 

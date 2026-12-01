@@ -11,9 +11,10 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | Mecklenburg County / Charlotte | **Historical snapshot only — live API polling disabled** | 701 preserved records as of Nov 12, 2026; County commercial open-data policy requires locally hosted downloads |
 | Greensboro | Collecting | 879 screened candidates from the November 12 refresh |
 | Wake County | Paused | Need to validate schema and Raleigh overlap |
-| Durham | Paused | Existing active permit layer lacks issue dates |
+| Durham City and County | Monthly reports plus GIS | Issued-building reports joined to the current Durham GIS by date and permit number |
+| Fayetteville | Source under review | City GIS has initiation and receipt dates |
 
-**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, and Greensboro. Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
+**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, Greensboro, and Durham City and County. Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
 
 ## Local development
 

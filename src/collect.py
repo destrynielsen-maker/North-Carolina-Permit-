@@ -35,7 +35,7 @@ SOURCES = [
         'units': 'housingunitstotal', 'days': 180, 'freshness_days': 14,
         'applied': 'applieddate', 'completion': 'coissueddate',
         'contractor_role': 'Contractor company (Raleigh permit)',
-        'validation': 'published field schema confirmed; record-level verification pending',
+        'validation': 'City of Raleigh issued-building permit layer',
     },
     {
         'id': 'new_hanover', 'name': 'New Hanover County', 'enabled': True,
@@ -47,7 +47,7 @@ SOURCES = [
         'units': None, 'days': 365, 'freshness_days': 45,
         'applied': 'APPLICATION_DATE', 'inspection': 'LAST_INSPECTION_DATE', 'completion': 'FINALED_DATE',
         'contractor_role': 'General contractor (county permit)',
-        'validation': 'published field schema confirmed; record-level verification pending; monthly refresh',
+        'validation': 'New Hanover County building permit layer; monthly refresh',
     },
     {
         'id': 'mecklenburg', 'name': 'Mecklenburg County / Charlotte', 'enabled': False, 'snapshot_only': True,
@@ -72,17 +72,34 @@ SOURCES = [
         'valuation': 'TotalCost', 'address_fields': ['FullAddress', 'City', 'State'],
         'units': 'NumUnits', 'days': 365, 'freshness_days': 14,
         'completion': 'FinalCODate', 'contractor_role': 'Building contractor (city permit)',
-        'validation': 'official issued-date/contractor schema confirmed; live records and screening require review',
+        'validation': 'City of Greensboro building permit layer',
+    },
+    {
+        'id': 'durham', 'name': 'Durham City and County', 'enabled': True,
+        'url': 'https://webgis.durhamnc.gov/server/rest/services/PublicServices/Inspections/MapServer/12',
+        'date': 'ISSUE_DATE', 'number': 'PermitNum', 'status': 'PmtStatus',
+        'type_fields': ['Occupancy', 'BLD_Type'], 'work_fields': ['BLDB_ACTIVITY_1'],
+        'description_fields': ['DESCRIPTION'], 'contractor': 'report_contractor',
+        'valuation': 'BLD_Cost', 'address_fields': ['report_address'],
+        'units': 'DWELLING_UNITS', 'square_feet_field': 'SQFT_FLOOR',
+        'completion': 'CO_SIGNOFF_DATE', 'contractor_role': 'Contractor (Durham issued-building report)',
+        'days': 120, 'freshness_days': 62, 'check_interval_hours': 22, 'report_source': True,
+        'validation': 'Monthly City-County issued-building reports matched by permit and issue date to Durham GIS',
+    },
+    {
+        'id': 'fayetteville', 'name': 'Fayetteville', 'enabled': False,
+        'url': 'https://gismaps.ci.fayetteville.nc.us/opendata/rest/services/DevelopmentServices/SPA_Dashboard_Permits/MapServer/0',
+        'reason': 'City GIS exposes initiation and receipt dates. An official permit issuance date is needed.',
+    },
+    {
+        'id': 'brunswick', 'name': 'Brunswick County', 'enabled': False,
+        'url': 'https://brunswickcountync.gov/195/Permit-Reports',
+        'reason': 'Monthly issuance archive available. Current status and contractor attribution are under review.',
     },
     {
         'id': 'wake', 'name': 'Wake County', 'enabled': False,
         'url': 'https://maps.wake.gov/arcgis/rest/services/Inspections/Building_Permits/MapServer/0',
-        'reason': 'ISSUE_DATE, PERMIT_NUMBER, PERMIT_STATUS, WORK_CLASS and CONTRACTOR verified in schema; issuer jurisdiction and Raleigh overlap require testing',
-    },
-    {
-        'id': 'durham', 'name': 'Durham', 'enabled': False,
-        'url': 'https://webgis2.durhamnc.gov/server/rest/services/CartographicServices/Inspections/MapServer/20',
-        'reason': 'active-permit layer has no issue-date field; source not suitable for issued-date leads',
+        'reason': 'Legacy GIS returns service not found. A current official export and issuer/overlap checks are needed.',
     },
 ]
 
@@ -90,7 +107,7 @@ BLOCKED = re.compile(
     r'\b(remodel\w*|renovat\w*|addition\w*|alteration\w*|repair\w*|replacement\w*|'
     r'reroof\w*|re-roof\w*|roofing|solar|electrical|plumbing|mechanical|hvac|'
     r'demolition|demolish|signage|sign permit|deck|pool|accessory|adu|'
-    r'tenant improvement|tenant finish|tenant upfit|upfit|interior finish|'
+    r'tenant improvement|tenant finish|tenant upfit|upfit|interior finish|retaining wall|temporary tent|'
     r'change of use|relocation|existing building|trade permit|fire alarm|'
     r'gas piping|changeout|change-out|cell tower)\b', re.I
 )
@@ -103,12 +120,12 @@ NEW_BUILD = re.compile(
 ATTACHED = re.compile(r'\b(townhome\w*|townhouse\w*|single[ -]family attached)\b', re.I)
 MULTI = re.compile(r'\b(multi[ -]?family|apartment\w*|duplex|triplex|quadplex|fourplex|(?:two|three|four|five)(?: or more)? family building|condominium\w*)\b', re.I)
 COMMERCIAL = re.compile(r'\b(commercial|industrial|warehouse|office|retail|restaurant|hotel|school|educational|mercantile|mixed[ -]?use|business|factory)\b', re.I)
-SINGLE = re.compile(r'\b(single[ -]?family|sfr|residen\w*|dwelling|house|home|detached)\b', re.I)
+SINGLE = re.compile(r'\b(single[ -]?family|sfr|(?<!non-)(?<!non )residen\w*|dwelling|house|home|detached)\b', re.I)
 COMPLETED = re.compile(
     r'^(?:completed?|finaled|finalized|co issued|certificate (?:of (?:occupancy|compliance)(?: \([A-Z]+\))? )?issued)$',
     re.I,
 )
-FINAL_INSPECTION = re.compile(r'^final inspection made$', re.I)
+FINAL_INSPECTION = re.compile(r'^(?:final inspection made|cond\. co issued|temporary co issued)$', re.I)
 CLOSED = re.compile(r'^(?:closed|inactive)$', re.I)
 BAD_STATUS = re.compile(r'\b(void\w*|cancel\w*|withdraw\w*|denied|rejected|expired|revoked|pending|applied|awaiting payment|not issued|under review|in review|incomplete|on hold|stop work(?: order)?)\b', re.I)
 
@@ -156,13 +173,18 @@ def category(a, source):
     if not (NEW_BUILD.search(all_text) or re.search(r'\bnew\b', work, re.I)):
         return None
     if MULTI.search(all_text):
-        return 'Multifamily'
+        return 'Multifamily' if a.get('report_kind') != 'Non-Residential' else None
     if ATTACHED.search(all_text):
         units = optional_number(value(a, source.get('units')))
+        if a.get('report_kind') == 'Non-Residential':
+            return None
         return 'Multifamily' if units and units > 1 else 'Single Family'
-    if COMMERCIAL.search(all_text):
-        return 'Commercial'
-    if SINGLE.search(all_text):
+    if COMMERCIAL.search(all_text) or (
+        source['id'] == 'durham'
+        and re.search(r'\b(?:storage|assembly|institutional)\b', value(a, 'Occupancy') or '', re.I)
+    ):
+        return 'Commercial' if a.get('report_kind') != 'Residential' else None
+    if SINGLE.search(all_text) and a.get('report_kind') != 'Non-Residential':
         return 'Single Family'
     return None
 
@@ -359,12 +381,16 @@ def opportunity(record, today):
     recency = max(0, 38 - age // 2)
     has_inspection = bool(record.get('last_inspection_date'))
     stage_points = 10 if has_inspection else 25 if age <= 30 else 15
+    if record.get('report_status_only'):
+        stage_points = 5
     amount = record.get('valuation') or 0
     scope_points = 10 if amount >= 1000000 else 6 if amount >= 250000 else 2 if amount >= 100000 else 0
     scope_points += 7 if (record.get('housing_units') or 0) >= 4 or (record.get('square_feet') or 0) >= 10000 else 0
     builder_points = 15 if record.get('contractor') and record.get('contractor_role') else 0
     channels = 5 if builder_points and (record.get('contractor_phone') or record.get('contractor_email')) else 0
-    if has_inspection:
+    if record.get('report_status_only'):
+        stage = 'Issued in monthly report · verify current status'
+    elif has_inspection:
         stage = 'Inspection reported · confirm remaining scope'
     elif age <= 30:
         stage = 'Recently issued · confirm procurement timing'
@@ -379,7 +405,10 @@ def normalize(a, source, today=None):
     issued = issue_date(value(a, source['date']))
     if not number or issued is None or not (0 <= (today - issued).days <= DAYS_TO_KEEP):
         return None
-    status = str(value(a, source['status']) or '')
+    status = str(value(a, source['status']) or '').strip()
+    report_status_only = not status and source.get('report_source', False)
+    if report_status_only:
+        status = 'Issued in monthly report'
     if BAD_STATUS.search(status):
         return None
     kind = category(a, source)
@@ -395,9 +424,9 @@ def normalize(a, source, today=None):
     completion = issue_date(value(a, source.get('completion')))
     inspection = inspection if inspection and issued <= inspection <= today else None
     completion = completion if completion and issued <= completion <= today else None
-    stage = ('completed' if completion or COMPLETED.fullmatch(status.strip()) else
-             'closed' if CLOSED.fullmatch(status.strip()) else
-             'final_inspection' if FINAL_INSPECTION.fullmatch(status.strip()) else 'issued')
+    stage = ('final_inspection' if FINAL_INSPECTION.fullmatch(status.strip()) else
+             'completed' if completion or COMPLETED.fullmatch(status.strip()) else
+             'closed' if CLOSED.fullmatch(status.strip()) else 'issued')
     is_raleigh = source.get('id') == 'raleigh'
     is_new_hanover = source.get('id') == 'new_hanover'
     is_mecklenburg = source.get('id') == 'mecklenburg'
@@ -415,11 +444,16 @@ def normalize(a, source, today=None):
         'verification_status': 'screened_official_source',
         'verification': 'screened government record — not independently verified',
         'permit_detail_url': public_permit_detail_url(source, number),
-        'source_record_url': public_record_query_url(source, a),
+        'source_record_url': a.get('record_evidence') or public_record_query_url(source, a),
+        'source_report_url': a.get('report_url', ''),
+        'valuation_basis': 'GIS building cost' if source['id'] == 'durham' and amount else '',
+        'issuing_area': a.get('report_area', ''),
+        'report_status_only': bool(report_status_only),
         'project_name': (
             source_contact(a, 'projectname') if is_raleigh
             else source_contact(a, 'PROJECT') if is_new_hanover
             else source_contact(a, 'projname') if is_mecklenburg
+            else source_contact(a, 'PROJECT_NAME') if source['id'] == 'durham'
             else ''
         ),
         'project_contact': source_contact(a, 'PROJECT_CONTACT') if is_new_hanover else '',
@@ -429,7 +463,7 @@ def normalize(a, source, today=None):
         'parcel_number': (
             source_contact(a, 'parcelnum') if is_mecklenburg
             else source_contact(a, 'PID') if is_new_hanover
-            else ''
+            else a.get('report_parcel', '')
         ),
         'tax_jurisdiction': source_contact(a, 'taxjuris') if is_mecklenburg else '',
         'project_phase': source_contact(a, 'projphase') if is_mecklenburg else '',
@@ -440,7 +474,7 @@ def normalize(a, source, today=None):
             else optional_number(value(a, 'SQUARE_FEET')) if is_new_hanover
             else optional_number(value(a, 'totalsqft')) if is_mecklenburg
             else optional_number(value(a, 'BuildingSqFt')) if is_greensboro
-            else None
+            else optional_number(value(a, source.get('square_feet_field')))
         ),
         'heated_square_feet': optional_number(value(a, 'heatsqft')) if is_mecklenburg else None,
         'unheated_square_feet': optional_number(value(a, 'unheatsqft')) if is_mecklenburg else None,
@@ -515,6 +549,14 @@ def collect(source, today=None, diagnostics=None):
     Pagination cap errors rather than falsely claiming a complete scan.
     """
     today = today or dt.datetime.now(dt.timezone.utc).date()
+    if source.get('report_source'):
+        from durham_reports import collect_durham
+        scanned_rows, scanned, latest = collect_durham(source, get, issue_date, today)
+        rows = [record for attributes in scanned_rows if (record := normalize(attributes, source, today))]
+        if diagnostics is not None:
+            diagnostics.update(scanned=scanned, qualified=len(rows), joined_report_records=len(scanned_rows),
+                               newest_raw_issue_date=latest)
+        return rows, scanned
     info = get(source['url'], {'f': 'json'})
     oid = check_schema(info, source)
     count = min(2000, max(1, int(info.get('maxRecordCount') or 1000)))
@@ -662,6 +704,9 @@ def main():
     today = now.date()
     checked_at = now.isoformat()
     diagnostics_by_source, health = [], []
+    old_diagnostics_path = OUT / 'diagnostics.json'
+    old_diagnostics = json.loads(old_diagnostics_path.read_text(encoding='utf-8')) if old_diagnostics_path.exists() else {}
+    previous_diagnostics = {source['source']: source for source in old_diagnostics.get('sources', [])}
     old = OUT / 'permits.json'
     prior = json.loads(old.read_text(encoding='utf-8')) if old.exists() else []
     health_path = OUT / 'sources.json'
@@ -699,6 +744,20 @@ def main():
         if not last_success and previous.get('state', '').startswith('collected') and 'last_success_utc' not in previous:
             last_success = previous_run.get('last_checked_utc')
         latest_previous = previous.get('newest_raw_issue_date')
+        last_attempt = previous.get('last_attempt_utc')
+        interval = source.get('check_interval_hours', 0)
+        if source['enabled'] and interval and last_attempt and (
+                now - dt.datetime.fromisoformat(last_attempt)).total_seconds() < interval * 3600:
+            status.update(previous)
+            status.update(new_permits=0, new_permits_after_prior_issue_date=0, initial_backfill_count=0)
+            if name in previous_diagnostics:
+                diagnostics_by_source.append(previous_diagnostics[name])
+            for record in saved.values():
+                if record.get('collection_mode') == 'current_scan':
+                    record['score'], record['purchasing_stage'] = opportunity(record, today)
+                    current_permits.append(record)
+                permits.append(record)
+            continue
         if not source['enabled']:
             status.update(state='paused - research only', detail=source['reason'])
             observed, past_mode = {}, 'historical_permit'
@@ -734,11 +793,12 @@ def main():
                     scan_newest_raw_issue_date=latest, newest_qualified_issue_date=latest_qualified,
                     upstream_data_edit_date=source_diag.get('upstream_data_edit_date'),
                     new_permits=len(first_seen) if is_current and last_success else 0,
+                    initial_backfill_count=len(first_seen) if is_current and not last_success else 0,
                     new_permits_after_prior_issue_date=sum(
                         observed[key]['issued_date'] > baseline for key in first_seen
                     ) if is_current and baseline else 0,
                 )
-                diagnostics_by_source.append({'source': name, **source_diag})
+                diagnostics_by_source.append({'source': name, 'checked_utc': checked_at, **source_diag})
                 if not is_current:
                     observed = {}
                 for key, record in observed.items():

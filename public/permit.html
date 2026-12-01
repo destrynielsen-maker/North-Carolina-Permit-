@@ -64,7 +64,7 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
  <h1 id="heading"></h1><p class="subhead" id="place"></p>
  <div class="badges"><span class="tag" id="category"></span><span class="tag" id="status"></span><span class="tag caution" id="recordfreshness">Screened public record · not independently verified</span></div>
  <div class="metrics">
-  <div class="metric"><div class="label">Estimated project value</div><strong id="value"></strong></div>
+  <div class="metric"><div class="label" id="valuation_basis">Estimated project value</div><strong id="value"></strong></div>
   <div class="metric"><div class="label">Permit number</div><strong id="permit"></strong></div>
   <div class="metric"><div class="label">Issued date</div><strong id="issued"></strong></div>
  </div>
@@ -159,8 +159,9 @@ function trusted(url,kind){
  try{
   var u=new URL(String(url||""));
   if(u.protocol!=="https:"||u.username||u.password)return "";
-  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov"];
+  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov"];
   if(kind==="gis"&&gis.includes(u.hostname))return u.href;
+  if(kind==="report"&&u.hostname==="www.durhamnc.gov"&&/^\/Archive\/ViewFile\/Item\/\d+$/i.test(u.pathname))return u.href;
   if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;
  }catch(e){}
  return "";
@@ -190,7 +191,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  var p=records.find(function(record){return record.id===id;});
  if(!p)throw Error("No such permit");
  document.title=(p.permit_number||"Permit")+" | North Carolina Construction Intelligence";
- text("crumb",p.permit_number);text("jurisdiction",p.jurisdiction);
+ text("crumb",p.permit_number);text("jurisdiction",p.jurisdiction+(p.issuing_area?" · "+p.issuing_area:""));
  var historic=p.collection_mode==="historic_snapshot";
  if(historic){
   var asOf=String(p.snapshot_as_of_utc||"2026-11-12").slice(0,10);
@@ -206,6 +207,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  }
  text("heading",p.project_name||p.address||p.permit_number);
  text("place",p.address);text("category",p.category);text("status",p.status);
+ if(p.valuation_basis)text("valuation_basis",p.valuation_basis);
  text("value",money(p.valuation));text("permit",p.permit_number);text("issued",p.issued_date);
  text("projectname",p.project_name);text("projectnumber",p.project_number);
  text("projectcontact",p.project_contact);text("workclass",p.work_class);
@@ -234,6 +236,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  }else{
   addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);
+  addLink("Original issued-building report",trusted(p.source_report_url,"report"),false);
   addLink("Original data source",database,false);
   if(p.verification_status==="official_record_spot_checked"){
    var methods=document.createElement("a");
