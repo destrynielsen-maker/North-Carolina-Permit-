@@ -399,6 +399,138 @@
       ]
     },
     {
+      "id": "harnett:SFD2611-0064",
+      "jurisdiction": "Harnett County",
+      "permit_number": "SFD2611-0064",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "59 STEPPING STONE LN SPRING LAKE, NC 28390",
+      "contractor": "D.R. HORTON INC",
+      "valuation": 294075.0,
+      "status": "ISSUED",
+      "source_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0",
+      "source_query_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0/query?f=pjson&where=OBJECTID+%3D+71560&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "harnett:SFD2611-0063",
+      "jurisdiction": "Harnett County",
+      "permit_number": "SFD2611-0063",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "52 STEPPING STONE LN SPRING LAKE, NC 28390",
+      "contractor": "D.R. HORTON INC",
+      "valuation": 311025.0,
+      "status": "ISSUED",
+      "source_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0",
+      "source_query_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0/query?f=pjson&where=OBJECTID+%3D+75658&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "harnett:SFD2611-0024",
+      "jurisdiction": "Harnett County",
+      "permit_number": "SFD2611-0024",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "43 STEPPING STONE LN SPRING LAKE, NC 28390",
+      "contractor": "D.R. HORTON INC",
+      "valuation": 318160.0,
+      "status": "ISSUED",
+      "source_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0",
+      "source_query_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0/query?f=pjson&where=OBJECTID+%3D+83505&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "harnett:SFD2610-0056",
+      "jurisdiction": "Harnett County",
+      "permit_number": "SFD2610-0056",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "2706 LEAFLET CHURCH RD BROADWAY, NC 27505",
+      "contractor": "Artiga Construction LLC",
+      "valuation": 517490.0,
+      "status": "ISSUED",
+      "source_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0",
+      "source_query_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0/query?f=pjson&where=OBJECTID+%3D+68900&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "harnett:SFD2609-0011",
+      "jurisdiction": "Harnett County",
+      "permit_number": "SFD2609-0011",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "2345 COOL SPRINGS RD BROADWAY, NC 27505",
+      "contractor": "THOMAS CLIFFORD STEVE JR",
+      "valuation": 575000.0,
+      "status": "ISSUED",
+      "source_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0",
+      "source_query_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0/query?f=pjson&where=OBJECTID+%3D+77024&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "harnett:SFD2606-0046",
+      "jurisdiction": "Harnett County",
+      "permit_number": "SFD2606-0046",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "431 JAYLIN OAKS DR SPRING LAKE, NC 28390",
+      "contractor": "Dream Finders Homes, LLC",
+      "valuation": 491240.0,
+      "status": "ISSUED",
+      "source_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0",
+      "source_query_url": "https://gis.harnett.org/arcgis/rest/services/Planning/Permits/MapServer/0/query?f=pjson&where=OBJECTID+%3D+68522&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "high_point:RC-26-0804",
       "jurisdiction": "High Point",
       "permit_number": "RC-26-0804",

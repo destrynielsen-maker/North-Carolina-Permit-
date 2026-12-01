@@ -1,24 +1,28 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 207,
-    "valuation": 60933090.09000003,
+    "projects": 233,
+    "valuation": 71379736.09000003,
     "jurisdictions": [
+      "Harnett County",
       "New Hanover County"
     ],
     "aliases": [
-      "CLAYTON PROPERTIES GROUP INC (LIC# 81396)"
+      "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
+      "Clayton Properties Group, Inc."
     ]
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 179,
-    "valuation": 34497055.0,
+    "projects": 204,
+    "valuation": 44755295.0,
     "jurisdictions": [
-      "Greensboro"
+      "Greensboro",
+      "Harnett County"
     ],
     "aliases": [
-      "D R HORTON, INC"
+      "D R HORTON, INC",
+      "D.R. HORTON INC"
     ]
   },
   {
@@ -48,13 +52,15 @@
     ]
   },
   {
-    "builder": "TRUE HOMES, LLC",
-    "projects": 139,
-    "valuation": 28091700.0,
+    "builder": "True Homes LLC",
+    "projects": 148,
+    "valuation": 31931905.0,
     "jurisdictions": [
-      "Greensboro"
+      "Greensboro",
+      "Harnett County"
     ],
     "aliases": [
+      "True Homes LLC",
       "TRUE HOMES, LLC"
     ]
   },
@@ -98,6 +104,29 @@
     ]
   },
   {
+    "builder": "Dream Finders Homes, LLC",
+    "projects": 80,
+    "valuation": 30552425.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Dream Finders Homes, LLC"
+    ]
+  },
+  {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 68,
+    "valuation": 22175103.21,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
+    ]
+  },
+  {
     "builder": "JORDAN, HAROLD K. CO., INC.",
     "projects": 56,
     "valuation": 36544036.0,
@@ -106,6 +135,17 @@
     ],
     "aliases": [
       "JORDAN, HAROLD K. CO., INC."
+    ]
+  },
+  {
+    "builder": "Mattamy Homes LLC",
+    "projects": 52,
+    "valuation": 23209575.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Mattamy Homes LLC"
     ]
   },
   {
@@ -120,14 +160,14 @@
     ]
   },
   {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 45,
-    "valuation": 13414438.21,
+    "builder": "Adams Homes AEC, LLC",
+    "projects": 43,
+    "valuation": 21319265.0,
     "jurisdictions": [
-      "Raleigh"
+      "Harnett County"
     ],
     "aliases": [
-      "KB Home Raleigh-Durham Inc."
+      "Adams Homes AEC, LLC"
     ]
   },
   {
@@ -175,6 +215,19 @@
     ]
   },
   {
+    "builder": "WJH LLC",
+    "projects": 33,
+    "valuation": 5795120.0,
+    "jurisdictions": [
+      "Greensboro",
+      "Harnett County"
+    ],
+    "aliases": [
+      "WJH LLC",
+      "WJH, LLC"
+    ]
+  },
+  {
     "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
     "projects": 32,
     "valuation": 8483506.8,
@@ -197,14 +250,17 @@
     ]
   },
   {
-    "builder": "WJH, LLC",
+    "builder": "TRI Pointe Homes Holdings, Inc",
     "projects": 27,
-    "valuation": 3816430.0,
+    "valuation": 10241824.56,
     "jurisdictions": [
-      "Greensboro"
+      "Durham City and County",
+      "Harnett County",
+      "Raleigh"
     ],
     "aliases": [
-      "WJH, LLC"
+      "TRI Pointe Homes Holdings, Inc",
+      "TRI Pointe Homes Holdings, Inc."
     ]
   },
   {
@@ -216,6 +272,17 @@
     ],
     "aliases": [
       "KEYSTONE GROUP, INC"
+    ]
+  },
+  {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 24,
+    "valuation": 10303110.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -271,6 +338,17 @@
     ],
     "aliases": [
       "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)"
+    ]
+  },
+  {
+    "builder": "New Home Inc LLC",
+    "projects": 19,
+    "valuation": 8627040.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "New Home Inc LLC"
     ]
   },
   {
@@ -355,6 +433,17 @@
     ]
   },
   {
+    "builder": "Davidson Homes, LLC",
+    "projects": 16,
+    "valuation": 6241845.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Davidson Homes, LLC"
+    ]
+  },
+  {
     "builder": "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)",
     "projects": 16,
     "valuation": 4643429.58,
@@ -363,6 +452,17 @@
     ],
     "aliases": [
       "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)"
+    ]
+  },
+  {
+    "builder": "Drees Homes",
+    "projects": 15,
+    "valuation": 9580825.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Drees Homes"
     ]
   },
   {
@@ -388,6 +488,29 @@
     ]
   },
   {
+    "builder": "LGI Homes-NC, LLC",
+    "projects": 15,
+    "valuation": 4370885.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "LGI Homes-NC, LLC"
+    ]
+  },
+  {
+    "builder": "SMITH DOUGLAS HOMES",
+    "projects": 15,
+    "valuation": 8784863.34,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "SMITH DOUGLAS HOMES"
+    ]
+  },
+  {
     "builder": "Taylor Morrison of Carolina",
     "projects": 15,
     "valuation": 4576160.540000001,
@@ -396,6 +519,20 @@
     ],
     "aliases": [
       "Taylor Morrison of Carolina"
+    ]
+  },
+  {
+    "builder": "DRB Group - North Carolina, LLC",
+    "projects": 14,
+    "valuation": 9356015.92,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "DRB Group - North Carolina, LLC",
+      "DRB Group North Carolina, LLC"
     ]
   },
   {
@@ -488,6 +625,17 @@
     ]
   },
   {
+    "builder": "NVR Inc. dba Ryan Homes",
+    "projects": 12,
+    "valuation": 3469590.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "NVR Inc. dba Ryan Homes"
+    ]
+  },
+  {
     "builder": "BLUE RIDGE GENERAL CONTRACTORS",
     "projects": 11,
     "valuation": 37121749.0,
@@ -532,6 +680,17 @@
     ]
   },
   {
+    "builder": "JSJ BUILDERS INC.",
+    "projects": 10,
+    "valuation": 4330300.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "JSJ BUILDERS INC."
+    ]
+  },
+  {
     "builder": "MAWA, LLC",
     "projects": 10,
     "valuation": 2625500.0,
@@ -562,17 +721,6 @@
     ],
     "aliases": [
       "PENN CONSTRUCTION LLC"
-    ]
-  },
-  {
-    "builder": "SMITH DOUGLAS HOMES",
-    "projects": 10,
-    "valuation": 3066588.34,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "SMITH DOUGLAS HOMES"
     ]
   },
   {
@@ -620,16 +768,14 @@
     ]
   },
   {
-    "builder": "TRI Pointe Homes Holdings, Inc",
+    "builder": "Furr Construction and Development, Inc.",
     "projects": 9,
-    "valuation": 4144909.56,
+    "valuation": 3037290.0,
     "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
+      "Harnett County"
     ],
     "aliases": [
-      "TRI Pointe Homes Holdings, Inc",
-      "TRI Pointe Homes Holdings, Inc."
+      "Furr Construction and Development, Inc."
     ]
   },
   {
@@ -663,6 +809,17 @@
     ],
     "aliases": [
       "COLEMAN FINE HOMES LLC (LIC# 79419)"
+    ]
+  },
+  {
+    "builder": "CUMBERLAND HOMES INC",
+    "projects": 8,
+    "valuation": 3187125.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CUMBERLAND HOMES INC"
     ]
   },
   {
@@ -718,6 +875,17 @@
     ],
     "aliases": [
       "P4 CONSTRUCTION, LLC"
+    ]
+  },
+  {
+    "builder": "SMG PRECISION PROPERTIES LLC",
+    "projects": 8,
+    "valuation": 3746495.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SMG PRECISION PROPERTIES LLC"
     ]
   },
   {
@@ -886,19 +1054,6 @@
     ]
   },
   {
-    "builder": "DRB Group - North Carolina, LLC",
-    "projects": 6,
-    "valuation": 4693865.92,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "DRB Group - North Carolina, LLC",
-      "DRB Group North Carolina, LLC"
-    ]
-  },
-  {
     "builder": "Meritage Homes",
     "projects": 6,
     "valuation": 2686260.3600000003,
@@ -932,6 +1087,17 @@
     ]
   },
   {
+    "builder": "BENJAMIN STOUT REAL ESTATE",
+    "projects": 5,
+    "valuation": 1741750.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "BENJAMIN STOUT REAL ESTATE"
+    ]
+  },
+  {
     "builder": "Blue Heel Construction",
     "projects": 5,
     "valuation": 2788345.21,
@@ -962,6 +1128,17 @@
     ],
     "aliases": [
       "Cape Residential, LLC"
+    ]
+  },
+  {
+    "builder": "CATES BUILDING INC",
+    "projects": 5,
+    "valuation": 2282230.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CATES BUILDING INC"
     ]
   },
   {
@@ -1119,6 +1296,17 @@
     ]
   },
   {
+    "builder": "WEAVER HOMES INC.",
+    "projects": 5,
+    "valuation": 1690200.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "WEAVER HOMES INC."
+    ]
+  },
+  {
     "builder": "WOLFE CONSTRUCTION, INC",
     "projects": 5,
     "valuation": 6635000.0,
@@ -1182,6 +1370,17 @@
     ],
     "aliases": [
       "Caruso Homes"
+    ]
+  },
+  {
+    "builder": "CAVINESS & CATES BUILDING AND",
+    "projects": 4,
+    "valuation": 1825945.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CAVINESS & CATES BUILDING AND"
     ]
   },
   {
@@ -1275,6 +1474,17 @@
     ]
   },
   {
+    "builder": "THE ASCOT CORPORATION LLC",
+    "projects": 4,
+    "valuation": 1626070.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "THE ASCOT CORPORATION LLC"
+    ]
+  },
+  {
     "builder": "WIMCO CORP (B) LIC# 03478)",
     "projects": 4,
     "valuation": 1743084.22,
@@ -1316,6 +1526,17 @@
     ],
     "aliases": [
       "BLUE OCEAN DEV LLC"
+    ]
+  },
+  {
+    "builder": "BROWN KEITH MICHAEL",
+    "projects": 3,
+    "valuation": 658350.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "BROWN KEITH MICHAEL"
     ]
   },
   {
@@ -1374,6 +1595,17 @@
     ]
   },
   {
+    "builder": "Harbinger Homes, LLC",
+    "projects": 3,
+    "valuation": 1082920.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Harbinger Homes, LLC"
+    ]
+  },
+  {
     "builder": "Haven Build",
     "projects": 3,
     "valuation": 510309.60000000003,
@@ -1418,6 +1650,28 @@
     ]
   },
   {
+    "builder": "Jose Antonio Jaime Hernandez",
+    "projects": 3,
+    "valuation": 826155.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Jose Antonio Jaime Hernandez"
+    ]
+  },
+  {
+    "builder": "Lauren Wellons White, LLC",
+    "projects": 3,
+    "valuation": 1022255.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Lauren Wellons White, LLC"
+    ]
+  },
+  {
     "builder": "LEGACY BUILDING CO., LLC",
     "projects": 3,
     "valuation": 1695000.0,
@@ -1437,6 +1691,17 @@
     ],
     "aliases": [
       "LEGACY CUSTOM HOMES"
+    ]
+  },
+  {
+    "builder": "Milton Built Homes, LLC",
+    "projects": 3,
+    "valuation": 1539100.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Milton Built Homes, LLC"
     ]
   },
   {
@@ -1506,6 +1771,17 @@
     ]
   },
   {
+    "builder": "RiverWILD Homes, LLC AKA: RMS Investments,LLC",
+    "projects": 3,
+    "valuation": 986225.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "RiverWILD Homes, LLC AKA: RMS Investments,LLC"
+    ]
+  },
+  {
     "builder": "ROCK CREEK BUILDERS INC",
     "projects": 3,
     "valuation": 2634406.07,
@@ -1514,6 +1790,28 @@
     ],
     "aliases": [
       "ROCK CREEK BUILDERS INC"
+    ]
+  },
+  {
+    "builder": "SCHUMACHER HOMES OF NC INC",
+    "projects": 3,
+    "valuation": 1280040.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SCHUMACHER HOMES OF NC INC"
+    ]
+  },
+  {
+    "builder": "SIGNATURE HOME BUILDERS",
+    "projects": 3,
+    "valuation": 1302495.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SIGNATURE HOME BUILDERS"
     ]
   },
   {
@@ -1595,6 +1893,17 @@
     ]
   },
   {
+    "builder": "America's Home Place of Fayettville LLC",
+    "projects": 2,
+    "valuation": 860625.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "America's Home Place of Fayettville LLC"
+    ]
+  },
+  {
     "builder": "AMERICAS HOME PLACE OF WILMINGTON LLC (LIC# 88113",
     "projects": 2,
     "valuation": 611227.18,
@@ -1651,6 +1960,17 @@
     ]
   },
   {
+    "builder": "CAVINESS LAND DEVELOPMENT",
+    "projects": 2,
+    "valuation": 975240.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CAVINESS LAND DEVELOPMENT"
+    ]
+  },
+  {
     "builder": "COLLINS & GALYON GEN CONTRS",
     "projects": 2,
     "valuation": 6000000.0,
@@ -1659,6 +1979,17 @@
     ],
     "aliases": [
       "COLLINS & GALYON GEN CONTRS"
+    ]
+  },
+  {
+    "builder": "Deese & Sons Construction LLC",
+    "projects": 2,
+    "valuation": 490050.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Deese & Sons Construction LLC"
     ]
   },
   {
@@ -1783,6 +2114,17 @@
     ]
   },
   {
+    "builder": "HHHunt Homes",
+    "projects": 2,
+    "valuation": 890355.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "HHHunt Homes"
+    ]
+  },
+  {
     "builder": "HHHUNT HOMES RALEIGH-DURHAM LLC (B) (LIC# 66021)",
     "projects": 2,
     "valuation": 787250.02,
@@ -1835,6 +2177,17 @@
     ],
     "aliases": [
       "KELLY C HODGES"
+    ]
+  },
+  {
+    "builder": "Ken Harvey Homes, LLC",
+    "projects": 2,
+    "valuation": 1138667.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Ken Harvey Homes, LLC"
     ]
   },
   {
@@ -1981,6 +2334,17 @@
     ]
   },
   {
+    "builder": "Paramount Homes Inc",
+    "projects": 2,
+    "valuation": 923950.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Paramount Homes Inc"
+    ]
+  },
+  {
     "builder": "Production Construction Inc.",
     "projects": 2,
     "valuation": 774400.0,
@@ -2114,6 +2478,17 @@
     ]
   },
   {
+    "builder": "STANCIL BUILDERS INC.",
+    "projects": 2,
+    "valuation": 469560.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "STANCIL BUILDERS INC."
+    ]
+  },
+  {
     "builder": "STEVE SYPHER DESIGNS INC",
     "projects": 2,
     "valuation": 1102927.2,
@@ -2155,6 +2530,28 @@
     ],
     "aliases": [
       "THE HASKELL COMPANY"
+    ]
+  },
+  {
+    "builder": "Triple A Homes, Inc.",
+    "projects": 2,
+    "valuation": 1124160.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Triple A Homes, Inc."
+    ]
+  },
+  {
+    "builder": "Turner Matthews Const Inc",
+    "projects": 2,
+    "valuation": 280500.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Turner Matthews Const Inc"
     ]
   },
   {
@@ -2268,6 +2665,17 @@
     ]
   },
   {
+    "builder": "A & G Residential LLC",
+    "projects": 1,
+    "valuation": 283945.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "A & G Residential LLC"
+    ]
+  },
+  {
     "builder": "A & M CONSTRUCTION SERVICES",
     "projects": 1,
     "valuation": 3200000.0,
@@ -2367,6 +2775,17 @@
     ]
   },
   {
+    "builder": "Artiga Construction LLC",
+    "projects": 1,
+    "valuation": 517490.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Artiga Construction LLC"
+    ]
+  },
+  {
     "builder": "ASJ WILSON CONSTRUCTION",
     "projects": 1,
     "valuation": 432791.0,
@@ -2419,6 +2838,17 @@
     ],
     "aliases": [
       "B Elliott Enterprise Inc"
+    ]
+  },
+  {
+    "builder": "B.K. Construction & Design, Inc.",
+    "projects": 1,
+    "valuation": 384730.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "B.K. Construction & Design, Inc."
     ]
   },
   {
@@ -2499,6 +2929,17 @@
     ]
   },
   {
+    "builder": "Benton Dewar",
+    "projects": 1,
+    "valuation": 508230.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Benton Dewar"
+    ]
+  },
+  {
     "builder": "BIERMAN LLC",
     "projects": 1,
     "valuation": 493649.0,
@@ -2518,6 +2959,17 @@
     ],
     "aliases": [
       "BKA BUILDERS LLC"
+    ]
+  },
+  {
+    "builder": "Blackman's Construction",
+    "projects": 1,
+    "valuation": 122100.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Blackman's Construction"
     ]
   },
   {
@@ -2595,6 +3047,17 @@
     ],
     "aliases": [
       "BRASFIELD & GORRIE, L.L.C."
+    ]
+  },
+  {
+    "builder": "Brian & Donna Destefano",
+    "projects": 1,
+    "valuation": 636000.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Brian & Donna Destefano"
     ]
   },
   {
@@ -2719,6 +3182,17 @@
     ]
   },
   {
+    "builder": "Carolina Remodeling & Construction LLC",
+    "projects": 1,
+    "valuation": 229850.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Carolina Remodeling & Construction LLC"
+    ]
+  },
+  {
     "builder": "CAROLINA's CONSTRUCTION ORGANIZATION INC.",
     "projects": 1,
     "valuation": 226560.0,
@@ -2727,6 +3201,17 @@
     ],
     "aliases": [
       "CAROLINA's CONSTRUCTION ORGANIZATION INC."
+    ]
+  },
+  {
+    "builder": "Caruso Homes of North Carolina",
+    "projects": 1,
+    "valuation": 467430.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Caruso Homes of North Carolina"
     ]
   },
   {
@@ -2760,6 +3245,17 @@
     ],
     "aliases": [
       "Charles W. Hughes Construction, LLC"
+    ]
+  },
+  {
+    "builder": "Christopher Wrenn",
+    "projects": 1,
+    "valuation": 614915.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Christopher Wrenn"
     ]
   },
   {
@@ -2917,6 +3413,17 @@
     ]
   },
   {
+    "builder": "CRH Homes, LLC",
+    "projects": 1,
+    "valuation": 519685.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CRH Homes, LLC"
+    ]
+  },
+  {
     "builder": "CRISTAL BUILD LLC",
     "projects": 1,
     "valuation": 225000.0,
@@ -2961,6 +3468,17 @@
     ]
   },
   {
+    "builder": "Dean Affordable Homes LLC",
+    "projects": 1,
+    "valuation": 304320.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Dean Affordable Homes LLC"
+    ]
+  },
+  {
     "builder": "Dixon/Kirby & Company, Inc.",
     "projects": 1,
     "valuation": 759110.8,
@@ -2980,6 +3498,17 @@
     ],
     "aliases": [
       "Don Collins Builder, Inc."
+    ]
+  },
+  {
+    "builder": "Donald Glover",
+    "projects": 1,
+    "valuation": 150000.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Donald Glover"
     ]
   },
   {
@@ -3024,6 +3553,17 @@
     ],
     "aliases": [
       "DUNBAR & SMITH, INC"
+    ]
+  },
+  {
+    "builder": "Dylaney Homes Mark Adrian Cardenas",
+    "projects": 1,
+    "valuation": 234270.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Dylaney Homes Mark Adrian Cardenas"
     ]
   },
   {
@@ -3090,6 +3630,17 @@
     ],
     "aliases": [
       "ELITE QUALITY CONSTRUCTION INC"
+    ]
+  },
+  {
+    "builder": "Elton Claude Pridgen, Jr.",
+    "projects": 1,
+    "valuation": 357885.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Elton Claude Pridgen, Jr."
     ]
   },
   {
@@ -3178,6 +3729,28 @@
     ],
     "aliases": [
       "G & G BUILDERS OF WENDELL, INC."
+    ]
+  },
+  {
+    "builder": "GAZLAY STEVEN",
+    "projects": 1,
+    "valuation": 666160.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "GAZLAY STEVEN"
+    ]
+  },
+  {
+    "builder": "GLENWOOD BUILDERS LLC",
+    "projects": 1,
+    "valuation": 592350.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "GLENWOOD BUILDERS LLC"
     ]
   },
   {
@@ -3335,6 +3908,17 @@
     ]
   },
   {
+    "builder": "Holly Vellekoop",
+    "projects": 1,
+    "valuation": 252960.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Holly Vellekoop"
+    ]
+  },
+  {
     "builder": "Holtsclaw Construction Company, LLC",
     "projects": 1,
     "valuation": 1115788.63,
@@ -3365,6 +3949,28 @@
     ],
     "aliases": [
       "HOPPER CONSTRUCTION, INC."
+    ]
+  },
+  {
+    "builder": "HUGH SURLES BUILDERS LLC",
+    "projects": 1,
+    "valuation": 451275.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "HUGH SURLES BUILDERS LLC"
+    ]
+  },
+  {
+    "builder": "HUNTERS DREAM HOMES LLC",
+    "projects": 1,
+    "valuation": 285410.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "HUNTERS DREAM HOMES LLC"
     ]
   },
   {
@@ -3467,6 +4073,17 @@
     ]
   },
   {
+    "builder": "Jennifer Venegas",
+    "projects": 1,
+    "valuation": 295350.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Jennifer Venegas"
+    ]
+  },
+  {
     "builder": "JESSIE HOWIE T/A (B) (LIC# 51630)",
     "projects": 1,
     "valuation": 149442.95,
@@ -3522,6 +4139,28 @@
     ]
   },
   {
+    "builder": "John Rice",
+    "projects": 1,
+    "valuation": 407880.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "John Rice"
+    ]
+  },
+  {
+    "builder": "Joshua Mason",
+    "projects": 1,
+    "valuation": 508780.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Joshua Mason"
+    ]
+  },
+  {
     "builder": "JW2 BUILDING COMPANY",
     "projects": 1,
     "valuation": 787557.6,
@@ -3541,6 +4180,17 @@
     ],
     "aliases": [
       "K J CONSTRUCTION"
+    ]
+  },
+  {
+    "builder": "KARELIAN HOMES INC.",
+    "projects": 1,
+    "valuation": 520030.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "KARELIAN HOMES INC."
     ]
   },
   {
@@ -3852,6 +4502,17 @@
     ]
   },
   {
+    "builder": "Next Chapter Construction, LLC",
+    "projects": 1,
+    "valuation": 217800.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Next Chapter Construction, LLC"
+    ]
+  },
+  {
     "builder": "NextGen Custom Builders LLC",
     "projects": 1,
     "valuation": 767919.2,
@@ -3984,6 +4645,17 @@
     ]
   },
   {
+    "builder": "Prewitt-Douglas Custom Homes, Inc.",
+    "projects": 1,
+    "valuation": 513150.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Prewitt-Douglas Custom Homes, Inc."
+    ]
+  },
+  {
     "builder": "Prewitt-Douglas Custom Homes, Inc. AKA: Prewitt Custom Homes, Inc.",
     "projects": 1,
     "valuation": 246069.0,
@@ -3995,6 +4667,17 @@
     ]
   },
   {
+    "builder": "QUAIL HILL CONSTRUCTION INC",
+    "projects": 1,
+    "valuation": 547600.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "QUAIL HILL CONSTRUCTION INC"
+    ]
+  },
+  {
     "builder": "R. Stewart Homes, LLC",
     "projects": 1,
     "valuation": 1127764.0,
@@ -4003,6 +4686,17 @@
     ],
     "aliases": [
       "R. Stewart Homes, LLC"
+    ]
+  },
+  {
+    "builder": "Rachel Haynes",
+    "projects": 1,
+    "valuation": 231000.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Rachel Haynes"
     ]
   },
   {
@@ -4025,6 +4719,17 @@
     ],
     "aliases": [
       "Raunel Beritez"
+    ]
+  },
+  {
+    "builder": "RAYNOR BUILDERS INC",
+    "projects": 1,
+    "valuation": 264335.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "RAYNOR BUILDERS INC"
     ]
   },
   {
@@ -4061,6 +4766,28 @@
     ]
   },
   {
+    "builder": "RESENDIZ SAMUEL LANDAVERDE",
+    "projects": 1,
+    "valuation": 826935.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "RESENDIZ SAMUEL LANDAVERDE"
+    ]
+  },
+  {
+    "builder": "Richard Seidel",
+    "projects": 1,
+    "valuation": 137445.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Richard Seidel"
+    ]
+  },
+  {
     "builder": "Right Build International",
     "projects": 1,
     "valuation": 315617.28,
@@ -4069,6 +4796,17 @@
     ],
     "aliases": [
       "Right Build International"
+    ]
+  },
+  {
+    "builder": "Rivers Edge Homes & Construction, LLC",
+    "projects": 1,
+    "valuation": 252450.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Rivers Edge Homes & Construction, LLC"
     ]
   },
   {
@@ -4105,6 +4843,17 @@
     ]
   },
   {
+    "builder": "Ronald Dawes",
+    "projects": 1,
+    "valuation": 1182215.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Ronald Dawes"
+    ]
+  },
+  {
     "builder": "RONALD JAMES BARNELLO II (B) (LIC# 87739)",
     "projects": 1,
     "valuation": 552552.9,
@@ -4135,6 +4884,17 @@
     ],
     "aliases": [
       "RUFTY HOMES"
+    ]
+  },
+  {
+    "builder": "Rylan Patterson",
+    "projects": 1,
+    "valuation": 396000.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Rylan Patterson"
     ]
   },
   {
@@ -4215,6 +4975,17 @@
     ]
   },
   {
+    "builder": "Silver Lake Construction Company, LLC",
+    "projects": 1,
+    "valuation": 389760.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Silver Lake Construction Company, LLC"
+    ]
+  },
+  {
     "builder": "SMITH DESIGNBUILD INC.",
     "projects": 1,
     "valuation": 547853.6,
@@ -4234,6 +5005,17 @@
     ],
     "aliases": [
       "SNYDER-HANKINS CUSTOM HOMES"
+    ]
+  },
+  {
+    "builder": "Socius Construction LLC",
+    "projects": 1,
+    "valuation": 479900.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Socius Construction LLC"
     ]
   },
   {
@@ -4259,6 +5041,39 @@
     ]
   },
   {
+    "builder": "South Eastern General Contracting, Inc.",
+    "projects": 1,
+    "valuation": 662355.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "South Eastern General Contracting, Inc."
+    ]
+  },
+  {
+    "builder": "Southern Tide Homes, LLC",
+    "projects": 1,
+    "valuation": 480180.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Southern Tide Homes, LLC"
+    ]
+  },
+  {
+    "builder": "SOUTHERN TOUCH HOMES LLC",
+    "projects": 1,
+    "valuation": 242820.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SOUTHERN TOUCH HOMES LLC"
+    ]
+  },
+  {
     "builder": "Speight Built LLC",
     "projects": 1,
     "valuation": 648211.6,
@@ -4278,6 +5093,17 @@
     ],
     "aliases": [
       "ST. CLAIR CONSTRUCTION GROUP,"
+    ]
+  },
+  {
+    "builder": "STEPHENSON BUILDERS INC.",
+    "projects": 1,
+    "valuation": 568015.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "STEPHENSON BUILDERS INC."
     ]
   },
   {
@@ -4314,6 +5140,17 @@
     ]
   },
   {
+    "builder": "The Barndominium Co., LLC",
+    "projects": 1,
+    "valuation": 447250.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "The Barndominium Co., LLC"
+    ]
+  },
+  {
     "builder": "THE CATAMOUNT GROUP LLC (LIC# 103860)",
     "projects": 1,
     "valuation": 343140.0,
@@ -4333,6 +5170,17 @@
     ],
     "aliases": [
       "THE CHRISTMAN COMPANY"
+    ]
+  },
+  {
+    "builder": "THOMAS CLIFFORD STEVE JR",
+    "projects": 1,
+    "valuation": 575000.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "THOMAS CLIFFORD STEVE JR"
     ]
   },
   {
@@ -4380,6 +5228,17 @@
     ]
   },
   {
+    "builder": "TM Homes, LLC",
+    "projects": 1,
+    "valuation": 604695.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "TM Homes, LLC"
+    ]
+  },
+  {
     "builder": "TMA Enterprise, LLC",
     "projects": 1,
     "valuation": 452004.63,
@@ -4413,6 +5272,17 @@
     ]
   },
   {
+    "builder": "Traci Rowe Shirey",
+    "projects": 1,
+    "valuation": 337095.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Traci Rowe Shirey"
+    ]
+  },
+  {
     "builder": "Travars Built Homes, Inc.",
     "projects": 1,
     "valuation": 751872.0,
@@ -4421,6 +5291,17 @@
     ],
     "aliases": [
       "Travars Built Homes, Inc."
+    ]
+  },
+  {
+    "builder": "TRIANGLE HOME PROS",
+    "projects": 1,
+    "valuation": 474725.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "TRIANGLE HOME PROS"
     ]
   },
   {
@@ -4446,6 +5327,17 @@
     ]
   },
   {
+    "builder": "Triverse Builders, LLC",
+    "projects": 1,
+    "valuation": 297000.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Triverse Builders, LLC"
+    ]
+  },
+  {
     "builder": "TURNER-DUNN CONSTRUCTION, LLC ((GC) LIC# 102411)",
     "projects": 1,
     "valuation": 110069.42,
@@ -4454,6 +5346,17 @@
     ],
     "aliases": [
       "TURNER-DUNN CONSTRUCTION, LLC ((GC) LIC# 102411)"
+    ]
+  },
+  {
+    "builder": "Two Cords, LLC",
+    "projects": 1,
+    "valuation": 124410.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Two Cords, LLC"
     ]
   },
   {
@@ -4498,6 +5401,17 @@
     ],
     "aliases": [
       "UTILITY PARTNERS OF AMERICA LLC T/A (B) (LIC# 70752)"
+    ]
+  },
+  {
+    "builder": "VALUE BUILD HOMES",
+    "projects": 1,
+    "valuation": 234060.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "VALUE BUILD HOMES"
     ]
   },
   {
@@ -4589,6 +5503,17 @@
     ]
   },
   {
+    "builder": "Weaver Development Co., Inc",
+    "projects": 1,
+    "valuation": 470425.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weaver Development Co., Inc"
+    ]
+  },
+  {
     "builder": "Weitz Real Estate LLC",
     "projects": 1,
     "valuation": 1126048.0,
@@ -4608,6 +5533,17 @@
     ],
     "aliases": [
       "WESTMORELAND BUILDERS LLC (GC) (#87947)"
+    ]
+  },
+  {
+    "builder": "WICKER CONSTRUCTION CORP.",
+    "projects": 1,
+    "valuation": 425940.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "WICKER CONSTRUCTION CORP."
     ]
   },
   {
@@ -4663,6 +5599,17 @@
     ],
     "aliases": [
       "WILSON-COVINGTON CONSTRUCTION"
+    ]
+  },
+  {
+    "builder": "Wimberly Builders LLC",
+    "projects": 1,
+    "valuation": 207900.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Wimberly Builders LLC"
     ]
   },
   {
