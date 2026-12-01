@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlencode, urlsplit
 
 from collect import OUT, get, issue_date, optional_number
+from fayetteville_reports import collect_fayetteville
 
 CATALOG = 'https://data.carync.gov/api/explore/v2.1/catalog/datasets/'
 DEVELOPMENTS = 'developments'
@@ -183,6 +184,7 @@ def main():
     output = []
     for jurisdiction, interval, collector in [
         ('Cary', 22, collect_cary), ('Chatham County', 7 * 24, collect_chatham),
+        ('Fayetteville', 46, collect_fayetteville),
     ]:
         prior = previous_sources.get(jurisdiction, {})
         status = {key: prior[key] for key in ('state', 'last_attempt_utc', 'last_success_utc', 'detail') if key in prior}
@@ -192,14 +194,22 @@ def main():
         if not (prior.get('state') == 'collected' and fresh_check):
             status['last_attempt_utc'] = now.isoformat()
             try:
-                records = collector(now.date())
+                latest = collector(now.date())
+                if jurisdiction == 'Fayetteville':
+                    records = list({record['id']: record for record in records + latest}.values())
+                else:
+                    records = latest
                 status.update(state='collected', last_success_utc=now.isoformat(), detail=None)
             except Exception as exc:
                 status.update(state='retained', detail=str(exc)[:250])
+        period_ends = [record['report_period_end'] for record in records if record.get('report_period_end')]
+        if period_ends:
+            status['latest_report_period_end'] = max(period_ends)
         statuses[jurisdiction] = dict(status, record_count=len(records))
         output.extend(records)
     output.sort(key=lambda record: (
-        record.get('action_date') or record.get('application_date') or record['original_development_date'],
+        record.get('action_date') or record.get('application_date') or record.get('report_period_end')
+        or record['original_development_date'],
         record['id']), reverse=True)
     report = {
         'state': 'collected' if all(status['state'] == 'collected' for status in statuses.values()) else 'partial',

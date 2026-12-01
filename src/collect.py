@@ -89,8 +89,8 @@ SOURCES = [
     },
     {
         'id': 'fayetteville', 'name': 'Fayetteville', 'enabled': False,
-        'url': 'https://gismaps.ci.fayetteville.nc.us/opendata/rest/services/DevelopmentServices/SPA_Dashboard_Permits/MapServer/0',
-        'reason': 'City GIS exposes initiation and receipt dates. An official permit issuance date is needed.',
+        'url': 'https://www.fayettevillenc.gov/City-Departments/Development-Services/Permitting-Inspections',
+        'reason': 'The planning view includes official weekly building reports. Individual issuance dates remain unavailable.',
     },
     {
         'id': 'brunswick', 'name': 'Brunswick County', 'enabled': True,

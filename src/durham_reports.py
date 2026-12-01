@@ -121,6 +121,25 @@ def fetch_report_rows():
     return rows
 
 
+def save_report_index(rows):
+    """Keep the newest usable official report index for interrupted downloads."""
+    if not rows:
+        raise ValueError('Durham archive produced an empty report index')
+    previous = FALLBACK.read_text(encoding='utf-8') if FALLBACK.exists() else ''
+    if previous:
+        old_latest = max(row['report_date'] for row in json.loads(previous))
+        if max(row['report_date'] for row in rows).isoformat() < old_latest:
+            return False
+    payload = json.dumps(rows, default=str, separators=(',', ':')) + '\n'
+    if previous == payload:
+        return False
+    FALLBACK.parent.mkdir(parents=True, exist_ok=True)
+    temporary = FALLBACK.with_suffix('.tmp')
+    temporary.write_text(payload, encoding='utf-8')
+    temporary.replace(FALLBACK)
+    return True
+
+
 def collect_durham(source, get, issue_date, today):
     try:
         report_rows = fetch_report_rows()
@@ -175,6 +194,8 @@ def collect_durham(source, get, issue_date, today):
     if not matches:
         raise RuntimeError('No Durham report records matched GIS building permits by number and issue date')
     latest = max(row['report_date'] for candidates in pdf_rows.values() for row in candidates)
+    if report_mode == 'live_reports':
+        save_report_index(report_rows)
     return matches, len(numbers), {
         'newest_raw_issue_date': latest.isoformat(),
         'report_mode': report_mode, 'report_note': report_note,
@@ -184,6 +205,7 @@ def collect_durham(source, get, issue_date, today):
 if __name__ == '__main__':
     # Run from an environment with normal access to the official archives.
     rows = fetch_report_rows()
-    FALLBACK.parent.mkdir(parents=True, exist_ok=True)
-    FALLBACK.write_text(json.dumps(rows, default=str, separators=(',', ':')) + '\n', encoding='utf-8')
-    print(f'Indexed {len(rows)} official report rows in {FALLBACK}')
+    if save_report_index(rows):
+        print(f'Indexed {len(rows)} official report rows in {FALLBACK}')
+    else:
+        print(f'Preserved the current official report index at {FALLBACK}')
