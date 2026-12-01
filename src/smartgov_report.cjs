@@ -1,6 +1,7 @@
 "use strict";
 
 const { chromium } = require("playwright-core");
+const fs = require("node:fs");
 
 const reports = {
   burlington: {
@@ -10,16 +11,24 @@ const reports = {
   catawba: {
     portal: "https://co-catawba-nc.smartgovcommunity.com/Public/ReportsView",
     name: "Residential Building Permits Issued by Date Range",
-    datePrompt: true,
+    datePrompt: "single-day",
+  },
+  garner: {
+    portal: "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
+    name: "Issued Permits with Valuation",
+    datePrompt: "date-range",
   },
 };
 
 async function main() {
-  const report = reports[process.argv[2]];
-  if (!report) throw new Error("Unknown SmartGov report");
-  const day = process.argv[3];
-  if (report.datePrompt && !/^\d{2}\/\d{2}\/\d{4}$/.test(day || "")) {
-    throw new Error("Expected one reporting day");
+  const command = process.argv[2];
+  const report = reports[command];
+  const isDetailLookup = command === "garner_details";
+  if (!report && !isDetailLookup) throw new Error("Unknown SmartGov request");
+  const [start, end = start] = process.argv.slice(3);
+  const datePattern = /^\d{2}\/\d{2}\/\d{4}$/;
+  if (report?.datePrompt && (!datePattern.test(start || "") || !datePattern.test(end || ""))) {
+    throw new Error("Expected the report date bounds");
   }
   const proxyUrl = process.env.HTTPS_PROXY || process.env.https_proxy;
   const browser = await chromium.launch({
@@ -29,6 +38,12 @@ async function main() {
   });
   let exportTimer;
   try {
+    if (isDetailLookup) {
+      const { lookupGarnerDetails } = require("./garner_details.cjs");
+      const rows = JSON.parse(fs.readFileSync(0, "utf8"));
+      process.stdout.write(JSON.stringify(await lookupGarnerDetails(browser, rows)));
+      return;
+    }
     const page = await browser.newPage();
     let finish, fail;
     const downloaded = new Promise((resolve, reject) => { finish = resolve; fail = reject; });
@@ -51,12 +66,22 @@ async function main() {
       await page.goto(report.portal, { waitUntil: "domcontentloaded", timeout: 18_000 });
       await page.getByRole("link", { name: report.name, exact: true }).click({ timeout: 18_000 });
       if (report.datePrompt) {
-        const run = page.getByRole("button", { name: "Run Report", exact: true });
+        const range = report.datePrompt === "date-range";
+        const run = page.getByRole("button", { name: range ? "Okay" : "Run Report", exact: true });
         await run.waitFor({ timeout: 18_000 });
         const dates = page.locator("input[id$=DateTimeEditTB]:visible");
-        if (await dates.count() !== 2) throw new Error("The single-day report filter changed");
-        await dates.nth(0).fill(day);
-        await dates.nth(1).fill(day);
+        if (await dates.count() !== 2) throw new Error("The report date filter changed");
+        await dates.nth(0).fill(start);
+        await dates.nth(1).fill(end);
+        if (range) {
+          const filters = page.locator("button[title='Delete Row']:visible");
+          if (await filters.count() !== 2 ||
+              await page.getByText("Permit Structures.Usage", { exact: true }).count() !== 1) {
+            throw new Error("Garner report filters changed");
+          }
+          // Scope is determined individually from each public structure entry.
+          await filters.nth(1).click();
+        }
         await run.click();
       }
     })();

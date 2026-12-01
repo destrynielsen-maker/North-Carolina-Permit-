@@ -197,6 +197,17 @@ SOURCES = [
         'report_issue_status': 'Issued in county residential permit report',
         'validation': 'County single-family permits from reports restricted to a single issue date',
     },
+    {
+        'id': 'garner', 'name': 'Garner', 'enabled': True,
+        'url': 'https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['type'], 'work_fields': ['work'], 'description_fields': ['description'],
+        'contractor': 'contractor', 'contractor_role': 'Primary contractor (town permit detail)',
+        'valuation': None, 'address_fields': ['address'], 'units': None, 'square_feet_field': 'area',
+        'applied': 'applied', 'inspection': 'inspection', 'days': 30, 'freshness_days': 14, 'check_interval_hours': 22,
+        'collector': 'garner_reports',
+        'validation': 'Town issued-permit entries matched to exact records with explicit new single-family structures',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -269,6 +280,8 @@ def category(a, source):
         return 'Single Family' if typ in ('101 - New Single Family Dwelling', '102 - Townhouse') else None
     if source['id'] == 'catawba':
         return 'Single Family' if typ == 'Residential New Single Family Permit' else None
+    if source['id'] == 'garner':
+        return 'Single Family' if work == 'New single-family dwelling' else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -635,7 +648,7 @@ def normalize(a, source, today=None):
             else source_contact(a, 'ParcelID') if is_brunswick
             else source_contact(a, 'Parcel_Number') if source['id'] == 'high_point'
             else source_contact(a, 'PID') if is_harnett
-            else source_contact(a, 'parcel') if source['id'] == 'burlington'
+            else source_contact(a, 'parcel') if source['id'] in ('burlington', 'garner')
             else source_contact(a, 'PIN') if source['id'] in ('raleigh', 'wake')
             else a.get('report_parcel', '')
         ),
@@ -679,6 +692,8 @@ def normalize(a, source, today=None):
             valuation_basis='Town-reported cost of construction' if amount else '',
             detail_checked_on=a['detail_checked_on'],
         )
+    if source['id'] == 'garner':
+        record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'])
     if source['id'] == 'wake':
         link = source_contact(a, 'LINK')
         guid = source_contact(a, 'PMPERMITID')
@@ -761,11 +776,13 @@ def collect(source, today=None, diagnostics=None):
     Pagination cap errors rather than falsely claiming a complete scan.
     """
     today = today or dt.datetime.now(dt.timezone.utc).date()
-    if source.get('collector') == 'leland_reports':
-        from leland_reports import collect_leland
-        rows, scanned, report_details = collect_leland(
-            today, issue_date, source['days'], source.get('prior_records', {}),
-            lambda row, day: normalize(row, source, day))
+    if source.get('collector') in ('leland_reports', 'garner_reports'):
+        if source['collector'] == 'leland_reports':
+            from leland_reports import collect_leland as collect_numbered_details
+        else:
+            from garner_reports import collect_garner as collect_numbered_details
+        rows, scanned, report_details = collect_numbered_details(
+            today, issue_date, source['days'], source.get('prior_records', {}), lambda row, day: normalize(row, source, day))
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
@@ -1017,7 +1034,7 @@ def main():
                           newest_raw_issue_date=latest_previous)
             try:
                 source_diag = {}
-                collection_source = dict(source, prior_records=saved) if source['id'] in ('johnston', 'leland') else source
+                collection_source = dict(source, prior_records=saved) if source['id'] in ('johnston', 'leland', 'garner') else source
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}
