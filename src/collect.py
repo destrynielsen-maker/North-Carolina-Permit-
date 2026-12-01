@@ -162,6 +162,17 @@ SOURCES = [
                    "(PermitType = 'BUILDING RESIDENTIAL' AND PermitSubType = 'TOWNHOUSE'))"),
         'validation': 'County-issued single-family and townhouse permits; county-reported contractor role',
     },
+    {
+        'id': 'leland', 'name': 'Leland', 'enabled': True,
+        'url': 'https://evolve-public.infovisionsoftware.com/leland/',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['work'], 'work_fields': [], 'description_fields': ['description'],
+        'contractor': 'contractor', 'contractor_role': 'General contractor (town permit contact role)',
+        'valuation': 'amount', 'address_fields': ['address'], 'inspection': 'inspection',
+        'units': None, 'days': 45, 'freshness_days': 14, 'check_interval_hours': 22,
+        'collector': 'leland_reports',
+        'validation': 'Town-issued residential permits matched to numbered permit details and status',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -229,6 +240,9 @@ def category(a, source):
     typ = parts(a, source['type_fields'])
     work = parts(a, source['work_fields'])
     desc = parts(a, source['description_fields'])
+    if source['id'] == 'leland':
+        # The portal distinguishes additions and trade permits from these two new dwelling codes.
+        return 'Single Family' if typ in ('101 - New Single Family Dwelling', '102 - Townhouse') else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -627,6 +641,15 @@ def normalize(a, source, today=None):
         if subdivision and ',' not in subdivision and subdivision.upper() not in ('NONE', 'N/A', 'UNKNOWN'):
             record['subdivision'] = subdivision
         record['project_phase'] = source_contact(a, 'DevelopmentPhaseName')
+    if source['id'] == 'leland':
+        record.update(
+            parcel_number=source_contact(a, 'parcel'),
+            heated_square_feet=optional_number(value(a, 'heated')),
+            unheated_square_feet=optional_number(value(a, 'unheated')),
+            stories=optional_number(value(a, 'stories')),
+            valuation_basis='Town-reported cost of construction' if amount else '',
+            detail_checked_on=a['detail_checked_on'],
+        )
     if source['id'] == 'wake':
         link = source_contact(a, 'LINK')
         guid = source_contact(a, 'PMPERMITID')
@@ -709,6 +732,14 @@ def collect(source, today=None, diagnostics=None):
     Pagination cap errors rather than falsely claiming a complete scan.
     """
     today = today or dt.datetime.now(dt.timezone.utc).date()
+    if source.get('collector') == 'leland_reports':
+        from leland_reports import collect_leland
+        rows, scanned, report_details = collect_leland(
+            today, issue_date, source['days'], source.get('prior_records', {}),
+            lambda row, day: normalize(row, source, day))
+        if diagnostics is not None:
+            diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
+        return rows, scanned
     if source.get('collector') in ('durham_reports', 'johnston_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
@@ -951,7 +982,7 @@ def main():
                           newest_raw_issue_date=latest_previous)
             try:
                 source_diag = {}
-                collection_source = dict(source, prior_records=saved) if source.get('id') == 'johnston' else source
+                collection_source = dict(source, prior_records=saved) if source['id'] in ('johnston', 'leland') else source
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}

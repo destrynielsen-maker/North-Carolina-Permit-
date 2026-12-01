@@ -166,6 +166,7 @@ function trusted(url,kind){
     u.pathname==="/insp/permitbydateonly.cfm"&&/^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("PermitDate")||"")
   ))return u.href;
   if(kind==="report"&&u.hostname==="www.durhamnc.gov"&&/^\/Archive\/ViewFile\/Item\/\d+$/i.test(u.pathname))return u.href;
+  if(kind==="report"&&u.hostname==="evolve-public.infovisionsoftware.com"&&u.pathname==="/leland/")return u.href;
   if(kind==="permit"&&u.hostname==="wakecountync-energovpub.tylerhost.net"&&
       u.pathname.toLowerCase()==="/apps/selfservice"&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
   if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;
@@ -208,7 +209,8 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   var freshness={current_scan:"Seen in latest usable scan",retained_source_error:"Retained after source error",
     retained_source_stale:"Retained while source freshness is degraded",historical_permit:"Historical permit"};
   el("recordfreshness").textContent=(freshness[p.collection_mode]||"Previously screened")+
-    (p.last_seen_utc?" · "+String(p.last_seen_utc).slice(0,10):"");
+    (p.last_seen_utc?" · "+String(p.last_seen_utc).slice(0,10):"")+
+    (p.detail_checked_on?" · Permit details checked "+p.detail_checked_on:"");
   text("verificationnotice",p.verification||"Screened public record · not independently verified");
  }
  text("heading",p.project_name||p.address||p.permit_number);
@@ -244,7 +246,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   if(p.jurisdiction==="Wake County")addLink("Official county permit",official,true);
   else addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);
-  if(p.jurisdiction==="Johnston County")addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
+  if(p.jurisdiction==="Johnston County"||p.jurisdiction==="Leland")addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
   addLink("Original issued-building report",trusted(p.source_report_url,"report"),false);
   addLink("Original data source",database,false);
   if(p.verification_status==="official_record_spot_checked"){
