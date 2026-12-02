@@ -1059,6 +1059,138 @@
       ]
     },
     {
+      "id": "guilford_county:26-10-BLDR-01286",
+      "jurisdiction": "Guilford County",
+      "permit_number": "26-10-BLDR-01286",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "2620 MINDEN RD PLEASANT GARDEN NC 27313",
+      "contractor": "",
+      "valuation": 300017.07,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/fbfcf01c-99c8-4529-9722-2d723c871454",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "guilford_county:26-07-BLDR-00896",
+      "jurisdiction": "Guilford County",
+      "permit_number": "26-07-BLDR-00896",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "4710 CROSSBEND RD MCLEANSVILLE NC 27301",
+      "contractor": "",
+      "valuation": 372398.25,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/6a2b5b30-e8da-4eb8-b043-f44360f92339",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "guilford_county:26-07-BLDR-00895",
+      "jurisdiction": "Guilford County",
+      "permit_number": "26-07-BLDR-00895",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "4696 CROSSBEND RD MCLEANSVILLE NC 27301",
+      "contractor": "",
+      "valuation": 372398.25,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/dae0063a-41bc-4432-bbbe-90d3725d994c",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "guilford_county:26-07-BLDR-00893",
+      "jurisdiction": "Guilford County",
+      "permit_number": "26-07-BLDR-00893",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "4694 CROSSBEND RD MCLEANSVILLE NC 27301",
+      "contractor": "",
+      "valuation": 372398.25,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/8e2854a2-b4ee-44ce-ac4e-58f2dd3468f2",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "guilford_county:25-09-BLDR-04598",
+      "jurisdiction": "Guilford County",
+      "permit_number": "25-09-BLDR-04598",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "6324 MAPLEWOOD ST PLEASANT GARDEN NC 27313",
+      "contractor": "",
+      "valuation": 369552.96,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/45e9bc2e-156b-4003-a58f-ae0e3c104fe1",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "guilford_county:26-10-BLDR-01229",
+      "jurisdiction": "Guilford County",
+      "permit_number": "26-10-BLDR-01229",
+      "issued_date": "2026-11-23",
+      "category": "Single Family",
+      "address": "3316 OAK RIDGE RD SUMMERFIELD NC 27358",
+      "contractor": "",
+      "valuation": 380599.38,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/09087d7c-718f-4e03-8a04-20ec8cbfdeb8",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "harnett:SFD2611-0066",
       "jurisdiction": "Harnett County",
       "permit_number": "SFD2611-0066",
