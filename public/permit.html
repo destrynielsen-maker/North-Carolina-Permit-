@@ -160,7 +160,8 @@ function trusted(url,kind){
   var u=new URL(String(url||""));
   if(u.protocol!=="https:"||u.username||u.password)return "";
   var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov","gis.harnett.org","gis.ashevillenc.gov"];
-  if(kind==="gis"&&gis.includes(u.hostname))return u.href;
+  if(kind==="gis"&&(gis.includes(u.hostname)||u.hostname==="gis.rowancountync.gov"&&
+    /^\/arcgis\/rest\/services\/Public\/Building_Permits\/MapServer\/6(?:\/query)?$/.test(u.pathname)))return u.href;
   if(kind==="report"&&u.hostname==="www.johnstonnc.gov"&&(
     u.pathname==="/insp/permit_by_apno.cfm"&&/^\d{5,9}$/.test(u.searchParams.get("PermitNum")||"")||
     u.pathname==="/insp/permitbydateonly.cfm"&&/^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("PermitDate")||"")
@@ -172,6 +173,8 @@ function trusted(url,kind){
   if(kind==="report"&&u.hostname==="co-catawba-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
   if(kind==="report"&&u.hostname==="www.onslowcountync.gov"&&
     /^\/DocumentCenter\/View\/\d+\/Weekly-(?:Permit-Issuance-Report|Contractor-Listing-for-Permits)$/.test(u.pathname))return u.href;
+  if(kind==="report"&&u.hostname==="www.rowancountync.gov"&&
+    /^\/DocumentCenter\/View\/\d+\/Monthly-Permit-Report---[A-Za-z]+-\d{4}-PDF$/.test(u.pathname))return u.href;
   if(kind==="report"&&u.hostname==="services.ashevillenc.gov"&&u.pathname.toLowerCase()==="/citizenaccess/report/reportparameter.aspx"&&
     u.searchParams.get("reportID")==="43"&&u.searchParams.get("reportType")==="LINK_REPORT_LIST")return u.href;
   if(["twn-garner-nc.smartgovcommunity.com","co-henderson-nc.smartgovcommunity.com"].includes(u.hostname)&&(

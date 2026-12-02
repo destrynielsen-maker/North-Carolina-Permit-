@@ -5,11 +5,10 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
-import subprocess
 from urllib.parse import urljoin, urlsplit
 from urllib.error import URLError
 from urllib.request import Request, urlopen
-import xml.etree.ElementTree as ET
+from pdf_layout import page_lines, pdf_words
 
 
 ORIGIN = 'https://www.onslowcountync.gov'
@@ -60,28 +59,6 @@ class ReportLinks(HTMLParser):
                 and re.fullmatch(r'/DocumentCenter/View/\d+/Weekly-[A-Za-z-]+', url.path)):
             self.links[REPORTS[label]] = url.geturl()
         self.href = ''
-
-
-def pdf_words(pdf):
-    if not pdf.startswith(b'%PDF-'):
-        raise RuntimeError('Onslow weekly report did not return a PDF')
-    try:
-        xml = subprocess.run(['pdftotext', '-bbox-layout', '-', '-'], input=pdf, capture_output=True,
-                             timeout=12, check=True).stdout
-        return ET.fromstring(xml).findall('.//{*}page')
-    except (OSError, subprocess.SubprocessError, ET.ParseError) as exc:
-        raise RuntimeError('Onslow PDF could not be converted to text') from exc
-
-
-def page_lines(page):
-    words = sorted((float(word.attrib['yMin']), float(word.attrib['xMin']), word.text or '')
-                   for word in page.findall('.//{*}word'))
-    lines = []
-    for y, x, word in words:
-        if not lines or y - lines[-1][0] > 2:
-            lines.append((y, []))
-        lines[-1][1].append((x, word))
-    return [(y, sorted(items)) for y, items in lines]
 
 
 def read_report(pdf, kind, today):

@@ -254,6 +254,16 @@ SOURCES = [
         'days': 14, 'freshness_days': 14, 'check_interval_hours': 22, 'collector': 'onslow_reports',
         'validation': 'County district new single-family and townhome permits matched across weekly issuance and contractor reports',
     },
+    {
+        'id': 'rowan', 'name': 'Rowan County', 'enabled': True,
+        'url': 'https://gis.rowancountync.gov/arcgis/rest/services/Public/Building_Permits/MapServer/6',
+        'date': 'issued', 'number': 'permit', 'status': 'status', 'type_fields': ['work'],
+        'work_fields': [], 'description_fields': ['work'], 'address_fields': ['address'],
+        'contractor': None, 'valuation': 'amount', 'square_feet_field': 'area', 'units': None,
+        'applied': 'applied', 'completion': 'completion', 'days': 40, 'freshness_days': 35,
+        'check_interval_hours': 22, 'collector': 'rowan_reports',
+        'validation': 'County-issued new residential buildings matched to the monthly issue report and current GIS status',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -331,6 +341,8 @@ def category(a, source):
         return 'Single Family' if typ in ('Res: New SFD', 'Res: Townhome') else None
     if source['id'] == 'onslow':
         return 'Single Family' if work in ('Residential Single Family Dwelling', 'Residential Townhome') else None
+    if source['id'] == 'rowan':
+        return 'Residential' if typ == 'New residential building' else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -747,6 +759,8 @@ def normalize(a, source, today=None):
         record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'])
     if source['id'] == 'asheville' and amount:
         record['valuation_basis'] = 'City permit report estimated value'
+    if source['id'] == 'rowan' and amount:
+        record['valuation_basis'] = 'County monthly permit report valuation'
     if source['id'] == 'onslow':
         record.update(
             contractor_phone=source_contact(a, 'phone') if contractor else '',
@@ -853,7 +867,7 @@ def collect(source, today=None, diagnostics=None):
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
     if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports',
-                                   'asheville_reports', 'onslow_reports'):
+                                   'asheville_reports', 'onslow_reports', 'rowan_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
@@ -866,6 +880,9 @@ def collect(source, today=None, diagnostics=None):
         elif source['collector'] == 'onslow_reports':
             from onslow_reports import collect_onslow
             scanned_rows, scanned, report_details = collect_onslow(today, issue_date)
+        elif source['collector'] == 'rowan_reports':
+            from rowan_reports import collect_rowan
+            scanned_rows, scanned, report_details = collect_rowan(get, today, issue_date)
         elif source['collector'] == 'asheville_reports':
             from asheville_reports import collect_asheville
 
