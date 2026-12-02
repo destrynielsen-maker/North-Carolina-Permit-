@@ -1,7 +1,30 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-01T23:54:17.048469+00:00",
+  "as_of_utc": "2026-12-02T00:08:27.593620+00:00",
   "sources": [
+    {
+      "jurisdiction": "Asheville",
+      "screened_permits": 15,
+      "contractor_available": 0,
+      "contractor_phone_available": 0,
+      "contractor_email_available": 0,
+      "contractor_license_available": 0,
+      "project_name_available": 0,
+      "project_number_available": 0,
+      "project_contact_available": 0,
+      "subdivision_available": 0,
+      "parcel_number_available": 15,
+      "project_phase_available": 0,
+      "square_feet_available": 15,
+      "stories_available": 0,
+      "heated_square_feet_available": 0,
+      "unheated_square_feet_available": 0,
+      "housing_units_available": 0,
+      "source_record_url_available": 15,
+      "permit_detail_url_available": 0,
+      "phone_or_email_available": 0,
+      "historical_snapshot_count": 0
+    },
     {
       "jurisdiction": "Brunswick County",
       "screened_permits": 668,

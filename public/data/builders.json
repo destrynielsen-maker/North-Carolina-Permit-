@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 204,
-    "valuation": 44755295.0,
+    "projects": 203,
+    "valuation": 44526545.0,
     "jurisdictions": [
       "Greensboro",
       "Harnett County"
@@ -40,8 +40,8 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 153,
-    "valuation": 55594600.72,
+    "projects": 150,
+    "valuation": 54789814.589999996,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
@@ -320,17 +320,6 @@
     ]
   },
   {
-    "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
-    "projects": 20,
-    "valuation": 8969444.540000001,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
-    ]
-  },
-  {
     "builder": "CLAYTON PROPERTIES INC",
     "projects": 20,
     "valuation": 3532415.0,
@@ -364,19 +353,6 @@
     ]
   },
   {
-    "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 19,
-    "valuation": 7142218.519999999,
-    "jurisdictions": [
-      "New Hanover County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK HOMES TRIANGLE LLC",
-      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
-    ]
-  },
-  {
     "builder": "ALARIS HOMES",
     "projects": 18,
     "valuation": 4240849.0,
@@ -385,6 +361,17 @@
     ],
     "aliases": [
       "ALARIS HOMES"
+    ]
+  },
+  {
+    "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
+    "projects": 18,
+    "valuation": 8199068.89,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
     ]
   },
   {
@@ -449,14 +436,16 @@
     ]
   },
   {
-    "builder": "HONDON LLC",
+    "builder": "ROBUCK HOMES TRIANGLE LLC",
     "projects": 17,
-    "valuation": 2329475.0,
+    "valuation": 6225279.009999999,
     "jurisdictions": [
-      "Greensboro"
+      "New Hanover County",
+      "Raleigh"
     ],
     "aliases": [
-      "HONDON LLC"
+      "ROBUCK HOMES TRIANGLE LLC",
+      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
     ]
   },
   {
@@ -512,6 +501,17 @@
     ],
     "aliases": [
       "Havenn Homes, LLC"
+    ]
+  },
+  {
+    "builder": "HONDON LLC",
+    "projects": 15,
+    "valuation": 2069475.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "HONDON LLC"
     ]
   },
   {
@@ -902,17 +902,6 @@
     ]
   },
   {
-    "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
-    "projects": 8,
-    "valuation": 4380498.22,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "TILYOU HOMES LLC (B) (LIC# 86593)"
-    ]
-  },
-  {
     "builder": "BEAZER HOMES CORP.",
     "projects": 7,
     "valuation": 3257320.0,
@@ -1053,6 +1042,17 @@
     ],
     "aliases": [
       "SBM HOMES LLC"
+    ]
+  },
+  {
+    "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
+    "projects": 7,
+    "valuation": 4380498.22,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "TILYOU HOMES LLC (B) (LIC# 86593)"
     ]
   },
   {
@@ -2157,17 +2157,6 @@
     ],
     "aliases": [
       "FSC II, LLC dba Fred Smith Company"
-    ]
-  },
-  {
-    "builder": "H.J. MORRIS CONSTRUCTION, INC.",
-    "projects": 2,
-    "valuation": 1472591.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "H.J. MORRIS CONSTRUCTION, INC."
     ]
   },
   {
@@ -3932,6 +3921,17 @@
     ]
   },
   {
+    "builder": "H.J. MORRIS CONSTRUCTION, INC.",
+    "projects": 1,
+    "valuation": 765753.2,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "H.J. MORRIS CONSTRUCTION, INC."
+    ]
+  },
+  {
     "builder": "H4SH LLC (GC) (LIC #102042)",
     "projects": 1,
     "valuation": 194441.27,
@@ -5392,17 +5392,6 @@
     ],
     "aliases": [
       "THOMAS CLIFFORD STEVE JR"
-    ]
-  },
-  {
-    "builder": "THOMAS HOBSON BUILDER, INC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "THOMAS HOBSON BUILDER, INC"
     ]
   },
   {
