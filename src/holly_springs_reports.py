@@ -5,6 +5,7 @@ from html import unescape
 from http.cookiejar import CookieJar
 from io import BytesIO
 import json
+from pathlib import Path
 import re
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urljoin, urlsplit
@@ -26,6 +27,7 @@ ADDRESS = re.compile(r'^\d+\s+[^,]+,\s*[^,]+,\s*NC\s+\d{5}(?:-\d{4})?$', re.I)
 FIELDS = ('Permit Application Type', 'Permit Type', 'Work Item', 'Work Class', 'Building Use',
           'Permit Number', 'Date Issued', 'LotTrack', 'Location', 'Total Improved Square Footage',
           'Total Valuation', 'Unit', 'Quantity', 'Description', 'Name')
+SAVED_REPORT = Path(__file__).resolve().parents[1] / 'sources' / 'holly-springs-report.json'
 
 
 def request(opener, url):
@@ -148,12 +150,39 @@ def detail_url(opener, number):
 
 def collect_holly_springs(source, today, issue_date):
     opener = build_opener(HTTPCookieProcessor(CookieJar()))
+    try:
+        return collect_live(opener, source, today, issue_date)
+    except (URLError, TimeoutError, PortalUnavailable) as error:
+        snapshot = json.loads(SAVED_REPORT.read_text(encoding='utf-8'))
+        checked = issue_date(snapshot['checked_at_utc'])
+        if not checked or not 0 <= (today - checked).days < 7:
+            raise error
+        if isinstance(error, PortalUnavailable) and error.report_url != snapshot['report_url']:
+            raise error
+        return snapshot['rows'], snapshot['scanned'], {
+            'newest_raw_issue_date': snapshot['newest_raw_issue_date'],
+            'report_mode': 'Saved town permit checks',
+            'report_note': f"Saved city permit checks from {checked.isoformat()} used after a source access error.",
+            'report_downloaded_at_utc': snapshot['checked_at_utc'],
+        }
+
+
+class PortalUnavailable(RuntimeError):
+    def __init__(self, report_url):
+        super().__init__('Holly Springs individual permit lookup did not return any verifiable records')
+        self.report_url = report_url
+
+
+def collect_live(opener, source, today, issue_date):
     month, report_url = latest_report(request(opener, INDEX).decode('utf-8', 'replace'), today)
     candidates, scanned, latest = workbook_records(request(opener, report_url), month)
     if not candidates or (today - date.fromisoformat(latest)).days > source['freshness_days']:
         return [], scanned, {'newest_raw_issue_date': latest, 'report_note': f'Last town workbook covers {month:%B %Y}.'}
     prior = source.get('prior_records', {})
-    request(opener, LOCATOR)
+    try:
+        request(opener, LOCATOR)
+    except (URLError, TimeoutError) as error:
+        raise PortalUnavailable(report_url) from error
     rows, lookups, unavailable = [], 0, 0
     failures_in_a_row = 0
     by_date = sorted(candidates.items(), key=lambda entry: (entry[1]['issued'], entry[0]), reverse=True)
@@ -189,7 +218,7 @@ def collect_holly_springs(source, today, issue_date):
         rows.append(dict(row, **detail, detail_checked_on=verified.isoformat(),
                          record_evidence=url, report_url=report_url))
     if unavailable and not rows:
-        raise RuntimeError('Holly Springs individual permit lookup did not return any verifiable records')
+        raise PortalUnavailable(report_url)
     return rows, scanned, {
         'newest_raw_issue_date': latest,
         'report_mode': ('Partial individual permit checks' if len(rows) < len(candidates)

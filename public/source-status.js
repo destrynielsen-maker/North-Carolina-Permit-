@@ -30,6 +30,9 @@ function renderSourceStatus(report, latestArchiveIssue) {
       if (source.report_mode === "Partial individual permit checks") {
         return ["limited", "Limited coverage", "Some permit details could not be confirmed. The feed shows the permits that matched the town report."];
       }
+      if (source.report_mode === "Saved town permit checks") {
+        return ["limited", "Using saved permit checks", "The town source could not be reached. These permits use the last saved official checks."];
+      }
       return ["good", "Working", ""];
     }
     if (source.state?.startsWith("degraded")) {
