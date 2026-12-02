@@ -232,6 +232,17 @@ SOURCES = [
         'collector': 'garner_reports',
         'validation': 'Town issued-permit entries matched to exact records with explicit new single-family structures',
     },
+    {
+        'id': 'henderson', 'name': 'Henderson County', 'enabled': True,
+        'url': 'https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['type'], 'work_fields': ['work'], 'description_fields': ['description'],
+        'contractor': 'contractor', 'contractor_role': 'Primary contractor (county permit detail)',
+        'valuation': 'amount', 'address_fields': ['address'], 'square_feet_field': 'area', 'units': None,
+        'applied': 'applied', 'inspection': 'inspection', 'days': 14, 'freshness_days': 14,
+        'check_interval_hours': 22, 'collector': 'henderson_reports',
+        'validation': 'County-issued single-family homes matched to numbered permits with explicit issue dates',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -303,7 +314,7 @@ def category(a, source):
         return 'Single Family' if typ in source['evolve_new_homes'] else None
     if source['id'] == 'catawba':
         return 'Single Family' if typ == 'Residential New Single Family Permit' else None
-    if source['id'] == 'garner':
+    if source['id'] in ('garner', 'henderson'):
         return 'Single Family' if work == 'New single-family dwelling' else None
     if source['id'] == 'asheville':
         return 'Single Family' if typ in ('Res: New SFD', 'Res: Townhome') else None
@@ -649,7 +660,8 @@ def normalize(a, source, today=None):
         'valuation_basis': (
             'GIS building cost' if source['id'] == 'durham' and amount else
             'County estimated retail value' if is_brunswick and amount else
-            'County-reported job value' if is_harnett and amount else ''
+            'County-reported job value' if is_harnett and amount else
+            'County permit report total project cost' if source['id'] == 'henderson' and amount else ''
         ),
         'issuing_area': a.get('report_area', ''),
         'report_status_only': bool(report_status_only),
@@ -718,7 +730,7 @@ def normalize(a, source, today=None):
             valuation_basis='Permit-reported cost of construction' if amount else '',
             detail_checked_on=a['detail_checked_on'],
         )
-    if source['id'] == 'garner':
+    if source['id'] in ('garner', 'henderson'):
         record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'])
     if source['id'] == 'asheville' and amount:
         record['valuation_basis'] = 'City permit report estimated value'
@@ -804,14 +816,18 @@ def collect(source, today=None, diagnostics=None):
     Pagination cap errors rather than falsely claiming a complete scan.
     """
     today = today or dt.datetime.now(dt.timezone.utc).date()
-    if source.get('collector') in ('evolve_reports', 'garner_reports'):
+    if source.get('collector') in ('evolve_reports', 'garner_reports', 'henderson_reports'):
         normalizer = lambda row, day: normalize(row, source, day)
         if source['collector'] == 'evolve_reports':
             from evolve_reports import collect_evolve
             rows, scanned, report_details = collect_evolve(source, today, issue_date, normalizer)
-        else:
+        elif source['collector'] == 'garner_reports':
             from garner_reports import collect_garner
             rows, scanned, report_details = collect_garner(
+                today, issue_date, source['days'], source.get('prior_records', {}), normalizer)
+        else:
+            from henderson_reports import collect_henderson
+            rows, scanned, report_details = collect_henderson(
                 today, issue_date, source['days'], source.get('prior_records', {}), normalizer)
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
@@ -1075,7 +1091,7 @@ def main():
             try:
                 source_diag = {}
                 collection_source = dict(source, prior_records=saved) if source.get('collector') in (
-                    'evolve_reports', 'johnston_reports', 'garner_reports') else source
+                    'evolve_reports', 'johnston_reports', 'garner_reports', 'henderson_reports') else source
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}

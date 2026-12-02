@@ -1,12 +1,9 @@
 """Match Garner's public issued-permit index to explicit new-home structures."""
 
 from datetime import timedelta
-import json
-from pathlib import Path
 import re
-import subprocess
 
-from smartgov_pdf import download_report, report_pages
+from smartgov_pdf import download_report, permit_details, report_pages
 
 REPORT_URL = 'https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView'
 PERMIT_TYPE = 'Residential New Building or Structure Permit'
@@ -71,15 +68,7 @@ def collect_garner(today, issue_date, days, prior_records, normalize):
     recent = [candidates[n] for n in rechecks] + unverified[:DETAIL_LIMIT - len(rechecks)]
     for row in recent:
         row['prior_url'] = prior_records.get('garner:' + row['permit'], {}).get('source_record_url')
-    details = {'details': [], 'errors': 0}
-    if recent:
-        script = Path(__file__).with_name('smartgov_report.cjs')
-        try:
-            result = subprocess.run(['node', str(script), 'garner_details'], input=json.dumps(recent).encode(),
-                                    capture_output=True, timeout=115, check=True)
-            details = json.loads(result.stdout)
-        except (OSError, subprocess.SubprocessError, ValueError) as exc:
-            raise RuntimeError(f'Garner numbered permit details unavailable ({type(exc).__name__})') from exc
+    details = permit_details('garner', recent)
 
     rows = {n: dict(old) for n, old in previous.items()
             if old['record_stage'] != 'issued' or (today - checked_days[n]).days <= 14}

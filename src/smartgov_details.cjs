@@ -1,15 +1,14 @@
 "use strict";
 
-const portal = "https://twn-garner-nc.smartgovcommunity.com";
-const permitUrl = /^https:\/\/twn-garner-nc\.smartgovcommunity\.com\/PermittingPublic\/PermitLandingPagePublic\/Index\/[0-9a-f-]{36}$/i;
-
-async function lookupGarnerDetails(browser, rows) {
+async function lookupDetails(browser, rows, portal) {
+  const permitPath = /^\/PermittingPublic\/PermitLandingPagePublic\/Index\/[0-9a-f-]{36}$/i;
+  const isPermitUrl = (url) => url && URL.canParse(url) && new URL(url).origin === portal && permitPath.test(new URL(url).pathname);
   const result = [];
   let errors = 0;
   for (const row of rows.slice(0, 8)) {
     const page = await browser.newPage();
     try {
-      if (permitUrl.test(row.prior_url || "")) {
+      if (isPermitUrl(row.prior_url)) {
         await page.goto(row.prior_url, { waitUntil: "domcontentloaded", timeout: 10_000 });
       } else {
         await page.goto(portal + "/Parcels/ParcelHome", { waitUntil: "domcontentloaded", timeout: 10_000 });
@@ -21,7 +20,7 @@ async function lookupGarnerDetails(browser, rows) {
         await page.getByText(row.permit, { exact: true }).click({ timeout: 8_000 });
       }
       await page.locator("[aria-label='Record number']").waitFor({ timeout: 8_000 });
-      if (!permitUrl.test(page.url())) continue;
+      if (!isPermitUrl(page.url())) continue;
       const detail = await page.evaluate(() => {
         const text = (element) => element?.textContent?.replace(/\s+/g, " ").trim() || "";
         const cells = Array.from(document.querySelectorAll(".case-main-section-table-left td.project-section-field-value"), text);
@@ -56,4 +55,4 @@ async function lookupGarnerDetails(browser, rows) {
   return { details: result, errors };
 }
 
-module.exports = { lookupGarnerDetails };
+module.exports = { lookupDetails };

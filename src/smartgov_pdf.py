@@ -1,10 +1,12 @@
 """Download official public reports and extract words in PDF document order."""
 
+import json
 from pathlib import Path
 import subprocess
 import xml.etree.ElementTree as ET
 
 NAMESPACE = '{http://www.w3.org/1999/xhtml}'
+SCRIPT = Path(__file__).with_name('smartgov_report.cjs')
 
 
 def report_pages(xml):
@@ -16,9 +18,8 @@ def report_pages(xml):
 
 
 def download_report(source, *args):
-    script = Path(__file__).with_name('smartgov_report.cjs')
     try:
-        pdf = subprocess.run(['node', str(script), source, *args], capture_output=True, timeout=60, check=True).stdout
+        pdf = subprocess.run(['node', str(SCRIPT), source, *args], capture_output=True, timeout=60, check=True).stdout
     except (subprocess.SubprocessError, OSError) as exc:
         stderr = getattr(exc, 'stderr', None)
         detail = stderr.decode(errors='replace').splitlines()[0][:120] if stderr else type(exc).__name__
@@ -32,3 +33,14 @@ def download_report(source, *args):
         raise RuntimeError('PDF conversion tool pdftotext is unavailable') from exc
     except (subprocess.SubprocessError, OSError) as exc:
         raise RuntimeError(f'SmartGov PDF conversion failed ({type(exc).__name__})') from exc
+
+
+def permit_details(source, candidates):
+    if not candidates:
+        return {'details': [], 'errors': 0}
+    try:
+        result = subprocess.run(['node', str(SCRIPT), f'{source}_details'], input=json.dumps(candidates).encode(),
+                                capture_output=True, timeout=115, check=True)
+        return json.loads(result.stdout)
+    except (OSError, subprocess.SubprocessError, ValueError) as exc:
+        raise RuntimeError(f'{source.title()} numbered permit details unavailable ({type(exc).__name__})') from exc

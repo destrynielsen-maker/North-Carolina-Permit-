@@ -11,20 +11,25 @@ const reports = {
   catawba: {
     portal: "https://co-catawba-nc.smartgovcommunity.com/Public/ReportsView",
     name: "Residential Building Permits Issued by Date Range",
-    datePrompt: "single-day",
+    datePrompt: "run-report",
   },
   garner: {
     portal: "https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView",
     name: "Issued Permits with Valuation",
     datePrompt: "date-range",
   },
+  henderson: {
+    portal: "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+    name: "Residential Building Permits Issued by Date Range",
+    datePrompt: "run-report",
+  },
 };
 
 async function main() {
   const command = process.argv[2];
   const report = reports[command];
-  const isDetailLookup = command === "garner_details";
-  if (!report && !isDetailLookup) throw new Error("Unknown SmartGov request");
+  const detailReport = command?.endsWith("_details") ? reports[command.slice(0, -8)] : undefined;
+  if (!report && !detailReport) throw new Error("Unknown SmartGov request");
   const [start, end = start] = process.argv.slice(3);
   const datePattern = /^\d{2}\/\d{2}\/\d{4}$/;
   if (report?.datePrompt && (!datePattern.test(start || "") || !datePattern.test(end || ""))) {
@@ -38,10 +43,10 @@ async function main() {
   });
   let exportTimer;
   try {
-    if (isDetailLookup) {
-      const { lookupGarnerDetails } = require("./garner_details.cjs");
+    if (detailReport) {
+      const { lookupDetails } = require("./smartgov_details.cjs");
       const rows = JSON.parse(fs.readFileSync(0, "utf8"));
-      process.stdout.write(JSON.stringify(await lookupGarnerDetails(browser, rows)));
+      process.stdout.write(JSON.stringify(await lookupDetails(browser, rows, new URL(detailReport.portal).origin)));
       return;
     }
     const page = await browser.newPage();

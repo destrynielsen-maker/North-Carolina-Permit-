@@ -172,7 +172,7 @@ function trusted(url,kind){
   if(kind==="report"&&u.hostname==="co-catawba-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
   if(kind==="report"&&u.hostname==="services.ashevillenc.gov"&&u.pathname.toLowerCase()==="/citizenaccess/report/reportparameter.aspx"&&
     u.searchParams.get("reportID")==="43"&&u.searchParams.get("reportType")==="LINK_REPORT_LIST")return u.href;
-  if(u.hostname==="twn-garner-nc.smartgovcommunity.com"&&(
+  if(["twn-garner-nc.smartgovcommunity.com","co-henderson-nc.smartgovcommunity.com"].includes(u.hostname)&&(
     kind==="report"&&u.pathname==="/Public/ReportsView"||
     kind==="permit"&&/^\/PermittingPublic\/PermitLandingPagePublic\/Index\/[0-9a-f-]{36}$/i.test(u.pathname)
   ))return u.href;
@@ -252,7 +252,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   addLink("Mecklenburg open-data downloads","https://maps.mecklenburgcountync.gov/openmapping/data.html",true);
   addLink("Official county permit search (manual)","https://gis.mecklenburgcountync.gov/meck-accela/",false);
  }else{
-  if(p.jurisdiction==="Wake County")addLink("Official county permit",official,true);
+  if(["Wake County","Henderson County"].includes(p.jurisdiction))addLink("Official county permit",official,true);
   else if(p.jurisdiction==="Garner")addLink("Official town permit",official,true);
   else addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);
