@@ -797,6 +797,19 @@
     ]
   },
   {
+    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
+    "projects": 9,
+    "valuation": 4237680.28,
+    "jurisdictions": [
+      "New Hanover County",
+      "Pender County"
+    ],
+    "aliases": [
+      "HARDISON BUILDING INC (B) (LIC# 38799)",
+      "Hardison Building, Inc"
+    ]
+  },
+  {
     "builder": "WINDSOR CONTRACTING, LLC",
     "projects": 9,
     "valuation": 20211301.0,
@@ -849,17 +862,6 @@
     ],
     "aliases": [
       "HABITAT FOR HUMANITY"
-    ]
-  },
-  {
-    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
-    "projects": 8,
-    "valuation": 4017253.89,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "HARDISON BUILDING INC (B) (LIC# 38799)"
     ]
   },
   {
@@ -1514,6 +1516,19 @@
     ]
   },
   {
+    "builder": "Rete Construction Inc",
+    "projects": 4,
+    "valuation": 712459.6200000001,
+    "jurisdictions": [
+      "New Hanover County",
+      "Pender County"
+    ],
+    "aliases": [
+      "Rete Construction Inc",
+      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
+    ]
+  },
+  {
     "builder": "ROCK CREEK BUILDERS INC",
     "projects": 4,
     "valuation": 3572781.86,
@@ -1643,6 +1658,17 @@
     ],
     "aliases": [
       "COPPER BUILDERS LLC (LIC# 73657)"
+    ]
+  },
+  {
+    "builder": "Cross RoadsConstruction, Inc.",
+    "projects": 3,
+    "valuation": 1237767.17,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Cross RoadsConstruction, Inc."
     ]
   },
   {
@@ -1819,17 +1845,6 @@
     ],
     "aliases": [
       "Ravenscape Construction, LLC"
-    ]
-  },
-  {
-    "builder": "RETE CONSTRUCTION INC (B) (LIC# 83556)",
-    "projects": 3,
-    "valuation": 542957.67,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -2349,6 +2364,17 @@
     ],
     "aliases": [
       "LIBERTY COASTAL INC (GC) (LIC# 104875)"
+    ]
+  },
+  {
+    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
+    "projects": 2,
+    "valuation": 366932.14,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Logan Developers, Inc/Brookfield Branch, Inc"
     ]
   },
   {
@@ -3453,6 +3479,17 @@
     ]
   },
   {
+    "builder": "Christian Hart Custom Homes, Inc.,",
+    "projects": 1,
+    "valuation": 442594.19,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Christian Hart Custom Homes, Inc.,"
+    ]
+  },
+  {
     "builder": "Christopher M. Helms",
     "projects": 1,
     "valuation": 0,
@@ -3989,6 +4026,17 @@
     ],
     "aliases": [
       "G & G BUILDERS OF WENDELL, INC."
+    ]
+  },
+  {
+    "builder": "Gannon Building Group, LLC",
+    "projects": 1,
+    "valuation": 908936.85,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Gannon Building Group, LLC"
     ]
   },
   {
@@ -4682,6 +4730,17 @@
     ],
     "aliases": [
       "LYNNDALE, INC. ((GC) LIC # 11727)"
+    ]
+  },
+  {
+    "builder": "M & E Home Solutions",
+    "projects": 1,
+    "valuation": 269011.94,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "M & E Home Solutions"
     ]
   },
   {
