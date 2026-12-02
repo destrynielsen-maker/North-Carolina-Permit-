@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 233,
-    "valuation": 71379736.09000003,
+    "projects": 230,
+    "valuation": 70215626.09000003,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 208,
-    "valuation": 45296633.0,
+    "projects": 210,
+    "valuation": 45825288.0,
     "jurisdictions": [
       "Greensboro",
       "Harnett County",
@@ -115,8 +115,8 @@
   },
   {
     "builder": "Dream Finders Homes LLC",
-    "projects": 81,
-    "valuation": 30552425.0,
+    "projects": 74,
+    "valuation": 27858855.0,
     "jurisdictions": [
       "Harnett County",
       "Union County"
@@ -129,7 +129,7 @@
   {
     "builder": "KB Home Raleigh-Durham Inc.",
     "projects": 68,
-    "valuation": 22175103.21,
+    "valuation": 22209253.21,
     "jurisdictions": [
       "Harnett County",
       "Raleigh"
@@ -289,17 +289,6 @@
     ]
   },
   {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 24,
-    "valuation": 10303110.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
-    ]
-  },
-  {
     "builder": "ALARIS HOMES",
     "projects": 23,
     "valuation": 5493016.0,
@@ -352,6 +341,17 @@
     ],
     "aliases": [
       "New Home Inc LLC"
+    ]
+  },
+  {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 19,
+    "valuation": 8526090.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -640,17 +640,6 @@
     ]
   },
   {
-    "builder": "NVR Inc. dba Ryan Homes",
-    "projects": 12,
-    "valuation": 3469590.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "NVR Inc. dba Ryan Homes"
-    ]
-  },
-  {
     "builder": "BLUE RIDGE GENERAL CONTRACTORS",
     "projects": 11,
     "valuation": 37121749.0,
@@ -714,6 +703,17 @@
     ],
     "aliases": [
       "MAWA, LLC"
+    ]
+  },
+  {
+    "builder": "NVR Inc. dba Ryan Homes",
+    "projects": 10,
+    "valuation": 2879610.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "NVR Inc. dba Ryan Homes"
     ]
   },
   {
@@ -1399,17 +1399,6 @@
     ]
   },
   {
-    "builder": "CAVINESS & CATES BUILDING AND",
-    "projects": 4,
-    "valuation": 1825945.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "CAVINESS & CATES BUILDING AND"
-    ]
-  },
-  {
     "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
     "projects": 4,
     "valuation": 0,
@@ -2016,6 +2005,17 @@
     "aliases": [
       "BLANTON BUILDING INC (LIC# 37481)",
       "Blanton Building, Inc."
+    ]
+  },
+  {
+    "builder": "CAVINESS & CATES BUILDING AND",
+    "projects": 2,
+    "valuation": 913975.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CAVINESS & CATES BUILDING AND"
     ]
   },
   {
@@ -2666,6 +2666,17 @@
     ],
     "aliases": [
       "URBAN BUILDING & DEVELOPMENT LLC (B) (LIC# 81731)"
+    ]
+  },
+  {
+    "builder": "VALUE BUILD HOMES",
+    "projects": 2,
+    "valuation": 719775.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "VALUE BUILD HOMES"
     ]
   },
   {
@@ -5713,17 +5724,6 @@
     ],
     "aliases": [
       "UTILITY PARTNERS OF AMERICA LLC T/A (B) (LIC# 70752)"
-    ]
-  },
-  {
-    "builder": "VALUE BUILD HOMES",
-    "projects": 1,
-    "valuation": 234060.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "VALUE BUILD HOMES"
     ]
   },
   {

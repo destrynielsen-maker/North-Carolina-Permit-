@@ -56,21 +56,21 @@
         "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
         "Clayton Properties Group, Inc."
       ],
-      "permit_count": 233,
-      "valuation": 71379736.09,
-      "valued_permits": 233,
+      "permit_count": 230,
+      "valuation": 70215626.09,
+      "valued_permits": 230,
       "jurisdictions": [
         "Harnett County",
         "New Hanover County"
       ],
       "categories": {
         "Commercial": 2,
-        "Single Family": 231
+        "Single Family": 228
       },
       "last_issued_date": "2026-11-25",
       "issued_last_30_days": 12,
       "issued_last_90_days": 67,
-      "average_valuation": 306350.8,
+      "average_valuation": 305285.33,
       "rank": 3
     },
     {
@@ -101,9 +101,9 @@
         "D.R. HORTON INC",
         "D.R. HORTON, INC."
       ],
-      "permit_count": 208,
-      "valuation": 45296633.0,
-      "valued_permits": 208,
+      "permit_count": 210,
+      "valuation": 45825288.0,
+      "valued_permits": 210,
       "jurisdictions": [
         "Greensboro",
         "Harnett County",
@@ -111,12 +111,12 @@
       ],
       "categories": {
         "Commercial": 1,
-        "Single Family": 207
+        "Single Family": 209
       },
-      "last_issued_date": "2026-11-30",
-      "issued_last_30_days": 34,
-      "issued_last_90_days": 62,
-      "average_valuation": 217772.27,
+      "last_issued_date": "2026-12-01",
+      "issued_last_30_days": 36,
+      "issued_last_90_days": 64,
+      "average_valuation": 218215.66,
       "rank": 5
     },
     {
@@ -242,20 +242,20 @@
         "Dream Finders Homes LLC",
         "Dream Finders Homes, LLC"
       ],
-      "permit_count": 81,
-      "valuation": 30552425.0,
-      "valued_permits": 80,
+      "permit_count": 74,
+      "valuation": 27858855.0,
+      "valued_permits": 73,
       "jurisdictions": [
         "Harnett County",
         "Union County"
       ],
       "categories": {
-        "Single Family": 81
+        "Single Family": 74
       },
       "last_issued_date": "2026-11-30",
       "issued_last_30_days": 10,
       "issued_last_90_days": 31,
-      "average_valuation": 381905.31,
+      "average_valuation": 381628.15,
       "rank": 11
     },
     {
@@ -302,6 +302,27 @@
       "rank": 13
     },
     {
+      "builder": "KB Home Raleigh-Durham Inc.",
+      "aliases": [
+        "KB Home Raleigh-Durham Inc."
+      ],
+      "permit_count": 68,
+      "valuation": 22209253.21,
+      "valued_permits": 67,
+      "jurisdictions": [
+        "Harnett County",
+        "Raleigh"
+      ],
+      "categories": {
+        "Single Family": 68
+      },
+      "last_issued_date": "2026-11-18",
+      "issued_last_30_days": 3,
+      "issued_last_90_days": 22,
+      "average_valuation": 331481.39,
+      "rank": 14
+    },
+    {
       "builder": "Center Park Builder Services NC, LLC",
       "aliases": [
         "Center Park Builder Services NC, LLC"
@@ -319,27 +340,6 @@
       "issued_last_30_days": 21,
       "issued_last_90_days": 21,
       "average_valuation": 327300.29,
-      "rank": 14
-    },
-    {
-      "builder": "KB Home Raleigh-Durham Inc.",
-      "aliases": [
-        "KB Home Raleigh-Durham Inc."
-      ],
-      "permit_count": 68,
-      "valuation": 22175103.21,
-      "valued_permits": 67,
-      "jurisdictions": [
-        "Harnett County",
-        "Raleigh"
-      ],
-      "categories": {
-        "Single Family": 68
-      },
-      "last_issued_date": "2026-11-18",
-      "issued_last_30_days": 3,
-      "issued_last_90_days": 21,
-      "average_valuation": 330971.69,
       "rank": 15
     },
     {
@@ -508,19 +508,19 @@
       "aliases": [
         "Weekley Homes, LLC T/A"
       ],
-      "permit_count": 24,
-      "valuation": 10303110.0,
-      "valued_permits": 24,
+      "permit_count": 19,
+      "valuation": 8526090.0,
+      "valued_permits": 19,
       "jurisdictions": [
         "Harnett County"
       ],
       "categories": {
-        "Single Family": 24
+        "Single Family": 19
       },
       "last_issued_date": "2026-11-24",
       "issued_last_30_days": 5,
       "issued_last_90_days": 12,
-      "average_valuation": 429296.25,
+      "average_valuation": 448741.58,
       "rank": 24
     },
     {
@@ -860,19 +860,19 @@
       "aliases": [
         "NVR Inc. dba Ryan Homes"
       ],
-      "permit_count": 12,
-      "valuation": 3469590.0,
-      "valued_permits": 12,
+      "permit_count": 10,
+      "valuation": 2879610.0,
+      "valued_permits": 10,
       "jurisdictions": [
         "Harnett County"
       ],
       "categories": {
-        "Single Family": 12
+        "Single Family": 10
       },
       "last_issued_date": "2026-11-13",
       "issued_last_30_days": 3,
       "issued_last_90_days": 8,
-      "average_valuation": 289132.5,
+      "average_valuation": 287961.0,
       "rank": 41
     },
     {
@@ -7107,26 +7107,6 @@
       "rank": 351
     },
     {
-      "builder": "CAVINESS & CATES BUILDING AND",
-      "aliases": [
-        "CAVINESS & CATES BUILDING AND"
-      ],
-      "permit_count": 4,
-      "valuation": 1825945.0,
-      "valued_permits": 4,
-      "jurisdictions": [
-        "Harnett County"
-      ],
-      "categories": {
-        "Single Family": 4
-      },
-      "last_issued_date": "2026-08-18",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 456486.25,
-      "rank": 352
-    },
-    {
       "builder": "HOLLADAY CONSTRUCTION",
       "aliases": [
         "HOLLADAY CONSTRUCTION"
@@ -7145,7 +7125,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 244000.0,
-      "rank": 353
+      "rank": 352
     },
     {
       "builder": "LEWIS3JS LLC",
@@ -7166,7 +7146,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 163500.0,
-      "rank": 354
+      "rank": 353
     },
     {
       "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
@@ -7186,7 +7166,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 265385.31,
-      "rank": 355
+      "rank": 354
     },
     {
       "builder": "WIMCO CORP (B) LIC# 03478)",
@@ -7206,7 +7186,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 435771.05,
-      "rank": 356
+      "rank": 355
     },
     {
       "builder": "BLUE OCEAN DEV LLC",
@@ -7226,7 +7206,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 160000.0,
-      "rank": 357
+      "rank": 356
     },
     {
       "builder": "COPPER BUILDERS LLC (LIC# 73657)",
@@ -7247,7 +7227,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 538068.15,
-      "rank": 358
+      "rank": 357
     },
     {
       "builder": "Haven Build",
@@ -7267,7 +7247,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 170103.2,
-      "rank": 359
+      "rank": 358
     },
     {
       "builder": "HOME LIFE INC (GC) (LIC # 38767)",
@@ -7287,7 +7267,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 345906.2,
-      "rank": 360
+      "rank": 359
     },
     {
       "builder": "LEGACY CUSTOM HOMES",
@@ -7308,7 +7288,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 400732.01,
-      "rank": 361
+      "rank": 360
     },
     {
       "builder": "NINTH CONSTRUCTION INC",
@@ -7328,7 +7308,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 130000.0,
-      "rank": 362
+      "rank": 361
     },
     {
       "builder": "PREMIER GENERAL CONTR LLP",
@@ -7348,7 +7328,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 363
+      "rank": 362
     },
     {
       "builder": "RETE CONSTRUCTION INC (B) (LIC# 83556)",
@@ -7368,7 +7348,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 180985.89,
-      "rank": 364
+      "rank": 363
     },
     {
       "builder": "SPIRE BUILDERS LLC",
@@ -7388,7 +7368,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 294566.67,
-      "rank": 365
+      "rank": 364
     },
     {
       "builder": "TA SQUARED",
@@ -7408,7 +7388,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 166666.67,
-      "rank": 366
+      "rank": 365
     },
     {
       "builder": "W.C. CONSTRUCTION COMPANY, LLC",
@@ -7428,7 +7408,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 2078184.0,
-      "rank": 367
+      "rank": 366
     },
     {
       "builder": "ADRIAN BUILT HOMES LLC",
@@ -7448,7 +7428,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 139027.5,
-      "rank": 368
+      "rank": 367
     },
     {
       "builder": "AIRLIE HOMES LLC (LIC# 75624)",
@@ -7468,7 +7448,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 588672.88,
-      "rank": 369
+      "rank": 368
     },
     {
       "builder": "AMERICAS HOME PLACE OF WILMINGTON LLC (LIC# 88113",
@@ -7488,7 +7468,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 305613.59,
-      "rank": 370
+      "rank": 369
     },
     {
       "builder": "AMS Investments, LLC",
@@ -7508,7 +7488,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 532665.0,
-      "rank": 371
+      "rank": 370
     },
     {
       "builder": "BELL CUSTOM HOMES LLC (LIC# 76096)",
@@ -7528,6 +7508,26 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 560659.21,
+      "rank": 371
+    },
+    {
+      "builder": "CAVINESS & CATES BUILDING AND",
+      "aliases": [
+        "CAVINESS & CATES BUILDING AND"
+      ],
+      "permit_count": 2,
+      "valuation": 913975.0,
+      "valued_permits": 2,
+      "jurisdictions": [
+        "Harnett County"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-08-18",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 456987.5,
       "rank": 372
     },
     {
@@ -8073,6 +8073,26 @@
       "rank": 399
     },
     {
+      "builder": "VALUE BUILD HOMES",
+      "aliases": [
+        "VALUE BUILD HOMES"
+      ],
+      "permit_count": 2,
+      "valuation": 719775.0,
+      "valued_permits": 2,
+      "jurisdictions": [
+        "Harnett County"
+      ],
+      "categories": {
+        "Single Family": 2
+      },
+      "last_issued_date": "2026-09-02",
+      "issued_last_30_days": 0,
+      "issued_last_90_days": 0,
+      "average_valuation": 359887.5,
+      "rank": 400
+    },
+    {
       "builder": "VENTURE CONSTRUCTION COMPANY (B) (LIC# 06934)",
       "aliases": [
         "VENTURE CONSTRUCTION COMPANY (B) (LIC# 06934)"
@@ -8090,7 +8110,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 570318.58,
-      "rank": 400
+      "rank": 401
     },
     {
       "builder": "W.M. Jordan Company, Inc.",
@@ -8110,7 +8130,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 30032121.37,
-      "rank": 401
+      "rank": 402
     },
     {
       "builder": "W3 BUILT LLC (B) (LIC# 84763)",
@@ -8130,7 +8150,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 389433.99,
-      "rank": 402
+      "rank": 403
     },
     {
       "builder": "3 PILLARS HOMES, LLC",
@@ -8150,7 +8170,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 160000.0,
-      "rank": 403
+      "rank": 404
     },
     {
       "builder": "A & G Residential LLC",
@@ -8170,7 +8190,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 283945.0,
-      "rank": 404
+      "rank": 405
     },
     {
       "builder": "A SANCHEZ CONSTRUCTION LLC",
@@ -8190,7 +8210,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 130000.0,
-      "rank": 405
+      "rank": 406
     },
     {
       "builder": "AMERICA'S HOME PLACE",
@@ -8210,7 +8230,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 637024.0,
-      "rank": 406
+      "rank": 407
     },
     {
       "builder": "ANGE CONSTRUCTION COMPANY",
@@ -8230,7 +8250,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1198808.8,
-      "rank": 407
+      "rank": 408
     },
     {
       "builder": "ARCO Design/Build",
@@ -8250,7 +8270,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 10000.0,
-      "rank": 408
+      "rank": 409
     },
     {
       "builder": "ASJ WILSON CONSTRUCTION",
@@ -8270,7 +8290,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 432791.0,
-      "rank": 409
+      "rank": 410
     },
     {
       "builder": "ASL SIGNS",
@@ -8290,7 +8310,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 410
+      "rank": 411
     },
     {
       "builder": "ATLANTIC BUILDING COMPANY NC LLC (B) (LIC# 102235)",
@@ -8310,7 +8330,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 430903.03,
-      "rank": 411
+      "rank": 412
     },
     {
       "builder": "B E VAUGHAN & SON, INC",
@@ -8330,7 +8350,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 412
+      "rank": 413
     },
     {
       "builder": "B Elliott Enterprise Inc",
@@ -8350,7 +8370,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 943942.8,
-      "rank": 413
+      "rank": 414
     },
     {
       "builder": "BAER CONSTRUCTION GROUP LLC (LIC# 107384)",
@@ -8370,7 +8390,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 506940.0,
-      "rank": 414
+      "rank": 415
     },
     {
       "builder": "BARKER AND CANADY CUSTOM HOMES, INC",
@@ -8390,7 +8410,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 628873.58,
-      "rank": 415
+      "rank": 416
     },
     {
       "builder": "BKA BUILDERS LLC",
@@ -8410,7 +8430,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 607539.0,
-      "rank": 416
+      "rank": 417
     },
     {
       "builder": "BOLENS HOME IMPROVEMENT",
@@ -8430,7 +8450,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 72000.0,
-      "rank": 417
+      "rank": 418
     },
     {
       "builder": "BOSTIC BUILDING CORPORATION (B) (LIC# 55725)",
@@ -8450,7 +8470,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 235910.31,
-      "rank": 418
+      "rank": 419
     },
     {
       "builder": "BRASFIELD & GORRIE, L.L.C.",
@@ -8470,7 +8490,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 308249031.38,
-      "rank": 419
+      "rank": 420
     },
     {
       "builder": "Bridges Construction, LLC",
@@ -8490,7 +8510,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 406630.4,
-      "rank": 420
+      "rank": 421
     },
     {
       "builder": "BTM CONSTRUCTION, LLC (LIC# 80317)",
@@ -8510,7 +8530,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 186610.68,
-      "rank": 421
+      "rank": 422
     },
     {
       "builder": "C Herman Construction",
@@ -8530,7 +8550,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 9766110.06,
-      "rank": 422
+      "rank": 423
     },
     {
       "builder": "C4 BUILDERS LLC (LIC# 73522)",
@@ -8550,7 +8570,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 470782.26,
-      "rank": 423
+      "rank": 424
     },
     {
       "builder": "CALDERON CONST & REMODEL INC",
@@ -8570,7 +8590,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 110000.0,
-      "rank": 424
+      "rank": 425
     },
     {
       "builder": "CAROLINA BUILDERS AND DESIGN",
@@ -8590,7 +8610,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 425
+      "rank": 426
     },
     {
       "builder": "CAROLINA MOUNTAINS TO COAST HOMES, LLC (LIC# 100273)",
@@ -8610,7 +8630,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 363736.42,
-      "rank": 426
+      "rank": 427
     },
     {
       "builder": "CDI BUILDERS II, INC",
@@ -8630,7 +8650,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 530000.0,
-      "rank": 427
+      "rank": 428
     },
     {
       "builder": "Charles W. Hughes Construction, LLC",
@@ -8650,7 +8670,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 8438581.62,
-      "rank": 428
+      "rank": 429
     },
     {
       "builder": "CJM CONTRACTING (LIC# 106554)",
@@ -8670,7 +8690,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 206904.04,
-      "rank": 429
+      "rank": 430
     },
     {
       "builder": "CLAYTON    PROPERTIES GROUP, INC., T/A      Cost MUNGO HOMES",
@@ -8690,7 +8710,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 665456.0,
-      "rank": 430
+      "rank": 431
     },
     {
       "builder": "CLAYTON HOMES GREENSBORO",
@@ -8710,7 +8730,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 54157.0,
-      "rank": 431
+      "rank": 432
     },
     {
       "builder": "CLAYTON HOMES OF RALEIGH",
@@ -8730,7 +8750,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 351180.8,
-      "rank": 432
+      "rank": 433
     },
     {
       "builder": "CMC BUILDING INC (LIC# 52920)",
@@ -8750,7 +8770,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1378771.5,
-      "rank": 433
+      "rank": 434
     },
     {
       "builder": "COASTAL CYPRESS BUILDERS LLC  (GC) (LIC # 108542)",
@@ -8770,7 +8790,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 578360.76,
-      "rank": 434
+      "rank": 435
     },
     {
       "builder": "COOKE CONTRACTING, INC",
@@ -8790,7 +8810,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 750000.0,
-      "rank": 435
+      "rank": 436
     },
     {
       "builder": "Coral Construction Com LLC",
@@ -8810,7 +8830,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 8300.0,
-      "rank": 436
+      "rank": 437
     },
     {
       "builder": "CRH Homes, LLC",
@@ -8830,7 +8850,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 519685.0,
-      "rank": 437
+      "rank": 438
     },
     {
       "builder": "CRISTAL BUILD LLC",
@@ -8850,7 +8870,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 438
+      "rank": 439
     },
     {
       "builder": "CROSSTOWER BUILDERS, LLC",
@@ -8870,7 +8890,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 110000.0,
-      "rank": 439
+      "rank": 440
     },
     {
       "builder": "DAE BUILDING INC (B) (LIC# 78264)",
@@ -8890,7 +8910,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1224840.96,
-      "rank": 440
+      "rank": 441
     },
     {
       "builder": "DANIEL KERR TOLLENS (B) (LIC# 104094)",
@@ -8910,7 +8930,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 512076.47,
-      "rank": 441
+      "rank": 442
     },
     {
       "builder": "Dixon/Kirby & Company, Inc.",
@@ -8930,7 +8950,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 759110.8,
-      "rank": 442
+      "rank": 443
     },
     {
       "builder": "Don Collins Builder, Inc.",
@@ -8950,7 +8970,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 2015000.0,
-      "rank": 443
+      "rank": 444
     },
     {
       "builder": "DREES HOME",
@@ -8970,7 +8990,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 777449.6,
-      "rank": 444
+      "rank": 445
     },
     {
       "builder": "DSW HOMES LLC (B) (LIC# 77881)",
@@ -8990,7 +9010,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 137531.63,
-      "rank": 445
+      "rank": 446
     },
     {
       "builder": "EASTERN ADU LLC (B) (LIC #104507)",
@@ -9010,7 +9030,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 162236.59,
-      "rank": 446
+      "rank": 447
     },
     {
       "builder": "EDWARD ALEXANDER REAVES",
@@ -9030,7 +9050,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 447
+      "rank": 448
     },
     {
       "builder": "ELITE QUALITY CONSTRUCTION INC",
@@ -9050,7 +9070,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 224840.0,
-      "rank": 448
+      "rank": 449
     },
     {
       "builder": "EXETER BUILDING COMPANY",
@@ -9070,7 +9090,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1182202.8,
-      "rank": 449
+      "rank": 450
     },
     {
       "builder": "F2 CONSTRUCTION & DEV LLC",
@@ -9090,7 +9110,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 165000.0,
-      "rank": 450
+      "rank": 451
     },
     {
       "builder": "FIGURED SERVICES, LLC (LIC# 86065)",
@@ -9110,7 +9130,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 947170.52,
-      "rank": 451
+      "rank": 452
     },
     {
       "builder": "FOGLEMAN & ASSOCIATES OF NC IN",
@@ -9130,7 +9150,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 615000.0,
-      "rank": 452
+      "rank": 453
     },
     {
       "builder": "FORREST CONSTRUCTION UNLIMITED LLC ((GC) LIC# 109008)",
@@ -9150,7 +9170,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 357229.31,
-      "rank": 453
+      "rank": 454
     },
     {
       "builder": "G & G BUILDERS OF WENDELL, INC.",
@@ -9170,7 +9190,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 136852.0,
-      "rank": 454
+      "rank": 455
     },
     {
       "builder": "GREGORY A GUNTHER",
@@ -9190,7 +9210,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 455
+      "rank": 456
     },
     {
       "builder": "H.J. MORRIS CONSTRUCTION, INC.",
@@ -9210,7 +9230,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 765753.2,
-      "rank": 456
+      "rank": 457
     },
     {
       "builder": "HAPPINESS CONSTRUCTION SERVICES LLC (B) (LIC# 101641)",
@@ -9230,7 +9250,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 266791.51,
-      "rank": 457
+      "rank": 458
     },
     {
       "builder": "HAYES BARTON HOMES",
@@ -9250,7 +9270,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 833043.6,
-      "rank": 458
+      "rank": 459
     },
     {
       "builder": "HIGHLAND COMPANY OF EASTERN NORTH CAROLINA, LLC (LIC# 58057)",
@@ -9270,7 +9290,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 344215.09,
-      "rank": 459
+      "rank": 460
     },
     {
       "builder": "HKJ",
@@ -9290,7 +9310,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 3711461.9,
-      "rank": 460
+      "rank": 461
     },
     {
       "builder": "HKS CONSTRUCTION INC (LIC# 76976)",
@@ -9310,7 +9330,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 209109.84,
-      "rank": 461
+      "rank": 462
     },
     {
       "builder": "Holly Vellekoop",
@@ -9330,7 +9350,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 252960.0,
-      "rank": 462
+      "rank": 463
     },
     {
       "builder": "Holtsclaw Construction Company, LLC",
@@ -9350,7 +9370,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1115788.63,
-      "rank": 463
+      "rank": 464
     },
     {
       "builder": "Homes by Hatteras",
@@ -9370,7 +9390,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 499046.4,
-      "rank": 464
+      "rank": 465
     },
     {
       "builder": "HUGH SURLES BUILDERS LLC",
@@ -9390,7 +9410,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 451275.0,
-      "rank": 465
+      "rank": 466
     },
     {
       "builder": "IA1 PROPERTIES LLC",
@@ -9410,7 +9430,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 150000.0,
-      "rank": 466
+      "rank": 467
     },
     {
       "builder": "INSEA MARINE LLC (B) (LIC# 105679)",
@@ -9430,7 +9450,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 999011.95,
-      "rank": 467
+      "rank": 468
     },
     {
       "builder": "JAMES R VANNOY & SONS",
@@ -9450,7 +9470,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": null,
-      "rank": 468
+      "rank": 469
     },
     {
       "builder": "JAMIE POLICZ, T/A (LIC# 63008)",
@@ -9470,7 +9490,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 542516.51,
-      "rank": 469
+      "rank": 470
     },
     {
       "builder": "JBC MOBILE TRANSPORT",
@@ -9490,7 +9510,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 6000.0,
-      "rank": 470
+      "rank": 471
     },
     {
       "builder": "JESSIE HOWIE T/A (B) (LIC# 51630)",
@@ -9510,7 +9530,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 149442.95,
-      "rank": 471
+      "rank": 472
     },
     {
       "builder": "JOHN CHARLES HYATT (B) (LIC # 68411)",
@@ -9530,7 +9550,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 622366.47,
-      "rank": 472
+      "rank": 473
     },
     {
       "builder": "Joshua Mason",
@@ -9550,7 +9570,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 508780.0,
-      "rank": 473
+      "rank": 474
     },
     {
       "builder": "KARELIAN HOMES INC.",
@@ -9570,7 +9590,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 520030.0,
-      "rank": 474
+      "rank": 475
     },
     {
       "builder": "KBY GROUP INC",
@@ -9590,7 +9610,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 131250.0,
-      "rank": 475
+      "rank": 476
     },
     {
       "builder": "Kelvin Tyrone Green",
@@ -9610,7 +9630,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 613360.0,
-      "rank": 476
+      "rank": 477
     },
     {
       "builder": "KENNETH RENARD CANION",
@@ -9630,7 +9650,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 145000.0,
-      "rank": 477
+      "rank": 478
     },
     {
       "builder": "KINGPOST DESIGN & CONSTRUCTION INC (LIC# 52564)",
@@ -9650,7 +9670,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 974632.73,
-      "rank": 478
+      "rank": 479
     },
     {
       "builder": "KOURY CONSTRUCTION SERVICES",
@@ -9670,7 +9690,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 35000.0,
-      "rank": 479
+      "rank": 480
     },
     {
       "builder": "L AND L OF RALEIGH INC",
@@ -9690,7 +9710,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 873331.2,
-      "rank": 480
+      "rank": 481
     },
     {
       "builder": "LAZZARI CONSTRUCTION INC",
@@ -9710,7 +9730,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 2963704.04,
-      "rank": 481
+      "rank": 482
     },
     {
       "builder": "LEGACY BUILDING GROUP, INC (L.104243)",
@@ -9730,7 +9750,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 158817.6,
-      "rank": 482
+      "rank": 483
     },
     {
       "builder": "LOGAN DEVELOPERS INC T/A LOGAN HOMES (B) (LIC# 34408)",
@@ -9750,7 +9770,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 509980.96,
-      "rank": 483
+      "rank": 484
     },
     {
       "builder": "LTB CONSTRUCTION LLC",
@@ -9770,7 +9790,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 560560.8,
-      "rank": 484
+      "rank": 485
     },
     {
       "builder": "LUGANO RESIDENTIAL LLC",
@@ -9790,7 +9810,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 485
+      "rank": 486
     },
     {
       "builder": "LYNNDALE, INC. ((GC) LIC # 11727)",
@@ -9810,7 +9830,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 973632.0,
-      "rank": 486
+      "rank": 487
     },
     {
       "builder": "MAZZARONE CONSTRUCTION CO LLC (LIC# 85283)",
@@ -9830,7 +9850,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 183522.56,
-      "rank": 487
+      "rank": 488
     },
     {
       "builder": "METROCON, INC.",
@@ -9850,7 +9870,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 10707090.0,
-      "rank": 488
+      "rank": 489
     },
     {
       "builder": "MIDDLEBURG CONSTRUCTION LLC (B) (LIC# 81228)",
@@ -9870,7 +9890,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 71478.85,
-      "rank": 489
+      "rank": 490
     },
     {
       "builder": "MIDTOWN CUSTOM HOMES LLC",
@@ -9890,7 +9910,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1285737.6,
-      "rank": 490
+      "rank": 491
     },
     {
       "builder": "Murdock & Gannon Construction, Inc.",
@@ -9910,7 +9930,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 446773.6,
-      "rank": 491
+      "rank": 492
     },
     {
       "builder": "NCDP LLC",
@@ -9930,7 +9950,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 256975.7,
-      "rank": 492
+      "rank": 493
     },
     {
       "builder": "NELLA CONSTRUCTORS INC",
@@ -9950,7 +9970,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 75872.94,
-      "rank": 493
+      "rank": 494
     },
     {
       "builder": "NextGen Custom Builders LLC",
@@ -9970,7 +9990,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 767919.2,
-      "rank": 494
+      "rank": 495
     },
     {
       "builder": "PARAGON BUILDING GROUP",
@@ -9990,7 +10010,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 961270.8,
-      "rank": 495
+      "rank": 496
     },
     {
       "builder": "PC Construction Company",
@@ -10010,7 +10030,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 20000.0,
-      "rank": 496
+      "rank": 497
     },
     {
       "builder": "PETERSON BUILDERS FRAMING CONTRACTORS LLC (GC) (LIC # 83382)",
@@ -10030,7 +10050,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 353148.58,
-      "rank": 497
+      "rank": 498
     },
     {
       "builder": "PG BRADSHAW & CO",
@@ -10050,7 +10070,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 225000.0,
-      "rank": 498
+      "rank": 499
     },
     {
       "builder": "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)",
@@ -10070,7 +10090,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 412690.2,
-      "rank": 499
+      "rank": 500
     },
     {
       "builder": "Prewitt-Douglas Custom Homes",
@@ -10090,7 +10110,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 501645.6,
-      "rank": 500
+      "rank": 501
     },
     {
       "builder": "R. Stewart Homes, LLC",
@@ -10110,7 +10130,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1127764.0,
-      "rank": 501
+      "rank": 502
     },
     {
       "builder": "Richard Seidel",
@@ -10130,7 +10150,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 137445.0,
-      "rank": 502
+      "rank": 503
     },
     {
       "builder": "ROBUCK PARTNERS LLC",
@@ -10150,7 +10170,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 583087.2,
-      "rank": 503
+      "rank": 504
     },
     {
       "builder": "Ronald Dawes",
@@ -10170,7 +10190,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1182215.0,
-      "rank": 504
+      "rank": 505
     },
     {
       "builder": "ROUTH CONSTRUCTION, CO",
@@ -10190,7 +10210,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 100500.0,
-      "rank": 505
+      "rank": 506
     },
     {
       "builder": "Rylan Patterson",
@@ -10210,7 +10230,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 396000.0,
-      "rank": 506
+      "rank": 507
     },
     {
       "builder": "SALT ROCK BUILDERS LLC (B) (LIC# 60508)",
@@ -10230,7 +10250,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 461920.32,
-      "rank": 507
+      "rank": 508
     },
     {
       "builder": "SCHUMACHER HOMES OF NC",
@@ -10250,7 +10270,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 597117.0,
-      "rank": 508
+      "rank": 509
     },
     {
       "builder": "Silver Lake Construction Company, LLC",
@@ -10270,7 +10290,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 389760.0,
-      "rank": 509
+      "rank": 510
     },
     {
       "builder": "SMITH DESIGNBUILD INC.",
@@ -10290,7 +10310,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 547853.6,
-      "rank": 510
+      "rank": 511
     },
     {
       "builder": "SNYDER-HANKINS CUSTOM HOMES",
@@ -10310,7 +10330,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 1039968.8,
-      "rank": 511
+      "rank": 512
     },
     {
       "builder": "SOSA DEVELOPMENTS LLC",
@@ -10330,7 +10350,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 220000.0,
-      "rank": 512
+      "rank": 513
     },
     {
       "builder": "SOUTHERN TOUCH HOMES LLC",
@@ -10350,7 +10370,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 242820.0,
-      "rank": 513
+      "rank": 514
     },
     {
       "builder": "STEWART BUILDING COMPANY LLC",
@@ -10370,7 +10390,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 186610.68,
-      "rank": 514
+      "rank": 515
     },
     {
       "builder": "STONEWOOD HOMES",
@@ -10390,7 +10410,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 950000.0,
-      "rank": 515
+      "rank": 516
     },
     {
       "builder": "STRONGLAST BUILDERS LLC (LIC# 103610)",
@@ -10410,7 +10430,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 789124.95,
-      "rank": 516
+      "rank": 517
     },
     {
       "builder": "THE CATAMOUNT GROUP LLC (LIC# 103860)",
@@ -10430,7 +10450,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 343140.0,
-      "rank": 517
+      "rank": 518
     },
     {
       "builder": "THE CHRISTMAN COMPANY",
@@ -10450,7 +10470,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 68270181.0,
-      "rank": 518
+      "rank": 519
     },
     {
       "builder": "THOMAS JAMES CONSTRUCTION",
@@ -10470,7 +10490,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 385000.0,
-      "rank": 519
+      "rank": 520
     },
     {
       "builder": "TIDAL WAVE HOMES LLC (B) (LIC # 79581)",
@@ -10490,7 +10510,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 235665.0,
-      "rank": 520
+      "rank": 521
     },
     {
       "builder": "TOO CONSTRUCTION COMPANY INC (B) (LIC# 83867)",
@@ -10510,7 +10530,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 567111.18,
-      "rank": 521
+      "rank": 522
     },
     {
       "builder": "Travars Built Homes, Inc.",
@@ -10530,7 +10550,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 751872.0,
-      "rank": 522
+      "rank": 523
     },
     {
       "builder": "TURNER-DUNN CONSTRUCTION, LLC ((GC) LIC# 102411)",
@@ -10550,7 +10570,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 110069.42,
-      "rank": 523
+      "rank": 524
     },
     {
       "builder": "UNIQUE HOMES/BUILDER DESIGNER INC (B) (LIC# 51627)",
@@ -10570,7 +10590,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 440718.84,
-      "rank": 524
+      "rank": 525
     },
     {
       "builder": "Upton & Co., Inc.",
@@ -10590,7 +10610,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 743948.8,
-      "rank": 525
+      "rank": 526
     },
     {
       "builder": "UTILITY PARTNERS OF AMERICA LLC T/A (B) (LIC# 70752)",
@@ -10610,26 +10630,6 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 0,
       "average_valuation": 16000.0,
-      "rank": 526
-    },
-    {
-      "builder": "VALUE BUILD HOMES",
-      "aliases": [
-        "VALUE BUILD HOMES"
-      ],
-      "permit_count": 1,
-      "valuation": 234060.0,
-      "valued_permits": 1,
-      "jurisdictions": [
-        "Harnett County"
-      ],
-      "categories": {
-        "Single Family": 1
-      },
-      "last_issued_date": "2026-08-07",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 0,
-      "average_valuation": 234060.0,
       "rank": 527
     },
     {
