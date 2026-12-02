@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-02T00:07:48.490385+00:00",
+      "checked_utc": "2026-12-02T00:22:39.214841+00:00",
       "scanned": 2912,
       "qualified": 721,
       "newest_raw_issue_date": "2026-11-25",
@@ -60,7 +60,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-02T00:07:48.490385+00:00",
+      "checked_utc": "2026-12-02T00:22:39.214841+00:00",
       "scanned": 21325,
       "qualified": 790,
       "newest_raw_issue_date": "2026-11-25",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-02T00:07:48.490385+00:00",
+      "checked_utc": "2026-12-02T00:22:39.214841+00:00",
       "scanned": 3559,
       "qualified": 875,
       "newest_raw_issue_date": "2026-11-30",
@@ -209,7 +209,7 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-02T00:07:48.490385+00:00",
+      "checked_utc": "2026-12-02T00:22:39.214841+00:00",
       "scanned": 106,
       "qualified": 91,
       "newest_raw_issue_date": "2026-11-13",
@@ -366,6 +366,17 @@
       "newest_raw_issue_date": "2026-12-01",
       "report_mode": "Town SmartGov issued-permit report matched to public permit details",
       "report_note": "8 new homes confirmed from 41 dated residential structure records.",
+      "detail_checks_requested": 8,
+      "detail_errors": 0
+    },
+    {
+      "source": "Henderson County",
+      "checked_utc": "2026-12-02T00:22:39.214841+00:00",
+      "scanned": 60,
+      "qualified": 7,
+      "report_mode": "County issued residential report matched to numbered public permit details",
+      "report_note": "7 new homes confirmed from 23 report candidates.",
+      "newest_raw_issue_date": "2026-12-01",
       "detail_checks_requested": 8,
       "detail_errors": 0
     }

@@ -949,6 +949,138 @@
       ]
     },
     {
+      "id": "henderson:RB-26-01692",
+      "jurisdiction": "Henderson County",
+      "permit_number": "RB-26-01692",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "241 AVIREA DR, HENDERSONVILLE, NC 28739",
+      "contractor": "TH CUSTOM HOME BUILDERS, LLC",
+      "valuation": 1200000.0,
+      "status": "Issued",
+      "source_url": "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://co-henderson-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/f233efe3-9952-41b1-994b-b4fe010e08eb",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "henderson:RB-26-01704",
+      "jurisdiction": "Henderson County",
+      "permit_number": "RB-26-01704",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "1001 SUMMIT FARM LN, HENDERSONVILLE, NC 28739",
+      "contractor": "TINSLEY CONSTRUCTION & BUILDING IMPROVEM (BRIGHTWATER BUILDERS)*",
+      "valuation": 600000.0,
+      "status": "Issued",
+      "source_url": "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://co-henderson-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/9dea73c4-f338-4409-ad77-b50400fed63c",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "henderson:RB-26-01693",
+      "jurisdiction": "Henderson County",
+      "permit_number": "RB-26-01693",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "210 FATBACK FARM LOOP, HENDERSONVILLE, NC 28739",
+      "contractor": "BYRON CONLEY OSTEEN",
+      "valuation": 185830.0,
+      "status": "Issued",
+      "source_url": "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://co-henderson-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/aab87703-da7c-41a6-81fa-b507011068f5",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "henderson:RB-26-01687",
+      "jurisdiction": "Henderson County",
+      "permit_number": "RB-26-01687",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "732 LYNDHURST DR, HENDERSONVILLE, NC 28791",
+      "contractor": "PAUL MICHAEL WITT",
+      "valuation": 469871.0,
+      "status": "Issued",
+      "source_url": "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://co-henderson-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/c4d26b99-95b8-4147-988a-b4f201542b56",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "henderson:RB-26-01684",
+      "jurisdiction": "Henderson County",
+      "permit_number": "RB-26-01684",
+      "issued_date": "2026-11-26",
+      "category": "Single Family",
+      "address": "421 SILVERSTONE DR, HENDERSONVILLE, NC 28792",
+      "contractor": "2020 BUILDERS, LLC",
+      "valuation": 252101.0,
+      "status": "Issued",
+      "source_url": "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://co-henderson-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/b3831b06-6df5-4767-8c98-b506013385ba",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "henderson:RB-26-01680",
+      "jurisdiction": "Henderson County",
+      "permit_number": "RB-26-01680",
+      "issued_date": "2026-11-25",
+      "category": "Single Family",
+      "address": "209 CLARIDGE WAY, HENDERSONVILLE, NC 28739",
+      "contractor": "ROSE CONSTRUCTION MANAGEMENT",
+      "valuation": 800000.0,
+      "status": "Issued",
+      "source_url": "https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView",
+      "source_query_url": "https://co-henderson-nc.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/b08bdc6f-cd7c-4447-9a36-b4f201446b6c",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "high_point:RC-26-0804",
       "jurisdiction": "High Point",
       "permit_number": "RC-26-0804",
