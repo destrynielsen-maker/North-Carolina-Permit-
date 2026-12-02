@@ -188,6 +188,8 @@ function trusted(url,kind){
   ))return u.href;
   if(kind==="permit"&&u.hostname==="wakecountync-energovpub.tylerhost.net"&&
       u.pathname.toLowerCase()==="/apps/selfservice"&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
+  if(kind==="permit"&&u.hostname==="citizenaccess.guilfordcountync.gov"&&
+    u.pathname==="/energov_prod/selfservice/GuilfordCountyNC_Prod"&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
   if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;
  }catch(e){}
  return "";
@@ -263,7 +265,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   addLink("Mecklenburg open-data downloads","https://maps.mecklenburgcountync.gov/openmapping/data.html",true);
   addLink("Official county permit search (manual)","https://gis.mecklenburgcountync.gov/meck-accela/",false);
  }else{
-  if(["Wake County","Henderson County"].includes(p.jurisdiction))addLink("Official county permit",official,true);
+  if(["Wake County","Henderson County","Guilford County"].includes(p.jurisdiction))addLink("Official county permit",official,true);
   else if(["Garner","Holly Springs"].includes(p.jurisdiction))addLink("Official town permit",official,true);
   else addLink("Official city permit",official,true);
   addLink("Exact GIS record",specific,!official);

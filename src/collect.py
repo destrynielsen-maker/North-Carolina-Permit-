@@ -285,6 +285,16 @@ SOURCES = [
         'filter': "Type = 'RESIDENTIAL PERMIT' AND Trade = 'RB' AND Status_1 IN ('ACTIVE','CLOSED')",
         'validation': 'County-issued residential permits with explicit new-home scope and issue dates',
     },
+    {
+        'id': 'guilford_county', 'name': 'Guilford County', 'enabled': True,
+        'url': 'https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search',
+        'date': 'issued', 'number': 'permit', 'status': 'status', 'type_fields': ['type'],
+        'work_fields': ['work'], 'description_fields': ['description'], 'address_fields': ['address'],
+        'contractor': None, 'valuation': 'amount', 'square_feet_field': 'area', 'units': None,
+        'applied': 'applied', 'completion': 'completion', 'days': 30, 'freshness_days': 14,
+        'check_interval_hours': 22, 'collector': 'guilford_reports',
+        'validation': 'County Civic Access search by individual building permit issue date',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -373,6 +383,10 @@ def category(a, source):
                 and home and not BLOCKED.search(desc) and re.match(r'^\d+\s+\S', parts(a, ['FullAddress']))):
             return 'Single Family'
         return None
+    if source['id'] == 'guilford_county':
+        from guilford_reports import HOME_TYPES
+        expected = HOME_TYPES.get(typ)
+        return 'Single Family' if expected and work == expected[1] else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -805,6 +819,10 @@ def normalize(a, source, today=None):
         record.update(subdivision=source_contact(a, 'Subdivision'), parcel_number=source_contact(a, 'GPIN'),
                       valuation_basis='County-reported construction cost' if amount else '',
                       square_feet_basis='County-reported total square footage' if record['square_feet'] else '')
+    if source['id'] == 'guilford_county':
+        record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a.get('detail_checked_on'),
+                      project_name=source_contact(a, 'project'),
+                      valuation_basis='County permit valuation' if amount else '')
     if source['id'] == 'onslow':
         record.update(
             contractor_phone=source_contact(a, 'phone') if contractor else '',
@@ -911,7 +929,8 @@ def collect(source, today=None, diagnostics=None):
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
     if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports',
-                                   'asheville_reports', 'onslow_reports', 'rowan_reports', 'holly_springs_reports'):
+                                   'asheville_reports', 'onslow_reports', 'rowan_reports', 'holly_springs_reports',
+                                   'guilford_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
@@ -930,6 +949,9 @@ def collect(source, today=None, diagnostics=None):
         elif source['collector'] == 'holly_springs_reports':
             from holly_springs_reports import collect_holly_springs
             scanned_rows, scanned, report_details = collect_holly_springs(source, today, issue_date)
+        elif source['collector'] == 'guilford_reports':
+            from guilford_reports import collect_guilford
+            scanned_rows, scanned, report_details = collect_guilford(source, today, issue_date)
         elif source['collector'] == 'asheville_reports':
             from asheville_reports import collect_asheville
 
@@ -1179,7 +1201,7 @@ def main():
                 source_diag = {}
                 collection_source = dict(source, prior_records=saved) if source.get('collector') in (
                     'evolve_reports', 'johnston_reports', 'garner_reports', 'henderson_reports',
-                    'holly_springs_reports') else source
+                    'holly_springs_reports', 'guilford_reports') else source
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}
