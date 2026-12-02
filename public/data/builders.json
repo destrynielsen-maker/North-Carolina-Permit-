@@ -26,19 +26,6 @@
     ]
   },
   {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 156,
-    "valuation": 49992258.85000001,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes",
-      "D.R. Horton, Inc., T-A Emerald Homes"
-    ]
-  },
-  {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
     "projects": 152,
     "valuation": 55377770.58,
@@ -70,45 +57,28 @@
     ]
   },
   {
+    "builder": "D.R. Horton, Inc., T-A Emerald Homes",
+    "projects": 101,
+    "valuation": 35448698.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc., T-A Emerald Homes"
+    ]
+  },
+  {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 140,
-    "valuation": 57780056.74999999,
+    "projects": 82,
+    "valuation": 38112635.0,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
-      "Leland",
-      "Raleigh"
+      "Leland"
     ],
     "aliases": [
       "LENNAR CAROLINAS LLC",
-      "LENNAR CAROLINAS, LLC",
       "Lennar Carolinas, LLC"
-    ]
-  },
-  {
-    "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 137,
-    "valuation": 52879369.93,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "Meritage Homes of the Carolinas, Inc."
-    ]
-  },
-  {
-    "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 130,
-    "valuation": 35102410.54000001,
-    "jurisdictions": [
-      "Durham City and County",
-      "Greensboro",
-      "Raleigh"
-    ],
-    "aliases": [
-      "STANLEY MARTIN HOMES LLC",
-      "Stanley Martin Homes, LLC"
     ]
   },
   {
@@ -125,15 +95,16 @@
     ]
   },
   {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 68,
-    "valuation": 22175103.21,
+    "builder": "STANLEY MARTIN HOMES LLC",
+    "projects": 66,
+    "valuation": 14579790.0,
     "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
+      "Durham City and County",
+      "Greensboro"
     ],
     "aliases": [
-      "KB Home Raleigh-Durham Inc."
+      "STANLEY MARTIN HOMES LLC",
+      "Stanley Martin Homes, LLC"
     ]
   },
   {
@@ -251,28 +222,14 @@
     ]
   },
   {
-    "builder": "Front Street Construction Services, LLC",
-    "projects": 29,
-    "valuation": 23326479.240000002,
+    "builder": "Meritage Homes of the Carolinas, Inc.",
+    "projects": 28,
+    "valuation": 9378788.0,
     "jurisdictions": [
-      "Raleigh"
+      "Durham City and County"
     ],
     "aliases": [
-      "Front Street Construction Services, LLC"
-    ]
-  },
-  {
-    "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 27,
-    "valuation": 10241824.56,
-    "jurisdictions": [
-      "Durham City and County",
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "TRI Pointe Homes Holdings, Inc",
-      "TRI Pointe Homes Holdings, Inc."
+      "Meritage Homes of the Carolinas, Inc."
     ]
   },
   {
@@ -284,6 +241,18 @@
     ],
     "aliases": [
       "KEYSTONE GROUP, INC"
+    ]
+  },
+  {
+    "builder": "TRI Pointe Homes Holdings, Inc.",
+    "projects": 24,
+    "valuation": 8978739.0,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County"
+    ],
+    "aliases": [
+      "TRI Pointe Homes Holdings, Inc."
     ]
   },
   {
@@ -309,14 +278,14 @@
     ]
   },
   {
-    "builder": "Center Park Builder Services NC, LLC",
-    "projects": 21,
-    "valuation": 6873305.999999997,
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 23,
+    "valuation": 8760665.0,
     "jurisdictions": [
-      "Raleigh"
+      "Harnett County"
     ],
     "aliases": [
-      "Center Park Builder Services NC, LLC"
+      "KB Home Raleigh-Durham Inc."
     ]
   },
   {
@@ -375,45 +344,6 @@
     ]
   },
   {
-    "builder": "HOMES BY DICKERSON INC",
-    "projects": 18,
-    "valuation": 8218898.58,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "HOMES BY DICKERSON INC",
-      "HOMES BY DICKERSON, INC."
-    ]
-  },
-  {
-    "builder": "Toll Brothers",
-    "projects": 18,
-    "valuation": 8294143.780000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Toll Brothers"
-    ]
-  },
-  {
-    "builder": "DRB Group - North Carolina, LLC",
-    "projects": 17,
-    "valuation": 9356015.92,
-    "jurisdictions": [
-      "Durham City and County",
-      "Harnett County",
-      "Raleigh",
-      "Union County"
-    ],
-    "aliases": [
-      "DRB Group - North Carolina, LLC",
-      "DRB Group North Carolina, LLC"
-    ]
-  },
-  {
     "builder": "GARMAN HOMES, LLC",
     "projects": 17,
     "valuation": 4328700.0,
@@ -425,19 +355,6 @@
     ]
   },
   {
-    "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 17,
-    "valuation": 6225279.009999999,
-    "jurisdictions": [
-      "New Hanover County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK HOMES TRIANGLE LLC",
-      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
-    ]
-  },
-  {
     "builder": "Davidson Homes, LLC",
     "projects": 16,
     "valuation": 6241845.0,
@@ -446,6 +363,19 @@
     ],
     "aliases": [
       "Davidson Homes, LLC"
+    ]
+  },
+  {
+    "builder": "DRB Group North Carolina, LLC",
+    "projects": 16,
+    "valuation": 8055958.0,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County",
+      "Union County"
+    ],
+    "aliases": [
+      "DRB Group North Carolina, LLC"
     ]
   },
   {
@@ -482,17 +412,6 @@
     ]
   },
   {
-    "builder": "Havenn Homes, LLC",
-    "projects": 15,
-    "valuation": 3913528.799999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Havenn Homes, LLC"
-    ]
-  },
-  {
     "builder": "HONDON LLC",
     "projects": 15,
     "valuation": 2069475.0,
@@ -526,49 +445,14 @@
     ]
   },
   {
-    "builder": "SMITH DOUGLAS HOMES",
-    "projects": 15,
-    "valuation": 8784863.34,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "SMITH DOUGLAS HOMES"
-    ]
-  },
-  {
-    "builder": "Taylor Morrison of Carolina",
-    "projects": 15,
-    "valuation": 4576160.540000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Taylor Morrison of Carolina"
-    ]
-  },
-  {
-    "builder": "M I HOMES OF RALEIGH",
+    "builder": "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)",
     "projects": 14,
-    "valuation": 4252002.4,
+    "valuation": 4518471.010000001,
     "jurisdictions": [
-      "Raleigh"
+      "New Hanover County"
     ],
     "aliases": [
-      "M I HOMES OF RALEIGH"
-    ]
-  },
-  {
-    "builder": "TM BTR OF CAROLINAS, LLC",
-    "projects": 14,
-    "valuation": 4798368.960000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TM BTR OF CAROLINAS, LLC",
-      "TM BTR of Carolinas, LLC"
+      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
     ]
   },
   {
@@ -605,28 +489,6 @@
     ]
   },
   {
-    "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
-    "projects": 13,
-    "valuation": 7092494.799999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "WILLIAMS REALTY & BUILDING COMPANY INC."
-    ]
-  },
-  {
-    "builder": "Concept 8, LLC",
-    "projects": 12,
-    "valuation": 4555183.38,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Concept 8, LLC"
-    ]
-  },
-  {
     "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
     "projects": 12,
     "valuation": 5807012.0,
@@ -635,6 +497,17 @@
     ],
     "aliases": [
       "FRANK L. BLUM CONSTRUCTION COMPANY"
+    ]
+  },
+  {
+    "builder": "HOMES BY DICKERSON, INC.",
+    "projects": 12,
+    "valuation": 4132242.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "HOMES BY DICKERSON, INC."
     ]
   },
   {
@@ -660,17 +533,6 @@
     ]
   },
   {
-    "builder": "Smoot Custom Homes, LLC",
-    "projects": 11,
-    "valuation": 1892073.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Smoot Custom Homes, LLC"
-    ]
-  },
-  {
     "builder": "EPCON COMMUNITIES CAROLINAS LLC",
     "projects": 10,
     "valuation": 5457936.0,
@@ -679,17 +541,6 @@
     ],
     "aliases": [
       "EPCON COMMUNITIES CAROLINAS LLC"
-    ]
-  },
-  {
-    "builder": "FACT Construction Company",
-    "projects": 10,
-    "valuation": 5496874.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "FACT Construction Company"
     ]
   },
   {
@@ -745,17 +596,6 @@
     ],
     "aliases": [
       "Starlight Homes North Carolina L.L.C."
-    ]
-  },
-  {
-    "builder": "BEAZER HOMES CORP, T/A",
-    "projects": 9,
-    "valuation": 3383772.63,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "BEAZER HOMES CORP, T/A"
     ]
   },
   {
@@ -858,17 +698,6 @@
     ]
   },
   {
-    "builder": "ICG HOMES, LLC",
-    "projects": 8,
-    "valuation": 7619172.459999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ICG HOMES, LLC"
-    ]
-  },
-  {
     "builder": "JPI Construction, LLC",
     "projects": 8,
     "valuation": 86907880.0,
@@ -957,17 +786,6 @@
     ]
   },
   {
-    "builder": "HABITAT FOR HUMANITY OF WAKE COUNTY",
-    "projects": 7,
-    "valuation": 1127796.46,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HABITAT FOR HUMANITY OF WAKE COUNTY"
-    ]
-  },
-  {
     "builder": "HAROLD K JORDAN AND CO INC (B) (LIC# 26431)",
     "projects": 7,
     "valuation": 22124440.53,
@@ -990,28 +808,6 @@
     ]
   },
   {
-    "builder": "Legacy Custom Homes NC, Inc",
-    "projects": 7,
-    "valuation": 3691396.83,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Legacy Custom Homes NC, Inc"
-    ]
-  },
-  {
-    "builder": "MURDOCK GANNON CONSTRUCTION, I",
-    "projects": 7,
-    "valuation": 4557151.78,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "MURDOCK GANNON CONSTRUCTION, I"
-    ]
-  },
-  {
     "builder": "ROLINA HOMES NC LLC (LIC# 86936)",
     "projects": 7,
     "valuation": 1590822.96,
@@ -1020,17 +816,6 @@
     ],
     "aliases": [
       "ROLINA HOMES NC LLC (LIC# 86936)"
-    ]
-  },
-  {
-    "builder": "SBM HOMES LLC",
-    "projects": 7,
-    "valuation": 2037772.7999999998,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "SBM HOMES LLC"
     ]
   },
   {
@@ -1053,17 +838,6 @@
     ],
     "aliases": [
       "BRIDGEWATER BUILDERS, INC. (LIC# 106967)"
-    ]
-  },
-  {
-    "builder": "Meritage Homes",
-    "projects": 6,
-    "valuation": 2686260.3600000003,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Meritage Homes"
     ]
   },
   {
@@ -1100,17 +874,6 @@
     ]
   },
   {
-    "builder": "Blue Heel Construction",
-    "projects": 5,
-    "valuation": 2788345.21,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Blue Heel Construction"
-    ]
-  },
-  {
     "builder": "CAMDEN DEVELOPMENT, INC.",
     "projects": 5,
     "valuation": 43123377.0,
@@ -1141,17 +904,6 @@
     ],
     "aliases": [
       "CATES BUILDING INC"
-    ]
-  },
-  {
-    "builder": "CCH RDU, LLC",
-    "projects": 5,
-    "valuation": 3529899.5700000003,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "CCH RDU, LLC"
     ]
   },
   {
@@ -1276,6 +1028,17 @@
     ]
   },
   {
+    "builder": "SMITH DOUGLAS HOMES",
+    "projects": 5,
+    "valuation": 5718275.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SMITH DOUGLAS HOMES"
+    ]
+  },
+  {
     "builder": "Stanley Martin Companies, LLC",
     "projects": 5,
     "valuation": 0,
@@ -1342,17 +1105,6 @@
     ]
   },
   {
-    "builder": "A & M Ventures, Inc. T/A Habitech Builders",
-    "projects": 4,
-    "valuation": 2773924.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "A & M Ventures, Inc. T/A Habitech Builders"
-    ]
-  },
-  {
     "builder": "AWK INC - KENT HOMES & ASSOCIATES (LIC# 36337)",
     "projects": 4,
     "valuation": 2137971.65,
@@ -1386,17 +1138,6 @@
     ]
   },
   {
-    "builder": "Caruso Homes",
-    "projects": 4,
-    "valuation": 2173080.9699999997,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Caruso Homes"
-    ]
-  },
-  {
     "builder": "CAVINESS & CATES BUILDING AND",
     "projects": 4,
     "valuation": 1825945.0,
@@ -1416,17 +1157,6 @@
     ],
     "aliases": [
       "D.R. Horton, Inc., T/A - Molly Frogge"
-    ]
-  },
-  {
-    "builder": "DJF BUILDERS, INC.",
-    "projects": 4,
-    "valuation": 3886855.0700000003,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "DJF BUILDERS, INC."
     ]
   },
   {
@@ -1485,17 +1215,6 @@
     ]
   },
   {
-    "builder": "McMurphy Homes",
-    "projects": 4,
-    "valuation": 833799.5,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "McMurphy Homes"
-    ]
-  },
-  {
     "builder": "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
     "projects": 4,
     "valuation": 26834305.53,
@@ -1506,17 +1225,6 @@
     "aliases": [
       "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
       "Monteith Construction Corp."
-    ]
-  },
-  {
-    "builder": "ROCK CREEK BUILDERS INC",
-    "projects": 4,
-    "valuation": 3572781.86,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROCK CREEK BUILDERS INC"
     ]
   },
   {
@@ -1553,17 +1261,6 @@
     ]
   },
   {
-    "builder": "ALLURE HOMES, LLC",
-    "projects": 3,
-    "valuation": 1987402.56,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ALLURE HOMES, LLC"
-    ]
-  },
-  {
     "builder": "B. Wallace Design & Construction, LLC",
     "projects": 3,
     "valuation": 827376.0,
@@ -1594,17 +1291,6 @@
     ],
     "aliases": [
       "BROWN KEITH MICHAEL"
-    ]
-  },
-  {
-    "builder": "C HERMAN CONSTRUCTION, LLC",
-    "projects": 3,
-    "valuation": 13168184.82,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "C HERMAN CONSTRUCTION, LLC"
     ]
   },
   {
@@ -1641,17 +1327,6 @@
     ]
   },
   {
-    "builder": "Eastwood Construction Partners, LLC",
-    "projects": 3,
-    "valuation": 922040.1299999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Eastwood Construction Partners, LLC"
-    ]
-  },
-  {
     "builder": "Harbinger Homes, LLC",
     "projects": 3,
     "valuation": 1082920.0,
@@ -1660,17 +1335,6 @@
     ],
     "aliases": [
       "Harbinger Homes, LLC"
-    ]
-  },
-  {
-    "builder": "Haven Build",
-    "projects": 3,
-    "valuation": 510309.60000000003,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Haven Build"
     ]
   },
   {
@@ -1729,17 +1393,6 @@
     ]
   },
   {
-    "builder": "LEGACY CUSTOM HOMES",
-    "projects": 3,
-    "valuation": 1202196.04,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LEGACY CUSTOM HOMES"
-    ]
-  },
-  {
     "builder": "Milton Built Homes, LLC",
     "projects": 3,
     "valuation": 1539100.0,
@@ -1759,17 +1412,6 @@
     ],
     "aliases": [
       "NINTH CONSTRUCTION INC"
-    ]
-  },
-  {
-    "builder": "OakTowne Builders",
-    "projects": 3,
-    "valuation": 2730969.78,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "OakTowne Builders"
     ]
   },
   {
@@ -1803,17 +1445,6 @@
     ],
     "aliases": [
       "Pulte Homes"
-    ]
-  },
-  {
-    "builder": "Ravenscape Construction, LLC",
-    "projects": 3,
-    "valuation": 1775975.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Ravenscape Construction, LLC"
     ]
   },
   {
@@ -2171,17 +1802,6 @@
     ]
   },
   {
-    "builder": "Hicaps",
-    "projects": 2,
-    "valuation": 764435.9,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Hicaps"
-    ]
-  },
-  {
     "builder": "HOVE DEVELOPMENT, INC.",
     "projects": 2,
     "valuation": 570000.0,
@@ -2212,17 +1832,6 @@
     ],
     "aliases": [
       "JACOBS REDEVELOPMENT LLC (B) (LIC# 88121)"
-    ]
-  },
-  {
-    "builder": "JW2 BUILDING COMPANY",
-    "projects": 2,
-    "valuation": 1153877.0699999998,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "JW2 BUILDING COMPANY"
     ]
   },
   {
@@ -2311,28 +1920,6 @@
     ],
     "aliases": [
       "LIBERTY COASTAL INC (GC) (LIC# 104875)"
-    ]
-  },
-  {
-    "builder": "LOYD BUILDERS, LLC",
-    "projects": 2,
-    "valuation": 2720821.64,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LOYD BUILDERS, LLC"
-    ]
-  },
-  {
-    "builder": "Mangum Design-Build, Inc.",
-    "projects": 2,
-    "valuation": 2143329.9,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Mangum Design-Build, Inc."
     ]
   },
   {
@@ -2435,17 +2022,6 @@
     ]
   },
   {
-    "builder": "ROERS GENERAL CONTRACTING LLC",
-    "projects": 2,
-    "valuation": 35165338.56,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROERS GENERAL CONTRACTING LLC"
-    ]
-  },
-  {
     "builder": "ROYALCREST BUILDERS, LLC",
     "projects": 2,
     "valuation": 400000.0,
@@ -2488,17 +2064,6 @@
     ],
     "aliases": [
       "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)"
-    ]
-  },
-  {
-    "builder": "schumacher homes",
-    "projects": 2,
-    "valuation": 2092641.7999999998,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "schumacher homes"
     ]
   },
   {
@@ -2557,17 +2122,6 @@
     ]
   },
   {
-    "builder": "STEVE SYPHER DESIGNS INC",
-    "projects": 2,
-    "valuation": 1102927.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "STEVE SYPHER DESIGNS INC"
-    ]
-  },
-  {
     "builder": "STIER CONSTRUCTION COMPANY INC",
     "projects": 2,
     "valuation": 1279253.71,
@@ -2623,17 +2177,6 @@
     ]
   },
   {
-    "builder": "Upright Builders, Inc.",
-    "projects": 2,
-    "valuation": 2127520.57,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Upright Builders, Inc."
-    ]
-  },
-  {
     "builder": "URBAN BUILDING & DEVELOPMENT LLC (B) (LIC# 81731)",
     "projects": 2,
     "valuation": 636081.76,
@@ -2656,17 +2199,6 @@
     ]
   },
   {
-    "builder": "W.M. Jordan Company, Inc.",
-    "projects": 2,
-    "valuation": 60064242.739999995,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "W.M. Jordan Company, Inc."
-    ]
-  },
-  {
     "builder": "W3 BUILT LLC (B) (LIC# 84763)",
     "projects": 2,
     "valuation": 778867.98,
@@ -2686,17 +2218,6 @@
     ],
     "aliases": [
       "WENCO HOMES, INC"
-    ]
-  },
-  {
-    "builder": "Williams Realty and Building Company Inc.",
-    "projects": 2,
-    "valuation": 1045311.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Williams Realty and Building Company Inc."
     ]
   },
   {
@@ -2777,17 +2298,6 @@
     ]
   },
   {
-    "builder": "Abode Contracting LLC",
-    "projects": 1,
-    "valuation": 1145499.63,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Abode Contracting LLC"
-    ]
-  },
-  {
     "builder": "ALBERT FONTENELLE, T/A MATRIX BUILDERS",
     "projects": 1,
     "valuation": 693088.0,
@@ -2810,28 +2320,6 @@
     ]
   },
   {
-    "builder": "ANGE CONSTRUCTION COMPANY",
-    "projects": 1,
-    "valuation": 1198808.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ANGE CONSTRUCTION COMPANY"
-    ]
-  },
-  {
-    "builder": "Annex Construction, LLC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Annex Construction, LLC"
-    ]
-  },
-  {
     "builder": "ARCHITECTS, P.C. Avalonbay Communities, Inc.",
     "projects": 1,
     "valuation": 94197.0,
@@ -2840,17 +2328,6 @@
     ],
     "aliases": [
       "ARCHITECTS, P.C. Avalonbay Communities, Inc."
-    ]
-  },
-  {
-    "builder": "ARCO Design/Build",
-    "projects": 1,
-    "valuation": 10000.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ARCO Design/Build"
     ]
   },
   {
@@ -2931,17 +2408,6 @@
     ]
   },
   {
-    "builder": "B Elliott Enterprise Inc",
-    "projects": 1,
-    "valuation": 943942.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "B Elliott Enterprise Inc"
-    ]
-  },
-  {
     "builder": "B.K. Construction & Design, Inc.",
     "projects": 1,
     "valuation": 384730.0,
@@ -2961,17 +2427,6 @@
     ],
     "aliases": [
       "BAER CONSTRUCTION GROUP LLC (LIC# 107384)"
-    ]
-  },
-  {
-    "builder": "Baker Fleming LLC",
-    "projects": 1,
-    "valuation": 516952.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Baker Fleming LLC"
     ]
   },
   {
@@ -3096,17 +2551,6 @@
     ]
   },
   {
-    "builder": "Bliss homes",
-    "projects": 1,
-    "valuation": 800702.52,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Bliss homes"
-    ]
-  },
-  {
     "builder": "BOLENS HOME IMPROVEMENT",
     "projects": 1,
     "valuation": 72000.0,
@@ -3115,17 +2559,6 @@
     ],
     "aliases": [
       "BOLENS HOME IMPROVEMENT"
-    ]
-  },
-  {
-    "builder": "Boney Building & Realty Company",
-    "projects": 1,
-    "valuation": 907399.68,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Boney Building & Realty Company"
     ]
   },
   {
@@ -3151,17 +2584,6 @@
     ]
   },
   {
-    "builder": "BRASFIELD & GORRIE, L.L.C.",
-    "projects": 1,
-    "valuation": 308249031.38,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "BRASFIELD & GORRIE, L.L.C."
-    ]
-  },
-  {
     "builder": "Brian & Donna Destefano",
     "projects": 1,
     "valuation": 636000.0,
@@ -3170,17 +2592,6 @@
     ],
     "aliases": [
       "Brian & Donna Destefano"
-    ]
-  },
-  {
-    "builder": "Bridges Construction, LLC",
-    "projects": 1,
-    "valuation": 406630.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Bridges Construction, LLC"
     ]
   },
   {
@@ -3203,17 +2614,6 @@
     ],
     "aliases": [
       "BYRON CONLEY OSTEEN"
-    ]
-  },
-  {
-    "builder": "C Herman Construction",
-    "projects": 1,
-    "valuation": 9766110.06,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "C Herman Construction"
     ]
   },
   {
@@ -3247,39 +2647,6 @@
     ],
     "aliases": [
       "Caliber Custom Builds, LLC"
-    ]
-  },
-  {
-    "builder": "CAMBRIDGE CLASSIC HOMES LLC",
-    "projects": 1,
-    "valuation": 975133.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "CAMBRIDGE CLASSIC HOMES LLC"
-    ]
-  },
-  {
-    "builder": "Candito Construction",
-    "projects": 1,
-    "valuation": 696413.25,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Candito Construction"
-    ]
-  },
-  {
-    "builder": "Capstone Builders, LLC",
-    "projects": 1,
-    "valuation": 928203.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Capstone Builders, LLC"
     ]
   },
   {
@@ -3346,28 +2713,6 @@
     ],
     "aliases": [
       "CDI BUILDERS II, INC"
-    ]
-  },
-  {
-    "builder": "Champion Custom Homes",
-    "projects": 1,
-    "valuation": 398544.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Champion Custom Homes"
-    ]
-  },
-  {
-    "builder": "Charles W. Hughes Construction, LLC",
-    "projects": 1,
-    "valuation": 8438581.62,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Charles W. Hughes Construction, LLC"
     ]
   },
   {
@@ -3448,17 +2793,6 @@
     ]
   },
   {
-    "builder": "CLAYTON HOMES OF RALEIGH",
-    "projects": 1,
-    "valuation": 351180.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "CLAYTON HOMES OF RALEIGH"
-    ]
-  },
-  {
     "builder": "Clayton Homes of Youngsville #665",
     "projects": 1,
     "valuation": 14000.0,
@@ -3467,17 +2801,6 @@
     ],
     "aliases": [
       "Clayton Homes of Youngsville #665"
-    ]
-  },
-  {
-    "builder": "CLEAR CONSTRUCTION GROUP LLC",
-    "projects": 1,
-    "valuation": 454860.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "CLEAR CONSTRUCTION GROUP LLC"
     ]
   },
   {
@@ -3514,17 +2837,6 @@
     ]
   },
   {
-    "builder": "Consigli Construction",
-    "projects": 1,
-    "valuation": 115241263.5,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Consigli Construction"
-    ]
-  },
-  {
     "builder": "COOKE CONTRACTING, INC",
     "projects": 1,
     "valuation": 750000.0,
@@ -3533,17 +2845,6 @@
     ],
     "aliases": [
       "COOKE CONTRACTING, INC"
-    ]
-  },
-  {
-    "builder": "Coral Construction Com LLC",
-    "projects": 1,
-    "valuation": 8300.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Coral Construction Com LLC"
     ]
   },
   {
@@ -3646,17 +2947,6 @@
     ]
   },
   {
-    "builder": "Dixon/Kirby & Company, Inc.",
-    "projects": 1,
-    "valuation": 759110.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Dixon/Kirby & Company, Inc."
-    ]
-  },
-  {
     "builder": "Don Collins Builder, Inc.",
     "projects": 1,
     "valuation": 2015000.0,
@@ -3687,17 +2977,6 @@
     ],
     "aliases": [
       "Done Right the First Time Contractors - Troy Anthony White"
-    ]
-  },
-  {
-    "builder": "DREES HOME",
-    "projects": 1,
-    "valuation": 777449.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "DREES HOME"
     ]
   },
   {
@@ -3745,17 +3024,6 @@
     ]
   },
   {
-    "builder": "East Coast Construction",
-    "projects": 1,
-    "valuation": 853923.51,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "East Coast Construction"
-    ]
-  },
-  {
     "builder": "EASTERN ADU LLC (B) (LIC #104507)",
     "projects": 1,
     "valuation": 162236.59,
@@ -3764,17 +3032,6 @@
     ],
     "aliases": [
       "EASTERN ADU LLC (B) (LIC #104507)"
-    ]
-  },
-  {
-    "builder": "Eastwood Homes of Raleigh, LLC DBA IBEX HC",
-    "projects": 1,
-    "valuation": 369709.89,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Eastwood Homes of Raleigh, LLC DBA IBEX HC"
     ]
   },
   {
@@ -3833,17 +3090,6 @@
     ]
   },
   {
-    "builder": "EXETER BUILDING COMPANY",
-    "projects": 1,
-    "valuation": 1182202.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "EXETER BUILDING COMPANY"
-    ]
-  },
-  {
     "builder": "F2 CONSTRUCTION & DEV LLC",
     "projects": 1,
     "valuation": 165000.0,
@@ -3852,17 +3098,6 @@
     ],
     "aliases": [
       "F2 CONSTRUCTION & DEV LLC"
-    ]
-  },
-  {
-    "builder": "Family Building Company II LLC",
-    "projects": 1,
-    "valuation": 175446.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Family Building Company II LLC"
     ]
   },
   {
@@ -3932,17 +3167,6 @@
     ]
   },
   {
-    "builder": "Good Neighbor Fence Co",
-    "projects": 1,
-    "valuation": 406919.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Good Neighbor Fence Co"
-    ]
-  },
-  {
     "builder": "GRANDER CONSTRUCTION GROUP LLC(#105199)",
     "projects": 1,
     "valuation": 532149.25,
@@ -3962,28 +3186,6 @@
     ],
     "aliases": [
       "GREGORY A GUNTHER"
-    ]
-  },
-  {
-    "builder": "GUPTON BUILT LLC",
-    "projects": 1,
-    "valuation": 540200.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "GUPTON BUILT LLC"
-    ]
-  },
-  {
-    "builder": "H.J. MORRIS CONSTRUCTION, INC.",
-    "projects": 1,
-    "valuation": 765753.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "H.J. MORRIS CONSTRUCTION, INC."
     ]
   },
   {
@@ -4020,17 +3222,6 @@
     ]
   },
   {
-    "builder": "HAYES BARTON HOMES",
-    "projects": 1,
-    "valuation": 833043.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HAYES BARTON HOMES"
-    ]
-  },
-  {
     "builder": "Henry Astul Segovia Crespo",
     "projects": 1,
     "valuation": 0,
@@ -4064,17 +3255,6 @@
     ]
   },
   {
-    "builder": "HJB CONSTRUCTION, INC",
-    "projects": 1,
-    "valuation": 1151419.61,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HJB CONSTRUCTION, INC"
-    ]
-  },
-  {
     "builder": "HKJ",
     "projects": 1,
     "valuation": 3711461.9,
@@ -4105,28 +3285,6 @@
     ],
     "aliases": [
       "Holly Vellekoop"
-    ]
-  },
-  {
-    "builder": "Holtsclaw Construction Company, LLC",
-    "projects": 1,
-    "valuation": 1115788.63,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Holtsclaw Construction Company, LLC"
-    ]
-  },
-  {
-    "builder": "Homes by Hatteras",
-    "projects": 1,
-    "valuation": 499046.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Homes by Hatteras"
     ]
   },
   {
@@ -4196,17 +3354,6 @@
     ]
   },
   {
-    "builder": "Irima General Contracting LLC",
-    "projects": 1,
-    "valuation": 243025.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Irima General Contracting LLC"
-    ]
-  },
-  {
     "builder": "Ivan Prosanov",
     "projects": 1,
     "valuation": 0,
@@ -4273,17 +3420,6 @@
     ]
   },
   {
-    "builder": "JBC MOBILE TRANSPORT",
-    "projects": 1,
-    "valuation": 6000.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "JBC MOBILE TRANSPORT"
-    ]
-  },
-  {
     "builder": "Jennifer Venegas",
     "projects": 1,
     "valuation": 295350.0,
@@ -4314,28 +3450,6 @@
     ],
     "aliases": [
       "JMP CONSTRUCTION INC"
-    ]
-  },
-  {
-    "builder": "JOHLCO",
-    "projects": 1,
-    "valuation": 477661.44,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "JOHLCO"
-    ]
-  },
-  {
-    "builder": "John C. Sanders & Company",
-    "projects": 1,
-    "valuation": 1101270.06,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "John C. Sanders & Company"
     ]
   },
   {
@@ -4372,17 +3486,6 @@
     ]
   },
   {
-    "builder": "K J CONSTRUCTION",
-    "projects": 1,
-    "valuation": 842981.7,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "K J CONSTRUCTION"
-    ]
-  },
-  {
     "builder": "KARELIAN HOMES INC.",
     "projects": 1,
     "valuation": 520030.0,
@@ -4413,17 +3516,6 @@
     ],
     "aliases": [
       "Kelvin Tyrone Green"
-    ]
-  },
-  {
-    "builder": "KEN HARVEY HOMES, L.L.C.",
-    "projects": 1,
-    "valuation": 841286.49,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "KEN HARVEY HOMES, L.L.C."
     ]
   },
   {
@@ -4493,17 +3585,6 @@
     ]
   },
   {
-    "builder": "L AND L OF RALEIGH INC",
-    "projects": 1,
-    "valuation": 873331.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "L AND L OF RALEIGH INC"
-    ]
-  },
-  {
     "builder": "LAZZARI CONSTRUCTION INC",
     "projects": 1,
     "valuation": 2963704.04,
@@ -4559,17 +3640,6 @@
     ]
   },
   {
-    "builder": "LTB CONSTRUCTION LLC",
-    "projects": 1,
-    "valuation": 560560.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LTB CONSTRUCTION LLC"
-    ]
-  },
-  {
     "builder": "LUGANO RESIDENTIAL LLC",
     "projects": 1,
     "valuation": 225000.0,
@@ -4614,17 +3684,6 @@
     ]
   },
   {
-    "builder": "McCrory Construction",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "McCrory Construction"
-    ]
-  },
-  {
     "builder": "METROCON, INC.",
     "projects": 1,
     "valuation": 10707090.0,
@@ -4647,17 +3706,6 @@
     ]
   },
   {
-    "builder": "MIDTOWN CUSTOM HOMES LLC",
-    "projects": 1,
-    "valuation": 1285737.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "MIDTOWN CUSTOM HOMES LLC"
-    ]
-  },
-  {
     "builder": "MITCHELL HOMES, INC. (LIC# 76127)",
     "projects": 1,
     "valuation": 247380.47,
@@ -4666,28 +3714,6 @@
     ],
     "aliases": [
       "MITCHELL HOMES, INC. (LIC# 76127)"
-    ]
-  },
-  {
-    "builder": "MONTEREY BAY CONSTRUCTION RALEIGH LLC",
-    "projects": 1,
-    "valuation": 705207.36,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "MONTEREY BAY CONSTRUCTION RALEIGH LLC"
-    ]
-  },
-  {
-    "builder": "Murdock & Gannon Construction, Inc.",
-    "projects": 1,
-    "valuation": 446773.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Murdock & Gannon Construction, Inc."
     ]
   },
   {
@@ -4735,17 +3761,6 @@
     ]
   },
   {
-    "builder": "NextGen Custom Builders LLC",
-    "projects": 1,
-    "valuation": 767919.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "NextGen Custom Builders LLC"
-    ]
-  },
-  {
     "builder": "NorthView Construction, LLC",
     "projects": 1,
     "valuation": 8139.0,
@@ -4757,17 +3772,6 @@
     ]
   },
   {
-    "builder": "Oakmere Development Group",
-    "projects": 1,
-    "valuation": 591474.18,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Oakmere Development Group"
-    ]
-  },
-  {
     "builder": "OLD FORT LLC (GC) (LIC# 52105)",
     "projects": 1,
     "valuation": 923678.75,
@@ -4776,17 +3780,6 @@
     ],
     "aliases": [
       "OLD FORT LLC (GC) (LIC# 52105)"
-    ]
-  },
-  {
-    "builder": "PARAGON BUILDING GROUP",
-    "projects": 1,
-    "valuation": 961270.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "PARAGON BUILDING GROUP"
     ]
   },
   {
@@ -4867,17 +3860,6 @@
     ]
   },
   {
-    "builder": "Prewitt-Douglas Custom Homes",
-    "projects": 1,
-    "valuation": 501645.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Prewitt-Douglas Custom Homes"
-    ]
-  },
-  {
     "builder": "Prewitt-Douglas Custom Homes, Inc.",
     "projects": 1,
     "valuation": 513150.0,
@@ -4900,17 +3882,6 @@
     ]
   },
   {
-    "builder": "R. Stewart Homes, LLC",
-    "projects": 1,
-    "valuation": 1127764.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "R. Stewart Homes, LLC"
-    ]
-  },
-  {
     "builder": "Rachel Haynes",
     "projects": 1,
     "valuation": 231000.0,
@@ -4919,17 +3890,6 @@
     ],
     "aliases": [
       "Rachel Haynes"
-    ]
-  },
-  {
-    "builder": "RALEIGH CUSTOM HOMES",
-    "projects": 1,
-    "valuation": 1258308.15,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "RALEIGH CUSTOM HOMES"
     ]
   },
   {
@@ -4952,17 +3912,6 @@
     ],
     "aliases": [
       "RAYNOR BUILDERS INC"
-    ]
-  },
-  {
-    "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
-    "projects": 1,
-    "valuation": 709060.11,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "REDEEMING DEVELOPMENT GROUP LLC."
     ]
   },
   {
@@ -5010,17 +3959,6 @@
     ]
   },
   {
-    "builder": "Right Build International",
-    "projects": 1,
-    "valuation": 315617.28,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Right Build International"
-    ]
-  },
-  {
     "builder": "Rivers Edge Homes & Construction, LLC",
     "projects": 1,
     "valuation": 252450.0,
@@ -5040,17 +3978,6 @@
     ],
     "aliases": [
       "ROBERT HIGH DEVELOPMENT LLC (B) (LIC# 70647)"
-    ]
-  },
-  {
-    "builder": "ROBUCK PARTNERS LLC",
-    "projects": 1,
-    "valuation": 583087.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK PARTNERS LLC"
     ]
   },
   {
@@ -5120,17 +4047,6 @@
     ]
   },
   {
-    "builder": "RUFTY HOMES",
-    "projects": 1,
-    "valuation": 887057.16,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "RUFTY HOMES"
-    ]
-  },
-  {
     "builder": "Rylan Patterson",
     "projects": 1,
     "valuation": 396000.0,
@@ -5161,17 +4077,6 @@
     ],
     "aliases": [
       "SALT ROCK BUILDERS LLC (B) (LIC# 60508)"
-    ]
-  },
-  {
-    "builder": "Sambrick",
-    "projects": 1,
-    "valuation": 4804521.96,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Sambrick"
     ]
   },
   {
@@ -5219,28 +4124,6 @@
     ]
   },
   {
-    "builder": "SMITH DESIGNBUILD INC.",
-    "projects": 1,
-    "valuation": 547853.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "SMITH DESIGNBUILD INC."
-    ]
-  },
-  {
-    "builder": "SNYDER-HANKINS CUSTOM HOMES",
-    "projects": 1,
-    "valuation": 1039968.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "SNYDER-HANKINS CUSTOM HOMES"
-    ]
-  },
-  {
     "builder": "Socius Construction LLC",
     "projects": 1,
     "valuation": 479900.0,
@@ -5249,17 +4132,6 @@
     ],
     "aliases": [
       "Socius Construction LLC"
-    ]
-  },
-  {
-    "builder": "Solid Rock Renovations LLC",
-    "projects": 1,
-    "valuation": 1258770.48,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Solid Rock Renovations LLC"
     ]
   },
   {
@@ -5315,28 +4187,6 @@
     ],
     "aliases": [
       "SOUTHERN TOUCH HOMES LLC"
-    ]
-  },
-  {
-    "builder": "Speight Built LLC",
-    "projects": 1,
-    "valuation": 648211.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Speight Built LLC"
-    ]
-  },
-  {
-    "builder": "ST. CLAIR CONSTRUCTION GROUP,",
-    "projects": 1,
-    "valuation": 1456129.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ST. CLAIR CONSTRUCTION GROUP,"
     ]
   },
   {
@@ -5494,17 +4344,6 @@
     ]
   },
   {
-    "builder": "TMA Enterprise, LLC",
-    "projects": 1,
-    "valuation": 452004.63,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TMA Enterprise, LLC"
-    ]
-  },
-  {
     "builder": "TOO CONSTRUCTION COMPANY INC (B) (LIC# 83867)",
     "projects": 1,
     "valuation": 567111.18,
@@ -5626,28 +4465,6 @@
     ]
   },
   {
-    "builder": "Upton & Co., Inc.",
-    "projects": 1,
-    "valuation": 743948.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Upton & Co., Inc."
-    ]
-  },
-  {
-    "builder": "URBAN BUILDING SOLUTIONS LLC",
-    "projects": 1,
-    "valuation": 1019591.76,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "URBAN BUILDING SOLUTIONS LLC"
-    ]
-  },
-  {
     "builder": "UTILITY PARTNERS OF AMERICA LLC T/A (B) (LIC# 70752)",
     "projects": 1,
     "valuation": 16000.0,
@@ -5681,17 +4498,6 @@
     ]
   },
   {
-    "builder": "VERICON CONSTRUCTION",
-    "projects": 1,
-    "valuation": 595790.54,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "VERICON CONSTRUCTION"
-    ]
-  },
-  {
     "builder": "VILERRA HOMES, LLC (LIC# 105621)",
     "projects": 1,
     "valuation": 240211.62,
@@ -5711,28 +4517,6 @@
     ],
     "aliases": [
       "Vulcan Elements Inc."
-    ]
-  },
-  {
-    "builder": "W. H. Bass, Inc.",
-    "projects": 1,
-    "valuation": 456019.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "W. H. Bass, Inc."
-    ]
-  },
-  {
-    "builder": "Wallick Communities",
-    "projects": 1,
-    "valuation": 15833653.92,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Wallick Communities"
     ]
   },
   {
@@ -5813,17 +4597,6 @@
     ]
   },
   {
-    "builder": "WILKS BUILDERS INC",
-    "projects": 1,
-    "valuation": 969646.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "WILKS BUILDERS INC"
-    ]
-  },
-  {
     "builder": "WILLIAM BRADLEY HAMILTON, T/A (LIC 81155)",
     "projects": 1,
     "valuation": 477224.83,
@@ -5832,17 +4605,6 @@
     ],
     "aliases": [
       "WILLIAM BRADLEY HAMILTON, T/A (LIC 81155)"
-    ]
-  },
-  {
-    "builder": "Williams Realty & Building Company",
-    "projects": 1,
-    "valuation": 485812.08,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Williams Realty & Building Company"
     ]
   },
   {
@@ -5857,17 +4619,6 @@
     ]
   },
   {
-    "builder": "WILSON-COVINGTON CONSTRUCTION",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "WILSON-COVINGTON CONSTRUCTION"
-    ]
-  },
-  {
     "builder": "Wimberly Builders LLC",
     "projects": 1,
     "valuation": 207900.0,
@@ -5876,17 +4627,6 @@
     ],
     "aliases": [
       "Wimberly Builders LLC"
-    ]
-  },
-  {
-    "builder": "Woodard Builders of the Triangle, LLC",
-    "projects": 1,
-    "valuation": 684889.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Woodard Builders of the Triangle, LLC"
     ]
   },
   {
