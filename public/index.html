@@ -15,8 +15,19 @@ input,select,button{padding:10px 12px;border:1px solid #cbd7e2;border-radius:7px
 input{flex:2;min-width:230px}select{flex:1;min-width:130px}button{background:#185c8d;color:white;cursor:pointer}
 .scroller{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{background:#f7f9fb;color:#546b7e;text-align:left;font-size:11px;text-transform:uppercase;white-space:nowrap}
 th,td{padding:12px;border-bottom:1px solid #e7ecf2;vertical-align:top}th[data-key]{cursor:pointer}tbody tr:hover{background:#f7fbff}a{color:#15628f}
-.pill{border-radius:12px;padding:4px 8px;background:#eaf2fc}.empty{text-align:center;padding:25px;color:#728090}.source{padding:9px 0;border-bottom:1px solid #e7ecf2}
+.pill{border-radius:12px;padding:4px 8px;background:#eaf2fc}.empty{text-align:center;padding:25px;color:#728090}
 .archive-notice{background:#edf4fa;border:1px solid #dce5ed;border-radius:7px;padding:12px;margin-bottom:15px}.archive-notice p{margin:0}.archive-notice button{margin-top:8px}button:disabled{opacity:.55;cursor:default}
+.source-group{margin:22px 0}.source-group h3{font-size:16px;margin:0 0 10px}
+.source-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px}
+.source-card{padding:14px;border:1px solid #dce5ed;border-left:4px solid var(--status-line);border-radius:8px}
+.source-card[data-level="good"]{--status-line:#2d865a;--status-ink:#155738;--status-bg:#e6f6ee}
+.source-card[data-level="limited"]{--status-line:#b78412;--status-ink:#674500;--status-bg:#fff2c7}
+.source-card[data-level="blocked"]{--status-line:#bd4e47;--status-ink:#902c26;--status-bg:#fcebe8}
+.source-card h4{font-size:15px;margin:0}.source-card header{background:none;color:inherit;padding:0;display:flex;gap:8px;justify-content:space-between;align-items:flex-start}
+.source-badge{font-size:11px;font-weight:700;padding:4px 7px;border-radius:6px;background:var(--status-bg);color:var(--status-ink);white-space:nowrap}
+.source-card p{margin:8px 0;color:#475c70}.source-card dl{font-size:13px;margin:10px 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.source-card dt{color:#546b7e}.source-card dd{margin:0;font-weight:600}.source-card details{margin:9px 0 0;font-size:12px;color:#546b7e}
+.source-card summary{cursor:pointer}.source-card a{font-size:13px}.source-card summary:focus-visible{outline:2px solid #185c8d;outline-offset:3px}
 footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 @media(max-width:750px){.metrics{grid-template-columns:repeat(2,1fr)}main{padding:12px}.panel{padding:12px}header h1{font-size:23px}}
 </style>
@@ -78,7 +89,7 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <p class="muted"><a href="data/chunk13_review_queue.json" target="_blank" rel="noopener noreferrer">Complete review queue and source evidence</a> · <a href="data/chunk14_validation.json" target="_blank" rel="noopener noreferrer">GIS consistency audit</a> · <a href="data/review_status.json" target="_blank" rel="noopener noreferrer">Curated review status</a> · <a href="data/release_readiness.json" target="_blank" rel="noopener noreferrer">Release blockers</a></p>
 </section>
 <section class="panel" style="margin-top:18px">
-<h2>Source status</h2><p class="muted" id="checked">Loading source freshness…</p><div id="sources" class="muted"></div>
+<h2>Source status</h2><p class="muted" id="checked">Loading source status…</p><div id="sources"></div>
 <p><a href="data/diagnostics.json">Source diagnostics</a> · <a href="data/record_verifications.json" id="permitAudit" hidden>Official permit spot checks</a></p>
 <h3>Additional county research (not included in permit totals)</h3>
 <p class="muted">Wake and Brunswick research samples are reviewed separately from the production collection. Use official public search sites to check individual permits. The Wake GIS link host is legacy; do not treat it as a verified direct permit page. These links open a search or portal—not an automatically verified record.</p>
@@ -89,6 +100,7 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <h3>RSS feeds</h3><p><a href="all.xml">All</a> · <a href="single-family.xml">Single family</a> · <a href="multifamily.xml">Multifamily</a> · <a href="commercial.xml">Commercial</a> · <a href="top.xml">Top opportunities</a></p>
 </section>
 </main><footer>Public-record research tool. Screened permits must be independently verified.</footer>
+<script src="source-status.js"></script>
 <script>
 (function(){
 var all=[],order="issued_date",dir=-1,page=0,pageSize=150;
@@ -448,47 +460,10 @@ Promise.all([
  var latest=archived.reduce(function(date,p){return p.issued_date>date?p.issued_date:date},"");
  if(latest)latestArchiveIssue=new Intl.DateTimeFormat("en-US",{dateStyle:"long",timeZone:"UTC"}).format(new Date(latest+"T00:00:00Z"));
  names.forEach(function(n){el("jur").add(new Option(n,n))});
- var checkAge=(Date.now()-Date.parse(info.last_checked_utc))/3600000;
- el("checked").textContent="Last pipeline check · "+(info.last_checked_utc||"Unavailable")+
-   (checkAge>18?" · Update overdue":"");
+ renderSourceStatus(info,latestArchiveIssue);
  if(info.official_spot_checks)el("permitAudit").hidden=false;
- (info.sources||[]).forEach(function(s){
-  var div=document.createElement("div");div.className="source";
-  var b=document.createElement("strong");b.textContent=s.name+": ";div.appendChild(b);
-  var counts=s.archived_count?s.archived_count+" archived as of "+String(s.snapshot_as_of_utc||"").slice(0,10):
-   (s.qualified||0)+" current / "+(s.scanned||0)+" scanned"+
-   (s.retained_count?" · "+s.retained_count+" retained":"");
-  div.appendChild(document.createTextNode(s.state+" · "+counts+" · "+(s.detail||"")));
-  if(s.download_check){
-   var exportCheck=document.createElement("div");
-   exportCheck.textContent=(s.download_check.latest_official_issue_date?
-    "Latest downloaded source issuance "+s.download_check.latest_official_issue_date+" · ":"")+
-    (s.download_check.detail||"");
-   div.appendChild(exportCheck);
-  }
-  if(s.last_attempt_utc){
-   var timeline=document.createElement("div");
-   timeline.textContent="Last usable scan "+(s.last_success_utc||"unavailable")+
-    " · Latest source issuance "+(s.scan_newest_raw_issue_date||s.newest_raw_issue_date||"unavailable")+
-    (s.report_mode==="downloaded_reports"?" · Downloaded report index with live GIS check":"")+
-    (s.upstream_data_edit_date?" · Source data edited "+s.upstream_data_edit_date:"")+
-    (typeof s.new_permits==="number"?" · "+s.new_permits+" first seen in this scan":"")+
-    (s.initial_backfill_count?" · "+s.initial_backfill_count+" loaded in initial backfill":"")+
-    (s.matched_official_spot_checks?" · "+s.matched_official_spot_checks+" spot-checked":"");
-   div.appendChild(timeline);
-  }
-  if(s.report_note){
-   var reportNote=document.createElement("div");
-   reportNote.textContent=s.report_note;
-   div.appendChild(reportNote);
-  }
-  var link=document.createElement("a");
-  link.href=s.collection_mode==="historic_snapshot"?"https://maps.mecklenburgcountync.gov/openmapping/data.html":s.source_url;
-  link.target="_blank";link.rel="noopener noreferrer";
-  link.textContent=s.collection_mode==="historic_snapshot"?" official download catalog":" official source";
-  div.appendChild(link);el("sources").appendChild(div);
- });el("days").value="365";render();
-}).catch(function(e){el("empty").textContent="Collector has not provided data yet: "+e.message});
+ el("days").value="365";render();
+}).catch(function(e){el("empty").textContent="Collector has not provided data yet: "+e.message;el("checked").textContent="Source status is unavailable."});
 })();
 </script>
 </body></html>
