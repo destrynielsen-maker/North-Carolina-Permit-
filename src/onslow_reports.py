@@ -2,15 +2,19 @@
 
 from datetime import datetime
 from html.parser import HTMLParser
+import json
+from pathlib import Path
 import re
 import subprocess
 from urllib.parse import urljoin, urlsplit
+from urllib.error import URLError
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
 
 ORIGIN = 'https://www.onslowcountync.gov'
 INDEX = ORIGIN + '/1222/Statistical-Information'
+SNAPSHOT = Path(__file__).resolve().parents[1] / 'sources' / 'onslow-report-snapshot.json'
 REPORTS = {'Weekly Permit Issuance Report': 'issuance', 'Weekly Contractor Listing for Permits': 'contractors'}
 PERMIT = re.compile(r'([A-Z]{2,8}-\d{4}-\d{5,7})\*?')
 DATE = re.compile(r'\d{2}/\d{2}/\d{4}')
@@ -173,7 +177,7 @@ def contractor_row(lines, span, issue_date):
     return result
 
 
-def collect_onslow(today, issue_date):
+def collect_official_reports(today, issue_date):
     urls = ReportLinks(download(INDEX, 512 * 1024).decode('utf-8')).links
     if set(urls) != set(REPORTS.values()):
         raise RuntimeError('Onslow county page is missing one of its weekly report links')
@@ -207,3 +211,22 @@ def collect_onslow(today, issue_date):
         'report_note': f'{len(rows)} new dwelling permits matched from {scanned} building permits for {start} through {end}.',
         'report_period_start': start.isoformat(), 'report_period_end': end.isoformat(),
     }
+
+
+def collect_onslow(today, issue_date):
+    try:
+        return collect_official_reports(today, issue_date)
+    except (URLError, TimeoutError) as exc:
+        if not SNAPSHOT.exists():
+            raise
+        snapshot = json.loads(SNAPSHOT.read_text(encoding='utf-8'))
+        diagnostics = snapshot['diagnostics']
+        downloaded = datetime.fromisoformat(snapshot['downloaded_at_utc'])
+        start, end = (issue_date(diagnostics[key]) for key in ('report_period_start', 'report_period_end'))
+        rows = snapshot['rows']
+        if (not start or not end or not start <= end <= downloaded.date() <= today
+                or any(not (issued := issue_date(row['issued'])) or not start <= issued <= end for row in rows)):
+            raise RuntimeError('Onslow saved reports have inconsistent dates') from exc
+        diagnostics.update(report_mode='Downloaded county weekly reports', report_downloaded_at_utc=downloaded.isoformat(),
+                           report_note=f"{diagnostics['report_note']} Saved county reports used because the live download failed ({exc}).")
+        return rows, snapshot['scanned'], diagnostics

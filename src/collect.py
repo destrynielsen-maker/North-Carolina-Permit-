@@ -1134,6 +1134,7 @@ def main():
                 stale = reported_issue_age and (today - reported_issue_age).days > source.get('freshness_days', 14)
                 regressed = latest_previous and latest and latest < latest_previous
                 is_current = bool(observed and not stale and not regressed)
+                observed_at = source_diag.get('report_downloaded_at_utc', checked_at)
                 past_mode = 'historical_permit' if is_current else 'retained_source_stale'
                 mode = 'current_scan' if is_current else 'retained_source_stale'
                 first_seen = set(observed) - set(saved)
@@ -1146,7 +1147,7 @@ def main():
                     scanned=scanned, qualified=len(observed) if is_current else 0,
                     qualified_in_scan=len(observed),
                     duplicate_permit_rows=len(rows) - len(observed) - source_diag.get('city_parcel_overlap_held', 0),
-                    last_success_utc=checked_at if is_current else last_success,
+                    last_success_utc=max(last_success or '', observed_at) if is_current else last_success,
                     newest_raw_issue_date=max(filter(None, (latest_previous, latest)), default=None),
                     scan_newest_raw_issue_date=latest, newest_qualified_issue_date=latest_qualified,
                     upstream_data_edit_date=source_diag.get('upstream_data_edit_date'),
@@ -1164,8 +1165,9 @@ def main():
                 for key, record in observed.items():
                     prior_record = saved.get(key)
                     record['collection_mode'] = mode
-                    record['first_seen_utc'] = prior_record.get('first_seen_utc') if prior_record else checked_at
-                    record['last_seen_utc'] = checked_at if is_current else (prior_record or {}).get('last_seen_utc')
+                    record['first_seen_utc'] = prior_record.get('first_seen_utc') if prior_record else observed_at
+                    last_seen = (prior_record or {}).get('last_seen_utc')
+                    record['last_seen_utc'] = max(last_seen or '', observed_at) if is_current else last_seen
                     record['score'], record['purchasing_stage'] = opportunity(record, today)
                     audit = audit_by_id.get(key)
                     if audit and all(record.get(field) == confirmed
