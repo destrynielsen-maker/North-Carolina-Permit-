@@ -159,7 +159,7 @@ function trusted(url,kind){
  try{
   var u=new URL(String(url||""));
   if(u.protocol!=="https:"||u.username||u.password)return "";
-  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov","gis.harnett.org"];
+  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov","gis.harnett.org","gis.ashevillenc.gov"];
   if(kind==="gis"&&gis.includes(u.hostname))return u.href;
   if(kind==="report"&&u.hostname==="www.johnstonnc.gov"&&(
     u.pathname==="/insp/permit_by_apno.cfm"&&/^\d{5,9}$/.test(u.searchParams.get("PermitNum")||"")||
@@ -170,6 +170,8 @@ function trusted(url,kind){
   if(kind==="report"&&u.hostname==="ucinspect.unioncountync.gov"&&u.pathname==="/evolvepublic/")return u.href;
   if(kind==="report"&&u.hostname==="ci-burlington-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
   if(kind==="report"&&u.hostname==="co-catawba-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
+  if(kind==="report"&&u.hostname==="services.ashevillenc.gov"&&u.pathname.toLowerCase()==="/citizenaccess/report/reportparameter.aspx"&&
+    u.searchParams.get("reportID")==="43"&&u.searchParams.get("reportType")==="LINK_REPORT_LIST")return u.href;
   if(u.hostname==="twn-garner-nc.smartgovcommunity.com"&&(
     kind==="report"&&u.pathname==="/Public/ReportsView"||
     kind==="permit"&&/^\/PermittingPublic\/PermitLandingPagePublic\/Index\/[0-9a-f-]{36}$/i.test(u.pathname)

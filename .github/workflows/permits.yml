@@ -69,6 +69,7 @@ jobs:
           else
             "$REPORT_TOOLS/node_modules/.bin/playwright-core" install chromium
           fi
+          python -m pip install --disable-pip-version-check xlrd==2.0.2
         timeout-minutes: 4
         continue-on-error: true
       - name: Collect official municipal and county sources

@@ -188,6 +188,16 @@ SOURCES = [
         'validation': 'County Evolve new-home records matched by permit number, work code and issue date',
     },
     {
+        'id': 'asheville', 'name': 'Asheville', 'enabled': True,
+        'url': 'https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2',
+        'date': 'issued', 'number': 'permit', 'status': 'status',
+        'type_fields': ['work'], 'work_fields': [], 'description_fields': ['description'],
+        'contractor': None, 'valuation': 'amount', 'address_fields': ['address'], 'applied': 'applied',
+        'units': None, 'square_feet_field': 'area', 'days': 21, 'freshness_days': 14,
+        'check_interval_hours': 22, 'collector': 'asheville_reports',
+        'validation': 'City-issued new homes and individual townhomes matched to current city GIS records',
+    },
+    {
         'id': 'burlington', 'name': 'Burlington', 'enabled': True,
         'url': 'https://ci-burlington-nc.smartgovcommunity.com/Public/ReportsView',
         'date': 'issued', 'number': 'permit', 'status': 'status',
@@ -295,6 +305,8 @@ def category(a, source):
         return 'Single Family' if typ == 'Residential New Single Family Permit' else None
     if source['id'] == 'garner':
         return 'Single Family' if work == 'New single-family dwelling' else None
+    if source['id'] == 'asheville':
+        return 'Single Family' if typ in ('Res: New SFD', 'Res: Townhome') else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -708,6 +720,8 @@ def normalize(a, source, today=None):
         )
     if source['id'] == 'garner':
         record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'])
+    if source['id'] == 'asheville' and amount:
+        record['valuation_basis'] = 'City permit report estimated value'
     if source['id'] == 'wake':
         link = source_contact(a, 'LINK')
         guid = source_contact(a, 'PMPERMITID')
@@ -802,7 +816,8 @@ def collect(source, today=None, diagnostics=None):
         if diagnostics is not None:
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
-    if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports'):
+    if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports',
+                                   'asheville_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
@@ -812,6 +827,15 @@ def collect(source, today=None, diagnostics=None):
         elif source['collector'] == 'burlington_reports':
             from burlington_reports import collect_burlington
             scanned_rows, scanned, report_details = collect_burlington(today, issue_date)
+        elif source['collector'] == 'asheville_reports':
+            from asheville_reports import collect_asheville
+
+            def asheville_status(status):
+                return (status in ('Issued', 'Reissued') or COMPLETED.fullmatch(status)
+                        or CONDITIONAL_CO.fullmatch(status) or FINAL_INSPECTION.fullmatch(status)
+                        or CLOSED.fullmatch(status))
+
+            scanned_rows, scanned, report_details = collect_asheville(get, today, source['days'], asheville_status)
         else:
             from catawba_reports import collect_catawba
             scanned_rows, scanned, report_details = collect_catawba(today)
