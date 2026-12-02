@@ -1,6 +1,6 @@
 {
   "scope": "Point-in-time checks of issuance, construction type, contractor field, address, status and project valuation. Contractor role is sourced from the permit and does not establish independent license standing. Raleigh and New Hanover checks use their official datasets directly.",
-  "verified_count": 12,
+  "verified_count": 16,
   "records": [
     {
       "id": "greensboro:202518414",
@@ -259,6 +259,98 @@
         "contractor_role": "Contractor company (Raleigh permit)",
         "address": "3117 Allium Way RALEIGH NC",
         "valuation": 367860.57,
+        "status": "Issued"
+      }
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0497",
+      "jurisdiction": "Greenville",
+      "checked_on": "2026-12-02",
+      "method": "City Civic Access issue-date search checked against the individual permit and general-contractor listing",
+      "evidence_urls": [
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/c7d8f43f-4baa-4c53-9c58-899d4b110081",
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search"
+      ],
+      "official_work_class": "Single-family",
+      "official_permit_type": "Residential Single Family",
+      "fields": {
+        "permit_number": "BLD-RES-2026-0497",
+        "issued_date": "2026-12-02",
+        "category": "Single Family",
+        "contractor": "Bill Clark Homes",
+        "contractor_role": "General contractor listed on city permit",
+        "address": "325 GERBERA CT GREENVILLE NC 27858",
+        "valuation": null,
+        "square_feet": 3378.0,
+        "status": "Issued"
+      }
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0495",
+      "jurisdiction": "Greenville",
+      "checked_on": "2026-12-02",
+      "method": "City Civic Access issue-date search checked against the individual permit and general-contractor listing",
+      "evidence_urls": [
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/c8204224-6f19-4bbe-b8a3-e6a65ac83629",
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search"
+      ],
+      "official_work_class": "Single-family",
+      "official_permit_type": "Residential Single Family",
+      "fields": {
+        "permit_number": "BLD-RES-2026-0495",
+        "issued_date": "2026-11-25",
+        "category": "Single Family",
+        "contractor": "NVR Inc. dba Ryan Homes",
+        "contractor_role": "General contractor listed on city permit",
+        "address": "3601 ALMANAC WAY GREENVILLE NC 27834",
+        "valuation": null,
+        "square_feet": 2621.0,
+        "status": "Issued"
+      }
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0479",
+      "jurisdiction": "Greenville",
+      "checked_on": "2026-12-02",
+      "method": "City Civic Access issue-date search checked against the individual permit and general-contractor listing",
+      "evidence_urls": [
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/8ab36698-17fa-40e0-8ebe-3ce5e8cacdcd",
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search"
+      ],
+      "official_work_class": "Townhome (3 or More Units)",
+      "official_permit_type": "Residential Townhome (3 or More Units)",
+      "fields": {
+        "permit_number": "BLD-RES-2026-0479",
+        "issued_date": "2026-11-16",
+        "category": "Single Family",
+        "contractor": "Sutton Capital Group",
+        "contractor_role": "General contractor listed on city permit",
+        "address": "1516 MANNING FOREST DR Unit: E 7 GREENVILLE NC",
+        "valuation": null,
+        "square_feet": 1729.0,
+        "status": "Issued"
+      }
+    },
+    {
+      "id": "greenville:BLD-COM-2025-0004",
+      "jurisdiction": "Greenville",
+      "checked_on": "2026-12-02",
+      "method": "City Civic Access issue-date search checked against the individual permit and general-contractor listing",
+      "evidence_urls": [
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/e050b300-a012-4905-bc27-b158637d2203",
+        "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search"
+      ],
+      "official_work_class": "Commercial",
+      "official_permit_type": "Commercial New",
+      "fields": {
+        "permit_number": "BLD-COM-2025-0004",
+        "issued_date": "2026-11-03",
+        "category": "Commercial",
+        "contractor": "WIMCO",
+        "contractor_role": "General contractor listed on city permit",
+        "address": "1105 GREENVILLE BLVD SW GREENVILLE NC 27834",
+        "valuation": null,
+        "square_feet": null,
         "status": "Issued"
       }
     }

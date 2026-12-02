@@ -1,4 +1,4 @@
-"""Collect building permits from county Civic Access issue-date searches."""
+"""Collect building permits from public Civic Access issue-date searches."""
 
 from collections import Counter
 from copy import deepcopy
@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 PAGE_SIZE = 50
 GUILFORD_RESIDENTIAL = 'd69c5ca6-243f-4b65-9179-f7cc54f6b384'
 PENDER_RESIDENTIAL = '4c208892-c3f8-48d6-9d60-b799ff0308e9'
+GREENVILLE_RESIDENTIAL = '4982d598-b4f2-4b53-8ecd-7224c51f889f'
 PERMIT_TYPES = {
     'guilford_county': {
         'Residential Building Single Family Detached':
@@ -36,11 +37,20 @@ PERMIT_TYPES = {
         'Commercial New Construction':
             ('fd6b50fe-24e1-4112-bef4-c44613325a1a', 'e437846c-d9f3-452c-b187-8daa32c009a3', 'New Construction', 'Commercial'),
     },
+    'greenville': {
+        'Residential Single Family':
+            (GREENVILLE_RESIDENTIAL, '35538f46-71fa-4610-8d72-62a184bad02e', 'Single-family', 'Single Family'),
+        'Residential Townhome (3 or More Units)':
+            (GREENVILLE_RESIDENTIAL, 'bc19df7d-0fdd-96b3-41ce-4580985f9c7d', 'Townhome (3 or More Units)', 'Single Family'),
+        'Commercial New':
+            ('288421e6-3689-4b06-9cde-aa144ecaccd2', '440ba621-461b-479d-9073-a3156f786199', 'Commercial', 'Commercial'),
+    },
 }
 PERMIT_NUMBERS = {
     'guilford_county': re.compile(r'\d{2}-\d{2}-BLDR-\d{4,8}'),
     'pitt_county': re.compile(r'BLDR\d{4}-\d{4,8}'),
     'pender_county': re.compile(r'[RC]BLD-\d{4,8}-\d{4}'),
+    'greenville': re.compile(r'BLD-(?:RES|COM)-\d{4}-\d{4,8}'),
 }
 STATUSES = {'Issued', 'Complete', 'Closed'}
 GUID = re.compile(r'[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}', re.I)
@@ -111,7 +121,8 @@ def issued_search(source, profile, classification, start, today):
 
 
 def address_key(value):
-    normalized = re.sub(r'\bNC(?=\s+\d{5}(?:-\d{4})?\s*$)', '', str(value or '').upper())
+    normalized = re.sub(r'\bUNIT/SUITE:', 'UNIT:', str(value or '').upper())
+    normalized = re.sub(r'\bNC(?=\s+\d{5}(?:-\d{4})?\s*$)', '', normalized)
     return re.sub(r'[^A-Z0-9]', '', normalized)
 
 
@@ -143,7 +154,7 @@ def collect_civic_access(source, today, issue_date):
         rows = issued_search(source, profile, f'{type_id}_{class_id}', start, today)
         scanned += len(rows)
         for entry in rows:
-            number = str(entry.get('CaseNumber') or '')
+            number = str(entry.get('CaseNumber') or '').strip()
             issued = issue_date(entry.get('IssueDate'))
             address = str(entry.get('AddressDisplay') or '').strip()
             status = entry.get('CaseStatus')
@@ -163,8 +174,9 @@ def collect_civic_access(source, today, issue_date):
             })
 
     counts = Counter(row['permit'] for row in candidates)
-    rows, checked, conflicts, unavailable, contact_failures = [], 0, 0, 0, 0
+    rows, checked, conflicts, unavailable, deferred, contact_failures = [], 0, 0, 0, 0, 0
     prior = source.get('prior_records', {})
+    require_detail = source.get('civic_require_detail', False)
     for row in sorted(candidates, key=lambda item: (item['issued'], item['permit']), reverse=True):
         if counts[row['permit']] > 1:
             conflicts += 1
@@ -172,22 +184,24 @@ def collect_civic_access(source, today, issue_date):
         previous = prior.get(f"{source_id}:{row['permit']}", {})
         last_check = issue_date(previous.get('detail_checked_on'))
         if (last_check and 0 <= (today - last_check).days < 7
+                and not (require_detail and row['type'] == 'Commercial New')
                 and previous.get('issued_date') == row['issued'] and previous.get('address') == row['address']
                 and previous.get('status') == row['status'] and previous.get('permit_detail_url') == row['record_evidence']):
             row.update(amount=previous.get('valuation'), area=previous.get('square_feet'),
                        description=previous.get('description'), lot=previous.get('lot'),
-                       contractor=previous.get('contractor'),
+                       contractor=previous.get('contractor'), subdivision=previous.get('subdivision'),
                        detail_checked_on=last_check.isoformat())
-        elif checked < 12 and unavailable < 3:
+        elif checked < source.get('civic_detail_limit', 12) and unavailable < 3:
             checked += 1
             try:
                 detail = request(source, '/permits/permitdetail', {'EntityId': row['guid'], 'ModuleId': 1})
             except (URLError, TimeoutError, RuntimeError, json.JSONDecodeError):
                 unavailable += 1
-                rows.append(row)
+                if not require_detail:
+                    rows.append(row)
                 continue
             district = str(detail.get('DistrictName') or '').upper().strip()
-            if (detail.get('PermitId') != row['guid'] or detail.get('PermitNumber') != row['permit']
+            if (detail.get('PermitId') != row['guid'] or str(detail.get('PermitNumber') or '').strip() != row['permit']
                     or detail.get('PermitType') != row['type'] or str(detail.get('WorkClassName') or '').strip() != row['work']
                     or detail.get('PermitStatus') != row['status']
                     or issue_date(detail.get('IssueDate')) != issue_date(row['issued'])
@@ -197,20 +211,33 @@ def collect_civic_access(source, today, issue_date):
                 conflicts += 1
                 continue
             description = str(detail.get('Description') or '').strip()
+            if (require_detail and row['type'] == 'Commercial New'
+                    and re.search(r'\bshell (?:only|building)\b', description, re.I)):
+                conflicts += 1
+                continue
             lot = re.search(r'\bLot\s*#?\s*([0-9][A-Z0-9-]*)\b', description, re.I)
             row.update(amount=detail.get('Value') if detail.get('ShowValue') else None,
                        area=detail.get('SquareFeet') if detail.get('ShowSquareFeet') else None,
                        description=description, lot=lot[1] if lot else '',
                        detail_checked_on=today.isoformat())
+            if source_id == 'greenville':
+                subdivision = re.search(r'\bNEW SINGLE[- ]FAMILY DETACHED HOME\s*-\s*([^\r\n]{2,100}?)\s*-\s*LOT\b',
+                                        description, re.I)
+                row['subdivision'] = subdivision[1].strip() if subdivision else ''
             if source.get('civic_builder_role') and contact_failures < 3:
                 try:
                     row['contractor'] = general_contractor(source, row['guid'])
                 except (URLError, TimeoutError, RuntimeError, json.JSONDecodeError):
                     contact_failures += 1
+        elif require_detail:
+            deferred += 1
+            continue
         rows.append(row)
     return rows, scanned, {
         'newest_raw_issue_date': max(issued_dates).isoformat() if issued_dates else None,
-        'report_mode': 'County issue-date search with individual permit details',
-        'report_note': f'{checked} numbered detail checks, {conflicts} conflicts held, {unavailable} detail lookups unavailable.'
+        'report_mode': ('Partial Civic Access detail checks' if require_detail and (unavailable or deferred)
+                        else 'Public issue-date search with individual permit details'),
+        'report_note': f'Individual permit details: {checked} checked, {conflicts} held, {unavailable} unavailable.'
+        + (f' {deferred} permits awaiting detail checks.' if deferred else '')
         + (f' {contact_failures} contractor lookups unavailable.' if contact_failures else ''),
     }

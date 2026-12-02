@@ -191,7 +191,8 @@ function trusted(url,kind){
   var civicAccessPaths={
     "citizenaccess.guilfordcountync.gov":"/energov_prod/selfservice/GuilfordCountyNC_Prod",
     "pittcountync-energovweb.tylerhost.net":"/apps/selfservice",
-    "eplselfservice.pendercountync.gov":"/energovprod/selfservice"
+    "eplselfservice.pendercountync.gov":"/energovprod/selfservice",
+    "cityofgreenvillenc-energovweb.tylerhost.net":"/apps/selfservice"
   };
   if(kind==="permit"&&u.pathname===civicAccessPaths[u.hostname]&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
   if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;

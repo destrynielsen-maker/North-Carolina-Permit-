@@ -30,6 +30,9 @@ function renderSourceStatus(report, latestArchiveIssue) {
       if (source.report_mode === "Partial individual permit checks") {
         return ["limited", "Limited coverage", "Some permit details could not be confirmed. The feed shows the permits that matched the town report."];
       }
+      if (source.report_mode === "Partial Civic Access detail checks") {
+        return ["limited", "Limited coverage", "Some permits are waiting for an individual record check."];
+      }
       if (source.report_mode === "Saved town permit checks") {
         return ["limited", "Using saved permit checks", "The town source could not be reached. These permits use the last saved official checks."];
       }
@@ -44,7 +47,7 @@ function renderSourceStatus(report, latestArchiveIssue) {
     if (source.state?.startsWith("paused")) {
       return ["blocked", "No issued-permit feed", source.id === "fayetteville"
         ? "Weekly reports are available in project activity. The reports omit individual permit issue dates."
-        : "Issued-permit collection is paused for this source."];
+        : source.detail || "Issued-permit collection is paused for this source."];
     }
     return ["blocked", "Collection failed", source.retained_count > 0
       ? "The latest check failed. Previously collected permits are available under Historical and retained permits."
@@ -95,7 +98,7 @@ function renderSourceStatus(report, latestArchiveIssue) {
     const notes = element("details", "", "source-notes");
     notes.appendChild(element("summary", "Collection notes"));
     const lastSuccess = formatDate(source.last_success_utc, true);
-    for (const value of [source.detail, source.report_note, source.download_check?.detail,
+    for (const value of [source.detail === explanation ? "" : source.detail, source.report_note, source.download_check?.detail,
       source.last_success_utc !== source.last_attempt_utc && lastSuccess && `Last successful collection ${lastSuccess}`,
       source.retained_count > 0 && `Historical permits kept ${number.format(source.retained_count)}`]) {
       if (value) notes.appendChild(element("p", value));

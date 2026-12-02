@@ -319,6 +319,25 @@ SOURCES = [
         'civic_builder_role': 'General Contractor',
         'contractor': 'contractor', 'contractor_role': 'General contractor listed on county permit',
     },
+    {
+        **CIVIC_ACCESS_FIELDS,
+        'id': 'greenville', 'name': 'Greenville',
+        'url': 'https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search',
+        'civic_tenant': 'GreenvilleNCPROD', 'civic_builder_role': 'General Contractor',
+        'civic_require_detail': True, 'civic_detail_limit': 32,
+        'contractor': 'contractor', 'contractor_role': 'General contractor listed on city permit',
+        'validation': 'City Civic Access issue-date search confirmed against individual permit details',
+    },
+    {
+        'id': 'gaston_county', 'name': 'Gaston County / Gastonia', 'enabled': False,
+        'url': 'https://selfservice.gastongov.com/energov_prod/selfservice#/search',
+        'reason': 'The county lookup has not returned usable date-filtered results. The published permit dataset ends in December 2025.',
+    },
+    {
+        'id': 'cabarrus', 'name': 'Cabarrus County / Concord', 'enabled': False,
+        'url': 'https://apps.cabarruscounty.us/CAR/ViewReport.aspx?WhichReport=CensusDodge',
+        'reason': 'The county report shows totals by construction type. The individual permit portal is inaccessible from the collector.',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -845,8 +864,9 @@ def normalize(a, source, today=None):
                       square_feet_basis='County-reported total square footage' if record['square_feet'] else '')
     if source.get('collector') == 'civic_access':
         record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a.get('detail_checked_on'),
-                      project_name=source_contact(a, 'project'),
-                      valuation_basis='County permit valuation' if amount else '')
+                      project_name=source_contact(a, 'project'), subdivision=source_contact(a, 'subdivision'),
+                      valuation_basis='City permit valuation' if amount and source['id'] == 'greenville'
+                      else 'County permit valuation' if amount else '')
     if source['id'] == 'onslow':
         record.update(
             contractor_phone=source_contact(a, 'phone') if contractor else '',
