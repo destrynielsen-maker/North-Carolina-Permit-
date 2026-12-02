@@ -264,6 +264,16 @@ SOURCES = [
         'check_interval_hours': 22, 'collector': 'rowan_reports',
         'validation': 'County-issued new residential buildings matched to the monthly issue report and current GIS status',
     },
+    {
+        'id': 'holly_springs', 'name': 'Holly Springs', 'enabled': True,
+        'url': 'https://www.hollyspringsnc.gov/760/Monthly-Reporting',
+        'date': 'issued', 'number': 'permit', 'status': 'status', 'type_fields': ['work'],
+        'work_fields': [], 'description_fields': ['description'], 'address_fields': ['address'],
+        'contractor': None, 'valuation': 'amount', 'square_feet_field': 'area', 'units': 'units',
+        'applied': 'applied', 'inspection': 'inspection', 'days': 45, 'freshness_days': 45,
+        'check_interval_hours': 22, 'collector': 'holly_springs_reports',
+        'validation': 'Town-issued new homes matched to the workbook and individual building permits',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -343,6 +353,8 @@ def category(a, source):
         return 'Single Family' if work in ('Residential Single Family Dwelling', 'Residential Townhome') else None
     if source['id'] == 'rowan':
         return 'Residential' if typ == 'New residential building' else None
+    if source['id'] == 'holly_springs':
+        return 'Single Family' if typ in ('New single-family dwelling', 'New townhome') else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -761,6 +773,10 @@ def normalize(a, source, today=None):
         record['valuation_basis'] = 'City permit report estimated value'
     if source['id'] == 'rowan' and amount:
         record['valuation_basis'] = 'County monthly permit report valuation'
+    if source['id'] == 'holly_springs':
+        record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'],
+                      subdivision=source_contact(a, 'subdivision'),
+                      valuation_basis='Town monthly permit report valuation' if amount else '')
     if source['id'] == 'onslow':
         record.update(
             contractor_phone=source_contact(a, 'phone') if contractor else '',
@@ -867,7 +883,7 @@ def collect(source, today=None, diagnostics=None):
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
     if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports',
-                                   'asheville_reports', 'onslow_reports', 'rowan_reports'):
+                                   'asheville_reports', 'onslow_reports', 'rowan_reports', 'holly_springs_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
@@ -883,6 +899,9 @@ def collect(source, today=None, diagnostics=None):
         elif source['collector'] == 'rowan_reports':
             from rowan_reports import collect_rowan
             scanned_rows, scanned, report_details = collect_rowan(get, today, issue_date)
+        elif source['collector'] == 'holly_springs_reports':
+            from holly_springs_reports import collect_holly_springs
+            scanned_rows, scanned, report_details = collect_holly_springs(source, today, issue_date)
         elif source['collector'] == 'asheville_reports':
             from asheville_reports import collect_asheville
 
@@ -1131,7 +1150,8 @@ def main():
             try:
                 source_diag = {}
                 collection_source = dict(source, prior_records=saved) if source.get('collector') in (
-                    'evolve_reports', 'johnston_reports', 'garner_reports', 'henderson_reports') else source
+                    'evolve_reports', 'johnston_reports', 'garner_reports', 'henderson_reports',
+                    'holly_springs_reports') else source
                 rows, scanned = collect(collection_source, today=today, diagnostics=source_diag)
                 # The first instance has the newest issue date and highest OID.
                 observed = {record['id']: record for record in reversed(rows)}

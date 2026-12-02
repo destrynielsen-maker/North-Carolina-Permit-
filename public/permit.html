@@ -175,6 +175,9 @@ function trusted(url,kind){
     /^\/DocumentCenter\/View\/\d+\/Weekly-(?:Permit-Issuance-Report|Contractor-Listing-for-Permits)$/.test(u.pathname))return u.href;
   if(kind==="report"&&u.hostname==="www.rowancountync.gov"&&
     /^\/DocumentCenter\/View\/\d+\/Monthly-Permit-Report---[A-Za-z]+-\d{4}-PDF$/.test(u.pathname))return u.href;
+  if(kind==="report"&&u.hostname==="www.hollyspringsnc.gov"&&/^\/DocumentCenter\/View\/\d+$/.test(u.pathname))return u.href;
+  if(kind==="permit"&&u.hostname==="cityview.hollyspringsnc.us"&&u.pathname==="/Portal/Permit/Status"&&
+    /^\d+$/.test(u.searchParams.get("permitId")||""))return u.href;
   if(kind==="report"&&u.hostname==="services.ashevillenc.gov"&&u.pathname.toLowerCase()==="/citizenaccess/report/reportparameter.aspx"&&
     u.searchParams.get("reportID")==="43"&&u.searchParams.get("reportType")==="LINK_REPORT_LIST")return u.href;
   if(["twn-garner-nc.smartgovcommunity.com","co-henderson-nc.smartgovcommunity.com"].includes(u.hostname)&&(

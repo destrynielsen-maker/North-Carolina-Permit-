@@ -27,6 +27,9 @@ function renderSourceStatus(report, latestArchiveIssue) {
       if (source.report_mode === "Downloaded county weekly reports" || source.report_mode === "downloaded_reports") {
         return ["limited", "Using saved reports", "The latest report download failed. Permit coverage comes from saved official reports."];
       }
+      if (source.report_mode === "Partial individual permit checks") {
+        return ["limited", "Limited coverage", "Some permit details could not be confirmed. The feed shows the permits that matched the town report."];
+      }
       return ["good", "Working", ""];
     }
     if (source.state?.startsWith("degraded")) {

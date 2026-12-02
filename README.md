@@ -18,8 +18,9 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | Johnston County | Published issuance exports | Recent residential permits with bounded details from county reports |
 | High Point | City-issued construction permits | Published new-structure records and certificate dates |
 | Brunswick County | Official active-building permits | County-issued residential scope. The published name is not a verified GC field |
+| Holly Springs | Monthly issued-permit workbook and CityView | Individual town-issued single-family homes and townhomes, including sites with Apex mailing addresses |
 
-**Records are screened candidates with partial market coverage.** Current scheduled collection covers Raleigh, New Hanover County, Greensboro, Durham City and County, Brunswick County, Johnston County, and High Point. The scoped Wake County collector publishes when its issue dates meet the freshness threshold. Cary plans and building applications and Fayetteville weekly building reports appear on the [planning and subdivision page](public/planning.html). Fayetteville entries use the published date range and leave individual issuance dates blank. Mecklenburg data is preserved as a dated historical snapshot. Individual spot checks are published with their supporting links.
+**Records are screened candidates with partial market coverage.** The live dashboard lists every production source and its current health. The scoped Wake County collector publishes when its issue dates meet the freshness threshold. Cary plans and building applications and Fayetteville weekly building reports appear on the planning and subdivision page. Fayetteville entries use the published date range and leave individual issuance dates blank. Mecklenburg records are published as a dated historical archive. [Source status](https://destrynielsen-maker.github.io/North-Carolina-Permit-/#sources) · [Planning and subdivision records](public/planning.html)
 
 ## Local development
 
@@ -31,7 +32,9 @@ python -m http.server --directory public 8000
 
 ## GitHub Actions / Pages
 
-The [permit refresh workflow](.github/workflows/permits.yml) runs on pushes to `main`, manual dispatch and every six hours at minute 17 UTC. It checks the offline test suite, queries the production sources, commits the refreshed data and deploys the `public/` folder. To run the bounded research probes, manually dispatch the same workflow with the research option enabled. The results are attached to the run as the official-source-research artifact.
+The production workflow is scheduled every six hours at minute 17 UTC. It also runs on pushes to `main` and manual dispatch. Each successful refresh updates the dashboard, builder rankings, CSV export data, and all five RSS feeds at the existing links. Source collection follows the agencies’ reporting schedules and download limits. [Permit refresh workflow](.github/workflows/permits.yml) · [Run history](https://github.com/destrynielsen-maker/North-Carolina-Permit-/actions/workflows/permits.yml)
+
+To run the bounded research probes, manually dispatch the same workflow with the research option enabled. The results are attached to the run as the official-source-research artifact.
 
 **Enable Pages:** Repository → **Settings** → **Pages** → **Build and deployment** → **Source: GitHub Actions**. After enabling, use the **Actions** tab to run `North Carolina permit refresh and deploy` if the initial push didn't deploy.
 
