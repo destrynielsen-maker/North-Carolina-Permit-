@@ -3,8 +3,8 @@
   "sources": {
     "Cary": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-01T21:48:15.064321+00:00",
-      "last_success_utc": "2026-12-01T21:48:15.064321+00:00",
+      "last_attempt_utc": "2026-12-02T20:18:06.612074+00:00",
+      "last_success_utc": "2026-12-02T20:18:06.612074+00:00",
       "detail": null,
       "schema_version": 3,
       "latest_certificate_date": "2026-11-25",
@@ -27,16 +27,16 @@
     },
     "Apex": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-01T21:37:20.394422+00:00",
-      "last_success_utc": "2026-12-01T21:37:20.394422+00:00",
+      "last_attempt_utc": "2026-12-02T20:18:06.612074+00:00",
+      "last_success_utc": "2026-12-02T20:18:06.612074+00:00",
       "detail": null,
       "latest_certificate_date": "2026-11-22",
-      "record_count": 290
+      "record_count": 287
     },
     "Wake Forest": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-01T21:45:40.710871+00:00",
-      "last_success_utc": "2026-12-01T21:45:40.710871+00:00",
+      "last_attempt_utc": "2026-12-02T20:18:06.612074+00:00",
+      "last_success_utc": "2026-12-02T20:18:06.612074+00:00",
       "detail": null,
       "latest_map_update_date": "2026-11-25",
       "record_count": 31
@@ -7984,34 +7984,6 @@
       "official_action_url": "https://www.apexnc.org/DocumentCenter/View/55848"
     },
     {
-      "id": "apex-co:2026-00280171",
-      "number": "2026-00280171",
-      "title": "2328 TURPENTINE DR",
-      "address": "2328 TURPENTINE DR",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-03",
-      "certified_units": 1.0,
-      "reported_lot": "89",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280171%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280075",
-      "number": "2026-00280075",
-      "title": "3105 CATHEDRAL COMB DR",
-      "address": "3105 CATHEDRAL COMB DR",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-03",
-      "certified_units": 1.0,
-      "reported_lot": "275",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280075%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
       "id": "cary-application:26-00000281",
       "number": "26-00000281",
       "title": "4415 DOMINION CREST DR, APEX, NC, 27523",
@@ -14866,18 +14838,6 @@
       "planned_square_feet": 31808.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00005204%27&limit=5",
       "certificate_date": "2025-12-02"
-    },
-    {
-      "id": "apex-plan:52724",
-      "title": "Apex Commerce South",
-      "jurisdiction": "Apex",
-      "record_stage": "planning_application",
-      "source_status": "Proposed",
-      "category": "Non-Residential",
-      "application_date": "2025-12-01",
-      "action_date": null,
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/Development/FeatureServer/0/query?f=pjson&where=Id+%3D+52724&outFields=Id%2CName%2CType%2CStatus%2CMore_Info%2CSubmittal_Date%2CAction_Date%2CAction_Taken&returnGeometry=false",
-      "official_action_url": "https://www.apexnc.org/DocumentCenter/View/52724"
     },
     {
       "id": "cary-application:26-00002302",

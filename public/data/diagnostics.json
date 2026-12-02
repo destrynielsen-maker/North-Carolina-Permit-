@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-02T18:33:22.793002+00:00",
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
       "scanned": 2937,
       "qualified": 723,
       "newest_raw_issue_date": "2026-12-01",
@@ -60,7 +60,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-02T18:33:22.793002+00:00",
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
       "scanned": 21406,
       "qualified": 793,
       "newest_raw_issue_date": "2026-11-30",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-02T18:33:22.793002+00:00",
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
       "scanned": 3583,
       "qualified": 881,
       "newest_raw_issue_date": "2026-12-01",
@@ -209,7 +209,7 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-02T18:33:22.793002+00:00",
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
       "scanned": 106,
       "qualified": 91,
       "newest_raw_issue_date": "2026-11-13",
@@ -334,38 +334,38 @@
     },
     {
       "source": "Burlington",
-      "checked_utc": "2026-12-01T20:46:12.505640+00:00",
-      "scanned": 38,
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
+      "scanned": 42,
       "qualified": 7,
       "screened_input_rows": 7,
       "report_mode": "City SmartGov issued residential permit report",
-      "report_note": "Official 30-day report through 2026-12-01. Current inspection and completion status require a permit lookup.",
+      "report_note": "Official 30-day report through 2026-12-02. Current inspection and completion status require a permit lookup.",
       "newest_raw_issue_date": "2026-11-30"
     },
     {
       "source": "Catawba County / Hickory",
-      "checked_utc": "2026-12-01T20:46:12.505640+00:00",
-      "scanned": 18,
-      "qualified": 1,
-      "screened_input_rows": 1,
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
+      "scanned": 27,
+      "qualified": 8,
+      "screened_input_rows": 8,
       "report_mode": "County SmartGov reports restricted to one issue date each",
-      "report_note": "Reports checked for 2026-11-30, 2026-11-27.",
-      "newest_raw_issue_date": "2026-11-30",
+      "report_note": "Reports checked for 2026-12-01, 2026-11-30.",
+      "newest_raw_issue_date": "2026-12-01",
       "report_days_checked": [
-        "2026-11-30",
-        "2026-11-27"
+        "2026-12-01",
+        "2026-11-30"
       ],
       "report_errors": [],
       "conflicting_permit_numbers": 0
     },
     {
       "source": "Garner",
-      "checked_utc": "2026-12-01T20:54:17.496694+00:00",
-      "scanned": 41,
-      "qualified": 8,
-      "newest_raw_issue_date": "2026-12-01",
+      "checked_utc": "2026-12-02T20:16:12.999720+00:00",
+      "scanned": 43,
+      "qualified": 12,
+      "newest_raw_issue_date": "2026-12-02",
       "report_mode": "Town SmartGov issued-permit report matched to public permit details",
-      "report_note": "8 new homes confirmed from 41 dated residential structure records.",
+      "report_note": "12 new homes confirmed from 43 dated residential structure records.",
       "detail_checks_requested": 8,
       "detail_errors": 0
     },

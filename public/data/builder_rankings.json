@@ -30,24 +30,26 @@
       "aliases": [
         "LENNAR CAROLINAS LLC",
         "LENNAR CAROLINAS, LLC",
-        "Lennar Carolinas, LLC"
+        "Lennar Carolinas, LLC",
+        "Lennar Carolinas, LLC."
       ],
-      "permit_count": 147,
-      "valuation": 58429917.75,
-      "valued_permits": 146,
+      "permit_count": 150,
+      "valuation": 58891523.75,
+      "valued_permits": 149,
       "jurisdictions": [
+        "Catawba County / Hickory",
         "Durham City and County",
         "Garner",
         "Leland",
         "Raleigh"
       ],
       "categories": {
-        "Single Family": 147
+        "Single Family": 150
       },
-      "last_issued_date": "2026-11-30",
-      "issued_last_30_days": 23,
-      "issued_last_90_days": 94,
-      "average_valuation": 400204.92,
+      "last_issued_date": "2026-12-01",
+      "issued_last_30_days": 26,
+      "issued_last_90_days": 97,
+      "average_valuation": 395245.13,
       "rank": 2
     },
     {
@@ -147,7 +149,7 @@
         "PULTE HOME COMPANY, LLC",
         "Pulte Home Company, LLC"
       ],
-      "permit_count": 152,
+      "permit_count": 154,
       "valuation": 55377770.58,
       "valued_permits": 150,
       "jurisdictions": [
@@ -159,13 +161,35 @@
       "categories": {
         "Commercial": 1,
         "Multifamily": 12,
-        "Single Family": 139
+        "Single Family": 141
       },
-      "last_issued_date": "2026-11-23",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 46,
+      "last_issued_date": "2026-12-01",
+      "issued_last_30_days": 4,
+      "issued_last_90_days": 48,
       "average_valuation": 369185.14,
       "rank": 7
+    },
+    {
+      "builder": "MATTAMY HOMES LLC",
+      "aliases": [
+        "MATTAMY HOMES LLC",
+        "Mattamy Homes LLC"
+      ],
+      "permit_count": 60,
+      "valuation": 23209575.0,
+      "valued_permits": 52,
+      "jurisdictions": [
+        "Garner",
+        "Harnett County"
+      ],
+      "categories": {
+        "Single Family": 60
+      },
+      "last_issued_date": "2026-12-01",
+      "issued_last_30_days": 17,
+      "issued_last_90_days": 45,
+      "average_valuation": 446337.98,
+      "rank": 8
     },
     {
       "builder": "True Homes LLC",
@@ -189,28 +213,6 @@
       "issued_last_30_days": 24,
       "issued_last_90_days": 43,
       "average_valuation": 215756.11,
-      "rank": 8
-    },
-    {
-      "builder": "MATTAMY HOMES LLC",
-      "aliases": [
-        "MATTAMY HOMES LLC",
-        "Mattamy Homes LLC"
-      ],
-      "permit_count": 58,
-      "valuation": 23209575.0,
-      "valued_permits": 52,
-      "jurisdictions": [
-        "Garner",
-        "Harnett County"
-      ],
-      "categories": {
-        "Single Family": 58
-      },
-      "last_issued_date": "2026-12-01",
-      "issued_last_30_days": 15,
-      "issued_last_90_days": 43,
-      "average_valuation": 446337.98,
       "rank": 9
     },
     {
@@ -775,6 +777,29 @@
       "rank": 36
     },
     {
+      "builder": "WJH LLC",
+      "aliases": [
+        "WJH LLC",
+        "WJH, LLC"
+      ],
+      "permit_count": 37,
+      "valuation": 6335116.0,
+      "valued_permits": 37,
+      "jurisdictions": [
+        "Catawba County / Hickory",
+        "Greensboro",
+        "Harnett County"
+      ],
+      "categories": {
+        "Single Family": 37
+      },
+      "last_issued_date": "2026-12-01",
+      "issued_last_30_days": 4,
+      "issued_last_90_days": 9,
+      "average_valuation": 171219.35,
+      "rank": 37
+    },
+    {
       "builder": "LGI Homes-NC, LLC",
       "aliases": [
         "LGI Homes-NC, LLC"
@@ -792,7 +817,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 9,
       "average_valuation": 291392.33,
-      "rank": 37
+      "rank": 38
     },
     {
       "builder": "Ryan Homes and/or NV Homes NVR, Inc.",
@@ -812,7 +837,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 9,
       "average_valuation": 442450.46,
-      "rank": 38
+      "rank": 39
     },
     {
       "builder": "Furr Construction and Development, Inc.",
@@ -832,7 +857,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 9,
       "average_valuation": 337476.67,
-      "rank": 39
+      "rank": 40
     },
     {
       "builder": "WINDSOR CONTRACTING, LLC",
@@ -853,7 +878,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 9,
       "average_valuation": 2245700.11,
-      "rank": 40
+      "rank": 41
     },
     {
       "builder": "NVR Inc. dba Ryan Homes",
@@ -873,7 +898,7 @@
       "issued_last_30_days": 3,
       "issued_last_90_days": 8,
       "average_valuation": 287961.0,
-      "rank": 41
+      "rank": 42
     },
     {
       "builder": "Toll Brothers",
@@ -893,7 +918,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 8,
       "average_valuation": 460785.77,
-      "rank": 42
+      "rank": 43
     },
     {
       "builder": "ALARIS HOMES",
@@ -913,7 +938,7 @@
       "issued_last_30_days": 5,
       "issued_last_90_days": 7,
       "average_valuation": 238826.78,
-      "rank": 43
+      "rank": 44
     },
     {
       "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
@@ -933,7 +958,7 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 7,
       "average_valuation": 455503.83,
-      "rank": 44
+      "rank": 45
     },
     {
       "builder": "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)",
@@ -953,7 +978,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 7,
       "average_valuation": 401181.37,
-      "rank": 45
+      "rank": 46
     },
     {
       "builder": "Family Building Company, LLC",
@@ -973,7 +998,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 7,
       "average_valuation": 257754.0,
-      "rank": 46
+      "rank": 47
     },
     {
       "builder": "KB HOME, RALEIGH-DURHAM LLC",
@@ -993,7 +1018,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 7,
       "average_valuation": 354112.0,
-      "rank": 47
+      "rank": 48
     },
     {
       "builder": "Legacy Custom Homes NC, Inc",
@@ -1014,7 +1039,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 7,
       "average_valuation": 527342.4,
-      "rank": 48
+      "rank": 49
     },
     {
       "builder": "ICG HOMES, LLC",
@@ -1034,7 +1059,7 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 6,
       "average_valuation": 952396.56,
-      "rank": 49
+      "rank": 50
     },
     {
       "builder": "BEAZER HOMES CORP.",
@@ -1054,7 +1079,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 6,
       "average_valuation": 465331.43,
-      "rank": 50
+      "rank": 51
     },
     {
       "builder": "Logan Homes",
@@ -1074,7 +1099,7 @@
       "issued_last_30_days": 5,
       "issued_last_90_days": 5,
       "average_valuation": 145643.6,
-      "rank": 51
+      "rank": 52
     },
     {
       "builder": "Stanley Martin Companies, LLC",
@@ -1094,7 +1119,7 @@
       "issued_last_30_days": 5,
       "issued_last_90_days": 5,
       "average_valuation": null,
-      "rank": 52
+      "rank": 53
     },
     {
       "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
@@ -1114,7 +1139,7 @@
       "issued_last_30_days": 3,
       "issued_last_90_days": 5,
       "average_valuation": 536524.09,
-      "rank": 53
+      "rank": 54
     },
     {
       "builder": "KEYSTONE GROUP, INC",
@@ -1135,7 +1160,7 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 5,
       "average_valuation": 1476859.58,
-      "rank": 54
+      "rank": 55
     },
     {
       "builder": "SMITH DOUGLAS HOMES",
@@ -1156,28 +1181,6 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 5,
       "average_valuation": 585657.56,
-      "rank": 55
-    },
-    {
-      "builder": "WJH LLC",
-      "aliases": [
-        "WJH LLC",
-        "WJH, LLC"
-      ],
-      "permit_count": 33,
-      "valuation": 5795120.0,
-      "valued_permits": 33,
-      "jurisdictions": [
-        "Greensboro",
-        "Harnett County"
-      ],
-      "categories": {
-        "Single Family": 33
-      },
-      "last_issued_date": "2026-09-14",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 5,
-      "average_valuation": 175609.7,
       "rank": 56
     },
     {

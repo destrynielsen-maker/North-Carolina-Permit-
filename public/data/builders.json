@@ -42,7 +42,7 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 152,
+    "projects": 154,
     "valuation": 55377770.58,
     "jurisdictions": [
       "Burlington",
@@ -54,6 +54,24 @@
       "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
       "PULTE HOME COMPANY, LLC",
       "Pulte Home Company, LLC"
+    ]
+  },
+  {
+    "builder": "LENNAR CAROLINAS LLC",
+    "projects": 150,
+    "valuation": 58891523.74999999,
+    "jurisdictions": [
+      "Catawba County / Hickory",
+      "Durham City and County",
+      "Garner",
+      "Leland",
+      "Raleigh"
+    ],
+    "aliases": [
+      "LENNAR CAROLINAS LLC",
+      "LENNAR CAROLINAS, LLC",
+      "Lennar Carolinas, LLC",
+      "Lennar Carolinas, LLC."
     ]
   },
   {
@@ -69,22 +87,6 @@
       "True Homes LLC",
       "TRUE HOMES, LLC",
       "True Homes, LLC"
-    ]
-  },
-  {
-    "builder": "LENNAR CAROLINAS LLC",
-    "projects": 147,
-    "valuation": 58429917.74999999,
-    "jurisdictions": [
-      "Durham City and County",
-      "Garner",
-      "Leland",
-      "Raleigh"
-    ],
-    "aliases": [
-      "LENNAR CAROLINAS LLC",
-      "LENNAR CAROLINAS, LLC",
-      "Lennar Carolinas, LLC"
     ]
   },
   {
@@ -140,7 +142,7 @@
   },
   {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 58,
+    "projects": 60,
     "valuation": 23209575.0,
     "jurisdictions": [
       "Garner",
@@ -207,6 +209,20 @@
     ]
   },
   {
+    "builder": "WJH LLC",
+    "projects": 37,
+    "valuation": 6335116.0,
+    "jurisdictions": [
+      "Catawba County / Hickory",
+      "Greensboro",
+      "Harnett County"
+    ],
+    "aliases": [
+      "WJH LLC",
+      "WJH, LLC"
+    ]
+  },
+  {
     "builder": "ROYAL HOMES OF NC",
     "projects": 35,
     "valuation": 9402063.0,
@@ -215,19 +231,6 @@
     ],
     "aliases": [
       "ROYAL HOMES OF NC"
-    ]
-  },
-  {
-    "builder": "WJH LLC",
-    "projects": 33,
-    "valuation": 5795120.0,
-    "jurisdictions": [
-      "Greensboro",
-      "Harnett County"
-    ],
-    "aliases": [
-      "WJH LLC",
-      "WJH, LLC"
     ]
   },
   {
