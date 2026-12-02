@@ -1323,6 +1323,94 @@
       ]
     },
     {
+      "id": "holly_springs:PRSF202603170-BD1",
+      "jurisdiction": "Holly Springs",
+      "permit_number": "PRSF202603170-BD1",
+      "issued_date": "2026-10-26",
+      "category": "Single Family",
+      "address": "135 DEERCROFT DR, APEX, NC 27539",
+      "contractor": "",
+      "valuation": 165376.0,
+      "status": "Issued",
+      "source_url": "https://www.hollyspringsnc.gov/760/Monthly-Reporting",
+      "source_query_url": "https://cityview.hollyspringsnc.us/Portal/Permit/Status?permitId=47218",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "holly_springs:PRSF202603184-BD1",
+      "jurisdiction": "Holly Springs",
+      "permit_number": "PRSF202603184-BD1",
+      "issued_date": "2026-10-22",
+      "category": "Single Family",
+      "address": "216 MOUNT OLIVE TRL, APEX, NC 27539",
+      "contractor": "",
+      "valuation": 237388.0,
+      "status": "Issued",
+      "source_url": "https://www.hollyspringsnc.gov/760/Monthly-Reporting",
+      "source_query_url": "https://cityview.hollyspringsnc.us/Portal/Permit/Status?permitId=47232",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "holly_springs:PRSF202603183-BD1",
+      "jurisdiction": "Holly Springs",
+      "permit_number": "PRSF202603183-BD1",
+      "issued_date": "2026-10-22",
+      "category": "Single Family",
+      "address": "119 MOUNT OLIVE TRL, APEX, NC 27539",
+      "contractor": "",
+      "valuation": 237388.0,
+      "status": "Issued",
+      "source_url": "https://www.hollyspringsnc.gov/760/Monthly-Reporting",
+      "source_query_url": "https://cityview.hollyspringsnc.us/Portal/Permit/Status?permitId=47231",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "holly_springs:PRSF202603094-BD1",
+      "jurisdiction": "Holly Springs",
+      "permit_number": "PRSF202603094-BD1",
+      "issued_date": "2026-10-22",
+      "category": "Single Family",
+      "address": "705 ADDISON POND DR, HOLLY SPRINGS, NC 27540",
+      "contractor": "",
+      "valuation": 364700.0,
+      "status": "Issued",
+      "source_url": "https://www.hollyspringsnc.gov/760/Monthly-Reporting",
+      "source_query_url": "https://cityview.hollyspringsnc.us/Portal/Permit/Status?permitId=47142",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "johnston:235946",
       "jurisdiction": "Johnston County",
       "permit_number": "235946",

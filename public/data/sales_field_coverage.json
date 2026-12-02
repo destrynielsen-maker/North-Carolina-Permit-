@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-02T20:38:29.030144+00:00",
+  "as_of_utc": "2026-12-02T20:45:15.293671+00:00",
   "sources": [
     {
       "jurisdiction": "Asheville",
@@ -229,6 +229,29 @@
       "housing_units_available": 139,
       "source_record_url_available": 156,
       "permit_detail_url_available": 0,
+      "phone_or_email_available": 0,
+      "historical_snapshot_count": 0
+    },
+    {
+      "jurisdiction": "Holly Springs",
+      "screened_permits": 4,
+      "contractor_available": 0,
+      "contractor_phone_available": 0,
+      "contractor_email_available": 0,
+      "contractor_license_available": 0,
+      "project_name_available": 0,
+      "project_number_available": 0,
+      "project_contact_available": 0,
+      "subdivision_available": 4,
+      "parcel_number_available": 4,
+      "project_phase_available": 0,
+      "square_feet_available": 4,
+      "stories_available": 0,
+      "heated_square_feet_available": 0,
+      "unheated_square_feet_available": 0,
+      "housing_units_available": 4,
+      "source_record_url_available": 4,
+      "permit_detail_url_available": 4,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
     },
