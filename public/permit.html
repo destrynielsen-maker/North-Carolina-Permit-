@@ -161,7 +161,9 @@ function trusted(url,kind){
   if(u.protocol!=="https:"||u.username||u.password)return "";
   var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov","gis.harnett.org","gis.ashevillenc.gov"];
   if(kind==="gis"&&(gis.includes(u.hostname)||u.hostname==="gis.rowancountync.gov"&&
-    /^\/arcgis\/rest\/services\/Public\/Building_Permits\/MapServer\/6(?:\/query)?$/.test(u.pathname)))return u.href;
+    /^\/arcgis\/rest\/services\/Public\/Building_Permits\/MapServer\/6(?:\/query)?$/.test(u.pathname)||
+    u.hostname==="apps.alamance-nc.com"&&
+    /^\/arcgis\/rest\/services\/BuildingInspections\/InspectionPermits\/FeatureServer\/0(?:\/query)?$/.test(u.pathname)))return u.href;
   if(kind==="report"&&u.hostname==="www.johnstonnc.gov"&&(
     u.pathname==="/insp/permit_by_apno.cfm"&&/^\d{5,9}$/.test(u.searchParams.get("PermitNum")||"")||
     u.pathname==="/insp/permitbydateonly.cfm"&&/^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("PermitDate")||"")

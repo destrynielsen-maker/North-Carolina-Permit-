@@ -7,6 +7,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import re
+from time import monotonic
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import HTTPCookieProcessor, Request, build_opener
@@ -116,17 +117,16 @@ def permit_detail(html, number, row, issue_date, today):
     if addresses != {row['address'].upper()}:
         return None
     parcel_ids = {plain(link) for link in property_values if re.fullmatch(r'\d{10}', plain(link))}
-    building = re.search(r'<h4>[^\n]*Permit Number:\s*' + re.escape(number) + r'-BD1</h4>(.*?)(?=<h4>|$)', html, re.S)
-    if not building:
-        return None
-    typename = re.search(r'\bid="subpermitType(\d+)"', building[1])
+    building = next((body for heading, body in re.findall(r'<h4\b[^>]*>(.*?)</h4>(.*?)(?=<h4\b|\Z)', html, re.S)
+                     if plain(heading) == f'Permit Number: {number}-BD1'), '')
+    typename = re.search(r'\bid="subpermitType(\d+)"', building)
     if not typename:
         return None
     index = typename[1]
-    status = value(building[1], f'subpermitStatus{index}')
-    issued = issue_date(value(building[1], f'dateIssued{index}'))
-    if (value(building[1], f'subpermitType{index}') != 'Building' or not issued or issued.isoformat() != row['issued']
-            or status not in ('Issued', 'Closed', 'Finaled', 'Completed') or HOME not in building[1]):
+    status = value(building, f'subpermitStatus{index}')
+    issued = issue_date(value(building, f'dateIssued{index}'))
+    if (value(building, f'subpermitType{index}') != 'Building' or not issued or issued.isoformat() != row['issued']
+            or status not in ('Issued', 'Closed', 'Finaled', 'Completed') or HOME not in building):
         return None
     inspected = [day for cell in re.findall(r'<td class="inspectionsDateCompleted"[^>]*>(.*?)</td>', html, re.S)
                  if (day := issue_date(plain(cell))) and issued <= day <= today]
@@ -185,6 +185,8 @@ def collect_live(opener, source, today, issue_date):
         raise PortalUnavailable(report_url) from error
     rows, lookups, unavailable = [], 0, 0
     failures_in_a_row = 0
+    deadline = monotonic() + 100
+    deadline_reached = False
     by_date = sorted(candidates.items(), key=lambda entry: (entry[1]['issued'], entry[0]), reverse=True)
     for number, row in by_date:
         previous = prior.get(f"holly_springs:{number}-BD1", {})
@@ -200,6 +202,9 @@ def collect_live(opener, source, today, issue_date):
                       'applied': previous['application_date'], 'inspection': previous['last_inspection_date'],
                       'report_parcel': previous['parcel_number']}
         elif lookups < 20 and failures_in_a_row < 3:
+            if monotonic() >= deadline:
+                deadline_reached = True
+                continue
             lookups += 1
             try:
                 url = url or detail_url(opener, number)
@@ -217,7 +222,7 @@ def collect_live(opener, source, today, issue_date):
             continue
         rows.append(dict(row, **detail, detail_checked_on=verified.isoformat(),
                          record_evidence=url, report_url=report_url))
-    if unavailable and not rows:
+    if (unavailable or deadline_reached) and not rows:
         raise PortalUnavailable(report_url)
     return rows, scanned, {
         'newest_raw_issue_date': latest,

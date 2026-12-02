@@ -274,6 +274,17 @@ SOURCES = [
         'check_interval_hours': 22, 'collector': 'holly_springs_reports',
         'validation': 'Town-issued new homes matched to the workbook and individual building permits',
     },
+    {
+        'id': 'alamance', 'name': 'Alamance County', 'enabled': True,
+        'url': 'https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0',
+        'date': 'Date_Issued', 'number': 'FullPermitNumber', 'status': 'Status_1',
+        'type_fields': ['Type'], 'work_fields': [], 'description_fields': ['Description'],
+        'address_fields': ['FullAddress'], 'contractor': None, 'valuation': 'Construction_Cost',
+        'square_feet_field': 'Total_SQ_Feet', 'units': None, 'days': 120, 'freshness_days': 14,
+        'check_interval_hours': 22,
+        'filter': "Type = 'RESIDENTIAL PERMIT' AND Trade = 'RB' AND Status_1 IN ('ACTIVE','CLOSED')",
+        'validation': 'County-issued residential permits with explicit new-home scope and issue dates',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -355,6 +366,13 @@ def category(a, source):
         return 'Residential' if typ == 'New residential building' else None
     if source['id'] == 'holly_springs':
         return 'Single Family' if typ in ('New single-family dwelling', 'New townhome') else None
+    if source['id'] == 'alamance':
+        home = re.match(r'^(?:(?:[1-3]|ONE|TWO|THREE)\s+(?:STORY|STRY)\s+)?'
+                        r'NEW\s+(?:SFR|SINGLE[- ]FAMILY|TH|TOWNHOME|TOWNHOUSE)\b', desc, re.I)
+        if (typ == 'RESIDENTIAL PERMIT' and a.get('Trade') == 'RB' and a.get('Status_1') in ('ACTIVE', 'CLOSED')
+                and home and not BLOCKED.search(desc) and re.match(r'^\d+\s+\S', parts(a, ['FullAddress']))):
+            return 'Single Family'
+        return None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -549,7 +567,13 @@ def public_permit_detail_url(source, permit_number):
 
 
 def public_record_query_url(source, a):
-    """Link a unique GIS feature by layer OBJECTID; keep source_url separately."""
+    """Link a unique GIS feature by its permit identifier when available."""
+    if source['id'] == 'alamance':
+        number = source_contact(a, source['number'])
+        if re.fullmatch(r'\d+RB\d+', number):
+            return source['url'] + '/query?' + urllib.parse.urlencode({
+                'f': 'pjson', 'where': f"FullPermitNumber = '{number}'", 'returnGeometry': 'false',
+                'outFields': 'FullPermitNumber,Date_Issued,Type,Status_1,Description,FullAddress,Subdivision,Total_SQ_Feet,Construction_Cost'})
     permit_guid = source_contact(a, 'PMPERMITID') if source['id'] in ('new_hanover', 'wake') else ''
     if re.fullmatch(r'[0-9a-f-]{36}', permit_guid, re.I):
         return source['url'] + '/query?' + urllib.parse.urlencode({
@@ -777,6 +801,10 @@ def normalize(a, source, today=None):
         record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'],
                       subdivision=source_contact(a, 'subdivision'),
                       valuation_basis='Town monthly permit report valuation' if amount else '')
+    if source['id'] == 'alamance':
+        record.update(subdivision=source_contact(a, 'Subdivision'), parcel_number=source_contact(a, 'GPIN'),
+                      valuation_basis='County-reported construction cost' if amount else '',
+                      square_feet_basis='County-reported total square footage' if record['square_feet'] else '')
     if source['id'] == 'onslow':
         record.update(
             contractor_phone=source_contact(a, 'phone') if contractor else '',
