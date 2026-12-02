@@ -1059,6 +1059,138 @@
       ]
     },
     {
+      "id": "greenville:BLD-RES-2026-0497",
+      "jurisdiction": "Greenville",
+      "permit_number": "BLD-RES-2026-0497",
+      "issued_date": "2026-12-02",
+      "category": "Single Family",
+      "address": "325 GERBERA CT GREENVILLE NC 27858",
+      "contractor": "Bill Clark Homes",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search",
+      "source_query_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/c7d8f43f-4baa-4c53-9c58-899d4b110081",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "official_record_spot_checked",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "greenville:BLD-COM-2025-0004",
+      "jurisdiction": "Greenville",
+      "permit_number": "BLD-COM-2025-0004",
+      "issued_date": "2026-11-03",
+      "category": "Commercial",
+      "address": "1105 GREENVILLE BLVD SW GREENVILLE NC 27834",
+      "contractor": "WIMCO",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search",
+      "source_query_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/e050b300-a012-4905-bc27-b158637d2203",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "official_record_spot_checked",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0495",
+      "jurisdiction": "Greenville",
+      "permit_number": "BLD-RES-2026-0495",
+      "issued_date": "2026-11-25",
+      "category": "Single Family",
+      "address": "3601 ALMANAC WAY GREENVILLE NC 27834",
+      "contractor": "NVR Inc. dba Ryan Homes",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search",
+      "source_query_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/c8204224-6f19-4bbe-b8a3-e6a65ac83629",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "official_record_spot_checked",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0494",
+      "jurisdiction": "Greenville",
+      "permit_number": "BLD-RES-2026-0494",
+      "issued_date": "2026-11-25",
+      "category": "Single Family",
+      "address": "3605 ALMANAC WAY GREENVILLE NC 27834",
+      "contractor": "NVR Inc. dba Ryan Homes",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search",
+      "source_query_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/bbcf23e2-9af4-4c8b-be49-ea47202a2219",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0493",
+      "jurisdiction": "Greenville",
+      "permit_number": "BLD-RES-2026-0493",
+      "issued_date": "2026-11-25",
+      "category": "Single Family",
+      "address": "3567 GATHERING FIELDS DR GREENVILLE NC 27834",
+      "contractor": "NVR Inc. dba Ryan Homes",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search",
+      "source_query_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/46979d03-0f09-4ee1-b193-2a30d1d24caf",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "greenville:BLD-RES-2026-0492",
+      "jurisdiction": "Greenville",
+      "permit_number": "BLD-RES-2026-0492",
+      "issued_date": "2026-11-25",
+      "category": "Single Family",
+      "address": "1724 BRICE CT GREENVILLE NC 27834",
+      "contractor": "D.R. Horton Inc.",
+      "valuation": null,
+      "status": "Issued",
+      "source_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/search",
+      "source_query_url": "https://cityofgreenvillenc-energovweb.tylerhost.net/apps/selfservice#/permit/e6e1907a-17e7-4497-9c96-affd1a5e3e59",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "guilford_county:26-10-BLDR-01286",
       "jurisdiction": "Guilford County",
       "permit_number": "26-10-BLDR-01286",

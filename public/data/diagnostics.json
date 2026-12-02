@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-02T21:35:48.295888+00:00",
+      "checked_utc": "2026-12-02T22:03:22.857329+00:00",
       "scanned": 2937,
       "qualified": 723,
       "newest_raw_issue_date": "2026-12-01",
@@ -60,7 +60,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-02T21:35:48.295888+00:00",
+      "checked_utc": "2026-12-02T22:03:22.857329+00:00",
       "scanned": 21406,
       "qualified": 793,
       "newest_raw_issue_date": "2026-11-30",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-02T21:35:48.295888+00:00",
+      "checked_utc": "2026-12-02T22:03:22.857329+00:00",
       "scanned": 3583,
       "qualified": 881,
       "newest_raw_issue_date": "2026-12-01",
@@ -209,7 +209,7 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-02T21:35:48.295888+00:00",
+      "checked_utc": "2026-12-02T22:03:22.857329+00:00",
       "scanned": 106,
       "qualified": 91,
       "newest_raw_issue_date": "2026-11-13",
@@ -306,14 +306,14 @@
     },
     {
       "source": "Union County",
-      "checked_utc": "2026-12-01T23:53:42.697225+00:00",
-      "scanned": 605,
-      "qualified": 20,
+      "checked_utc": "2026-12-02T22:03:22.857329+00:00",
+      "scanned": 625,
+      "qualified": 35,
       "newest_raw_issue_date": "2026-11-30",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "20 permit details released out of 35 residential date-index matches.",
+      "report_note": "35 permit details released out of 35 residential date-index matches.",
       "residential_index_matches": 35,
-      "detail_attempts": 20,
+      "detail_attempts": 15,
       "detail_errors": 0,
       "detail_held": 0,
       "conflicting_permit_numbers": 0,
@@ -465,6 +465,16 @@
       "newest_raw_issue_date": "2026-11-30",
       "report_mode": "County issue-date search with individual permit details",
       "report_note": "12 numbered detail checks, 0 conflicts held, 0 detail lookups unavailable. 1 contractor lookups unavailable."
+    },
+    {
+      "source": "Greenville",
+      "checked_utc": "2026-12-02T22:03:22.857329+00:00",
+      "scanned": 27,
+      "qualified": 25,
+      "screened_input_rows": 25,
+      "newest_raw_issue_date": "2026-12-02",
+      "report_mode": "Public issue-date search with individual permit details",
+      "report_note": "Individual permit details: 26 checked, 1 held, 0 unavailable."
     }
   ]
 }
