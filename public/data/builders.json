@@ -73,8 +73,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 140,
-    "valuation": 57780056.74999999,
+    "projects": 147,
+    "valuation": 58429917.74999999,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -1500,6 +1500,17 @@
     ]
   },
   {
+    "builder": "Pulte Homes",
+    "projects": 4,
+    "valuation": 723500.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Pulte Homes"
+    ]
+  },
+  {
     "builder": "ROCK CREEK BUILDERS INC",
     "projects": 4,
     "valuation": 3572781.86,
@@ -1797,17 +1808,6 @@
     ]
   },
   {
-    "builder": "Pulte Homes",
-    "projects": 3,
-    "valuation": 506500.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Pulte Homes"
-    ]
-  },
-  {
     "builder": "Ravenscape Construction, LLC",
     "projects": 3,
     "valuation": 1775975.6,
@@ -2049,6 +2049,17 @@
     ],
     "aliases": [
       "COOK ENTERPRISES LLC"
+    ]
+  },
+  {
+    "builder": "D.R. Horton",
+    "projects": 2,
+    "valuation": 380952.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "D.R. Horton"
     ]
   },
   {
@@ -2401,6 +2412,17 @@
     ],
     "aliases": [
       "NORTH STATE CUSTOM BUILDERS AKA NORTH STATE PARTNERS CONSTRUCTION LLC (LIC# 70046)"
+    ]
+  },
+  {
+    "builder": "NVR dba Ryan Homes",
+    "projects": 2,
+    "valuation": 300000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "NVR dba Ryan Homes"
     ]
   },
   {
@@ -3417,6 +3439,17 @@
     ]
   },
   {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 1,
+    "valuation": 175000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
+    ]
+  },
+  {
     "builder": "Christopher M. Helms",
     "projects": 1,
     "valuation": 0,
@@ -3513,6 +3546,17 @@
     ],
     "aliases": [
       "Clayton Homes of Youngsville #665"
+    ]
+  },
+  {
+    "builder": "Clayton Properties Group, Inc DBA Mungo Homes",
+    "projects": 1,
+    "valuation": 324975.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Clayton Properties Group, Inc DBA Mungo Homes"
     ]
   },
   {
@@ -3645,17 +3689,6 @@
     ],
     "aliases": [
       "D. B. Little Custom Homes, Inc."
-    ]
-  },
-  {
-    "builder": "D.R. Horton",
-    "projects": 1,
-    "valuation": 206514.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "D.R. Horton"
     ]
   },
   {
