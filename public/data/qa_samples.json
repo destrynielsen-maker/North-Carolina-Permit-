@@ -3,6 +3,138 @@
   "independently_verified": false,
   "records": [
     {
+      "id": "alamance:42542RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42542RB12026",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "8045 N NC 62 HWY, BURLINGTON, NC 27217",
+      "contractor": "",
+      "valuation": 325000.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742542RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "alamance:42498RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42498RB12026",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "2904 FOREST CREEK LN, MEBANE, NC 27302",
+      "contractor": "",
+      "valuation": 470000.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742498RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "alamance:42506RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42506RB12026",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "2992 ARTHUR HALL WAY, GRAHAM, NC 27253",
+      "contractor": "",
+      "valuation": 220000.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742506RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "alamance:42497RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42497RB12026",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "374 LEONARDO LN, HAW RIVER, NC 27258",
+      "contractor": "",
+      "valuation": 123700.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742497RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "alamance:42495RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42495RB12026",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "376 LEONARDO LN, HAW RIVER, NC 27258",
+      "contractor": "",
+      "valuation": 123700.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742495RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "alamance:42494RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42494RB12026",
+      "issued_date": "2026-11-20",
+      "category": "Single Family",
+      "address": "378 LEONARDO LN, HAW RIVER, NC 27258",
+      "contractor": "",
+      "valuation": 123700.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742494RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "asheville:26-01268",
       "jurisdiction": "Asheville",
       "permit_number": "26-01268",
