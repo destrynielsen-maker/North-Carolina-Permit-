@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-02T00:52:26.375515+00:00",
+  "as_of_utc": "2026-12-02T06:41:01.920430+00:00",
   "sources": [
     {
       "jurisdiction": "Asheville",
@@ -142,8 +142,8 @@
     },
     {
       "jurisdiction": "Greensboro",
-      "screened_permits": 909,
-      "contractor_available": 909,
+      "screened_permits": 915,
+      "contractor_available": 915,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
       "contractor_license_available": 0,
@@ -153,13 +153,13 @@
       "subdivision_available": 0,
       "parcel_number_available": 0,
       "project_phase_available": 0,
-      "square_feet_available": 878,
+      "square_feet_available": 884,
       "stories_available": 4,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
-      "housing_units_available": 840,
-      "source_record_url_available": 909,
-      "permit_detail_url_available": 909,
+      "housing_units_available": 846,
+      "source_record_url_available": 915,
+      "permit_detail_url_available": 915,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
     },

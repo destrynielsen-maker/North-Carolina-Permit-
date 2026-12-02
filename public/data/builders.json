@@ -162,8 +162,8 @@
   },
   {
     "builder": "EASTWOOD CONSTRUCTION CO, INC",
-    "projects": 47,
-    "valuation": 10493346.0,
+    "projects": 48,
+    "valuation": 10726746.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -298,6 +298,17 @@
     ]
   },
   {
+    "builder": "ALARIS HOMES",
+    "projects": 23,
+    "valuation": 5493016.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "ALARIS HOMES"
+    ]
+  },
+  {
     "builder": "Center Park Builder Services NC, LLC",
     "projects": 21,
     "valuation": 6873305.999999997,
@@ -350,17 +361,6 @@
     ],
     "aliases": [
       "New Home Inc LLC"
-    ]
-  },
-  {
-    "builder": "ALARIS HOMES",
-    "projects": 18,
-    "valuation": 4240849.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "ALARIS HOMES"
     ]
   },
   {
