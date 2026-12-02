@@ -99,8 +99,8 @@
   },
   {
     "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 131,
-    "valuation": 35575146.54000001,
+    "projects": 130,
+    "valuation": 35102410.54000001,
     "jurisdictions": [
       "Durham City and County",
       "Greensboro",
@@ -216,17 +216,6 @@
     ]
   },
   {
-    "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
-    "projects": 33,
-    "valuation": 17168448.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES"
-    ]
-  },
-  {
     "builder": "WJH LLC",
     "projects": 33,
     "valuation": 5795120.0,
@@ -237,6 +226,17 @@
     "aliases": [
       "WJH LLC",
       "WJH, LLC"
+    ]
+  },
+  {
+    "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
+    "projects": 32,
+    "valuation": 16748160.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES"
     ]
   },
   {
@@ -317,17 +317,6 @@
     ],
     "aliases": [
       "Center Park Builder Services NC, LLC"
-    ]
-  },
-  {
-    "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
-    "projects": 21,
-    "valuation": 11381865.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "FRANK L. BLUM CONSTRUCTION COMPANY"
     ]
   },
   {
@@ -571,17 +560,6 @@
     ]
   },
   {
-    "builder": "Ryan Homes and/or NV Homes NVR, Inc.",
-    "projects": 14,
-    "valuation": 6225355.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Ryan Homes and/or NV Homes NVR, Inc."
-    ]
-  },
-  {
     "builder": "TM BTR OF CAROLINAS, LLC",
     "projects": 14,
     "valuation": 4798368.960000001,
@@ -616,6 +594,17 @@
     ]
   },
   {
+    "builder": "Ryan Homes and/or NV Homes NVR, Inc.",
+    "projects": 13,
+    "valuation": 5751856.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Ryan Homes and/or NV Homes NVR, Inc."
+    ]
+  },
+  {
     "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
     "projects": 13,
     "valuation": 7092494.799999999,
@@ -635,6 +624,17 @@
     ],
     "aliases": [
       "Concept 8, LLC"
+    ]
+  },
+  {
+    "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
+    "projects": 12,
+    "valuation": 5807012.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "FRANK L. BLUM CONSTRUCTION COMPANY"
     ]
   },
   {
@@ -1012,17 +1012,6 @@
     ]
   },
   {
-    "builder": "PROPERTIES GROUP, INC., T/A MUNGO HOMES",
-    "projects": 7,
-    "valuation": 3124880.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "PROPERTIES GROUP, INC., T/A MUNGO HOMES"
-    ]
-  },
-  {
     "builder": "ROLINA HOMES NC LLC (LIC# 86936)",
     "projects": 7,
     "valuation": 1590822.96,
@@ -1254,14 +1243,14 @@
     ]
   },
   {
-    "builder": "McKee Homes LLC",
+    "builder": "PROPERTIES GROUP, INC., T/A MUNGO HOMES",
     "projects": 5,
-    "valuation": 3794736.0,
+    "valuation": 2282720.0,
     "jurisdictions": [
       "Durham City and County"
     ],
     "aliases": [
-      "McKee Homes LLC"
+      "PROPERTIES GROUP, INC., T/A MUNGO HOMES"
     ]
   },
   {
@@ -1474,6 +1463,17 @@
     ]
   },
   {
+    "builder": "McKee Homes LLC",
+    "projects": 4,
+    "valuation": 3060816.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "McKee Homes LLC"
+    ]
+  },
+  {
     "builder": "MCKINNEY AND SONS CONST LLC",
     "projects": 4,
     "valuation": 818100.0,
@@ -1682,17 +1682,6 @@
     ],
     "aliases": [
       "HOME LIFE INC (GC) (LIC # 38767)"
-    ]
-  },
-  {
-    "builder": "HOVE DEVELOPMENT, INC.",
-    "projects": 3,
-    "valuation": 855000.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "HOVE DEVELOPMENT, INC."
     ]
   },
   {
@@ -2190,6 +2179,17 @@
     ],
     "aliases": [
       "Hicaps"
+    ]
+  },
+  {
+    "builder": "HOVE DEVELOPMENT, INC.",
+    "projects": 2,
+    "valuation": 570000.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "HOVE DEVELOPMENT, INC."
     ]
   },
   {
@@ -4031,17 +4031,6 @@
     ]
   },
   {
-    "builder": "Hearthstone Luxury Homes, LLC",
-    "projects": 1,
-    "valuation": 1067210.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Hearthstone Luxury Homes, LLC"
-    ]
-  },
-  {
     "builder": "Henry Astul Segovia Crespo",
     "projects": 1,
     "valuation": 0,
@@ -4900,17 +4889,6 @@
     ]
   },
   {
-    "builder": "Prewitt-Douglas Custom Homes, Inc. AKA: Prewitt Custom Homes, Inc.",
-    "projects": 1,
-    "valuation": 246069.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Prewitt-Douglas Custom Homes, Inc. AKA: Prewitt Custom Homes, Inc."
-    ]
-  },
-  {
     "builder": "QUAIL HILL CONSTRUCTION INC",
     "projects": 1,
     "valuation": 547600.0,
@@ -5194,17 +5172,6 @@
     ],
     "aliases": [
       "Sambrick"
-    ]
-  },
-  {
-    "builder": "Sanchez & Son Construction, LLC",
-    "projects": 1,
-    "valuation": 692900.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Sanchez & Son Construction, LLC"
     ]
   },
   {
