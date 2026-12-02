@@ -2,8 +2,65 @@
   "note": "Aggregated counts from latest successful scans; no individual rejected records",
   "sources": [
     {
+      "source": "Raleigh",
+      "checked_utc": "2026-12-02T17:42:25.928487+00:00",
+      "scanned": 2937,
+      "qualified": 723,
+      "newest_raw_issue_date": "2026-12-01",
+      "upstream_data_edit_date": "2026-12-02",
+      "work_types": {
+        "Existing Alteration/Repairs": 1220,
+        "New Townhouse": 405,
+        "Existing New Residential Dwelling": 341,
+        "Existing Deck/Porch": 322,
+        "New Addition": 193,
+        "New Accessory Structure": 97,
+        "Existing Pool/Spa": 91,
+        "Existing New Building": 72,
+        "Existing Retaining Wall": 55,
+        "Existing Change of Use": 42,
+        "Existing Interior Completion": 40,
+        "Existing Foundation Only": 33,
+        "New Temporary Trailer": 11,
+        "Existing Awning/Canopy": 5,
+        "Existing Cell Tower": 3
+      },
+      "permit_types": {
+        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1321,
+        "Building Non-Residential Building ADDITION/ALTERATION NONRESIDENTIAL BLDG": 404,
+        "Building Residential Building RESIDENTIAL TOWNHOUSE": 378,
+        "Building Residential Building DETACHED SINGLE FAMILY DWELLING": 283,
+        "Building Non-Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 177,
+        "Building Non-Residential Building MISCELLANEOUS SUCH AS FENCES": 115,
+        "Building Residential Building SHEDS, BOATHOUSES, ACCESSORY BUILDINGS": 51,
+        "Building Residential Building": 47,
+        "Building Non-Residential Building SHEDS, BOATHOUSES, ACCESSORY BUILDINGS": 41,
+        "Building Residential Building TWO FAMILY BUILDING (DUPLEX)": 38,
+        "Building Non-Residential Building FIVE OR MORE FAMILY BUILDING": 23,
+        "Building Non-Residential Building AMUSEMENT & RECREATIONAL BUILDING": 10,
+        "Building Residential Building OUTDOOR SWIMMING POOL, STADIUM OR DOCK": 9,
+        "Building Non-Residential Building": 8,
+        "Building Non-Residential Building DETACHED SINGLE FAMILY DWELLING": 7
+      },
+      "statuses": {
+        "Issued": 2247,
+        "Complete": 672,
+        "Withdrawn": 11,
+        "Void": 3,
+        "Active": 2,
+        "Stop Work Order": 1,
+        "On Hold": 1
+      },
+      "rejection_reasons": {
+        "excluded_work_or_trade": 2160,
+        "no_explicit_new_construction": 26,
+        "blocked_status": 16,
+        "missing_building_category": 12
+      }
+    },
+    {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-02T17:37:27.294785+00:00",
+      "checked_utc": "2026-12-02T17:42:25.928487+00:00",
       "scanned": 21406,
       "qualified": 793,
       "newest_raw_issue_date": "2026-11-30",
@@ -69,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-02T17:37:27.294785+00:00",
+      "checked_utc": "2026-12-02T17:42:25.928487+00:00",
       "scanned": 3583,
       "qualified": 881,
       "newest_raw_issue_date": "2026-12-01",
@@ -152,7 +209,7 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-02T17:37:27.294785+00:00",
+      "checked_utc": "2026-12-02T17:42:25.928487+00:00",
       "scanned": 106,
       "qualified": 91,
       "newest_raw_issue_date": "2026-11-13",
@@ -322,6 +379,19 @@
       "newest_raw_issue_date": "2026-12-01",
       "detail_checks_requested": 8,
       "detail_errors": 0
+    },
+    {
+      "source": "Onslow County",
+      "checked_utc": "2026-12-02T17:42:25.928487+00:00",
+      "scanned": 15,
+      "qualified": 13,
+      "screened_input_rows": 13,
+      "newest_raw_issue_date": "2026-11-24",
+      "report_mode": "Downloaded county weekly reports",
+      "report_note": "13 new dwelling permits matched from 15 building permits for 2026-11-23 through 2026-11-29. Saved county reports used because the live download failed (HTTP Error 403: Forbidden).",
+      "report_period_start": "2026-11-23",
+      "report_period_end": "2026-11-29",
+      "report_downloaded_at_utc": "2026-12-02T17:32:27.189749+00:00"
     }
   ]
 }

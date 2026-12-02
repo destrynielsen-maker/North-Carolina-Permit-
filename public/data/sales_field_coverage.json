@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-02T17:38:27.340719+00:00",
+  "as_of_utc": "2026-12-02T17:42:41.161456+00:00",
   "sources": [
     {
       "jurisdiction": "Asheville",
@@ -322,6 +322,29 @@
       "source_record_url_available": 844,
       "permit_detail_url_available": 0,
       "phone_or_email_available": 0,
+      "historical_snapshot_count": 0
+    },
+    {
+      "jurisdiction": "Onslow County",
+      "screened_permits": 13,
+      "contractor_available": 13,
+      "contractor_phone_available": 13,
+      "contractor_email_available": 11,
+      "contractor_license_available": 13,
+      "project_name_available": 0,
+      "project_number_available": 0,
+      "project_contact_available": 0,
+      "subdivision_available": 0,
+      "parcel_number_available": 13,
+      "project_phase_available": 0,
+      "square_feet_available": 13,
+      "stories_available": 0,
+      "heated_square_feet_available": 0,
+      "unheated_square_feet_available": 0,
+      "housing_units_available": 0,
+      "source_record_url_available": 13,
+      "permit_detail_url_available": 0,
+      "phone_or_email_available": 13,
       "historical_snapshot_count": 0
     },
     {
