@@ -40,8 +40,8 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 150,
-    "valuation": 54789814.589999996,
+    "projects": 152,
+    "valuation": 55377770.58,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
@@ -526,6 +526,17 @@
     ]
   },
   {
+    "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
+    "projects": 15,
+    "valuation": 8047861.3,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
+    ]
+  },
+  {
     "builder": "SMITH DOUGLAS HOMES",
     "projects": 15,
     "valuation": 8784863.34,
@@ -557,17 +568,6 @@
     ],
     "aliases": [
       "M I HOMES OF RALEIGH"
-    ]
-  },
-  {
-    "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
-    "projects": 14,
-    "valuation": 7549019.63,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
     ]
   },
   {
@@ -1509,6 +1509,17 @@
     ]
   },
   {
+    "builder": "ROCK CREEK BUILDERS INC",
+    "projects": 4,
+    "valuation": 3572781.86,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "ROCK CREEK BUILDERS INC"
+    ]
+  },
+  {
     "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
     "projects": 4,
     "valuation": 1061541.25,
@@ -1836,17 +1847,6 @@
     ],
     "aliases": [
       "RiverWILD Homes, LLC AKA: RMS Investments,LLC"
-    ]
-  },
-  {
-    "builder": "ROCK CREEK BUILDERS INC",
-    "projects": 3,
-    "valuation": 2634406.07,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROCK CREEK BUILDERS INC"
     ]
   },
   {
@@ -2212,6 +2212,17 @@
     ],
     "aliases": [
       "JACOBS REDEVELOPMENT LLC (B) (LIC# 88121)"
+    ]
+  },
+  {
+    "builder": "JW2 BUILDING COMPANY",
+    "projects": 2,
+    "valuation": 1153877.0699999998,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "JW2 BUILDING COMPANY"
     ]
   },
   {
@@ -3016,6 +3027,17 @@
     ],
     "aliases": [
       "Benco Construction, LLC"
+    ]
+  },
+  {
+    "builder": "BENNETT CONSTRUCTION GROUP LLC (LIC# 75997)",
+    "projects": 1,
+    "valuation": 551891.16,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "BENNETT CONSTRUCTION GROUP LLC (LIC# 75997)"
     ]
   },
   {
@@ -4358,17 +4380,6 @@
     ],
     "aliases": [
       "Joshua Mason"
-    ]
-  },
-  {
-    "builder": "JW2 BUILDING COMPANY",
-    "projects": 1,
-    "valuation": 787557.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "JW2 BUILDING COMPANY"
     ]
   },
   {
