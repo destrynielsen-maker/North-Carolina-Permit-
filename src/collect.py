@@ -243,6 +243,17 @@ SOURCES = [
         'check_interval_hours': 22, 'collector': 'henderson_reports',
         'validation': 'County-issued single-family homes matched to numbered permits with explicit issue dates',
     },
+    {
+        'id': 'onslow', 'name': 'Onslow County', 'enabled': True,
+        'url': 'https://www.onslowcountync.gov/1222/Statistical-Information',
+        'date': 'issued', 'number': 'permit', 'status': 'status', 'type_fields': ['work'],
+        'work_fields': ['work'], 'description_fields': ['description'], 'address_fields': ['address'],
+        'contractor': 'contractor', 'contractor_role': 'General contractor (county contractor report)',
+        'valuation': 'amount', 'square_feet_field': 'area', 'units': None,
+        'applied': 'applied', 'inspection': 'inspection', 'completion': 'completion',
+        'days': 14, 'freshness_days': 14, 'check_interval_hours': 22, 'collector': 'onslow_reports',
+        'validation': 'County district new single-family and townhome permits matched across weekly issuance and contractor reports',
+    },
 ]
 
 BLOCKED = re.compile(
@@ -318,6 +329,8 @@ def category(a, source):
         return 'Single Family' if work == 'New single-family dwelling' else None
     if source['id'] == 'asheville':
         return 'Single Family' if typ in ('Res: New SFD', 'Res: Townhome') else None
+    if source['id'] == 'onslow':
+        return 'Single Family' if work in ('Residential Single Family Dwelling', 'Residential Townhome') else None
     if source['id'] == 'wake':
         # The application description template repeats unchecked scope fields.
         desc = re.sub(r'\b(?:ADU:\s*No|No Deck)\b', '', desc, flags=re.I)
@@ -734,6 +747,13 @@ def normalize(a, source, today=None):
         record.update(permit_detail_url=a['record_evidence'], detail_checked_on=a['detail_checked_on'])
     if source['id'] == 'asheville' and amount:
         record['valuation_basis'] = 'City permit report estimated value'
+    if source['id'] == 'onslow':
+        record.update(
+            contractor_phone=source_contact(a, 'phone') if contractor else '',
+            contractor_email=source_contact(a, 'email') if contractor else '',
+            contractor_license=source_contact(a, 'license') if contractor else '',
+            valuation_basis='County-issued permit report valuation' if amount else '',
+        )
     if source['id'] == 'wake':
         link = source_contact(a, 'LINK')
         guid = source_contact(a, 'PMPERMITID')
@@ -833,7 +853,7 @@ def collect(source, today=None, diagnostics=None):
             diagnostics.update(scanned=scanned, qualified=len(rows), **report_details)
         return rows, scanned
     if source.get('collector') in ('durham_reports', 'johnston_reports', 'burlington_reports', 'catawba_reports',
-                                   'asheville_reports'):
+                                   'asheville_reports', 'onslow_reports'):
         if source['collector'] == 'durham_reports':
             from durham_reports import collect_durham
             scanned_rows, scanned, report_details = collect_durham(source, get, issue_date, today)
@@ -843,6 +863,9 @@ def collect(source, today=None, diagnostics=None):
         elif source['collector'] == 'burlington_reports':
             from burlington_reports import collect_burlington
             scanned_rows, scanned, report_details = collect_burlington(today, issue_date)
+        elif source['collector'] == 'onslow_reports':
+            from onslow_reports import collect_onslow
+            scanned_rows, scanned, report_details = collect_onslow(today, issue_date)
         elif source['collector'] == 'asheville_reports':
             from asheville_reports import collect_asheville
 

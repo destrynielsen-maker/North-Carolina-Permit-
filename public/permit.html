@@ -170,6 +170,8 @@ function trusted(url,kind){
   if(kind==="report"&&u.hostname==="ucinspect.unioncountync.gov"&&u.pathname==="/evolvepublic/")return u.href;
   if(kind==="report"&&u.hostname==="ci-burlington-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
   if(kind==="report"&&u.hostname==="co-catawba-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
+  if(kind==="report"&&u.hostname==="www.onslowcountync.gov"&&
+    /^\/DocumentCenter\/View\/\d+\/Weekly-(?:Permit-Issuance-Report|Contractor-Listing-for-Permits)$/.test(u.pathname))return u.href;
   if(kind==="report"&&u.hostname==="services.ashevillenc.gov"&&u.pathname.toLowerCase()==="/citizenaccess/report/reportparameter.aspx"&&
     u.searchParams.get("reportID")==="43"&&u.searchParams.get("reportType")==="LINK_REPORT_LIST")return u.href;
   if(["twn-garner-nc.smartgovcommunity.com","co-henderson-nc.smartgovcommunity.com"].includes(u.hostname)&&(
@@ -246,6 +248,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  var official=trusted(p.permit_detail_url,"permit");
  var specific=trusted(p.source_record_url,"gis");
  var database=trusted(p.source_url,"gis");
+ var onslowReport=p.jurisdiction==="Onslow County"?trusted(p.source_record_url,"report"):"";
  if(historic){
   // The county's commercial reuse rules require downloaded/local data rather
   // than using this app to query live Mecklenburg GIS endpoints.
@@ -259,7 +262,8 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   if(["Johnston County","Leland","Union County"].includes(p.jurisdiction))addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
   if(p.jurisdiction==="Burlington")addLink("Official city issued-permit reports",trusted(p.source_record_url,"report"),true);
   if(p.jurisdiction==="Catawba County / Hickory")addLink("Official county issued-permit reports",trusted(p.source_record_url,"report"),true);
-  addLink("Original issued-building report",trusted(p.source_report_url,"report"),false);
+  addLink("Official county issuance report",onslowReport,true);
+  addLink(onslowReport?"Official county contractor report":"Original issued-building report",trusted(p.source_report_url,"report"),false);
   addLink("Original data source",database,false);
   if(p.verification_status==="official_record_spot_checked"){
    var methods=document.createElement("a");
@@ -277,7 +281,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  if(p.contractor){
   addLink("Verify contractor license in NC","https://portal.nclbgc.org/Public/Search",false);
  }
- if(!historic&&!official&&!specific){var msg=document.createElement("p");msg.className="note";msg.textContent="An individual government permit URL is not yet available for this source. Use the original database link and permit number.";el("sourcelinks").appendChild(msg);}
+ if(!historic&&!official&&!specific&&!onslowReport){var msg=document.createElement("p");msg.className="note";msg.textContent="An individual government permit URL is not yet available for this source. Use the original database link and permit number.";el("sourcelinks").appendChild(msg);}
  var map=el("maplink");
  if(p.address){map.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.address);}
  else{map.removeAttribute("href");map.style.display="none";}

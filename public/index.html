@@ -34,7 +34,7 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <section class="panel">
 <h2>Construction opportunities</h2>
 <p><a href="planning.html">Planning and project activity</a></p>
-<p class="muted">Click a permit number for project details, verification status, and agency-listed builder contacts. Use the Official source column to open the government record.</p>
+<p class="muted">Click a permit number for project details, verification status, and agency-listed builder contacts. Use the Official source column to open government records and reports.</p>
 <div class="filters">
 <select id="freshness" title="Choose current or archived permit records"><option value="current">Current collections</option><option value="completed">Final inspection, completed or closed</option><option value="retained">Historical and retained permits</option><option value="historic">Mecklenburg / Charlotte archive</option><option value="all">All records</option></select>
 <input id="search" placeholder="Search builder, permit, address or project">
@@ -231,7 +231,9 @@ function render(){
   var sourceCell=document.createElement("td"),sourceLink=document.createElement("a");
   var isHistoric=p.collection_mode==="historic_snapshot";
   sourceLink.href=isHistoric?"https://maps.mecklenburgcountync.gov/openmapping/data.html":(p.source_record_url||p.source_url||"#");
-  sourceLink.textContent=isHistoric?"Official downloadable data":(p.jurisdiction==="Johnston County"?"Search county permit report":p.source_record_url?"Exact GIS record":"GIS source");
+  sourceLink.textContent=isHistoric?"Official downloadable data":
+   p.jurisdiction==="Onslow County"?"Official county issuance report":
+   p.jurisdiction==="Johnston County"?"Search county permit report":p.source_record_url?"Exact GIS record":"GIS source";
   sourceLink.title="View original government source data";sourceLink.target="_blank";sourceLink.rel="noopener noreferrer";
   sourceCell.appendChild(sourceLink);
   var cityPermit=permitUrl(p);
