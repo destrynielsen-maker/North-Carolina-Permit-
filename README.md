@@ -21,6 +21,8 @@ Public permit-intelligence dashboard for screened **newly issued** single-family
 | Holly Springs | Monthly issued-permit workbook and CityView | Individual town-issued single-family homes and townhomes, including sites with Apex mailing addresses |
 | Alamance County | County building-inspections GIS | County-issued detached homes and townhomes. The City of Burlington has its own collector |
 | Guilford County | Public Civic Access issue-date search | County-issued single-family homes and townhouses. Greensboro and High Point city permits have separate collectors |
+| Pitt County | Public Civic Access issue-date search | County-issued new detached homes. The City of Greenville is a separate issuer |
+| Pender County | Public PORT issue-date search | Explicit new single-family and commercial building permits with county-listed general contractors where the role identifies one business |
 
 **Records are screened candidates with partial market coverage.** The live dashboard lists every production source and its current health. The scoped Wake County collector publishes when its issue dates meet the freshness threshold. Cary plans and building applications and Fayetteville weekly building reports appear on the planning and subdivision page. Fayetteville entries use the published date range and leave individual issuance dates blank. Mecklenburg records are published as a dated historical archive. [Source status](https://destrynielsen-maker.github.io/North-Carolina-Permit-/#sources) · [Planning and subdivision records](public/planning.html)
 
