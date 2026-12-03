@@ -135,6 +135,28 @@
       ]
     },
     {
+      "id": "asheville:26-07884",
+      "jurisdiction": "Asheville",
+      "permit_number": "26-07884",
+      "issued_date": "2026-12-01",
+      "category": "Single Family",
+      "address": "14 GRAY ST, ASHEVILLE, NC 28801",
+      "contractor": "",
+      "valuation": 322000.0,
+      "status": "Issued",
+      "source_url": "https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2",
+      "source_query_url": "https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2/query?f=pjson&where=record_id+%3D+%2726-07884%27&outFields=record_id%2Crecord_type%2Crecord_status%2Cdate_opened%2Caddress%2Cdescription&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "asheville:26-01268",
       "jurisdiction": "Asheville",
       "permit_number": "26-01268",
@@ -234,28 +256,6 @@
       "status": "Issued",
       "source_url": "https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2",
       "source_query_url": "https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2/query?f=pjson&where=record_id+%3D+%2726-08165%27&outFields=record_id%2Crecord_type%2Crecord_status%2Cdate_opened%2Caddress%2Cdescription&returnGeometry=false",
-      "permit_detail_url": "",
-      "collection_state": "current_scan",
-      "verification_status": "manual_review_required",
-      "verification_checklist": [
-        "confirm permit number in issuing-agency record",
-        "confirm original issue date and current status",
-        "confirm ground-up classification and building use",
-        "confirm site address, contractor and valuation"
-      ]
-    },
-    {
-      "id": "asheville:26-08164",
-      "jurisdiction": "Asheville",
-      "permit_number": "26-08164",
-      "issued_date": "2026-11-24",
-      "category": "Single Family",
-      "address": "605 HILLSTREAM DR, ASHEVILLE, NC 28806",
-      "contractor": "",
-      "valuation": 303755.0,
-      "status": "Issued",
-      "source_url": "https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2",
-      "source_query_url": "https://gis.ashevillenc.gov/server/rest/services/Permits/AccelaPermitsView/MapServer/2/query?f=pjson&where=record_id+%3D+%2726-08164%27&outFields=record_id%2Crecord_type%2Crecord_status%2Cdate_opened%2Caddress%2Cdescription&returnGeometry=false",
       "permit_detail_url": "",
       "collection_state": "current_scan",
       "verification_status": "manual_review_required",

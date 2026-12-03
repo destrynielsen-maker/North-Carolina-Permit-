@@ -1056,17 +1056,6 @@
     ]
   },
   {
-    "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
-    "projects": 7,
-    "valuation": 4380498.22,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "TILYOU HOMES LLC (B) (LIC# 86593)"
-    ]
-  },
-  {
     "builder": "BRIDGEWATER BUILDERS, INC. (LIC# 106967)",
     "projects": 6,
     "valuation": 1975624.77,
@@ -1097,6 +1086,17 @@
     ],
     "aliases": [
       "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
+    ]
+  },
+  {
+    "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
+    "projects": 6,
+    "valuation": 3787910.0500000003,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "TILYOU HOMES LLC (B) (LIC# 86593)"
     ]
   },
   {
@@ -1419,17 +1419,6 @@
     ]
   },
   {
-    "builder": "Caruso Homes",
-    "projects": 4,
-    "valuation": 2173080.9699999997,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Caruso Homes"
-    ]
-  },
-  {
     "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
     "projects": 4,
     "valuation": 0,
@@ -1676,6 +1665,17 @@
     ]
   },
   {
+    "builder": "Caruso Homes",
+    "projects": 3,
+    "valuation": 1528334.97,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Caruso Homes"
+    ]
+  },
+  {
     "builder": "CHRISTIAN BROTHERS, INC",
     "projects": 3,
     "valuation": 5300877.0,
@@ -1827,17 +1827,6 @@
     ],
     "aliases": [
       "Milton Built Homes, LLC"
-    ]
-  },
-  {
-    "builder": "NINTH CONSTRUCTION INC",
-    "projects": 3,
-    "valuation": 390000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "NINTH CONSTRUCTION INC"
     ]
   },
   {
@@ -2470,6 +2459,17 @@
     ]
   },
   {
+    "builder": "NINTH CONSTRUCTION INC",
+    "projects": 2,
+    "valuation": 260000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "NINTH CONSTRUCTION INC"
+    ]
+  },
+  {
     "builder": "NORTH STATE CUSTOM BUILDERS AKA NORTH STATE PARTNERS CONSTRUCTION LLC (LIC# 70046)",
     "projects": 2,
     "valuation": 1988859.57,
@@ -2732,17 +2732,6 @@
     ],
     "aliases": [
       "Turner Matthews Const Inc"
-    ]
-  },
-  {
-    "builder": "Upright Builders, Inc.",
-    "projects": 2,
-    "valuation": 2127520.57,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Upright Builders, Inc."
     ]
   },
   {
@@ -5900,6 +5889,17 @@
     ],
     "aliases": [
       "UNIQUE HOMES/BUILDER DESIGNER INC (B) (LIC# 51627)"
+    ]
+  },
+  {
+    "builder": "Upright Builders, Inc.",
+    "projects": 1,
+    "valuation": 1082930.97,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Upright Builders, Inc."
     ]
   },
   {

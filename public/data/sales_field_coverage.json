@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-02T22:04:48.728669+00:00",
+  "as_of_utc": "2026-12-03T00:55:55.965783+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
@@ -27,7 +27,7 @@
     },
     {
       "jurisdiction": "Asheville",
-      "screened_permits": 15,
+      "screened_permits": 16,
       "contractor_available": 0,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
@@ -36,14 +36,14 @@
       "project_number_available": 0,
       "project_contact_available": 0,
       "subdivision_available": 0,
-      "parcel_number_available": 15,
+      "parcel_number_available": 16,
       "project_phase_available": 0,
-      "square_feet_available": 15,
+      "square_feet_available": 16,
       "stories_available": 0,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
       "housing_units_available": 0,
-      "source_record_url_available": 15,
+      "source_record_url_available": 16,
       "permit_detail_url_available": 0,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
