@@ -1187,6 +1187,26 @@
       "rank": 56
     },
     {
+      "builder": "GARMAN HOMES, LLC",
+      "aliases": [
+        "GARMAN HOMES, LLC"
+      ],
+      "permit_count": 18,
+      "valuation": 4588700.0,
+      "valued_permits": 18,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 18
+      },
+      "last_issued_date": "2026-12-02",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 5,
+      "average_valuation": 254927.78,
+      "rank": 57
+    },
+    {
       "builder": "SMITH DOUGLAS HOMES",
       "aliases": [
         "SMITH DOUGLAS HOMES"
@@ -1205,7 +1225,7 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 5,
       "average_valuation": 585657.56,
-      "rank": 57
+      "rank": 58
     },
     {
       "builder": "Taylor Morrison of Carolina",
@@ -1225,7 +1245,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 5,
       "average_valuation": 305077.37,
-      "rank": 58
+      "rank": 59
     },
     {
       "builder": "EPCON COMMUNITIES CAROLINAS LLC",
@@ -1245,7 +1265,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 5,
       "average_valuation": 545793.6,
-      "rank": 59
+      "rank": 60
     },
     {
       "builder": "MURDOCK GANNON CONSTRUCTION, I",
@@ -1266,7 +1286,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 5,
       "average_valuation": 651021.68,
-      "rank": 60
+      "rank": 61
     },
     {
       "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
@@ -1286,7 +1306,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 5,
       "average_valuation": 343204.1,
-      "rank": 61
+      "rank": 62
     },
     {
       "builder": "R&K Cleaning and restoration Inc. AKA Knapp Construction",
@@ -1306,7 +1326,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 5,
       "average_valuation": 348886.4,
-      "rank": 62
+      "rank": 63
     },
     {
       "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
@@ -1326,7 +1346,7 @@
       "issued_last_30_days": 4,
       "issued_last_90_days": 4,
       "average_valuation": null,
-      "rank": 63
+      "rank": 64
     },
     {
       "builder": "MCKINNEY AND SONS CONST LLC",
@@ -1346,7 +1366,7 @@
       "issued_last_30_days": 4,
       "issued_last_90_days": 4,
       "average_valuation": 204525.0,
-      "rank": 64
+      "rank": 65
     },
     {
       "builder": "Pulte Homes",
@@ -1366,7 +1386,7 @@
       "issued_last_30_days": 4,
       "issued_last_90_days": 4,
       "average_valuation": 180875.0,
-      "rank": 65
+      "rank": 66
     },
     {
       "builder": "ROYAL HOMES OF NC",
@@ -1386,26 +1406,6 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 4,
       "average_valuation": 268630.37,
-      "rank": 66
-    },
-    {
-      "builder": "GARMAN HOMES, LLC",
-      "aliases": [
-        "GARMAN HOMES, LLC"
-      ],
-      "permit_count": 17,
-      "valuation": 4328700.0,
-      "valued_permits": 17,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 17
-      },
-      "last_issued_date": "2026-10-08",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 4,
-      "average_valuation": 254629.41,
       "rank": 67
     },
     {
