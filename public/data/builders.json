@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 230,
-    "valuation": 70215626.09000003,
+    "projects": 229,
+    "valuation": 69940411.09000003,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -30,39 +30,9 @@
     ]
   },
   {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 156,
-    "valuation": 49992258.85000001,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes",
-      "D.R. Horton, Inc., T-A Emerald Homes"
-    ]
-  },
-  {
-    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 155,
-    "valuation": 55377770.58,
-    "jurisdictions": [
-      "Burlington",
-      "Durham City and County",
-      "Garner",
-      "New Hanover County",
-      "Union County"
-    ],
-    "aliases": [
-      "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-      "PULTE HOME COMPANY, LLC",
-      "Pulte Home Company, LLC"
-    ]
-  },
-  {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 151,
-    "valuation": 59391610.69999999,
+    "projects": 158,
+    "valuation": 60160599.69999999,
     "jurisdictions": [
       "Catawba County / Hickory",
       "Durham City and County",
@@ -78,6 +48,19 @@
     ]
   },
   {
+    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
+    "projects": 156,
+    "valuation": 49992258.85000001,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc. T/A Emerald Homes",
+      "D.R. Horton, Inc., T-A Emerald Homes"
+    ]
+  },
+  {
     "builder": "True Homes LLC",
     "projects": 151,
     "valuation": 31931905.0,
@@ -90,6 +73,22 @@
       "True Homes LLC",
       "TRUE HOMES, LLC",
       "True Homes, LLC"
+    ]
+  },
+  {
+    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+    "projects": 149,
+    "valuation": 53621994.58,
+    "jurisdictions": [
+      "Durham City and County",
+      "Garner",
+      "New Hanover County",
+      "Union County"
+    ],
+    "aliases": [
+      "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+      "PULTE HOME COMPANY, LLC",
+      "Pulte Home Company, LLC"
     ]
   },
   {
@@ -120,8 +119,8 @@
   },
   {
     "builder": "Dream Finders Homes LLC",
-    "projects": 75,
-    "valuation": 27858855.0,
+    "projects": 71,
+    "valuation": 26433380.0,
     "jurisdictions": [
       "Harnett County",
       "Union County"
@@ -145,8 +144,8 @@
   },
   {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 60,
-    "valuation": 23209575.0,
+    "projects": 62,
+    "valuation": 23852630.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -213,8 +212,8 @@
   },
   {
     "builder": "WJH LLC",
-    "projects": 37,
-    "valuation": 6335116.0,
+    "projects": 38,
+    "valuation": 6470116.0,
     "jurisdictions": [
       "Catawba County / Hickory",
       "Greensboro",
@@ -372,17 +371,6 @@
     ]
   },
   {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 19,
-    "valuation": 8526090.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
-    ]
-  },
-  {
     "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
     "projects": 18,
     "valuation": 8199068.89,
@@ -426,6 +414,17 @@
     "aliases": [
       "HOMES BY DICKERSON INC",
       "HOMES BY DICKERSON, INC."
+    ]
+  },
+  {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 18,
+    "valuation": 8118040.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -647,17 +646,6 @@
     ]
   },
   {
-    "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
-    "projects": 12,
-    "valuation": 5807012.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "FRANK L. BLUM CONSTRUCTION COMPANY"
-    ]
-  },
-  {
     "builder": "BLUE RIDGE GENERAL CONTRACTORS",
     "projects": 11,
     "valuation": 37121749.0,
@@ -666,6 +654,17 @@
     ],
     "aliases": [
       "BLUE RIDGE GENERAL CONTRACTORS"
+    ]
+  },
+  {
+    "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
+    "projects": 11,
+    "valuation": 5289903.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "FRANK L. BLUM CONSTRUCTION COMPANY"
     ]
   },
   {
@@ -743,17 +742,6 @@
     ],
     "aliases": [
       "PENN CONSTRUCTION LLC"
-    ]
-  },
-  {
-    "builder": "Starlight Homes North Carolina L.L.C.",
-    "projects": 10,
-    "valuation": 3034240.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Starlight Homes North Carolina L.L.C."
     ]
   },
   {
@@ -1166,17 +1154,6 @@
     ]
   },
   {
-    "builder": "CATES BUILDING INC",
-    "projects": 5,
-    "valuation": 2282230.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "CATES BUILDING INC"
-    ]
-  },
-  {
     "builder": "CCH RDU, LLC",
     "projects": 5,
     "valuation": 3529899.5700000003,
@@ -1566,6 +1543,17 @@
     ]
   },
   {
+    "builder": "Starlight Homes North Carolina L.L.C.",
+    "projects": 4,
+    "valuation": 1213696.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Starlight Homes North Carolina L.L.C."
+    ]
+  },
+  {
     "builder": "STEVENS FINE HOMES  T/A STEVENS BUILDING COMPANY (B) (LIC# 31626)",
     "projects": 4,
     "valuation": 1061541.25,
@@ -1684,6 +1672,17 @@
     ],
     "aliases": [
       "Caruso Homes"
+    ]
+  },
+  {
+    "builder": "CATES BUILDING INC",
+    "projects": 3,
+    "valuation": 1360520.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CATES BUILDING INC"
     ]
   },
   {
@@ -2015,17 +2014,6 @@
     ],
     "aliases": [
       "AMERICAS HOME PLACE OF WILMINGTON LLC (LIC# 88113"
-    ]
-  },
-  {
-    "builder": "AMS Investments, LLC",
-    "projects": 2,
-    "valuation": 1065330.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "AMS Investments, LLC"
     ]
   },
   {
@@ -3040,17 +3028,6 @@
     ],
     "aliases": [
       "ATLANTIC BUILDING COMPANY NC LLC (B) (LIC# 102235)"
-    ]
-  },
-  {
-    "builder": "Avery Builders LLC",
-    "projects": 1,
-    "valuation": 350000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Avery Builders LLC"
     ]
   },
   {
@@ -4396,6 +4373,17 @@
     ]
   },
   {
+    "builder": "Horton, Inc., D.R.",
+    "projects": 1,
+    "valuation": 200000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Horton, Inc., D.R."
+    ]
+  },
+  {
     "builder": "HUGH SURLES BUILDERS LLC",
     "projects": 1,
     "valuation": 451275.0,
@@ -4836,6 +4824,17 @@
     ]
   },
   {
+    "builder": "M/I Homes of Charlotte, LLC",
+    "projects": 1,
+    "valuation": 184600.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "M/I Homes of Charlotte, LLC"
+    ]
+  },
+  {
     "builder": "MAROLF CONSTRUCTION, INC",
     "projects": 1,
     "valuation": 0,
@@ -4866,6 +4865,17 @@
     ],
     "aliases": [
       "McCrory Construction"
+    ]
+  },
+  {
+    "builder": "Melhorn Construction LLC",
+    "projects": 1,
+    "valuation": 150000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Melhorn Construction LLC"
     ]
   },
   {
@@ -6043,17 +6053,6 @@
     ],
     "aliases": [
       "WD CUSTOM HOMES"
-    ]
-  },
-  {
-    "builder": "Weaver Development Co., Inc",
-    "projects": 1,
-    "valuation": 470425.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weaver Development Co., Inc"
     ]
   },
   {

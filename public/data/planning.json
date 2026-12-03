@@ -1,14 +1,14 @@
 {
-  "state": "collected",
+  "state": "partial",
   "sources": {
     "Cary": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-02T20:18:06.612074+00:00",
-      "last_success_utc": "2026-12-02T20:18:06.612074+00:00",
+      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
+      "last_success_utc": "2026-12-03T18:32:56.742905+00:00",
       "detail": null,
       "schema_version": 3,
       "latest_certificate_date": "2026-11-25",
-      "record_count": 560
+      "record_count": 557
     },
     "Chatham County": {
       "state": "collected",
@@ -18,28 +18,28 @@
       "record_count": 7
     },
     "Fayetteville": {
-      "state": "collected",
-      "last_attempt_utc": "2026-12-01T19:59:27.094422+00:00",
+      "state": "retained",
+      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
-      "detail": null,
+      "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
       "record_count": 31
     },
     "Apex": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-02T20:18:06.612074+00:00",
-      "last_success_utc": "2026-12-02T20:18:06.612074+00:00",
+      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
+      "last_success_utc": "2026-12-03T18:32:56.742905+00:00",
       "detail": null,
       "latest_certificate_date": "2026-11-22",
-      "record_count": 287
+      "record_count": 286
     },
     "Wake Forest": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-02T20:18:06.612074+00:00",
-      "last_success_utc": "2026-12-02T20:18:06.612074+00:00",
+      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
+      "last_success_utc": "2026-12-03T18:32:56.742905+00:00",
       "detail": null,
       "latest_map_update_date": "2026-11-25",
-      "record_count": 31
+      "record_count": 28
     }
   },
   "records": [
@@ -7874,56 +7874,6 @@
       "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280120%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
     },
     {
-      "id": "wake-forest-map:abf29688-3f49-4ea2-9a3f-0933e4f02fd2",
-      "number": "RZ-26-05",
-      "title": "Oak Grove Church Road Conditional District Rezoning",
-      "jurisdiction": "Wake Forest",
-      "address": "Oak Grove Church Rd.",
-      "description": "The proposed residential development offers three potential building types - duplex, single-family detached, and townhomes with a maximum of 206 total units.",
-      "record_stage": "development_map_entry",
-      "source_status": "Under Review Residential Developments \u00b7 map record under review",
-      "map_updated_date": "2026-08-04",
-      "source_record_url": "https://services1.arcgis.com/gqTCvanrwF2z2HEu/arcgis/rest/services/Active_Developments_2026/FeatureServer/0/query?f=pjson&where=globalid+%3D+%27abf29688-3f49-4ea2-9a3f-0933e4f02fd2%27&outFields=globalid%2Cdevelopment_name%2Ccase_number%2Cstatus%2Cdevelopments_symbology%2Clocation%2Cdescription%2CEditDate&returnGeometry=false&resultRecordCount=3"
-    },
-    {
-      "id": "wake-forest-map:95b8663e-47f1-49bb-a010-1cfd943edc50",
-      "number": "SP-26-35",
-      "title": "Wake Union Multi-family Kearney Road Improvements",
-      "jurisdiction": "Wake Forest",
-      "address": "Kearney Road",
-      "description": "Road improvements to support the multi-family project.",
-      "record_stage": "development_map_entry",
-      "source_status": "Under Review Public Developments \u00b7 map record under review",
-      "map_updated_date": "2026-08-04",
-      "source_record_url": "https://services1.arcgis.com/gqTCvanrwF2z2HEu/arcgis/rest/services/Active_Developments_2026/FeatureServer/0/query?f=pjson&where=globalid+%3D+%2795b8663e-47f1-49bb-a010-1cfd943edc50%27&outFields=globalid%2Cdevelopment_name%2Ccase_number%2Cstatus%2Cdevelopments_symbology%2Clocation%2Cdescription%2CEditDate&returnGeometry=false&resultRecordCount=3"
-    },
-    {
-      "id": "wake-forest-map:00186e9a-8729-47ca-b4eb-eee74850122f",
-      "number": "SP-25-04",
-      "title": "N White St and E Roosevelt Ave Streetscape Improvements",
-      "jurisdiction": "Wake Forest",
-      "address": "N. White St.",
-      "description": "Streetscape improvements to N. White St. and .E Roosevelt Ave.",
-      "record_stage": "development_map_entry",
-      "source_status": "Under Review Public Developments \u00b7 map record under review",
-      "map_updated_date": "2026-08-04",
-      "source_record_url": "https://services1.arcgis.com/gqTCvanrwF2z2HEu/arcgis/rest/services/Active_Developments_2026/FeatureServer/0/query?f=pjson&where=globalid+%3D+%2700186e9a-8729-47ca-b4eb-eee74850122f%27&outFields=globalid%2Cdevelopment_name%2Ccase_number%2Cstatus%2Cdevelopments_symbology%2Clocation%2Cdescription%2CEditDate&returnGeometry=false&resultRecordCount=3"
-    },
-    {
-      "id": "apex-co:2026-00280074",
-      "number": "2026-00280074",
-      "title": "3107 CATHEDRAL COMB DR",
-      "address": "3107 CATHEDRAL COMB DR",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-04",
-      "certified_units": 1.0,
-      "reported_lot": "274",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280074%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
       "id": "apex-plan:55857",
       "title": "Veridea South Industrial 2",
       "jurisdiction": "Apex",
@@ -14784,60 +14734,6 @@
       "planned_square_feet": 3663.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00008794%27&limit=5",
       "certificate_date": "2025-12-03"
-    },
-    {
-      "id": "cary-application:25-00010914",
-      "number": "25-00010914",
-      "title": "1237 SPARKLING LAKE DR, APEX, NC, 27523",
-      "record_stage": "construction_certificate",
-      "source_status": "Town-reported certificate of occupancy or compliance",
-      "application_date": "2025-06-18",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2025-07-02",
-      "description": "LOT 35/GREEN LEVEL TRAIL/SFD W/SCREEN PORCH",
-      "address": "1237 SPARKLING LAKE DR, APEX, NC, 27523",
-      "contractor": "M/I HOMES OF RALEIGH, LLC, T/A",
-      "valuation": 359500.0,
-      "planned_units": null,
-      "planned_square_feet": 5035.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00010914%27&limit=5",
-      "certificate_date": "2025-12-02"
-    },
-    {
-      "id": "cary-application:25-00009165",
-      "number": "25-00009165",
-      "title": "500 WINDBOARD ST, CARY, NC, 27519",
-      "record_stage": "construction_certificate",
-      "source_status": "Town-reported certificate of occupancy or compliance",
-      "application_date": "2025-04-29",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2025-05-16",
-      "description": "LOT 39/MILLSTONE/SFD w/COVERED PORCH",
-      "address": "500 WINDBOARD ST, CARY, NC, 27519",
-      "contractor": "TOLL BROS OF NORTH CAROLINA II",
-      "valuation": 400000.0,
-      "planned_units": null,
-      "planned_square_feet": 9939.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00009165%27&limit=5",
-      "certificate_date": "2025-12-02"
-    },
-    {
-      "id": "cary-application:25-00005204",
-      "number": "25-00005204",
-      "title": "915 BALL FIELD ALY, CARY, NC, 27511",
-      "record_stage": "construction_certificate",
-      "source_status": "Town-reported certificate of occupancy or compliance",
-      "application_date": "2024-12-19",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2025-05-06",
-      "description": "NEW SHELL CONDO BUILDING 2",
-      "address": "915 BALL FIELD ALY, CARY, NC, 27511",
-      "contractor": "STANLEY MARTIN HOMES, LLC",
-      "valuation": 1760410.0,
-      "planned_units": 12.0,
-      "planned_square_feet": 31808.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00005204%27&limit=5",
-      "certificate_date": "2025-12-02"
     },
     {
       "id": "cary-application:26-00002302",
