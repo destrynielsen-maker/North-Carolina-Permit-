@@ -60,24 +60,9 @@
     ]
   },
   {
-    "builder": "True Homes LLC",
-    "projects": 151,
-    "valuation": 31931905.0,
-    "jurisdictions": [
-      "Greensboro",
-      "Harnett County",
-      "Union County"
-    ],
-    "aliases": [
-      "True Homes LLC",
-      "TRUE HOMES, LLC",
-      "True Homes, LLC"
-    ]
-  },
-  {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 150,
-    "valuation": 58891523.74999999,
+    "projects": 151,
+    "valuation": 59391610.69999999,
     "jurisdictions": [
       "Catawba County / Hickory",
       "Durham City and County",
@@ -90,6 +75,21 @@
       "LENNAR CAROLINAS, LLC",
       "Lennar Carolinas, LLC",
       "Lennar Carolinas, LLC."
+    ]
+  },
+  {
+    "builder": "True Homes LLC",
+    "projects": 151,
+    "valuation": 31931905.0,
+    "jurisdictions": [
+      "Greensboro",
+      "Harnett County",
+      "Union County"
+    ],
+    "aliases": [
+      "True Homes LLC",
+      "TRUE HOMES, LLC",
+      "True Homes, LLC"
     ]
   },
   {
@@ -271,8 +271,8 @@
   },
   {
     "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 27,
-    "valuation": 10241824.56,
+    "projects": 28,
+    "valuation": 10725113.52,
     "jurisdictions": [
       "Durham City and County",
       "Harnett County",
@@ -328,6 +328,17 @@
     ]
   },
   {
+    "builder": "Toll Brothers",
+    "projects": 20,
+    "valuation": 9267810.760000002,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Toll Brothers"
+    ]
+  },
+  {
     "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
     "projects": 19,
     "valuation": 4415519.210000001,
@@ -347,6 +358,17 @@
     ],
     "aliases": [
       "New Home Inc LLC"
+    ]
+  },
+  {
+    "builder": "Taylor Morrison of Carolina",
+    "projects": 19,
+    "valuation": 5857431.080000001,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Taylor Morrison of Carolina"
     ]
   },
   {
@@ -407,17 +429,6 @@
     ]
   },
   {
-    "builder": "Toll Brothers",
-    "projects": 18,
-    "valuation": 8294143.780000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Toll Brothers"
-    ]
-  },
-  {
     "builder": "DRB Group - North Carolina, LLC",
     "projects": 17,
     "valuation": 9356015.92,
@@ -430,19 +441,6 @@
     "aliases": [
       "DRB Group - North Carolina, LLC",
       "DRB Group North Carolina, LLC"
-    ]
-  },
-  {
-    "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 17,
-    "valuation": 6225279.009999999,
-    "jurisdictions": [
-      "New Hanover County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK HOMES TRIANGLE LLC",
-      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
     ]
   },
   {
@@ -477,6 +475,19 @@
     ],
     "aliases": [
       "NVR Inc. dba Ryan Homes"
+    ]
+  },
+  {
+    "builder": "ROBUCK HOMES TRIANGLE LLC",
+    "projects": 16,
+    "valuation": 5884041.749999999,
+    "jurisdictions": [
+      "New Hanover County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "ROBUCK HOMES TRIANGLE LLC",
+      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
     ]
   },
   {
@@ -558,14 +569,15 @@
     ]
   },
   {
-    "builder": "Taylor Morrison of Carolina",
+    "builder": "TM BTR OF CAROLINAS, LLC",
     "projects": 15,
-    "valuation": 4576160.540000001,
+    "valuation": 5228952.300000001,
     "jurisdictions": [
       "Raleigh"
     ],
     "aliases": [
-      "Taylor Morrison of Carolina"
+      "TM BTR OF CAROLINAS, LLC",
+      "TM BTR of Carolinas, LLC"
     ]
   },
   {
@@ -577,18 +589,6 @@
     ],
     "aliases": [
       "M I HOMES OF RALEIGH"
-    ]
-  },
-  {
-    "builder": "TM BTR OF CAROLINAS, LLC",
-    "projects": 14,
-    "valuation": 4798368.960000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TM BTR OF CAROLINAS, LLC",
-      "TM BTR of Carolinas, LLC"
     ]
   },
   {
@@ -1045,6 +1045,17 @@
     ]
   },
   {
+    "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
+    "projects": 7,
+    "valuation": 2554426.69,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
+    ]
+  },
+  {
     "builder": "Sutton Capital Group",
     "projects": 7,
     "valuation": 0,
@@ -1067,6 +1078,17 @@
     ]
   },
   {
+    "builder": "Dream Finders Homes",
+    "projects": 6,
+    "valuation": 1667161.98,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Dream Finders Homes"
+    ]
+  },
+  {
     "builder": "Meritage Homes",
     "projects": 6,
     "valuation": 2686260.3600000003,
@@ -1075,17 +1097,6 @@
     ],
     "aliases": [
       "Meritage Homes"
-    ]
-  },
-  {
-    "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
-    "projects": 6,
-    "valuation": 2059224.5899999999,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
     ]
   },
   {
@@ -2415,6 +2426,17 @@
     ]
   },
   {
+    "builder": "LTB CONSTRUCTION LLC",
+    "projects": 2,
+    "valuation": 1316008.02,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "LTB CONSTRUCTION LLC"
+    ]
+  },
+  {
     "builder": "Mangum Design-Build, Inc.",
     "projects": 2,
     "valuation": 2143329.9,
@@ -3150,6 +3172,17 @@
     ],
     "aliases": [
       "BENNETT CONSTRUCTION GROUP LLC (LIC# 75997)"
+    ]
+  },
+  {
+    "builder": "BENNETT CONSTRUCTION GROUP NC, LLC (LIC# 88138)",
+    "projects": 1,
+    "valuation": 286312.84,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "BENNETT CONSTRUCTION GROUP NC, LLC (LIC# 88138)"
     ]
   },
   {
@@ -4770,17 +4803,6 @@
     ]
   },
   {
-    "builder": "LTB CONSTRUCTION LLC",
-    "projects": 1,
-    "valuation": 560560.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LTB CONSTRUCTION LLC"
-    ]
-  },
-  {
     "builder": "LUGANO RESIDENTIAL LLC",
     "projects": 1,
     "valuation": 225000.0,
@@ -5658,17 +5680,6 @@
     ],
     "aliases": [
       "The Barndominium Co., LLC"
-    ]
-  },
-  {
-    "builder": "THE CATAMOUNT GROUP LLC (LIC# 103860)",
-    "projects": 1,
-    "valuation": 343140.0,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "THE CATAMOUNT GROUP LLC (LIC# 103860)"
     ]
   },
   {
