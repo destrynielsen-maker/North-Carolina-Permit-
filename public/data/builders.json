@@ -168,8 +168,8 @@
   },
   {
     "builder": "EASTWOOD CONSTRUCTION CO, INC",
-    "projects": 48,
-    "valuation": 10726746.0,
+    "projects": 47,
+    "valuation": 10465671.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -393,17 +393,6 @@
     ]
   },
   {
-    "builder": "HARDISON HOMES LLC (LIC# 72498)",
-    "projects": 18,
-    "valuation": 5592144.16,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "HARDISON HOMES LLC (LIC# 72498)"
-    ]
-  },
-  {
     "builder": "HOMES BY DICKERSON INC",
     "projects": 18,
     "valuation": 8218898.58,
@@ -462,18 +451,6 @@
     ],
     "aliases": [
       "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)"
-    ]
-  },
-  {
-    "builder": "NVR Inc. dba Ryan Homes",
-    "projects": 16,
-    "valuation": 2879610.0,
-    "jurisdictions": [
-      "Greenville",
-      "Harnett County"
-    ],
-    "aliases": [
-      "NVR Inc. dba Ryan Homes"
     ]
   },
   {
@@ -553,6 +530,18 @@
     ],
     "aliases": [
       "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
+    ]
+  },
+  {
+    "builder": "NVR Inc. dba Ryan Homes",
+    "projects": 15,
+    "valuation": 2879610.0,
+    "jurisdictions": [
+      "Greenville",
+      "Harnett County"
+    ],
+    "aliases": [
+      "NVR Inc. dba Ryan Homes"
     ]
   },
   {
@@ -643,6 +632,17 @@
     ],
     "aliases": [
       "Concept 8, LLC"
+    ]
+  },
+  {
+    "builder": "HARDISON HOMES LLC (LIC# 72498)",
+    "projects": 12,
+    "valuation": 3731331.2800000003,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "HARDISON HOMES LLC (LIC# 72498)"
     ]
   },
   {
@@ -1077,6 +1077,17 @@
     ]
   },
   {
+    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
+    "projects": 6,
+    "valuation": 1189417.61,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Logan Developers, Inc/Brookfield Branch, Inc"
+    ]
+  },
+  {
     "builder": "Meritage Homes",
     "projects": 6,
     "valuation": 2686260.3600000003,
@@ -1085,17 +1096,6 @@
     ],
     "aliases": [
       "Meritage Homes"
-    ]
-  },
-  {
-    "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
-    "projects": 6,
-    "valuation": 3787910.0500000003,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "TILYOU HOMES LLC (B) (LIC# 86593)"
     ]
   },
   {
@@ -1286,6 +1286,19 @@
     ]
   },
   {
+    "builder": "Rete Construction Inc",
+    "projects": 5,
+    "valuation": 873103.1699999999,
+    "jurisdictions": [
+      "New Hanover County",
+      "Pender County"
+    ],
+    "aliases": [
+      "Rete Construction Inc",
+      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
+    ]
+  },
+  {
     "builder": "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)",
     "projects": 5,
     "valuation": 2347963.81,
@@ -1305,6 +1318,17 @@
     ],
     "aliases": [
       "Stanley Martin Companies, LLC"
+    ]
+  },
+  {
+    "builder": "TILYOU HOMES LLC (B) (LIC# 86593)",
+    "projects": 5,
+    "valuation": 2983675.3700000006,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "TILYOU HOMES LLC (B) (LIC# 86593)"
     ]
   },
   {
@@ -1516,19 +1540,6 @@
     ],
     "aliases": [
       "Pulte Homes"
-    ]
-  },
-  {
-    "builder": "Rete Construction Inc",
-    "projects": 4,
-    "valuation": 712459.6200000001,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "Rete Construction Inc",
-      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -1771,17 +1782,6 @@
     ],
     "aliases": [
       "HOME LIFE INC (GC) (LIC # 38767)"
-    ]
-  },
-  {
-    "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
-    "projects": 3,
-    "valuation": 523656.92,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "IVEY CUSTOM BUILDERS LLC (LIC# 77240)"
     ]
   },
   {
@@ -2282,6 +2282,17 @@
     ]
   },
   {
+    "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
+    "projects": 2,
+    "valuation": 354472.06,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "IVEY CUSTOM BUILDERS LLC (LIC# 77240)"
+    ]
+  },
+  {
     "builder": "JACOBS REDEVELOPMENT LLC (B) (LIC# 88121)",
     "projects": 2,
     "valuation": 513289.66,
@@ -2389,17 +2400,6 @@
     ],
     "aliases": [
       "LIBERTY COASTAL INC (GC) (LIC# 104875)"
-    ]
-  },
-  {
-    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
-    "projects": 2,
-    "valuation": 366932.14,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Logan Developers, Inc/Brookfield Branch, Inc"
     ]
   },
   {
@@ -2720,6 +2720,17 @@
     ],
     "aliases": [
       "THE HASKELL COMPANY"
+    ]
+  },
+  {
+    "builder": "Thomas W Harris General Contractor",
+    "projects": 2,
+    "valuation": 0,
+    "jurisdictions": [
+      "Greenville"
+    ],
+    "aliases": [
+      "Thomas W Harris General Contractor"
     ]
   },
   {
@@ -3119,6 +3130,17 @@
     ]
   },
   {
+    "builder": "Baumgardner House Raising, LLC",
+    "projects": 1,
+    "valuation": 244073.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Baumgardner House Raising, LLC"
+    ]
+  },
+  {
     "builder": "BEAUTIFUL INVESTMENTS",
     "projects": 1,
     "valuation": 93000.0,
@@ -3182,6 +3204,28 @@
     ],
     "aliases": [
       "BIERMAN LLC"
+    ]
+  },
+  {
+    "builder": "BIG HILLS CONSTRUCTION LLC*",
+    "projects": 1,
+    "valuation": 635547.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "BIG HILLS CONSTRUCTION LLC*"
+    ]
+  },
+  {
+    "builder": "Bill Clark Homes of Wilmington, LLC.",
+    "projects": 1,
+    "valuation": 466951.8,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Bill Clark Homes of Wilmington, LLC."
     ]
   },
   {
@@ -3768,6 +3812,17 @@
     ]
   },
   {
+    "builder": "Cypress Lake LLC",
+    "projects": 1,
+    "valuation": 502661.12,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Cypress Lake LLC"
+    ]
+  },
+  {
     "builder": "D. B. Little Custom Homes, Inc.",
     "projects": 1,
     "valuation": 0,
@@ -3787,17 +3842,6 @@
     ],
     "aliases": [
       "DAE BUILDING INC (B) (LIC# 78264)"
-    ]
-  },
-  {
-    "builder": "DANIEL KERR TOLLENS (B) (LIC# 104094)",
-    "projects": 1,
-    "valuation": 512076.47,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "DANIEL KERR TOLLENS (B) (LIC# 104094)"
     ]
   },
   {
@@ -3864,6 +3908,17 @@
     ],
     "aliases": [
       "Done Right the First Time Contractors - Troy Anthony White"
+    ]
+  },
+  {
+    "builder": "DR Horton",
+    "projects": 1,
+    "valuation": 346178.81,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "DR Horton"
     ]
   },
   {
@@ -4095,6 +4150,17 @@
     ],
     "aliases": [
       "FORREST CONSTRUCTION UNLIMITED LLC ((GC) LIC# 109008)"
+    ]
+  },
+  {
+    "builder": "Frontier Building Corp",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Greenville"
+    ],
+    "aliases": [
+      "Frontier Building Corp"
     ]
   },
   {
@@ -4791,6 +4857,17 @@
     ]
   },
   {
+    "builder": "Longshore Custom Homes",
+    "projects": 1,
+    "valuation": 629377.65,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Longshore Custom Homes"
+    ]
+  },
+  {
     "builder": "LUGANO RESIDENTIAL LLC",
     "projects": 1,
     "valuation": 225000.0,
@@ -5231,6 +5308,17 @@
     ]
   },
   {
+    "builder": "RBELL Construction Group, LLC",
+    "projects": 1,
+    "valuation": 380408.18,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "RBELL Construction Group, LLC"
+    ]
+  },
+  {
     "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
     "projects": 1,
     "valuation": 709060.11,
@@ -5239,6 +5327,17 @@
     ],
     "aliases": [
       "REDEEMING DEVELOPMENT GROUP LLC."
+    ]
+  },
+  {
+    "builder": "Reeves Custom Homes",
+    "projects": 1,
+    "valuation": 523315.19,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Reeves Custom Homes"
     ]
   },
   {
@@ -5646,6 +5745,17 @@
     ],
     "aliases": [
       "STEWART BUILDING COMPANY LLC"
+    ]
+  },
+  {
+    "builder": "Stonewater, Inc.",
+    "projects": 1,
+    "valuation": 373900.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Stonewater, Inc."
     ]
   },
   {
@@ -6163,17 +6273,6 @@
     ],
     "aliases": [
       "Wimberly Builders LLC"
-    ]
-  },
-  {
-    "builder": "WIMCO",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "WIMCO"
     ]
   },
   {
