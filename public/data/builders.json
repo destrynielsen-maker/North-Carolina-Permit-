@@ -93,8 +93,8 @@
   },
   {
     "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 137,
-    "valuation": 52879369.93,
+    "projects": 138,
+    "valuation": 53305175.86,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -259,8 +259,8 @@
   },
   {
     "builder": "Front Street Construction Services, LLC",
-    "projects": 29,
-    "valuation": 23326479.240000002,
+    "projects": 30,
+    "valuation": 23737952.94,
     "jurisdictions": [
       "Raleigh"
     ],
@@ -668,6 +668,17 @@
     ]
   },
   {
+    "builder": "PBC BUILDING CORPORATION (B) (LIC# 100860)",
+    "projects": 11,
+    "valuation": 10627311.820000002,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "PBC BUILDING CORPORATION (B) (LIC# 100860)"
+    ]
+  },
+  {
     "builder": "Smoot Custom Homes, LLC",
     "projects": 11,
     "valuation": 1892073.2,
@@ -723,17 +734,6 @@
     ]
   },
   {
-    "builder": "PBC BUILDING CORPORATION (B) (LIC# 100860)",
-    "projects": 10,
-    "valuation": 10023253.490000002,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "PBC BUILDING CORPORATION (B) (LIC# 100860)"
-    ]
-  },
-  {
     "builder": "PENN CONSTRUCTION LLC",
     "projects": 10,
     "valuation": 5059275.0,
@@ -764,6 +764,17 @@
     ],
     "aliases": [
       "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)"
+    ]
+  },
+  {
+    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
+    "projects": 9,
+    "valuation": 4567329.48,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "COLEMAN FINE HOMES LLC (LIC# 79419)"
     ]
   },
   {
@@ -821,17 +832,6 @@
     ],
     "aliases": [
       "*** OWNER ***"
-    ]
-  },
-  {
-    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
-    "projects": 8,
-    "valuation": 3981469.0,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "COLEMAN FINE HOMES LLC (LIC# 79419)"
     ]
   },
   {
@@ -4293,6 +4293,17 @@
     ],
     "aliases": [
       "HAPPINESS CONSTRUCTION SERVICES LLC (B) (LIC# 101641)"
+    ]
+  },
+  {
+    "builder": "HAROLD K. JORDAN & COMPANY",
+    "projects": 1,
+    "valuation": 96560407.04,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "HAROLD K. JORDAN & COMPANY"
     ]
   },
   {
