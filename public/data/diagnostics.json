@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-04T01:08:37.152739+00:00",
+      "checked_utc": "2026-12-04T06:30:58.821564+00:00",
       "scanned": 2950,
       "qualified": 737,
       "newest_raw_issue_date": "2026-12-01",
@@ -60,7 +60,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-04T01:08:37.152739+00:00",
+      "checked_utc": "2026-12-04T06:30:58.821564+00:00",
       "scanned": 21281,
       "qualified": 783,
       "newest_raw_issue_date": "2026-12-01",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-04T01:08:37.152739+00:00",
+      "checked_utc": "2026-12-04T06:30:58.821564+00:00",
       "scanned": 3583,
       "qualified": 880,
       "newest_raw_issue_date": "2026-12-03",
@@ -209,7 +209,7 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-04T01:08:37.152739+00:00",
+      "checked_utc": "2026-12-04T06:30:58.821564+00:00",
       "scanned": 101,
       "qualified": 87,
       "newest_raw_issue_date": "2026-11-13",
