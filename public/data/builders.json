@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 215,
-    "valuation": 45825288.0,
+    "projects": 214,
+    "valuation": 45407688.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -31,10 +31,9 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 158,
-    "valuation": 60160599.69999999,
+    "projects": 163,
+    "valuation": 60653783.69999999,
     "jurisdictions": [
-      "Catawba County / Hickory",
       "Durham City and County",
       "Garner",
       "Leland",
@@ -43,21 +42,7 @@
     "aliases": [
       "LENNAR CAROLINAS LLC",
       "LENNAR CAROLINAS, LLC",
-      "Lennar Carolinas, LLC",
-      "Lennar Carolinas, LLC."
-    ]
-  },
-  {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 156,
-    "valuation": 49992258.85000001,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes",
-      "D.R. Horton, Inc., T-A Emerald Homes"
+      "Lennar Carolinas, LLC"
     ]
   },
   {
@@ -76,10 +61,24 @@
     ]
   },
   {
-    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 149,
-    "valuation": 53621994.58,
+    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
+    "projects": 150,
+    "valuation": 47299521.85000001,
     "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc. T/A Emerald Homes",
+      "D.R. Horton, Inc., T-A Emerald Homes"
+    ]
+  },
+  {
+    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+    "projects": 150,
+    "valuation": 52976954.58,
+    "jurisdictions": [
+      "Burlington",
       "Durham City and County",
       "Garner",
       "New Hanover County",
@@ -118,19 +117,6 @@
     ]
   },
   {
-    "builder": "Dream Finders Homes LLC",
-    "projects": 71,
-    "valuation": 26433380.0,
-    "jurisdictions": [
-      "Harnett County",
-      "Union County"
-    ],
-    "aliases": [
-      "Dream Finders Homes LLC",
-      "Dream Finders Homes, LLC"
-    ]
-  },
-  {
     "builder": "KB Home Raleigh-Durham Inc.",
     "projects": 68,
     "valuation": 22209253.21,
@@ -140,6 +126,19 @@
     ],
     "aliases": [
       "KB Home Raleigh-Durham Inc."
+    ]
+  },
+  {
+    "builder": "Dream Finders Homes LLC",
+    "projects": 67,
+    "valuation": 24896150.0,
+    "jurisdictions": [
+      "Harnett County",
+      "Union County"
+    ],
+    "aliases": [
+      "Dream Finders Homes LLC",
+      "Dream Finders Homes, LLC"
     ]
   },
   {
@@ -211,20 +210,6 @@
     ]
   },
   {
-    "builder": "WJH LLC",
-    "projects": 38,
-    "valuation": 6470116.0,
-    "jurisdictions": [
-      "Catawba County / Hickory",
-      "Greensboro",
-      "Harnett County"
-    ],
-    "aliases": [
-      "WJH LLC",
-      "WJH, LLC"
-    ]
-  },
-  {
     "builder": "ROYAL HOMES OF NC",
     "projects": 35,
     "valuation": 9402063.0,
@@ -236,14 +221,17 @@
     ]
   },
   {
-    "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
-    "projects": 32,
-    "valuation": 16748160.0,
+    "builder": "WJH LLC",
+    "projects": 35,
+    "valuation": 6065120.0,
     "jurisdictions": [
-      "Durham City and County"
+      "Catawba County / Hickory",
+      "Greensboro",
+      "Harnett County"
     ],
     "aliases": [
-      "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES"
+      "WJH LLC",
+      "WJH, LLC"
     ]
   },
   {
@@ -255,6 +243,17 @@
     ],
     "aliases": [
       "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
+    ]
+  },
+  {
+    "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
+    "projects": 30,
+    "valuation": 15567200.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES"
     ]
   },
   {
@@ -302,6 +301,17 @@
     ],
     "aliases": [
       "ALARIS HOMES"
+    ]
+  },
+  {
+    "builder": "Red Cedar Construction, LLC",
+    "projects": 22,
+    "valuation": 3073943.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Red Cedar Construction, LLC"
     ]
   },
   {
@@ -371,6 +381,17 @@
     ]
   },
   {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 19,
+    "valuation": 8446060.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
+    ]
+  },
+  {
     "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
     "projects": 18,
     "valuation": 8199068.89,
@@ -403,17 +424,6 @@
     "aliases": [
       "HOMES BY DICKERSON INC",
       "HOMES BY DICKERSON, INC."
-    ]
-  },
-  {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 18,
-    "valuation": 8118040.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -1088,6 +1098,17 @@
     ]
   },
   {
+    "builder": "Logan Homes",
+    "projects": 6,
+    "valuation": 847623.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Logan Homes"
+    ]
+  },
+  {
     "builder": "Meritage Homes",
     "projects": 6,
     "valuation": 2686260.3600000003,
@@ -1165,17 +1186,6 @@
     ]
   },
   {
-    "builder": "Durham Building Company, LLC",
-    "projects": 5,
-    "valuation": 1960861.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Durham Building Company, LLC"
-    ]
-  },
-  {
     "builder": "GRANVILLE HOMES LLC",
     "projects": 5,
     "valuation": 3696100.0,
@@ -1250,17 +1260,6 @@
     ],
     "aliases": [
       "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
-    ]
-  },
-  {
-    "builder": "Logan Homes",
-    "projects": 5,
-    "valuation": 728218.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Logan Homes"
     ]
   },
   {
@@ -1453,6 +1452,17 @@
     ]
   },
   {
+    "builder": "Durham Building Company, LLC",
+    "projects": 4,
+    "valuation": 1623645.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Durham Building Company, LLC"
+    ]
+  },
+  {
     "builder": "H H HUNT OF NC, INC",
     "projects": 4,
     "valuation": 8794220.0,
@@ -1617,17 +1627,6 @@
     ],
     "aliases": [
       "ATLANTIC CONSTRUCTION, INC."
-    ]
-  },
-  {
-    "builder": "B. Wallace Design & Construction, LLC",
-    "projects": 3,
-    "valuation": 827376.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "B. Wallace Design & Construction, LLC"
     ]
   },
   {
@@ -1840,6 +1839,17 @@
     ]
   },
   {
+    "builder": "NVR dba Ryan Homes",
+    "projects": 3,
+    "valuation": 450000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "NVR dba Ryan Homes"
+    ]
+  },
+  {
     "builder": "OakTowne Builders",
     "projects": 3,
     "valuation": 2730969.78,
@@ -2017,6 +2027,17 @@
     ]
   },
   {
+    "builder": "B. Wallace Design & Construction, LLC",
+    "projects": 2,
+    "valuation": 588720.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "B. Wallace Design & Construction, LLC"
+    ]
+  },
+  {
     "builder": "BELL CUSTOM HOMES LLC (LIC# 76096)",
     "projects": 2,
     "valuation": 1121318.43,
@@ -2070,6 +2091,17 @@
     ],
     "aliases": [
       "CAVINESS LAND DEVELOPMENT"
+    ]
+  },
+  {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 2,
+    "valuation": 350000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
     ]
   },
   {
@@ -2229,7 +2261,7 @@
   {
     "builder": "HHHunt Homes",
     "projects": 2,
-    "valuation": 890355.0,
+    "valuation": 1007655.0,
     "jurisdictions": [
       "Harnett County"
     ],
@@ -2257,6 +2289,17 @@
     ],
     "aliases": [
       "Hicaps"
+    ]
+  },
+  {
+    "builder": "Horton, Inc., D.R.",
+    "projects": 2,
+    "valuation": 350000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Horton, Inc., D.R."
     ]
   },
   {
@@ -2447,6 +2490,17 @@
     ]
   },
   {
+    "builder": "Melhorn Construction LLC",
+    "projects": 2,
+    "valuation": 300000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Melhorn Construction LLC"
+    ]
+  },
+  {
     "builder": "MINGLE CONTRACTING, INC",
     "projects": 2,
     "valuation": 2605000.0,
@@ -2488,17 +2542,6 @@
     ],
     "aliases": [
       "NORTH STATE CUSTOM BUILDERS AKA NORTH STATE PARTNERS CONSTRUCTION LLC (LIC# 70046)"
-    ]
-  },
-  {
-    "builder": "NVR dba Ryan Homes",
-    "projects": 2,
-    "valuation": 300000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "NVR dba Ryan Homes"
     ]
   },
   {
@@ -2918,6 +2961,17 @@
     ],
     "aliases": [
       "Abode Contracting LLC"
+    ]
+  },
+  {
+    "builder": "Adam's Landscaping and Contracting, LLC AKA: Boulder Creek Construction",
+    "projects": 1,
+    "valuation": 500000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Adam's Landscaping and Contracting, LLC AKA: Boulder Creek Construction"
     ]
   },
   {
@@ -3559,17 +3613,6 @@
     ]
   },
   {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 1,
-    "valuation": 175000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
-    ]
-  },
-  {
     "builder": "Christian Hart Custom Homes, Inc.,",
     "projects": 1,
     "valuation": 442594.19,
@@ -3776,17 +3819,6 @@
     ],
     "aliases": [
       "Cornerstone Contracting llc"
-    ]
-  },
-  {
-    "builder": "CRH Homes, LLC",
-    "projects": 1,
-    "valuation": 519685.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "CRH Homes, LLC"
     ]
   },
   {
@@ -4450,17 +4482,6 @@
     ]
   },
   {
-    "builder": "Horton, Inc., D.R.",
-    "projects": 1,
-    "valuation": 200000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Horton, Inc., D.R."
-    ]
-  },
-  {
     "builder": "HUGH SURLES BUILDERS LLC",
     "projects": 1,
     "valuation": 451275.0,
@@ -4956,17 +4977,6 @@
     ]
   },
   {
-    "builder": "Melhorn Construction LLC",
-    "projects": 1,
-    "valuation": 150000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Melhorn Construction LLC"
-    ]
-  },
-  {
     "builder": "METROCON, INC.",
     "projects": 1,
     "valuation": 10707090.0,
@@ -5151,17 +5161,6 @@
     ],
     "aliases": [
       "PAUL MICHAEL WITT"
-    ]
-  },
-  {
-    "builder": "PC Construction Company",
-    "projects": 1,
-    "valuation": 20000.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "PC Construction Company"
     ]
   },
   {
@@ -5893,7 +5892,7 @@
   {
     "builder": "TM Homes, LLC",
     "projects": 1,
-    "valuation": 604695.0,
+    "valuation": 934695.0,
     "jurisdictions": [
       "Harnett County"
     ],

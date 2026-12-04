@@ -3,12 +3,12 @@
   "sources": {
     "Cary": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
-      "last_success_utc": "2026-12-03T18:32:56.742905+00:00",
+      "last_attempt_utc": "2026-12-04T18:29:55.965937+00:00",
+      "last_success_utc": "2026-12-04T18:29:55.965937+00:00",
       "detail": null,
       "schema_version": 3,
       "latest_certificate_date": "2026-11-25",
-      "record_count": 557
+      "record_count": 556
     },
     "Chatham County": {
       "state": "collected",
@@ -19,7 +19,7 @@
     },
     "Fayetteville": {
       "state": "retained",
-      "last_attempt_utc": "2026-12-04T12:27:05.637664+00:00",
+      "last_attempt_utc": "2026-12-04T18:29:55.965937+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
       "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
@@ -27,16 +27,16 @@
     },
     "Apex": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
-      "last_success_utc": "2026-12-03T18:32:56.742905+00:00",
+      "last_attempt_utc": "2026-12-04T18:29:55.965937+00:00",
+      "last_success_utc": "2026-12-04T18:29:55.965937+00:00",
       "detail": null,
       "latest_certificate_date": "2026-11-22",
-      "record_count": 286
+      "record_count": 285
     },
     "Wake Forest": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-03T18:32:56.742905+00:00",
-      "last_success_utc": "2026-12-03T18:32:56.742905+00:00",
+      "last_attempt_utc": "2026-12-04T18:29:55.965937+00:00",
+      "last_success_utc": "2026-12-04T18:29:55.965937+00:00",
       "detail": null,
       "latest_map_update_date": "2026-11-25",
       "record_count": 28
@@ -7860,20 +7860,6 @@
       "certificate_date": "2026-08-05"
     },
     {
-      "id": "apex-co:2026-00280120",
-      "number": "2026-00280120",
-      "title": "2291 BAY MINETTE STA",
-      "address": "2291 BAY MINETTE STA",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-05",
-      "certified_units": 1.0,
-      "reported_lot": "534",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280120%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
       "id": "apex-plan:55857",
       "title": "Veridea South Industrial 2",
       "jurisdiction": "Apex",
@@ -14716,24 +14702,6 @@
       "planned_square_feet": 2698.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00006622%27&limit=5",
       "certificate_date": "2025-12-04"
-    },
-    {
-      "id": "cary-application:25-00008794",
-      "number": "25-00008794",
-      "title": "1116 SPARKLING LAKE DR, APEX, NC, 27523",
-      "record_stage": "construction_certificate",
-      "source_status": "Town-reported certificate of occupancy or compliance",
-      "application_date": "2025-04-21",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2025-05-29",
-      "description": "LOT 14/GREEN LEVEL TRAIL/SFD W/ SCREEN PORCH",
-      "address": "1116 SPARKLING LAKE DR, APEX, NC, 27523",
-      "contractor": "M/I HOMES OF RALEIGH, LLC, T/A",
-      "valuation": 359500.0,
-      "planned_units": null,
-      "planned_square_feet": 3663.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00008794%27&limit=5",
-      "certificate_date": "2025-12-03"
     },
     {
       "id": "cary-application:26-00002302",
