@@ -543,18 +543,6 @@
     ]
   },
   {
-    "builder": "NVR Inc. dba Ryan Homes",
-    "projects": 15,
-    "valuation": 2879610.0,
-    "jurisdictions": [
-      "Greenville",
-      "Harnett County"
-    ],
-    "aliases": [
-      "NVR Inc. dba Ryan Homes"
-    ]
-  },
-  {
     "builder": "SMITH DOUGLAS HOMES",
     "projects": 15,
     "valuation": 8784863.34,
@@ -587,6 +575,18 @@
     ],
     "aliases": [
       "M I HOMES OF RALEIGH"
+    ]
+  },
+  {
+    "builder": "NVR Inc. dba Ryan Homes",
+    "projects": 14,
+    "valuation": 2879610.0,
+    "jurisdictions": [
+      "Greenville",
+      "Harnett County"
+    ],
+    "aliases": [
+      "NVR Inc. dba Ryan Homes"
     ]
   },
   {
@@ -642,17 +642,6 @@
     ],
     "aliases": [
       "Concept 8, LLC"
-    ]
-  },
-  {
-    "builder": "HARDISON HOMES LLC (LIC# 72498)",
-    "projects": 12,
-    "valuation": 3731331.2800000003,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "HARDISON HOMES LLC (LIC# 72498)"
     ]
   },
   {
@@ -719,6 +708,17 @@
     ],
     "aliases": [
       "FACT Construction Company"
+    ]
+  },
+  {
+    "builder": "HARDISON HOMES LLC (LIC# 72498)",
+    "projects": 10,
+    "valuation": 3071576.5,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "HARDISON HOMES LLC (LIC# 72498)"
     ]
   },
   {
@@ -1089,7 +1089,7 @@
   {
     "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
     "projects": 6,
-    "valuation": 1189417.6099999999,
+    "valuation": 1189417.61,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1287,7 +1287,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1700000002,
+    "valuation": 873103.1699999999,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -4875,6 +4875,17 @@
     ],
     "aliases": [
       "LINDLEY PARK CONTRACTING"
+    ]
+  },
+  {
+    "builder": "Live Oak Builders, LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Greenville"
+    ],
+    "aliases": [
+      "Live Oak Builders, LLC"
     ]
   },
   {
