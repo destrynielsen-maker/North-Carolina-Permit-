@@ -2,66 +2,8 @@
   "note": "Aggregated counts from latest successful scans; no individual rejected records",
   "sources": [
     {
-      "source": "Raleigh",
-      "checked_utc": "2026-12-05T12:25:14.955750+00:00",
-      "scanned": 2994,
-      "qualified": 753,
-      "newest_raw_issue_date": "2026-12-03",
-      "upstream_data_edit_date": "2026-12-05",
-      "work_types": {
-        "Existing Alteration/Repairs": 1230,
-        "New Townhouse": 426,
-        "Existing New Residential Dwelling": 350,
-        "Existing Deck/Porch": 331,
-        "New Addition": 197,
-        "New Accessory Structure": 99,
-        "Existing Pool/Spa": 92,
-        "Existing New Building": 72,
-        "Existing Retaining Wall": 55,
-        "Existing Change of Use": 42,
-        "Existing Interior Completion": 40,
-        "Existing Foundation Only": 34,
-        "New Temporary Trailer": 11,
-        "Existing Awning/Canopy": 5,
-        "Existing Cell Tower": 3
-      },
-      "permit_types": {
-        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1368,
-        "Building Non-Residential Building ADDITION/ALTERATION NONRESIDENTIAL BLDG": 409,
-        "Building Residential Building RESIDENTIAL TOWNHOUSE": 399,
-        "Building Residential Building DETACHED SINGLE FAMILY DWELLING": 287,
-        "Building Non-Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 183,
-        "Building Non-Residential Building MISCELLANEOUS SUCH AS FENCES": 117,
-        "Building Residential Building SHEDS, BOATHOUSES, ACCESSORY BUILDINGS": 51,
-        "Building Non-Residential Building SHEDS, BOATHOUSES, ACCESSORY BUILDINGS": 42,
-        "Building Residential Building TWO FAMILY BUILDING (DUPLEX)": 39,
-        "Building Non-Residential Building FIVE OR MORE FAMILY BUILDING": 24,
-        "Building Residential Building": 21,
-        "Building Residential Building OUTDOOR SWIMMING POOL, STADIUM OR DOCK": 9,
-        "Building Non-Residential Building AMUSEMENT & RECREATIONAL BUILDING": 8,
-        "Building Non-Residential Building DETACHED SINGLE FAMILY DWELLING": 7,
-        "Building Non-Residential Building": 5
-      },
-      "statuses": {
-        "Issued": 2253,
-        "Complete": 721,
-        "Withdrawn": 12,
-        "On Hold": 2,
-        "Void": 2,
-        "Active": 2,
-        "In Review": 1,
-        "Stop Work Order": 1
-      },
-      "rejection_reasons": {
-        "excluded_work_or_trade": 2186,
-        "no_explicit_new_construction": 26,
-        "blocked_status": 18,
-        "missing_building_category": 11
-      }
-    },
-    {
       "source": "Greensboro",
-      "checked_utc": "2026-12-05T12:25:14.955750+00:00",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 3584,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-04",
@@ -111,31 +53,31 @@
     },
     {
       "source": "Durham City and County",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
-      "scanned": 629,
-      "qualified": 541,
-      "screened_input_rows": 629,
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "scanned": 624,
+      "qualified": 538,
+      "screened_input_rows": 624,
       "newest_raw_issue_date": "2026-10-30",
       "report_mode": "downloaded_reports",
       "report_note": "Durham archive request or parse failed at https://www.durhamnc.gov/Archive/44: HTTP Error 403: Forbidden"
     },
     {
       "source": "Brunswick County",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
-      "scanned": 641,
-      "qualified": 634,
-      "newest_raw_issue_date": "2026-12-03",
-      "upstream_data_edit_date": "2026-12-04",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "scanned": 626,
+      "qualified": 619,
+      "newest_raw_issue_date": "2026-12-04",
+      "upstream_data_edit_date": "2026-12-05",
       "work_types": {
-        "New Construction": 635,
+        "New Construction": 620,
         "Residential Modular": 6
       },
       "permit_types": {
-        "Residential NEW HOME": 635,
+        "Residential NEW HOME": 620,
         "Residential RESIDENTIAL MODULAR": 6
       },
       "statuses": {
-        "Active": 641
+        "Active": 626
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 6,
@@ -166,18 +108,18 @@
     },
     {
       "source": "Johnston County",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 274,
       "qualified": 143,
       "screened_input_rows": 143,
       "newest_raw_issue_date": "2026-11-20",
       "ambiguous_permit_rows": 0,
-      "detail_rows_matched": 39,
+      "detail_rows_matched": 27,
       "detail_report_errors": []
     },
     {
       "source": "High Point",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 164,
       "qualified": 155,
       "newest_raw_issue_date": "2026-12-02",
@@ -200,44 +142,44 @@
     },
     {
       "source": "Harnett County",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
-      "scanned": 522,
-      "qualified": 522,
-      "newest_raw_issue_date": "2026-12-03",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "scanned": 521,
+      "qualified": 521,
+      "newest_raw_issue_date": "2026-12-04",
       "upstream_data_edit_date": null,
       "work_types": {
         "SFD MONO": 326,
-        "SFD CRAWL": 118,
-        "SFD STEM WALL": 62,
+        "SFD CRAWL": 119,
+        "SFD STEM WALL": 61,
         "TOWNHOUSE": 9,
-        "SFD BASEMENT": 7
+        "SFD BASEMENT": 6
       },
       "permit_types": {
-        "SINGLE FAMILY DWELLING": 513,
+        "SINGLE FAMILY DWELLING": 512,
         "BUILDING RESIDENTIAL": 9
       },
       "statuses": {
         "ISSUED": 501,
-        "FINALED": 21
+        "FINALED": 20
       },
       "rejection_reasons": {}
     },
     {
       "source": "Leland",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
-      "scanned": 314,
-      "qualified": 64,
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "scanned": 313,
+      "qualified": 76,
       "newest_raw_issue_date": "2026-11-30",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "64 permit details released out of 105 residential date-index matches.",
-      "residential_index_matches": 105,
+      "report_note": "76 permit details released out of 100 residential date-index matches.",
+      "residential_index_matches": 100,
       "detail_attempts": 20,
       "detail_errors": 0,
       "detail_held": 8,
       "conflicting_permit_numbers": 0,
       "work_types": {
         "102 - Townhouse": 65,
-        "101 - New Single Family Dwelling": 40
+        "101 - New Single Family Dwelling": 35
       }
     },
     {
@@ -270,38 +212,38 @@
     },
     {
       "source": "Burlington",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 42,
       "qualified": 8,
       "screened_input_rows": 8,
       "report_mode": "City SmartGov issued residential permit report",
-      "report_note": "Official 30-day report through 2026-12-04. Current inspection and completion status require a permit lookup.",
+      "report_note": "Official 30-day report through 2026-12-05. Current inspection and completion status require a permit lookup.",
       "newest_raw_issue_date": "2026-12-04"
     },
     {
       "source": "Catawba County / Hickory",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
-      "scanned": 44,
-      "qualified": 30,
-      "screened_input_rows": 30,
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "scanned": 37,
+      "qualified": 29,
+      "screened_input_rows": 29,
       "report_mode": "County SmartGov reports restricted to one issue date each",
-      "report_note": "Reports checked for 2026-12-03, 2026-12-02.",
-      "newest_raw_issue_date": "2026-12-03",
+      "report_note": "Reports checked for 2026-12-04, 2026-12-03.",
+      "newest_raw_issue_date": "2026-12-04",
       "report_days_checked": [
-        "2026-12-03",
-        "2026-12-02"
+        "2026-12-04",
+        "2026-12-03"
       ],
       "report_errors": [],
       "conflicting_permit_numbers": 0
     },
     {
       "source": "Garner",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
-      "scanned": 36,
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "scanned": 33,
       "qualified": 12,
       "newest_raw_issue_date": "2026-12-02",
       "report_mode": "Town SmartGov issued-permit report matched to public permit details",
-      "report_note": "12 new homes confirmed from 36 dated residential structure records.",
+      "report_note": "12 new homes confirmed from 33 dated residential structure records.",
       "detail_checks_requested": 8,
       "detail_errors": 0
     },
@@ -318,7 +260,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -331,7 +273,7 @@
     },
     {
       "source": "Rowan County",
-      "checked_utc": "2026-12-04T18:25:36.813243+00:00",
+      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 42,
       "qualified": 40,
       "screened_input_rows": 40,
