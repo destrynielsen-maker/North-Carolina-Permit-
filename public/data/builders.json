@@ -18,8 +18,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 163,
-    "valuation": 60653783.69999999,
+    "projects": 168,
+    "valuation": 62417572.64999999,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -232,8 +232,8 @@
   },
   {
     "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 28,
-    "valuation": 10725113.52,
+    "projects": 29,
+    "valuation": 11174652.39,
     "jurisdictions": [
       "Durham City and County",
       "Harnett County",
@@ -551,6 +551,17 @@
     ]
   },
   {
+    "builder": "Dream Finders Homes",
+    "projects": 12,
+    "valuation": 3334323.9599999995,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Dream Finders Homes"
+    ]
+  },
+  {
     "builder": "BLUE RIDGE GENERAL CONTRACTORS",
     "projects": 11,
     "valuation": 37121749.0,
@@ -856,17 +867,6 @@
     ],
     "aliases": [
       "Sutton Capital Group"
-    ]
-  },
-  {
-    "builder": "Dream Finders Homes",
-    "projects": 6,
-    "valuation": 1667161.98,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Dream Finders Homes"
     ]
   },
   {
@@ -1813,6 +1813,17 @@
     ],
     "aliases": [
       "JW2 BUILDING COMPANY"
+    ]
+  },
+  {
+    "builder": "KEN HARVEY HOMES, L.L.C.",
+    "projects": 2,
+    "valuation": 1804165.77,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "KEN HARVEY HOMES, L.L.C."
     ]
   },
   {
@@ -3717,17 +3728,6 @@
     ],
     "aliases": [
       "Kelvin Tyrone Green"
-    ]
-  },
-  {
-    "builder": "KEN HARVEY HOMES, L.L.C.",
-    "projects": 1,
-    "valuation": 841286.49,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "KEN HARVEY HOMES, L.L.C."
     ]
   },
   {

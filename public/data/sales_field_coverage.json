@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-05T06:29:10.507700+00:00",
+  "as_of_utc": "2026-12-05T12:25:24.779237+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
@@ -487,25 +487,25 @@
     },
     {
       "jurisdiction": "Raleigh",
-      "screened_permits": 856,
-      "contractor_available": 850,
-      "contractor_phone_available": 723,
-      "contractor_email_available": 807,
+      "screened_permits": 869,
+      "contractor_available": 863,
+      "contractor_phone_available": 736,
+      "contractor_email_available": 819,
       "contractor_license_available": 0,
-      "project_name_available": 485,
+      "project_name_available": 496,
       "project_number_available": 0,
       "project_contact_available": 0,
       "subdivision_available": 0,
-      "parcel_number_available": 743,
+      "parcel_number_available": 756,
       "project_phase_available": 0,
       "square_feet_available": 0,
       "stories_available": 0,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
       "housing_units_available": 0,
-      "source_record_url_available": 856,
+      "source_record_url_available": 869,
       "permit_detail_url_available": 0,
-      "phone_or_email_available": 823,
+      "phone_or_email_available": 836,
       "historical_snapshot_count": 0
     },
     {
