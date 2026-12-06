@@ -18,8 +18,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 177,
-    "valuation": 62600446.64999999,
+    "projects": 180,
+    "valuation": 63067756.64999999,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -102,18 +102,6 @@
     ]
   },
   {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 69,
-    "valuation": 22551573.21,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "KB Home Raleigh-Durham Inc."
-    ]
-  },
-  {
     "builder": "Dream Finders Homes LLC",
     "projects": 66,
     "valuation": 24469920.0,
@@ -127,9 +115,21 @@
     ]
   },
   {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 64,
+    "valuation": 20924728.21,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
+    ]
+  },
+  {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 62,
-    "valuation": 23852630.0,
+    "projects": 60,
+    "valuation": 22979105.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -368,17 +368,6 @@
     ]
   },
   {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 18,
-    "valuation": 7792605.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
-    ]
-  },
-  {
     "builder": "DRB Group - North Carolina, LLC",
     "projects": 17,
     "valuation": 9356015.92,
@@ -402,6 +391,17 @@
     ],
     "aliases": [
       "Davidson Homes, LLC"
+    ]
+  },
+  {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 16,
+    "valuation": 7083185.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -595,17 +595,6 @@
     ]
   },
   {
-    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
-    "projects": 10,
-    "valuation": 5457936.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "EPCON COMMUNITIES CAROLINAS LLC"
-    ]
-  },
-  {
     "builder": "FACT Construction Company",
     "projects": 10,
     "valuation": 5496874.8,
@@ -669,6 +658,17 @@
     ],
     "aliases": [
       "D STONE BUILDERS, INC"
+    ]
+  },
+  {
+    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
+    "projects": 9,
+    "valuation": 4930288.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "EPCON COMMUNITIES CAROLINAS LLC"
     ]
   },
   {
@@ -892,6 +892,17 @@
     ]
   },
   {
+    "builder": "Pulte Homes",
+    "projects": 6,
+    "valuation": 1089500.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Pulte Homes"
+    ]
+  },
+  {
     "builder": "BENJAMIN STOUT REAL ESTATE",
     "projects": 5,
     "valuation": 1741750.0,
@@ -999,17 +1010,6 @@
     ],
     "aliases": [
       "PROPERTIES GROUP, INC., T/A MUNGO HOMES"
-    ]
-  },
-  {
-    "builder": "Pulte Homes",
-    "projects": 5,
-    "valuation": 872500.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Pulte Homes"
     ]
   },
   {
@@ -1310,6 +1310,17 @@
     ]
   },
   {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 3,
+    "valuation": 525000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
+    ]
+  },
+  {
     "builder": "CHRISTIAN BROTHERS, INC",
     "projects": 3,
     "valuation": 5300877.0,
@@ -1585,14 +1596,14 @@
     ]
   },
   {
-    "builder": "America's Home Place of Fayettville LLC",
+    "builder": "Atlantic Building Company",
     "projects": 2,
-    "valuation": 860625.0,
+    "valuation": 1240000.0,
     "jurisdictions": [
-      "Harnett County"
+      "Leland"
     ],
     "aliases": [
-      "America's Home Place of Fayettville LLC"
+      "Atlantic Building Company"
     ]
   },
   {
@@ -1648,17 +1659,6 @@
     ],
     "aliases": [
       "CAVINESS LAND DEVELOPMENT"
-    ]
-  },
-  {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 2,
-    "valuation": 350000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
     ]
   },
   {
@@ -2136,17 +2136,6 @@
     ]
   },
   {
-    "builder": "VALUE BUILD HOMES",
-    "projects": 2,
-    "valuation": 719775.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "VALUE BUILD HOMES"
-    ]
-  },
-  {
     "builder": "W.M. Jordan Company, Inc.",
     "projects": 2,
     "valuation": 60064242.739999995,
@@ -2301,6 +2290,17 @@
     ]
   },
   {
+    "builder": "America's Home Place of Fayettville LLC",
+    "projects": 1,
+    "valuation": 576825.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "America's Home Place of Fayettville LLC"
+    ]
+  },
+  {
     "builder": "ANGE CONSTRUCTION COMPANY",
     "projects": 1,
     "valuation": 1198808.8,
@@ -2364,17 +2364,6 @@
     ],
     "aliases": [
       "ASJ WILSON CONSTRUCTION"
-    ]
-  },
-  {
-    "builder": "Atlantic Building Company",
-    "projects": 1,
-    "valuation": 625000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Atlantic Building Company"
     ]
   },
   {
@@ -3709,17 +3698,6 @@
     ]
   },
   {
-    "builder": "KARELIAN HOMES INC.",
-    "projects": 1,
-    "valuation": 520030.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "KARELIAN HOMES INC."
-    ]
-  },
-  {
     "builder": "KBY GROUP INC",
     "projects": 1,
     "valuation": 131250.0,
@@ -4773,6 +4751,17 @@
     ],
     "aliases": [
       "URBAN BUILDING SOLUTIONS LLC"
+    ]
+  },
+  {
+    "builder": "VALUE BUILD HOMES",
+    "projects": 1,
+    "valuation": 485715.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "VALUE BUILD HOMES"
     ]
   },
   {

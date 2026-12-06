@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-06T12:24:46.224402+00:00",
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
       "scanned": 2978,
       "qualified": 748,
       "newest_raw_issue_date": "2026-12-03",
@@ -61,7 +61,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-06T12:24:46.224402+00:00",
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
       "scanned": 3577,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-04",
@@ -111,31 +111,31 @@
     },
     {
       "source": "Durham City and County",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 624,
-      "qualified": 538,
-      "screened_input_rows": 624,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 621,
+      "qualified": 537,
+      "screened_input_rows": 621,
       "newest_raw_issue_date": "2026-10-30",
       "report_mode": "downloaded_reports",
       "report_note": "Durham archive request or parse failed at https://www.durhamnc.gov/Archive/44: HTTP Error 403: Forbidden"
     },
     {
       "source": "Brunswick County",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 626,
-      "qualified": 619,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 621,
+      "qualified": 614,
       "newest_raw_issue_date": "2026-12-04",
-      "upstream_data_edit_date": "2026-12-05",
+      "upstream_data_edit_date": "2026-12-06",
       "work_types": {
-        "New Construction": 620,
+        "New Construction": 615,
         "Residential Modular": 6
       },
       "permit_types": {
-        "Residential NEW HOME": 620,
+        "Residential NEW HOME": 615,
         "Residential RESIDENTIAL MODULAR": 6
       },
       "statuses": {
-        "Active": 626
+        "Active": 621
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 6,
@@ -166,31 +166,31 @@
     },
     {
       "source": "Johnston County",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 274,
-      "qualified": 143,
-      "screened_input_rows": 143,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 234,
+      "qualified": 123,
+      "screened_input_rows": 123,
       "newest_raw_issue_date": "2026-11-20",
       "ambiguous_permit_rows": 0,
-      "detail_rows_matched": 27,
+      "detail_rows_matched": 0,
       "detail_report_errors": []
     },
     {
       "source": "High Point",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 164,
-      "qualified": 155,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 163,
+      "qualified": 154,
       "newest_raw_issue_date": "2026-12-02",
       "upstream_data_edit_date": null,
       "work_types": {
-        "New Structure": 164
+        "New Structure": 163
       },
       "permit_types": {
-        "Residential Construction Permit tbd from zoning": 138,
+        "Residential Construction Permit tbd from zoning": 137,
         "Commercial Construction Permit tbd from zoning": 26
       },
       "statuses": {
-        "Permit Issued": 154,
+        "Permit Issued": 153,
         "Closed - Certificate Issued": 10
       },
       "rejection_reasons": {
@@ -200,36 +200,36 @@
     },
     {
       "source": "Harnett County",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 521,
-      "qualified": 521,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 509,
+      "qualified": 509,
       "newest_raw_issue_date": "2026-12-04",
       "upstream_data_edit_date": null,
       "work_types": {
-        "SFD MONO": 326,
-        "SFD CRAWL": 119,
+        "SFD MONO": 317,
+        "SFD CRAWL": 116,
         "SFD STEM WALL": 61,
         "TOWNHOUSE": 9,
         "SFD BASEMENT": 6
       },
       "permit_types": {
-        "SINGLE FAMILY DWELLING": 512,
+        "SINGLE FAMILY DWELLING": 500,
         "BUILDING RESIDENTIAL": 9
       },
       "statuses": {
-        "ISSUED": 501,
-        "FINALED": 20
+        "ISSUED": 495,
+        "FINALED": 14
       },
       "rejection_reasons": {}
     },
     {
       "source": "Leland",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 313,
-      "qualified": 76,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 311,
+      "qualified": 82,
       "newest_raw_issue_date": "2026-11-30",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "76 permit details released out of 100 residential date-index matches.",
+      "report_note": "82 permit details released out of 100 residential date-index matches.",
       "residential_index_matches": 100,
       "detail_attempts": 20,
       "detail_errors": 0,
@@ -270,17 +270,17 @@
     },
     {
       "source": "Burlington",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 42,
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
+      "scanned": 37,
       "qualified": 8,
       "screened_input_rows": 8,
       "report_mode": "City SmartGov issued residential permit report",
-      "report_note": "Official 30-day report through 2026-12-05. Current inspection and completion status require a permit lookup.",
+      "report_note": "Official 30-day report through 2026-12-06. Current inspection and completion status require a permit lookup.",
       "newest_raw_issue_date": "2026-12-04"
     },
     {
       "source": "Catawba County / Hickory",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
       "scanned": 37,
       "qualified": 29,
       "screened_input_rows": 29,
@@ -296,7 +296,7 @@
     },
     {
       "source": "Garner",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
       "scanned": 33,
       "qualified": 12,
       "newest_raw_issue_date": "2026-12-02",
@@ -318,7 +318,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -331,7 +331,7 @@
     },
     {
       "source": "Rowan County",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
+      "checked_utc": "2026-12-06T18:22:05.145097+00:00",
       "scanned": 42,
       "qualified": 40,
       "screened_input_rows": 40,
