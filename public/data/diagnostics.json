@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-06T06:27:56.830022+00:00",
+      "checked_utc": "2026-12-06T12:24:46.224402+00:00",
       "scanned": 2978,
       "qualified": 748,
       "newest_raw_issue_date": "2026-12-03",
@@ -61,7 +61,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-06T06:27:56.830022+00:00",
+      "checked_utc": "2026-12-06T12:24:46.224402+00:00",
       "scanned": 3577,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-04",
