@@ -3,17 +3,17 @@
   "sources": [
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-05T18:21:47.288032+00:00",
-      "scanned": 3584,
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
+      "scanned": 3577,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-04",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1369,
+        "Int/Ext Alteration": 1364,
         "New Construction": 997,
-        "Miscellaneous": 349,
+        "Miscellaneous": 348,
         "Addition": 212,
-        "Int/Ext Demolition": 125,
+        "Int/Ext Demolition": 124,
         "Deck": 105,
         "Reroof": 102,
         "Accessory Building - Residential": 99,
@@ -25,28 +25,28 @@
         "Place on Lot": 3
       },
       "permit_types": {
-        "Int/Ext Alteration One Family Residence": 844,
+        "Int/Ext Alteration One Family Residence": 841,
         "New Construction One Family Residence": 539,
         "New Construction Townhouse": 251,
         "Int/Ext Alteration Business": 203,
         "Addition One Family Residence": 196,
-        "Miscellaneous Sign": 165,
+        "Miscellaneous Sign": 164,
         "Miscellaneous ABC": 115,
         "Deck One Family Residence": 104,
         "Accessory Building - Residential One Family Residence": 84,
         "Int/Ext Alteration Assembly": 60,
-        "Int/Ext Alteration Mercantile": 57,
+        "Int/Ext Alteration Mercantile": 56,
         "Int/Ext Demolition Business": 49,
-        "Int/Ext Demolition Apartment-Individual Units": 48,
+        "Int/Ext Demolition Apartment-Individual Units": 47,
         "Int/Ext Alteration Apartment-Individual Units": 44,
         "Repair One Family Residence": 44
       },
       "statuses": {
-        "Issued                                                      ": 1828,
-        "Final Inspection Made                                       ": 1756
+        "Issued                                                      ": 1825,
+        "Final Inspection Made                                       ": 1752
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2388,
+        "excluded_work_or_trade": 2381,
         "no_explicit_new_construction": 267,
         "missing_building_category": 46
       }
@@ -86,11 +86,11 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
       "scanned": 112,
       "qualified": 94,
       "newest_raw_issue_date": "2026-12-03",
-      "upstream_data_edit_date": "2026-12-04",
+      "upstream_data_edit_date": "2026-12-05",
       "work_types": {
         "New One- and Two-Family Dwelling": 112
       },
@@ -184,14 +184,14 @@
     },
     {
       "source": "Union County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
-      "scanned": 635,
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
+      "scanned": 608,
       "qualified": 35,
       "newest_raw_issue_date": "2026-11-30",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
       "report_note": "35 permit details released out of 35 residential date-index matches.",
       "residential_index_matches": 35,
-      "detail_attempts": 0,
+      "detail_attempts": 6,
       "detail_errors": 0,
       "detail_held": 0,
       "conflicting_permit_numbers": 0,
@@ -201,13 +201,13 @@
     },
     {
       "source": "Asheville",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
       "scanned": 108,
-      "qualified": 14,
-      "screened_input_rows": 14,
+      "qualified": 15,
+      "screened_input_rows": 15,
       "newest_raw_issue_date": "2026-12-04",
       "report_mode": "City issue-date workbook matched to the current city GIS permit record",
-      "report_note": "14 of 15 new-home report entries matched current city GIS records.",
+      "report_note": "15 of 15 new-home report entries matched current city GIS records.",
       "residential_report_candidates": 15
     },
     {
@@ -248,17 +248,6 @@
       "detail_errors": 0
     },
     {
-      "source": "Henderson County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
-      "scanned": 63,
-      "qualified": 10,
-      "report_mode": "County issued residential report matched to numbered public permit details",
-      "report_note": "10 new homes confirmed from 12 report candidates.",
-      "newest_raw_issue_date": "2026-12-03",
-      "detail_checks_requested": 2,
-      "detail_errors": 0
-    },
-    {
       "source": "Onslow County",
       "checked_utc": "2026-12-05T18:21:47.288032+00:00",
       "scanned": 15,
@@ -283,65 +272,65 @@
     },
     {
       "source": "Alamance County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
-      "scanned": 242,
-      "qualified": 140,
-      "newest_raw_issue_date": "2026-12-03",
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
+      "scanned": 240,
+      "qualified": 137,
+      "newest_raw_issue_date": "2026-12-04",
       "upstream_data_edit_date": null,
       "work_types": {
-        "(blank)": 242
+        "(blank)": 240
       },
       "permit_types": {
-        "RESIDENTIAL PERMIT": 242
+        "RESIDENTIAL PERMIT": 240
       },
       "statuses": {
         "ACTIVE": 218,
-        "CLOSED": 24
+        "CLOSED": 22
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 68,
-        "excluded_work_or_trade": 34
+        "excluded_work_or_trade": 35
       }
     },
     {
       "source": "Guilford County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
-      "scanned": 32,
-      "qualified": 29,
-      "screened_input_rows": 29,
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
+      "scanned": 30,
+      "qualified": 27,
+      "screened_input_rows": 27,
       "newest_raw_issue_date": "2026-12-03",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 9 checked, 2 held, 0 unavailable."
+      "report_note": "Individual permit details: 2 checked, 2 held, 0 unavailable."
     },
     {
       "source": "Pitt County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
-      "scanned": 16,
-      "qualified": 15,
-      "screened_input_rows": 15,
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
+      "scanned": 15,
+      "qualified": 14,
+      "screened_input_rows": 14,
       "newest_raw_issue_date": "2026-12-03",
       "report_mode": "Public issue-date search with individual permit details",
       "report_note": "Individual permit details: 0 checked, 0 held, 0 unavailable."
     },
     {
       "source": "Pender County",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
-      "scanned": 25,
-      "qualified": 25,
-      "screened_input_rows": 25,
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
+      "scanned": 24,
+      "qualified": 24,
+      "screened_input_rows": 24,
       "newest_raw_issue_date": "2026-12-03",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 1 checked, 0 held, 0 unavailable. 1 contractor lookups unavailable."
+      "report_note": "Individual permit details: 0 checked, 0 held, 0 unavailable."
     },
     {
       "source": "Greenville",
-      "checked_utc": "2026-12-05T00:39:29.144344+00:00",
+      "checked_utc": "2026-12-06T00:42:25.858741+00:00",
       "scanned": 28,
       "qualified": 26,
       "screened_input_rows": 26,
       "newest_raw_issue_date": "2026-12-04",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 3 checked, 1 held, 0 unavailable."
+      "report_note": "Individual permit details: 2 checked, 1 held, 0 unavailable."
     }
   ]
 }

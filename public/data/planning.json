@@ -19,7 +19,7 @@
     },
     "Fayetteville": {
       "state": "retained",
-      "last_attempt_utc": "2026-12-05T18:24:52.239628+00:00",
+      "last_attempt_utc": "2026-12-06T00:44:38.483168+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
       "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
