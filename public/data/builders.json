@@ -18,8 +18,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 180,
-    "valuation": 63067756.64999999,
+    "projects": 175,
+    "valuation": 61711263.05,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -62,8 +62,8 @@
   },
   {
     "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 136,
-    "valuation": 52313869.86000001,
+    "projects": 135,
+    "valuation": 51860165.059999995,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -639,17 +639,6 @@
     ]
   },
   {
-    "builder": "BEAZER HOMES CORP, T/A",
-    "projects": 9,
-    "valuation": 3383772.63,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "BEAZER HOMES CORP, T/A"
-    ]
-  },
-  {
     "builder": "D STONE BUILDERS, INC",
     "projects": 9,
     "valuation": 5402000.0,
@@ -702,6 +691,17 @@
     ],
     "aliases": [
       "*** OWNER ***"
+    ]
+  },
+  {
+    "builder": "BEAZER HOMES CORP, T/A",
+    "projects": 8,
+    "valuation": 2929634.6300000004,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "BEAZER HOMES CORP, T/A"
     ]
   },
   {
@@ -870,17 +870,6 @@
     ]
   },
   {
-    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
-    "projects": 6,
-    "valuation": 1189417.6099999999,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Logan Developers, Inc/Brookfield Branch, Inc"
-    ]
-  },
-  {
     "builder": "Logan Homes",
     "projects": 6,
     "valuation": 847623.0,
@@ -988,6 +977,17 @@
     ],
     "aliases": [
       "KH Carolinas Homes, LLC"
+    ]
+  },
+  {
+    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
+    "projects": 5,
+    "valuation": 942353.49,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Logan Developers, Inc/Brookfield Branch, Inc"
     ]
   },
   {
@@ -1244,17 +1244,6 @@
     ]
   },
   {
-    "builder": "Bill Clark Homes",
-    "projects": 3,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "Bill Clark Homes"
-    ]
-  },
-  {
     "builder": "BLUE OCEAN DEV LLC",
     "projects": 3,
     "valuation": 480000.0,
@@ -1508,17 +1497,6 @@
     ]
   },
   {
-    "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 3,
-    "valuation": 1706808.0,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK HOMES TRIANGLE LLC"
-    ]
-  },
-  {
     "builder": "SCHUMACHER HOMES OF NC INC",
     "projects": 3,
     "valuation": 1280040.0,
@@ -1626,6 +1604,17 @@
     ],
     "aliases": [
       "BETTER CONSTRUCTION LLC"
+    ]
+  },
+  {
+    "builder": "Bill Clark Homes",
+    "projects": 2,
+    "valuation": 0,
+    "jurisdictions": [
+      "Greenville"
+    ],
+    "aliases": [
+      "Bill Clark Homes"
     ]
   },
   {
@@ -2000,6 +1989,17 @@
     ],
     "aliases": [
       "RHNC BUILDERS LLC"
+    ]
+  },
+  {
+    "builder": "ROBUCK HOMES TRIANGLE LLC",
+    "projects": 2,
+    "valuation": 1075346.8,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "ROBUCK HOMES TRIANGLE LLC"
     ]
   },
   {
@@ -4138,17 +4138,6 @@
     ]
   },
   {
-    "builder": "RBELL Construction Group, LLC",
-    "projects": 1,
-    "valuation": 380408.18,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "RBELL Construction Group, LLC"
-    ]
-  },
-  {
     "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
     "projects": 1,
     "valuation": 709060.11,
@@ -4245,17 +4234,6 @@
     ],
     "aliases": [
       "Rivers Edge Homes & Construction, LLC"
-    ]
-  },
-  {
-    "builder": "ROBUCK PARTNERS LLC",
-    "projects": 1,
-    "valuation": 583087.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK PARTNERS LLC"
     ]
   },
   {
