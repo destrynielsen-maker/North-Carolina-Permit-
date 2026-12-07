@@ -1983,6 +1983,138 @@
       ]
     },
     {
+      "id": "new_hanover:26-017555",
+      "jurisdiction": "New Hanover County",
+      "permit_number": "26-017555",
+      "issued_date": "2026-12-03",
+      "category": "Single Family",
+      "address": "11 CHARLOTTE ST E  WB NC 28480",
+      "contractor": "DENNIS MOELLER CUSTOM HOMES INC (LIC# 42807)",
+      "valuation": 482518.75,
+      "status": "Issued",
+      "source_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0",
+      "source_query_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0/query?f=pjson&where=PMPERMITID+%3D+%273adb6ff1-ea80-44e1-9a21-10e9ae19667f%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "new_hanover:25-01088",
+      "jurisdiction": "New Hanover County",
+      "permit_number": "25-01088",
+      "issued_date": "2026-11-12",
+      "category": "Multifamily",
+      "address": "1636  15TH ST S  WM NC 28401",
+      "contractor": "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)",
+      "valuation": 16931669.16,
+      "status": "Issued",
+      "source_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0",
+      "source_query_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0/query?f=pjson&where=PMPERMITID+%3D+%2794c14a29-25e1-4891-9ae4-447ca67377fa%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "new_hanover:26-00332",
+      "jurisdiction": "New Hanover County",
+      "permit_number": "26-00332",
+      "issued_date": "2026-12-03",
+      "category": "Commercial",
+      "address": "4220 HARPSWELL PLZ WM NC 28412",
+      "contractor": "FORTUNE-JOHNSON LLC ((GC) LIC# 85803)",
+      "valuation": 6041193.72,
+      "status": "Issued",
+      "source_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0",
+      "source_query_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0/query?f=pjson&where=PMPERMITID+%3D+%27df4292c7-3d9a-421d-94eb-5e0461779ca7%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "new_hanover:26-018858",
+      "jurisdiction": "New Hanover County",
+      "permit_number": "26-018858",
+      "issued_date": "2026-12-02",
+      "category": "Single Family",
+      "address": "727  FINLEY PL   WM NC 28403",
+      "contractor": "PBC BUILDING CORPORATION (B) (LIC# 100860)",
+      "valuation": 604058.33,
+      "status": "Issued",
+      "source_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0",
+      "source_query_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0/query?f=pjson&where=PMPERMITID+%3D+%274c579fdc-97ce-4a18-a769-345196633f7a%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "new_hanover:26-00498",
+      "jurisdiction": "New Hanover County",
+      "permit_number": "26-00498",
+      "issued_date": "2026-12-01",
+      "category": "Commercial",
+      "address": "2513  COLLEGE RD N  WM NC 28405",
+      "contractor": "",
+      "valuation": 1032852.0,
+      "status": "Issued",
+      "source_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0",
+      "source_query_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0/query?f=pjson&where=PMPERMITID+%3D+%27fc8500d2-cc9b-4665-9e92-a6b348b95efc%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "new_hanover:26-018297",
+      "jurisdiction": "New Hanover County",
+      "permit_number": "26-018297",
+      "issued_date": "2026-11-30",
+      "category": "Single Family",
+      "address": "7413 MOUNT PLEASANT DR WM NC 28411",
+      "contractor": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
+      "valuation": 498841.67,
+      "status": "Issued",
+      "source_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0",
+      "source_query_url": "https://gisport.nhcgov.com/server/rest/services/Thematic/BuildingPermits/FeatureServer/0/query?f=pjson&where=PMPERMITID+%3D+%279e468144-e12a-4007-8d6a-80194ad542de%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "onslow:RBLD-2026-01298",
       "jurisdiction": "Onslow County",
       "permit_number": "RBLD-2026-01298",
