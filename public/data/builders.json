@@ -31,8 +31,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 175,
-    "valuation": 61711263.05,
+    "projects": 176,
+    "valuation": 61880793.05,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -104,11 +104,12 @@
   },
   {
     "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 129,
-    "valuation": 34629674.54000001,
+    "projects": 130,
+    "valuation": 34897674.54000001,
     "jurisdictions": [
       "Durham City and County",
       "Greensboro",
+      "Leland",
       "Raleigh"
     ],
     "aliases": [
@@ -1274,6 +1275,17 @@
     ]
   },
   {
+    "builder": "NVR dba Ryan Homes",
+    "projects": 5,
+    "valuation": 750000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "NVR dba Ryan Homes"
+    ]
+  },
+  {
     "builder": "PROPERTIES GROUP, INC., T/A MUNGO HOMES",
     "projects": 5,
     "valuation": 2282720.0,
@@ -1438,6 +1450,17 @@
     ],
     "aliases": [
       "Brown Roots Construction, LLC"
+    ]
+  },
+  {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 4,
+    "valuation": 700000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
     ]
   },
   {
@@ -1685,17 +1708,6 @@
     ]
   },
   {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 3,
-    "valuation": 525000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
-    ]
-  },
-  {
     "builder": "CHRISTIAN BROTHERS, INC",
     "projects": 3,
     "valuation": 5300877.0,
@@ -1847,17 +1859,6 @@
     ],
     "aliases": [
       "Milton Built Homes, LLC"
-    ]
-  },
-  {
-    "builder": "NVR dba Ryan Homes",
-    "projects": 3,
-    "valuation": 450000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "NVR dba Ryan Homes"
     ]
   },
   {
@@ -3764,6 +3765,17 @@
     ],
     "aliases": [
       "COASTAL CYPRESS BUILDERS LLC  (GC) (LIC # 108542)"
+    ]
+  },
+  {
+    "builder": "Coastline Homes",
+    "projects": 1,
+    "valuation": 504000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Coastline Homes"
     ]
   },
   {

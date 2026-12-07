@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-07T12:27:58.983717+00:00",
+  "as_of_utc": "2026-12-07T18:27:18.281455+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
@@ -349,8 +349,8 @@
     },
     {
       "jurisdiction": "Leland",
-      "screened_permits": 82,
-      "contractor_available": 68,
+      "screened_permits": 88,
+      "contractor_available": 74,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
       "contractor_license_available": 0,
@@ -358,14 +358,14 @@
       "project_number_available": 0,
       "project_contact_available": 0,
       "subdivision_available": 0,
-      "parcel_number_available": 78,
+      "parcel_number_available": 83,
       "project_phase_available": 0,
       "square_feet_available": 0,
-      "stories_available": 82,
-      "heated_square_feet_available": 82,
-      "unheated_square_feet_available": 82,
+      "stories_available": 88,
+      "heated_square_feet_available": 88,
+      "unheated_square_feet_available": 88,
       "housing_units_available": 0,
-      "source_record_url_available": 82,
+      "source_record_url_available": 88,
       "permit_detail_url_available": 0,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
