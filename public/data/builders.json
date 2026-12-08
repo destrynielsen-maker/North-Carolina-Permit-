@@ -79,8 +79,8 @@
   },
   {
     "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 149,
-    "valuation": 47061406.25000001,
+    "projects": 146,
+    "valuation": 46347059.45000001,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -92,8 +92,8 @@
   },
   {
     "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 135,
-    "valuation": 51860165.059999995,
+    "projects": 134,
+    "valuation": 51328484.26,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -371,17 +371,6 @@
     ]
   },
   {
-    "builder": "Taylor Morrison of Carolina",
-    "projects": 19,
-    "valuation": 5857431.080000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Taylor Morrison of Carolina"
-    ]
-  },
-  {
     "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
     "projects": 18,
     "valuation": 8199068.89,
@@ -588,6 +577,17 @@
     ],
     "aliases": [
       "NVR Inc. dba Ryan Homes"
+    ]
+  },
+  {
+    "builder": "Taylor Morrison of Carolina",
+    "projects": 14,
+    "valuation": 4402745.48,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Taylor Morrison of Carolina"
     ]
   },
   {
@@ -1310,7 +1310,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1700000002,
+    "valuation": 873103.1699999999,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"

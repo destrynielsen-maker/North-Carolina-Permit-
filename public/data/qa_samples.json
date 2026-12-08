@@ -289,28 +289,6 @@
       ]
     },
     {
-      "id": "brunswick:704112-1000",
-      "jurisdiction": "Brunswick County",
-      "permit_number": "1000",
-      "issued_date": "2026-12-03",
-      "category": "Single Family",
-      "address": "9386 OLD SALEM WAY NW 28467",
-      "contractor": "",
-      "valuation": 785479.86,
-      "status": "Active",
-      "source_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0",
-      "source_query_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0/query?f=pjson&where=ProjectNumber+%3D+%27704112%27+AND+PermitNumber+%3D+%271000%27&outFields=%2A&returnGeometry=false",
-      "permit_detail_url": "",
-      "collection_state": "current_scan",
-      "verification_status": "manual_review_required",
-      "verification_checklist": [
-        "confirm permit number in issuing-agency record",
-        "confirm original issue date and current status",
-        "confirm ground-up classification and building use",
-        "confirm site address, contractor and valuation"
-      ]
-    },
-    {
       "id": "brunswick:705094-1000",
       "jurisdiction": "Brunswick County",
       "permit_number": "1000",
@@ -333,17 +311,17 @@
       ]
     },
     {
-      "id": "brunswick:704672-1000",
+      "id": "brunswick:704112-1000",
       "jurisdiction": "Brunswick County",
       "permit_number": "1000",
-      "issued_date": "2026-12-02",
+      "issued_date": "2026-12-03",
       "category": "Single Family",
-      "address": "869 HAW CREEK AVE NE 28479",
+      "address": "9386 OLD SALEM WAY NW 28467",
       "contractor": "",
-      "valuation": 460239.33,
+      "valuation": 785479.86,
       "status": "Active",
       "source_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0",
-      "source_query_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0/query?f=pjson&where=ProjectNumber+%3D+%27704672%27+AND+PermitNumber+%3D+%271000%27&outFields=%2A&returnGeometry=false",
+      "source_query_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0/query?f=pjson&where=ProjectNumber+%3D+%27704112%27+AND+PermitNumber+%3D+%271000%27&outFields=%2A&returnGeometry=false",
       "permit_detail_url": "",
       "collection_state": "current_scan",
       "verification_status": "manual_review_required",
@@ -366,6 +344,28 @@
       "status": "Active",
       "source_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0",
       "source_query_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0/query?f=pjson&where=ProjectNumber+%3D+%27704929%27+AND+PermitNumber+%3D+%271000%27&outFields=%2A&returnGeometry=false",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "brunswick:704672-1000",
+      "jurisdiction": "Brunswick County",
+      "permit_number": "1000",
+      "issued_date": "2026-12-02",
+      "category": "Single Family",
+      "address": "869 HAW CREEK AVE NE 28479",
+      "contractor": "",
+      "valuation": 460239.33,
+      "status": "Active",
+      "source_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0",
+      "source_query_url": "https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Permit_Locations/FeatureServer/0/query?f=pjson&where=ProjectNumber+%3D+%27704672%27+AND+PermitNumber+%3D+%271000%27&outFields=%2A&returnGeometry=false",
       "permit_detail_url": "",
       "collection_state": "current_scan",
       "verification_status": "manual_review_required",
@@ -1191,6 +1191,28 @@
       ]
     },
     {
+      "id": "guilford_county:26-11-BLDR-01301",
+      "jurisdiction": "Guilford County",
+      "permit_number": "26-11-BLDR-01301",
+      "issued_date": "2026-12-07",
+      "category": "Single Family",
+      "address": "6584 ALAMANCE COUNTY LINE RD LIBERTY NC 27298",
+      "contractor": "",
+      "valuation": 461482.74,
+      "status": "Issued",
+      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
+      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/0514480a-d781-486c-99a5-135b0e7fcea4",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "guilford_county:26-10-BLDR-01254",
       "jurisdiction": "Guilford County",
       "permit_number": "26-10-BLDR-01254",
@@ -1290,28 +1312,6 @@
       "status": "Issued",
       "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
       "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/6a2b5b30-e8da-4eb8-b043-f44360f92339",
-      "permit_detail_url": "",
-      "collection_state": "current_scan",
-      "verification_status": "manual_review_required",
-      "verification_checklist": [
-        "confirm permit number in issuing-agency record",
-        "confirm original issue date and current status",
-        "confirm ground-up classification and building use",
-        "confirm site address, contractor and valuation"
-      ]
-    },
-    {
-      "id": "guilford_county:26-07-BLDR-00895",
-      "jurisdiction": "Guilford County",
-      "permit_number": "26-07-BLDR-00895",
-      "issued_date": "2026-12-01",
-      "category": "Single Family",
-      "address": "4696 CROSSBEND RD MCLEANSVILLE NC 27301",
-      "contractor": "",
-      "valuation": 372398.25,
-      "status": "Issued",
-      "source_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/search",
-      "source_query_url": "https://citizenaccess.guilfordcountync.gov/energov_prod/selfservice/GuilfordCountyNC_Prod#/permit/dae0063a-41bc-4432-bbbe-90d3725d994c",
       "permit_detail_url": "",
       "collection_state": "current_scan",
       "verification_status": "manual_review_required",

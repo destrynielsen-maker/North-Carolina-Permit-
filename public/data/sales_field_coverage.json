@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-07T18:27:18.281455+00:00",
+  "as_of_utc": "2026-12-08T00:40:26.234571+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
@@ -211,7 +211,7 @@
     },
     {
       "jurisdiction": "Guilford County",
-      "screened_permits": 42,
+      "screened_permits": 43,
       "contractor_available": 0,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
@@ -220,15 +220,15 @@
       "project_number_available": 0,
       "project_contact_available": 0,
       "subdivision_available": 0,
-      "parcel_number_available": 42,
+      "parcel_number_available": 43,
       "project_phase_available": 0,
       "square_feet_available": 1,
       "stories_available": 0,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
       "housing_units_available": 0,
-      "source_record_url_available": 42,
-      "permit_detail_url_available": 42,
+      "source_record_url_available": 43,
+      "permit_detail_url_available": 43,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
     },
@@ -541,7 +541,7 @@
       "project_name_available": 0,
       "project_number_available": 0,
       "project_contact_available": 0,
-      "subdivision_available": 23,
+      "subdivision_available": 25,
       "parcel_number_available": 35,
       "project_phase_available": 0,
       "square_feet_available": 0,
