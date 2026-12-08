@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-08T12:26:46.622866+00:00",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
       "scanned": 2901,
       "qualified": 730,
       "newest_raw_issue_date": "2026-12-06",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-08T12:26:46.622866+00:00",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
       "scanned": 21351,
       "qualified": 796,
       "newest_raw_issue_date": "2026-12-04",
@@ -127,7 +127,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-08T12:26:46.622866+00:00",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
       "scanned": 3587,
       "qualified": 886,
       "newest_raw_issue_date": "2026-12-07",
@@ -177,7 +177,7 @@
     },
     {
       "source": "Durham City and County",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
       "scanned": 621,
       "qualified": 537,
       "screened_input_rows": 621,
@@ -187,21 +187,21 @@
     },
     {
       "source": "Brunswick County",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 621,
-      "qualified": 614,
-      "newest_raw_issue_date": "2026-12-04",
-      "upstream_data_edit_date": "2026-12-07",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 628,
+      "qualified": 621,
+      "newest_raw_issue_date": "2026-12-07",
+      "upstream_data_edit_date": "2026-12-08",
       "work_types": {
-        "New Construction": 615,
+        "New Construction": 622,
         "Residential Modular": 6
       },
       "permit_types": {
-        "Residential NEW HOME": 615,
+        "Residential NEW HOME": 622,
         "Residential RESIDENTIAL MODULAR": 6
       },
       "statuses": {
-        "Active": 621
+        "Active": 628
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 6,
@@ -232,10 +232,10 @@
     },
     {
       "source": "Johnston County",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 234,
-      "qualified": 123,
-      "screened_input_rows": 123,
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 232,
+      "qualified": 122,
+      "screened_input_rows": 122,
       "newest_raw_issue_date": "2026-11-20",
       "ambiguous_permit_rows": 0,
       "detail_rows_matched": 0,
@@ -243,21 +243,21 @@
     },
     {
       "source": "High Point",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 163,
-      "qualified": 154,
-      "newest_raw_issue_date": "2026-12-02",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 164,
+      "qualified": 155,
+      "newest_raw_issue_date": "2026-12-07",
       "upstream_data_edit_date": null,
       "work_types": {
-        "New Structure": 163
+        "New Structure": 164
       },
       "permit_types": {
-        "Residential Construction Permit tbd from zoning": 137,
+        "Residential Construction Permit tbd from zoning": 138,
         "Commercial Construction Permit tbd from zoning": 26
       },
       "statuses": {
         "Permit Issued": 153,
-        "Closed - Certificate Issued": 10
+        "Closed - Certificate Issued": 11
       },
       "rejection_reasons": {
         "excluded_work_or_trade": 8,
@@ -266,44 +266,44 @@
     },
     {
       "source": "Harnett County",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 509,
-      "qualified": 509,
-      "newest_raw_issue_date": "2026-12-04",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 511,
+      "qualified": 511,
+      "newest_raw_issue_date": "2026-12-07",
       "upstream_data_edit_date": null,
       "work_types": {
-        "SFD MONO": 317,
+        "SFD MONO": 319,
         "SFD CRAWL": 116,
         "SFD STEM WALL": 61,
         "TOWNHOUSE": 9,
         "SFD BASEMENT": 6
       },
       "permit_types": {
-        "SINGLE FAMILY DWELLING": 500,
+        "SINGLE FAMILY DWELLING": 502,
         "BUILDING RESIDENTIAL": 9
       },
       "statuses": {
         "ISSUED": 495,
-        "FINALED": 14
+        "FINALED": 16
       },
       "rejection_reasons": {}
     },
     {
       "source": "Leland",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 304,
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 299,
       "qualified": 88,
       "newest_raw_issue_date": "2026-11-30",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "88 permit details released out of 98 residential date-index matches.",
-      "residential_index_matches": 98,
-      "detail_attempts": 20,
+      "report_note": "88 permit details released out of 97 residential date-index matches.",
+      "residential_index_matches": 97,
+      "detail_attempts": 15,
       "detail_errors": 0,
-      "detail_held": 8,
+      "detail_held": 9,
       "conflicting_permit_numbers": 0,
       "work_types": {
         "102 - Townhouse": 63,
-        "101 - New Single Family Dwelling": 35
+        "101 - New Single Family Dwelling": 34
       }
     },
     {
@@ -336,38 +336,38 @@
     },
     {
       "source": "Burlington",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 36,
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 37,
       "qualified": 8,
       "screened_input_rows": 8,
       "report_mode": "City SmartGov issued residential permit report",
-      "report_note": "Official 30-day report through 2026-12-07. Current inspection and completion status require a permit lookup.",
+      "report_note": "Official 30-day report through 2026-12-08. Current inspection and completion status require a permit lookup.",
       "newest_raw_issue_date": "2026-12-04"
     },
     {
       "source": "Catawba County / Hickory",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 37,
-      "qualified": 29,
-      "screened_input_rows": 29,
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 18,
+      "qualified": 8,
+      "screened_input_rows": 8,
       "report_mode": "County SmartGov reports restricted to one issue date each",
-      "report_note": "Reports checked for 2026-12-04, 2026-12-03.",
-      "newest_raw_issue_date": "2026-12-04",
+      "report_note": "Reports checked for 2026-12-07, 2026-12-04.",
+      "newest_raw_issue_date": "2026-12-07",
       "report_days_checked": [
-        "2026-12-04",
-        "2026-12-03"
+        "2026-12-07",
+        "2026-12-04"
       ],
       "report_errors": [],
       "conflicting_permit_numbers": 0
     },
     {
       "source": "Garner",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 38,
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
+      "scanned": 39,
       "qualified": 12,
-      "newest_raw_issue_date": "2026-12-07",
+      "newest_raw_issue_date": "2026-12-08",
       "report_mode": "Town SmartGov issued-permit report matched to public permit details",
-      "report_note": "12 new homes confirmed from 38 dated residential structure records.",
+      "report_note": "12 new homes confirmed from 39 dated residential structure records.",
       "detail_checks_requested": 8,
       "detail_errors": 0
     },
@@ -384,7 +384,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
+      "checked_utc": "2026-12-08T18:24:25.891090+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -394,16 +394,6 @@
       "report_period_start": "2026-11-23",
       "report_period_end": "2026-11-29",
       "report_downloaded_at_utc": "2026-12-02T17:32:27.189749+00:00"
-    },
-    {
-      "source": "Rowan County",
-      "checked_utc": "2026-12-07T18:24:45.785934+00:00",
-      "scanned": 42,
-      "qualified": 40,
-      "screened_input_rows": 40,
-      "newest_raw_issue_date": "2026-11-30",
-      "report_mode": "County monthly issuance report matched to current permit GIS",
-      "report_note": "40 of 42 new residential permits matched the November 2026 report."
     },
     {
       "source": "Alamance County",

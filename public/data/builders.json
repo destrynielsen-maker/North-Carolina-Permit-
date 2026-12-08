@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 214,
-    "valuation": 44544643.0,
+    "projects": 215,
+    "valuation": 44811688.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -223,10 +223,9 @@
   },
   {
     "builder": "WJH LLC",
-    "projects": 34,
-    "valuation": 5930120.0,
+    "projects": 33,
+    "valuation": 5795120.0,
     "jurisdictions": [
-      "Catawba County / Hickory",
       "Greensboro",
       "Harnett County"
     ],
@@ -302,17 +301,6 @@
     ],
     "aliases": [
       "KEYSTONE GROUP, INC"
-    ]
-  },
-  {
-    "builder": "Red Cedar Construction, LLC",
-    "projects": 22,
-    "valuation": 3073943.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Red Cedar Construction, LLC"
     ]
   },
   {
@@ -421,6 +409,17 @@
     ]
   },
   {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 17,
+    "valuation": 7370800.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
+    ]
+  },
+  {
     "builder": "Davidson Homes, LLC",
     "projects": 16,
     "valuation": 6241845.0,
@@ -440,17 +439,6 @@
     ],
     "aliases": [
       "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)"
-    ]
-  },
-  {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 16,
-    "valuation": 7083185.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -2315,6 +2303,17 @@
     ]
   },
   {
+    "builder": "Horton, Inc., D.R.",
+    "projects": 2,
+    "valuation": 360000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Horton, Inc., D.R."
+    ]
+  },
+  {
     "builder": "HOVE DEVELOPMENT, INC.",
     "projects": 2,
     "valuation": 570000.0,
@@ -2962,17 +2961,6 @@
     ],
     "aliases": [
       "Abode Contracting LLC"
-    ]
-  },
-  {
-    "builder": "Adam's Landscaping and Contracting, LLC AKA: Boulder Creek Construction",
-    "projects": 1,
-    "valuation": 500000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Adam's Landscaping and Contracting, LLC AKA: Boulder Creek Construction"
     ]
   },
   {
@@ -4516,17 +4504,6 @@
     ]
   },
   {
-    "builder": "Horton, Inc., D.R.",
-    "projects": 1,
-    "valuation": 150000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Horton, Inc., D.R."
-    ]
-  },
-  {
     "builder": "HUGH SURLES BUILDERS LLC",
     "projects": 1,
     "valuation": 451275.0,
@@ -5022,17 +4999,6 @@
     ]
   },
   {
-    "builder": "Melhorn Construction LLC",
-    "projects": 1,
-    "valuation": 150000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Melhorn Construction LLC"
-    ]
-  },
-  {
     "builder": "METROCON, INC.",
     "projects": 1,
     "valuation": 10707090.0,
@@ -5283,6 +5249,17 @@
     ],
     "aliases": [
       "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)"
+    ]
+  },
+  {
+    "builder": "Prespro, LLC T/A Prespro Custom Homes",
+    "projects": 1,
+    "valuation": 77850.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Prespro, LLC T/A Prespro Custom Homes"
     ]
   },
   {
@@ -5811,6 +5788,17 @@
     ],
     "aliases": [
       "STONEWOOD HOMES"
+    ]
+  },
+  {
+    "builder": "Straight-Edge Builders, LLC",
+    "projects": 1,
+    "valuation": 951126.5,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Straight-Edge Builders, LLC"
     ]
   },
   {
