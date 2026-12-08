@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 229,
-    "valuation": 69940411.09000003,
+    "projects": 235,
+    "valuation": 71375063.41000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -190,8 +190,8 @@
   },
   {
     "builder": "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)",
-    "projects": 38,
-    "valuation": 14843710.519999994,
+    "projects": 40,
+    "valuation": 15557727.979999995,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -1928,6 +1928,17 @@
     ]
   },
   {
+    "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
+    "projects": 3,
+    "valuation": 1625895.1800000002,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "SHORELINE HOME BUILDERS LLC (LIC# 106052)"
+    ]
+  },
+  {
     "builder": "SIGNATURE HOME BUILDERS",
     "projects": 3,
     "valuation": 1302495.0,
@@ -2612,6 +2623,17 @@
     ]
   },
   {
+    "builder": "RONALD JAMES BARNELLO II (B) (LIC# 87739)",
+    "projects": 2,
+    "valuation": 1072239.38,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "RONALD JAMES BARNELLO II (B) (LIC# 87739)"
+    ]
+  },
+  {
     "builder": "ROYALCREST BUILDERS, LLC",
     "projects": 2,
     "valuation": 400000.0,
@@ -2698,17 +2720,6 @@
     ],
     "aliases": [
       "SHELTER ROCK BUILDERS LLC (LIC# 87938)"
-    ]
-  },
-  {
-    "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
-    "projects": 2,
-    "valuation": 1141611.79,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SHORELINE HOME BUILDERS LLC (LIC# 106052)"
     ]
   },
   {
@@ -5506,17 +5517,6 @@
     ]
   },
   {
-    "builder": "RONALD JAMES BARNELLO II (B) (LIC# 87739)",
-    "projects": 1,
-    "valuation": 552552.9,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "RONALD JAMES BARNELLO II (B) (LIC# 87739)"
-    ]
-  },
-  {
     "builder": "ROSE CONSTRUCTION MANAGEMENT",
     "projects": 1,
     "valuation": 800000.0,
@@ -6251,6 +6251,17 @@
     ],
     "aliases": [
       "WILKS BUILDERS INC"
+    ]
+  },
+  {
+    "builder": "WILLCOX BUILDERS LLC (LIC# 82426)",
+    "projects": 1,
+    "valuation": 383919.49,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "WILLCOX BUILDERS LLC (LIC# 82426)"
     ]
   },
   {
