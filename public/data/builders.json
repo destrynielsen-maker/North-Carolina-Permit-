@@ -283,6 +283,17 @@
     ]
   },
   {
+    "builder": "ALARIS HOMES",
+    "projects": 25,
+    "valuation": 5930343.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "ALARIS HOMES"
+    ]
+  },
+  {
     "builder": "KEYSTONE GROUP, INC",
     "projects": 24,
     "valuation": 35444630.0,
@@ -291,17 +302,6 @@
     ],
     "aliases": [
       "KEYSTONE GROUP, INC"
-    ]
-  },
-  {
-    "builder": "ALARIS HOMES",
-    "projects": 23,
-    "valuation": 5493016.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "ALARIS HOMES"
     ]
   },
   {
@@ -1310,7 +1310,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -4656,6 +4656,17 @@
     ],
     "aliases": [
       "JBC MOBILE TRANSPORT"
+    ]
+  },
+  {
+    "builder": "JCG & ASSOCIATES, LLC",
+    "projects": 1,
+    "valuation": 140000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "JCG & ASSOCIATES, LLC"
     ]
   },
   {

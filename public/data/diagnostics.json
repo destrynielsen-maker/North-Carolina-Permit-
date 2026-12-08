@@ -3,8 +3,8 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-08T00:39:07.457716+00:00",
-      "scanned": 2901,
+      "checked_utc": "2026-12-08T06:29:52.599806+00:00",
+      "scanned": 2900,
       "qualified": 730,
       "newest_raw_issue_date": "2026-12-03",
       "upstream_data_edit_date": "2026-12-05",
@@ -13,7 +13,7 @@
         "New Townhouse": 412,
         "Existing New Residential Dwelling": 341,
         "Existing Deck/Porch": 323,
-        "New Addition": 195,
+        "New Addition": 194,
         "New Accessory Structure": 93,
         "Existing Pool/Spa": 88,
         "Existing New Building": 68,
@@ -26,7 +26,7 @@
         "Existing Cell Tower": 3
       },
       "permit_types": {
-        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1328,
+        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1327,
         "Building Non-Residential Building ADDITION/ALTERATION NONRESIDENTIAL BLDG": 403,
         "Building Residential Building RESIDENTIAL TOWNHOUSE": 385,
         "Building Residential Building DETACHED SINGLE FAMILY DWELLING": 279,
@@ -43,7 +43,7 @@
         "Building Non-Residential Building": 5
       },
       "statuses": {
-        "Issued": 2199,
+        "Issued": 2198,
         "Complete": 684,
         "Withdrawn": 11,
         "On Hold": 2,
@@ -53,7 +53,7 @@
         "Active": 1
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2117,
+        "excluded_work_or_trade": 2116,
         "no_explicit_new_construction": 26,
         "blocked_status": 17,
         "missing_building_category": 11
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-08T00:39:07.457716+00:00",
+      "checked_utc": "2026-12-08T06:29:52.599806+00:00",
       "scanned": 21277,
       "qualified": 784,
       "newest_raw_issue_date": "2026-12-03",
@@ -127,18 +127,18 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-08T00:39:07.457716+00:00",
-      "scanned": 3577,
-      "qualified": 883,
-      "newest_raw_issue_date": "2026-12-04",
+      "checked_utc": "2026-12-08T06:29:52.599806+00:00",
+      "scanned": 3587,
+      "qualified": 886,
+      "newest_raw_issue_date": "2026-12-07",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1364,
-        "New Construction": 997,
-        "Miscellaneous": 348,
-        "Addition": 212,
+        "Int/Ext Alteration": 1367,
+        "New Construction": 1000,
+        "Miscellaneous": 349,
+        "Addition": 214,
         "Int/Ext Demolition": 124,
-        "Deck": 105,
+        "Deck": 106,
         "Reroof": 102,
         "Accessory Building - Residential": 99,
         "Repair": 77,
@@ -149,14 +149,14 @@
         "Place on Lot": 3
       },
       "permit_types": {
-        "Int/Ext Alteration One Family Residence": 841,
-        "New Construction One Family Residence": 539,
+        "Int/Ext Alteration One Family Residence": 842,
+        "New Construction One Family Residence": 542,
         "New Construction Townhouse": 251,
-        "Int/Ext Alteration Business": 203,
-        "Addition One Family Residence": 196,
-        "Miscellaneous Sign": 164,
+        "Int/Ext Alteration Business": 204,
+        "Addition One Family Residence": 198,
+        "Miscellaneous Sign": 165,
         "Miscellaneous ABC": 115,
-        "Deck One Family Residence": 104,
+        "Deck One Family Residence": 105,
         "Accessory Building - Residential One Family Residence": 84,
         "Int/Ext Alteration Assembly": 60,
         "Int/Ext Alteration Mercantile": 56,
@@ -166,11 +166,11 @@
         "Repair One Family Residence": 44
       },
       "statuses": {
-        "Issued                                                      ": 1825,
-        "Final Inspection Made                                       ": 1752
+        "Issued                                                      ": 1817,
+        "Final Inspection Made                                       ": 1770
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2381,
+        "excluded_work_or_trade": 2388,
         "no_explicit_new_construction": 267,
         "missing_building_category": 46
       }
@@ -373,7 +373,7 @@
     },
     {
       "source": "Henderson County",
-      "checked_utc": "2026-12-07T06:40:36.105363+00:00",
+      "checked_utc": "2026-12-08T06:29:52.599806+00:00",
       "scanned": 64,
       "qualified": 10,
       "report_mode": "County issued residential report matched to numbered public permit details",
