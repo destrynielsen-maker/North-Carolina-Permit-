@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 235,
-    "valuation": 71375063.41000004,
+    "projects": 236,
+    "valuation": 71620238.08000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -211,6 +211,17 @@
     ]
   },
   {
+    "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
+    "projects": 35,
+    "valuation": 9049956.240000002,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
+    ]
+  },
+  {
     "builder": "ROYAL HOMES OF NC",
     "projects": 35,
     "valuation": 9402063.0,
@@ -232,17 +243,6 @@
     "aliases": [
       "WJH LLC",
       "WJH, LLC"
-    ]
-  },
-  {
-    "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
-    "projects": 32,
-    "valuation": 8483506.8,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)"
     ]
   },
   {
@@ -269,8 +269,8 @@
   },
   {
     "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 29,
-    "valuation": 11174652.39,
+    "projects": 30,
+    "valuation": 11542512.96,
     "jurisdictions": [
       "Durham City and County",
       "Harnett County",
@@ -442,6 +442,29 @@
     ]
   },
   {
+    "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
+    "projects": 16,
+    "valuation": 8491006.52,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
+    ]
+  },
+  {
+    "builder": "TM BTR OF CAROLINAS, LLC",
+    "projects": 16,
+    "valuation": 5659535.640000001,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "TM BTR OF CAROLINAS, LLC",
+      "TM BTR of Carolinas, LLC"
+    ]
+  },
+  {
     "builder": "Drees Homes",
     "projects": 15,
     "valuation": 9580825.0,
@@ -497,17 +520,6 @@
     ]
   },
   {
-    "builder": "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)",
-    "projects": 15,
-    "valuation": 8047861.3,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MICHAEL CHRISTIAN HOMES LLC (B) (LIC# 85071)"
-    ]
-  },
-  {
     "builder": "ROBUCK HOMES TRIANGLE LLC",
     "projects": 15,
     "valuation": 5252580.55,
@@ -530,18 +542,6 @@
     ],
     "aliases": [
       "SMITH DOUGLAS HOMES"
-    ]
-  },
-  {
-    "builder": "TM BTR OF CAROLINAS, LLC",
-    "projects": 15,
-    "valuation": 5228952.300000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TM BTR OF CAROLINAS, LLC",
-      "TM BTR of Carolinas, LLC"
     ]
   },
   {
@@ -700,6 +700,17 @@
     ]
   },
   {
+    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
+    "projects": 10,
+    "valuation": 5152307.640000001,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "COLEMAN FINE HOMES LLC (LIC# 79419)"
+    ]
+  },
+  {
     "builder": "FACT Construction Company",
     "projects": 10,
     "valuation": 5496874.8,
@@ -752,17 +763,6 @@
     ],
     "aliases": [
       "PENN CONSTRUCTION LLC"
-    ]
-  },
-  {
-    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
-    "projects": 9,
-    "valuation": 4567329.48,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "COLEMAN FINE HOMES LLC (LIC# 79419)"
     ]
   },
   {
@@ -1740,6 +1740,17 @@
     ]
   },
   {
+    "builder": "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)",
+    "projects": 3,
+    "valuation": 830152.83,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)"
+    ]
+  },
+  {
     "builder": "Draughn Building Company, LLC",
     "projects": 3,
     "valuation": 1085508.0,
@@ -2193,17 +2204,6 @@
     ]
   },
   {
-    "builder": "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)",
-    "projects": 2,
-    "valuation": 578912.21,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "DR HORTON INC T/A EMERALD HOMES (B) (LIC# 29676)"
-    ]
-  },
-  {
     "builder": "East Coast Custom Contractors, LLC",
     "projects": 2,
     "valuation": 373000.0,
@@ -2267,6 +2267,17 @@
     ],
     "aliases": [
       "FSC II, LLC dba Fred Smith Company"
+    ]
+  },
+  {
+    "builder": "HAYES BARTON HOMES",
+    "projects": 2,
+    "valuation": 1685271.9,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "HAYES BARTON HOMES"
     ]
   },
   {
@@ -4350,17 +4361,6 @@
     ]
   },
   {
-    "builder": "HAYES BARTON HOMES",
-    "projects": 1,
-    "valuation": 833043.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "HAYES BARTON HOMES"
-    ]
-  },
-  {
     "builder": "Helms Builders, Inc.",
     "projects": 1,
     "valuation": 0,
@@ -5447,6 +5447,17 @@
     ],
     "aliases": [
       "ROCAPE, INC"
+    ]
+  },
+  {
+    "builder": "ROCKFORD REAL ESTATE INC (LIC# 68257)",
+    "projects": 1,
+    "valuation": 391308.92,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "ROCKFORD REAL ESTATE INC (LIC# 68257)"
     ]
   },
   {
