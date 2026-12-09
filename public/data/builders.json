@@ -31,8 +31,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 176,
-    "valuation": 61880793.05,
+    "projects": 170,
+    "valuation": 59969803.45,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -788,19 +788,6 @@
     ]
   },
   {
-    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
-    "projects": 9,
-    "valuation": 4237680.28,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "HARDISON BUILDING INC (B) (LIC# 38799)",
-      "Hardison Building, Inc"
-    ]
-  },
-  {
     "builder": "WINDSOR CONTRACTING, LLC",
     "projects": 9,
     "valuation": 20211301.0,
@@ -864,6 +851,19 @@
     ],
     "aliases": [
       "HABITAT FOR HUMANITY"
+    ]
+  },
+  {
+    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
+    "projects": 8,
+    "valuation": 3799056.95,
+    "jurisdictions": [
+      "New Hanover County",
+      "Pender County"
+    ],
+    "aliases": [
+      "HARDISON BUILDING INC (B) (LIC# 38799)",
+      "Hardison Building, Inc"
     ]
   },
   {
@@ -1296,19 +1296,6 @@
     ]
   },
   {
-    "builder": "Rete Construction Inc",
-    "projects": 5,
-    "valuation": 873103.1700000002,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "Rete Construction Inc",
-      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
-    ]
-  },
-  {
     "builder": "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)",
     "projects": 5,
     "valuation": 2347963.81,
@@ -1561,6 +1548,19 @@
     "aliases": [
       "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
       "Monteith Construction Corp."
+    ]
+  },
+  {
+    "builder": "Rete Construction Inc",
+    "projects": 4,
+    "valuation": 703601.22,
+    "jurisdictions": [
+      "New Hanover County",
+      "Pender County"
+    ],
+    "aliases": [
+      "Rete Construction Inc",
+      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -3052,6 +3052,17 @@
     ]
   },
   {
+    "builder": "ARCO/Murray",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Greenville"
+    ],
+    "aliases": [
+      "ARCO/Murray"
+    ]
+  },
+  {
     "builder": "Artiga Construction LLC",
     "projects": 1,
     "valuation": 517490.0,
@@ -3412,17 +3423,6 @@
     ],
     "aliases": [
       "Brian & Donna Destefano"
-    ]
-  },
-  {
-    "builder": "Bridges Construction, LLC",
-    "projects": 1,
-    "valuation": 406630.4,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Bridges Construction, LLC"
     ]
   },
   {
@@ -4229,17 +4229,6 @@
     ]
   },
   {
-    "builder": "Gannon Building Group, LLC",
-    "projects": 1,
-    "valuation": 908936.85,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Gannon Building Group, LLC"
-    ]
-  },
-  {
     "builder": "GAZLAY STEVEN",
     "projects": 1,
     "valuation": 666160.0,
@@ -4974,17 +4963,6 @@
     ],
     "aliases": [
       "MAROLF CONSTRUCTION, INC"
-    ]
-  },
-  {
-    "builder": "MAZZARONE CONSTRUCTION CO LLC (LIC# 85283)",
-    "projects": 1,
-    "valuation": 183522.56,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MAZZARONE CONSTRUCTION CO LLC (LIC# 85283)"
     ]
   },
   {
@@ -6151,6 +6129,17 @@
     ],
     "aliases": [
       "W. H. Bass, Inc."
+    ]
+  },
+  {
+    "builder": "Wallace Carpentry Inc.",
+    "projects": 1,
+    "valuation": 275541.44,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Wallace Carpentry Inc."
     ]
   },
   {
