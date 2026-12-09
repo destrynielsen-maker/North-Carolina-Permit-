@@ -3,12 +3,12 @@
   "sources": {
     "Cary": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-08T18:27:30.051787+00:00",
-      "last_success_utc": "2026-12-08T18:27:30.051787+00:00",
+      "last_attempt_utc": "2026-12-09T18:29:42.687569+00:00",
+      "last_success_utc": "2026-12-09T18:29:42.687569+00:00",
       "detail": null,
       "schema_version": 3,
       "latest_certificate_date": "2026-11-25",
-      "record_count": 550
+      "record_count": 549
     },
     "Chatham County": {
       "state": "collected",
@@ -19,7 +19,7 @@
     },
     "Fayetteville": {
       "state": "retained",
-      "last_attempt_utc": "2026-12-09T12:32:25.547538+00:00",
+      "last_attempt_utc": "2026-12-09T18:29:42.687569+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
       "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
@@ -27,16 +27,16 @@
     },
     "Apex": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-08T18:27:30.051787+00:00",
-      "last_success_utc": "2026-12-08T18:27:30.051787+00:00",
+      "last_attempt_utc": "2026-12-09T18:29:42.687569+00:00",
+      "last_success_utc": "2026-12-09T18:29:42.687569+00:00",
       "detail": null,
       "latest_certificate_date": "2026-12-04",
       "record_count": 315
     },
     "Wake Forest": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-08T18:27:30.051787+00:00",
-      "last_success_utc": "2026-12-08T18:27:30.051787+00:00",
+      "last_attempt_utc": "2026-12-09T18:29:42.687569+00:00",
+      "last_success_utc": "2026-12-09T18:29:42.687569+00:00",
       "detail": null,
       "latest_map_update_date": "2026-11-25",
       "record_count": 28
@@ -15008,24 +15008,6 @@
       "planned_square_feet": 3649.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00008009%27&limit=5",
       "certificate_date": "2025-12-09"
-    },
-    {
-      "id": "cary-application:25-00006651",
-      "number": "25-00006651",
-      "title": "5004 JOWETTS WALK DR, CARY, NC, 27519",
-      "record_stage": "construction_certificate",
-      "source_status": "Town-reported certificate of occupancy or compliance",
-      "application_date": "2025-02-13",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2025-03-05",
-      "description": "LOT 14 / ALSTON LANDING / TOWNHOME W BALCONY & PAT",
-      "address": "5004 JOWETTS WALK DR, CARY, NC, 27519",
-      "contractor": "M/I HOMES OF RALEIGH, LLC, T/A",
-      "valuation": 359500.0,
-      "planned_units": null,
-      "planned_square_feet": 2698.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00006651%27&limit=5",
-      "certificate_date": "2025-12-08"
     },
     {
       "id": "cary-application:26-00002302",

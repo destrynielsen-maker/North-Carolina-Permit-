@@ -14,33 +14,29 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 218,
-    "valuation": 45298813.0,
+    "projects": 214,
+    "valuation": 44970470.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
-      "Harnett County",
-      "Onslow County"
+      "Harnett County"
     ],
     "aliases": [
       "D R HORTON, INC",
       "D.R. HORTON INC",
-      "D.R. Horton Inc.",
-      "D.R. HORTON, INC."
+      "D.R. Horton Inc."
     ]
   },
   {
-    "builder": "LENNAR CAROLINAS LLC",
-    "projects": 170,
+    "builder": "LENNAR CAROLINAS, LLC",
+    "projects": 169,
     "valuation": 59969803.45,
     "jurisdictions": [
       "Durham City and County",
-      "Garner",
       "Leland",
       "Raleigh"
     ],
     "aliases": [
-      "LENNAR CAROLINAS LLC",
       "LENNAR CAROLINAS, LLC",
       "Lennar Carolinas, LLC"
     ]
@@ -62,25 +58,22 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 150,
+    "projects": 145,
     "valuation": 52976954.58,
     "jurisdictions": [
-      "Burlington",
       "Durham City and County",
-      "Garner",
       "New Hanover County",
       "Union County"
     ],
     "aliases": [
       "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-      "PULTE HOME COMPANY, LLC",
       "Pulte Home Company, LLC"
     ]
   },
   {
     "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 146,
-    "valuation": 46347059.45000001,
+    "projects": 142,
+    "valuation": 45149555.45000001,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -88,18 +81,6 @@
     "aliases": [
       "D.R. Horton, Inc. T/A Emerald Homes",
       "D.R. Horton, Inc., T-A Emerald Homes"
-    ]
-  },
-  {
-    "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 134,
-    "valuation": 51328484.26,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "Meritage Homes of the Carolinas, Inc."
     ]
   },
   {
@@ -115,6 +96,18 @@
     "aliases": [
       "STANLEY MARTIN HOMES LLC",
       "Stanley Martin Homes, LLC"
+    ]
+  },
+  {
+    "builder": "Meritage Homes of the Carolinas, Inc.",
+    "projects": 131,
+    "valuation": 50318558.26,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "Meritage Homes of the Carolinas, Inc."
     ]
   },
   {
@@ -143,19 +136,6 @@
     ]
   },
   {
-    "builder": "MATTAMY HOMES LLC",
-    "projects": 60,
-    "valuation": 22979105.0,
-    "jurisdictions": [
-      "Garner",
-      "Harnett County"
-    ],
-    "aliases": [
-      "MATTAMY HOMES LLC",
-      "Mattamy Homes LLC"
-    ]
-  },
-  {
     "builder": "JORDAN, HAROLD K. CO., INC.",
     "projects": 56,
     "valuation": 36544036.0,
@@ -164,6 +144,17 @@
     ],
     "aliases": [
       "JORDAN, HAROLD K. CO., INC."
+    ]
+  },
+  {
+    "builder": "Mattamy Homes LLC",
+    "projects": 52,
+    "valuation": 22979105.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Mattamy Homes LLC"
     ]
   },
   {
@@ -201,8 +192,8 @@
   },
   {
     "builder": "Adams Homes AEC, LLC",
-    "projects": 37,
-    "valuation": 18706920.0,
+    "projects": 36,
+    "valuation": 18148305.0,
     "jurisdictions": [
       "Harnett County"
     ],
@@ -394,6 +385,17 @@
     ]
   },
   {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 18,
+    "valuation": 7705915.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
+    ]
+  },
+  {
     "builder": "DRB Group - North Carolina, LLC",
     "projects": 17,
     "valuation": 9356015.92,
@@ -406,17 +408,6 @@
     "aliases": [
       "DRB Group - North Carolina, LLC",
       "DRB Group North Carolina, LLC"
-    ]
-  },
-  {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 17,
-    "valuation": 7370800.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -766,17 +757,6 @@
     ]
   },
   {
-    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
-    "projects": 9,
-    "valuation": 4930288.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "EPCON COMMUNITIES CAROLINAS LLC"
-    ]
-  },
-  {
     "builder": "Furr Construction and Development, Inc.",
     "projects": 9,
     "valuation": 3037290.0,
@@ -840,6 +820,17 @@
     ],
     "aliases": [
       "CUMBERLAND HOMES INC"
+    ]
+  },
+  {
+    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
+    "projects": 8,
+    "valuation": 4267472.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "EPCON COMMUNITIES CAROLINAS LLC"
     ]
   },
   {
@@ -1073,6 +1064,17 @@
     ],
     "aliases": [
       "BRIDGEWATER BUILDERS, INC. (LIC# 106967)"
+    ]
+  },
+  {
+    "builder": "Fischer Homes Carolinas, LLC",
+    "projects": 6,
+    "valuation": 3402675.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Fischer Homes Carolinas, LLC"
     ]
   },
   {
@@ -1439,17 +1441,6 @@
     ]
   },
   {
-    "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
-    "projects": 4,
-    "valuation": 0,
-    "jurisdictions": [
-      "Burlington"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc., T/A - Molly Frogge"
-    ]
-  },
-  {
     "builder": "DJF BUILDERS, INC.",
     "projects": 4,
     "valuation": 3886855.0700000003,
@@ -1502,17 +1493,6 @@
     ],
     "aliases": [
       "LEWIS3JS LLC"
-    ]
-  },
-  {
-    "builder": "McKee Homes LLC",
-    "projects": 4,
-    "valuation": 3060816.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "McKee Homes LLC"
     ]
   },
   {
@@ -1627,17 +1607,6 @@
     ],
     "aliases": [
       "ALLURE HOMES, LLC"
-    ]
-  },
-  {
-    "builder": "ATLANTIC CONSTRUCTION, INC.",
-    "projects": 3,
-    "valuation": 300000.0,
-    "jurisdictions": [
-      "Onslow County"
-    ],
-    "aliases": [
-      "ATLANTIC CONSTRUCTION, INC."
     ]
   },
   {
@@ -1847,6 +1816,17 @@
     ],
     "aliases": [
       "LEGACY CUSTOM HOMES"
+    ]
+  },
+  {
+    "builder": "McKee Homes LLC",
+    "projects": 3,
+    "valuation": 2520320.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "McKee Homes LLC"
     ]
   },
   {
@@ -2149,17 +2129,6 @@
     ]
   },
   {
-    "builder": "COOK ENTERPRISES LLC",
-    "projects": 2,
-    "valuation": 560000.0,
-    "jurisdictions": [
-      "Onslow County"
-    ],
-    "aliases": [
-      "COOK ENTERPRISES LLC"
-    ]
-  },
-  {
     "builder": "D.R. Horton",
     "projects": 2,
     "valuation": 380952.0,
@@ -2311,17 +2280,6 @@
     ],
     "aliases": [
       "Hicaps"
-    ]
-  },
-  {
-    "builder": "Horton, Inc., D.R.",
-    "projects": 2,
-    "valuation": 360000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Horton, Inc., D.R."
     ]
   },
   {
@@ -2986,17 +2944,6 @@
     ]
   },
   {
-    "builder": "All In One Solutions, LLC",
-    "projects": 1,
-    "valuation": 375000.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "All In One Solutions, LLC"
-    ]
-  },
-  {
     "builder": "AMERICA'S HOME PLACE",
     "projects": 1,
     "valuation": 637024.0,
@@ -3577,17 +3524,6 @@
     ],
     "aliases": [
       "CAROLINA's CONSTRUCTION ORGANIZATION INC."
-    ]
-  },
-  {
-    "builder": "CAVINESS & CATES BLDG AND DEVELOPMENT COMPANY OF GREENVILLE",
-    "projects": 1,
-    "valuation": 344000.0,
-    "jurisdictions": [
-      "Onslow County"
-    ],
-    "aliases": [
-      "CAVINESS & CATES BLDG AND DEVELOPMENT COMPANY OF GREENVILLE"
     ]
   },
   {
@@ -4372,17 +4308,6 @@
     ]
   },
   {
-    "builder": "Henry Astul Segovia Crespo",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Burlington"
-    ],
-    "aliases": [
-      "Henry Astul Segovia Crespo"
-    ]
-  },
-  {
     "builder": "HICKS CONSTRUCTION GROUP LLC (LIC# 103946)",
     "projects": 1,
     "valuation": 718208.48,
@@ -4482,17 +4407,6 @@
     ]
   },
   {
-    "builder": "HORIZONS EAST, LLC",
-    "projects": 1,
-    "valuation": 206132.03,
-    "jurisdictions": [
-      "Onslow County"
-    ],
-    "aliases": [
-      "HORIZONS EAST, LLC"
-    ]
-  },
-  {
     "builder": "HUGH SURLES BUILDERS LLC",
     "projects": 1,
     "valuation": 451275.0,
@@ -4567,17 +4481,6 @@
     ],
     "aliases": [
       "Ivan Prosanov"
-    ]
-  },
-  {
-    "builder": "J & G General Construction LLC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Burlington"
-    ],
-    "aliases": [
-      "J & G General Construction LLC"
     ]
   },
   {
@@ -4944,17 +4847,6 @@
     ]
   },
   {
-    "builder": "M/I Homes of Charlotte, LLC",
-    "projects": 1,
-    "valuation": 184600.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "M/I Homes of Charlotte, LLC"
-    ]
-  },
-  {
     "builder": "MAROLF CONSTRUCTION, INC",
     "projects": 1,
     "valuation": 0,
@@ -5227,17 +5119,6 @@
     ],
     "aliases": [
       "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)"
-    ]
-  },
-  {
-    "builder": "Prespro, LLC T/A Prespro Custom Homes",
-    "projects": 1,
-    "valuation": 77850.0,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Prespro, LLC T/A Prespro Custom Homes"
     ]
   },
   {
@@ -5516,17 +5397,6 @@
     ]
   },
   {
-    "builder": "Rylan Patterson",
-    "projects": 1,
-    "valuation": 396000.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Rylan Patterson"
-    ]
-  },
-  {
     "builder": "S & R General Contracting",
     "projects": 1,
     "valuation": 458656.0,
@@ -5568,17 +5438,6 @@
     ],
     "aliases": [
       "SCHUMACHER HOMES OF NC"
-    ]
-  },
-  {
-    "builder": "SEA CONSTRUCTION INC",
-    "projects": 1,
-    "valuation": 179360.0,
-    "jurisdictions": [
-      "Onslow County"
-    ],
-    "aliases": [
-      "SEA CONSTRUCTION INC"
     ]
   },
   {
@@ -5788,17 +5647,6 @@
     ],
     "aliases": [
       "STONEWOOD HOMES"
-    ]
-  },
-  {
-    "builder": "Straight-Edge Builders, LLC",
-    "projects": 1,
-    "valuation": 951126.5,
-    "jurisdictions": [
-      "Catawba County / Hickory"
-    ],
-    "aliases": [
-      "Straight-Edge Builders, LLC"
     ]
   },
   {
