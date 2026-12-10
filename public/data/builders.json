@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 214,
-    "valuation": 44970470.0,
+    "projects": 213,
+    "valuation": 44798345.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -43,8 +43,8 @@
   },
   {
     "builder": "True Homes LLC",
-    "projects": 151,
-    "valuation": 34162720.0,
+    "projects": 148,
+    "valuation": 33365620.0,
     "jurisdictions": [
       "Greensboro",
       "Harnett County",
@@ -58,8 +58,8 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 145,
-    "valuation": 52976954.58,
+    "projects": 144,
+    "valuation": 52687112.45999999,
     "jurisdictions": [
       "Durham City and County",
       "New Hanover County",
@@ -159,8 +159,8 @@
   },
   {
     "builder": "EASTWOOD CONSTRUCTION CO, INC",
-    "projects": 47,
-    "valuation": 10465671.0,
+    "projects": 46,
+    "valuation": 10263021.0,
     "jurisdictions": [
       "Greensboro"
     ],
@@ -181,8 +181,8 @@
   },
   {
     "builder": "TRUSST BUILDER GROUP LLC (B) (LIC# 73371)",
-    "projects": 40,
-    "valuation": 15557727.979999995,
+    "projects": 39,
+    "valuation": 15223549.279999997,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -213,17 +213,6 @@
     ]
   },
   {
-    "builder": "ROYAL HOMES OF NC",
-    "projects": 35,
-    "valuation": 9402063.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "ROYAL HOMES OF NC"
-    ]
-  },
-  {
     "builder": "WJH LLC",
     "projects": 33,
     "valuation": 5795120.0,
@@ -234,6 +223,17 @@
     "aliases": [
       "WJH LLC",
       "WJH, LLC"
+    ]
+  },
+  {
+    "builder": "ROYAL HOMES OF NC",
+    "projects": 32,
+    "valuation": 8557063.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "ROYAL HOMES OF NC"
     ]
   },
   {
@@ -570,17 +570,6 @@
     ]
   },
   {
-    "builder": "LAT BUILDERS",
-    "projects": 13,
-    "valuation": 1780000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "LAT BUILDERS"
-    ]
-  },
-  {
     "builder": "RAM HOMES, INC",
     "projects": 13,
     "valuation": 2046420.0,
@@ -647,17 +636,6 @@
     ]
   },
   {
-    "builder": "D STONE BUILDERS, INC",
-    "projects": 11,
-    "valuation": 6259000.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "D STONE BUILDERS, INC"
-    ]
-  },
-  {
     "builder": "FRANK L. BLUM CONSTRUCTION COMPANY",
     "projects": 11,
     "valuation": 5289903.0,
@@ -666,6 +644,17 @@
     ],
     "aliases": [
       "FRANK L. BLUM CONSTRUCTION COMPANY"
+    ]
+  },
+  {
+    "builder": "LAT BUILDERS",
+    "projects": 11,
+    "valuation": 1460000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "LAT BUILDERS"
     ]
   },
   {
@@ -757,6 +746,17 @@
     ]
   },
   {
+    "builder": "D STONE BUILDERS, INC",
+    "projects": 9,
+    "valuation": 5399000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "D STONE BUILDERS, INC"
+    ]
+  },
+  {
     "builder": "Furr Construction and Development, Inc.",
     "projects": 9,
     "valuation": 3037290.0,
@@ -776,17 +776,6 @@
     ],
     "aliases": [
       "WINDSOR CONTRACTING, LLC"
-    ]
-  },
-  {
-    "builder": "*** OWNER ***",
-    "projects": 8,
-    "valuation": 1129096.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "*** OWNER ***"
     ]
   },
   {
@@ -845,19 +834,6 @@
     ]
   },
   {
-    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
-    "projects": 8,
-    "valuation": 3799056.95,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "HARDISON BUILDING INC (B) (LIC# 38799)",
-      "Hardison Building, Inc"
-    ]
-  },
-  {
     "builder": "ICG HOMES, LLC",
     "projects": 8,
     "valuation": 7619172.459999999,
@@ -899,6 +875,17 @@
     ],
     "aliases": [
       "SMG PRECISION PROPERTIES LLC"
+    ]
+  },
+  {
+    "builder": "*** OWNER ***",
+    "projects": 7,
+    "valuation": 1109096.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "*** OWNER ***"
     ]
   },
   {
@@ -965,6 +952,17 @@
     ],
     "aliases": [
       "HABITAT FOR HUMANITY OF WAKE COUNTY"
+    ]
+  },
+  {
+    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
+    "projects": 7,
+    "valuation": 3578630.56,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "HARDISON BUILDING INC (B) (LIC# 38799)"
     ]
   },
   {
@@ -1240,17 +1238,6 @@
     ],
     "aliases": [
       "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
-    ]
-  },
-  {
-    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
-    "projects": 5,
-    "valuation": 942353.49,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Logan Developers, Inc/Brookfield Branch, Inc"
     ]
   },
   {
@@ -1531,19 +1518,6 @@
     ]
   },
   {
-    "builder": "Rete Construction Inc",
-    "projects": 4,
-    "valuation": 703601.22,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "Rete Construction Inc",
-      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
-    ]
-  },
-  {
     "builder": "ROCK CREEK BUILDERS INC",
     "projects": 4,
     "valuation": 3572781.86,
@@ -1684,17 +1658,6 @@
     ],
     "aliases": [
       "COPPER BUILDERS LLC (LIC# 73657)"
-    ]
-  },
-  {
-    "builder": "Cross RoadsConstruction, Inc.",
-    "projects": 3,
-    "valuation": 1237767.17,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Cross RoadsConstruction, Inc."
     ]
   },
   {
@@ -1882,6 +1845,17 @@
     ],
     "aliases": [
       "Ravenscape Construction, LLC"
+    ]
+  },
+  {
+    "builder": "RETE CONSTRUCTION INC (B) (LIC# 83556)",
+    "projects": 3,
+    "valuation": 542957.67,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -2470,17 +2444,6 @@
     ]
   },
   {
-    "builder": "MCKINLEY BUILDING CORP (B) (LIC# 30896)",
-    "projects": 2,
-    "valuation": 10352587.89,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "MCKINLEY BUILDING CORP (B) (LIC# 30896)"
-    ]
-  },
-  {
     "builder": "MINGLE CONTRACTING, INC",
     "projects": 2,
     "valuation": 2605000.0,
@@ -3065,17 +3028,6 @@
     ]
   },
   {
-    "builder": "B E VAUGHAN & SON, INC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "B E VAUGHAN & SON, INC"
-    ]
-  },
-  {
     "builder": "B Elliott Enterprise Inc",
     "projects": 1,
     "valuation": 943942.8,
@@ -3249,17 +3201,6 @@
     ],
     "aliases": [
       "BIG HILLS CONSTRUCTION LLC*"
-    ]
-  },
-  {
-    "builder": "Bill Clark Homes of Wilmington, LLC.",
-    "projects": 1,
-    "valuation": 466951.8,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Bill Clark Homes of Wilmington, LLC."
     ]
   },
   {
@@ -3560,17 +3501,6 @@
     ]
   },
   {
-    "builder": "Christian Hart Custom Homes, Inc.,",
-    "projects": 1,
-    "valuation": 442594.19,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Christian Hart Custom Homes, Inc.,"
-    ]
-  },
-  {
     "builder": "Christopher M. Helms",
     "projects": 1,
     "valuation": 0,
@@ -3802,17 +3732,6 @@
     ]
   },
   {
-    "builder": "Cypress Lake LLC",
-    "projects": 1,
-    "valuation": 502661.12,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Cypress Lake LLC"
-    ]
-  },
-  {
     "builder": "D. B. Little Custom Homes, Inc.",
     "projects": 1,
     "valuation": 0,
@@ -3898,17 +3817,6 @@
     ],
     "aliases": [
       "Done Right the First Time Contractors - Troy Anthony White"
-    ]
-  },
-  {
-    "builder": "DR Horton",
-    "projects": 1,
-    "valuation": 346178.81,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "DR Horton"
     ]
   },
   {
@@ -4803,17 +4711,6 @@
     ]
   },
   {
-    "builder": "Longshore Custom Homes",
-    "projects": 1,
-    "valuation": 629377.65,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Longshore Custom Homes"
-    ]
-  },
-  {
     "builder": "LUGANO RESIDENTIAL LLC",
     "projects": 1,
     "valuation": 225000.0,
@@ -4836,17 +4733,6 @@
     ]
   },
   {
-    "builder": "M & E Home Solutions",
-    "projects": 1,
-    "valuation": 269011.94,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "M & E Home Solutions"
-    ]
-  },
-  {
     "builder": "MAROLF CONSTRUCTION, INC",
     "projects": 1,
     "valuation": 0,
@@ -4866,6 +4752,17 @@
     ],
     "aliases": [
       "McCrory Construction"
+    ]
+  },
+  {
+    "builder": "MCKINLEY BUILDING CORP (B) (LIC# 30896)",
+    "projects": 1,
+    "valuation": 7094696.91,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "MCKINLEY BUILDING CORP (B) (LIC# 30896)"
     ]
   },
   {
@@ -5229,17 +5126,6 @@
     ],
     "aliases": [
       "REESE CONSTRUCTION LLC"
-    ]
-  },
-  {
-    "builder": "Reeves Custom Homes",
-    "projects": 1,
-    "valuation": 523315.19,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Reeves Custom Homes"
     ]
   },
   {
@@ -5999,17 +5885,6 @@
     ],
     "aliases": [
       "W. H. Bass, Inc."
-    ]
-  },
-  {
-    "builder": "Wallace Carpentry Inc.",
-    "projects": 1,
-    "valuation": 275541.44,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Wallace Carpentry Inc."
     ]
   },
   {
