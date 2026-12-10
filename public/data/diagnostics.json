@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-10T00:46:45.957452+00:00",
+      "checked_utc": "2026-12-10T06:36:43.225303+00:00",
       "scanned": 2886,
       "qualified": 726,
       "newest_raw_issue_date": "2026-12-08",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-10T00:46:45.957452+00:00",
+      "checked_utc": "2026-12-10T06:36:43.225303+00:00",
       "scanned": 21290,
       "qualified": 799,
       "newest_raw_issue_date": "2026-12-07",
@@ -127,20 +127,20 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-10T00:46:45.957452+00:00",
-      "scanned": 3582,
-      "qualified": 874,
-      "newest_raw_issue_date": "2026-12-08",
+      "checked_utc": "2026-12-10T06:36:43.225303+00:00",
+      "scanned": 3597,
+      "qualified": 879,
+      "newest_raw_issue_date": "2026-12-09",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1371,
-        "New Construction": 991,
+        "Int/Ext Alteration": 1380,
+        "New Construction": 996,
         "Miscellaneous": 349,
         "Addition": 216,
         "Int/Ext Demolition": 123,
         "Deck": 104,
         "Reroof": 103,
-        "Accessory Building - Residential": 99,
+        "Accessory Building - Residential": 100,
         "Repair": 77,
         "Total Demolish": 75,
         "Retaining Wall": 42,
@@ -149,28 +149,28 @@
         "Place on Lot": 3
       },
       "permit_types": {
-        "Int/Ext Alteration One Family Residence": 844,
-        "New Construction One Family Residence": 532,
-        "New Construction Townhouse": 252,
-        "Int/Ext Alteration Business": 204,
+        "Int/Ext Alteration One Family Residence": 848,
+        "New Construction One Family Residence": 533,
+        "New Construction Townhouse": 256,
+        "Int/Ext Alteration Business": 206,
         "Addition One Family Residence": 200,
         "Miscellaneous Sign": 163,
         "Miscellaneous ABC": 118,
         "Deck One Family Residence": 103,
-        "Accessory Building - Residential One Family Residence": 84,
-        "Int/Ext Alteration Assembly": 61,
-        "Int/Ext Alteration Mercantile": 56,
+        "Accessory Building - Residential One Family Residence": 85,
+        "Int/Ext Alteration Assembly": 62,
+        "Int/Ext Alteration Mercantile": 57,
         "Int/Ext Demolition Business": 49,
         "Int/Ext Demolition Apartment-Individual Units": 47,
         "New Construction Storage": 44,
         "Int/Ext Alteration Apartment-Individual Units": 44
       },
       "statuses": {
-        "Issued                                                      ": 1813,
-        "Final Inspection Made                                       ": 1769
+        "Issued                                                      ": 1815,
+        "Final Inspection Made                                       ": 1782
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2392,
+        "excluded_work_or_trade": 2402,
         "no_explicit_new_construction": 268,
         "missing_building_category": 48
       }
@@ -335,19 +335,8 @@
       "residential_report_candidates": 14
     },
     {
-      "source": "Henderson County",
-      "checked_utc": "2026-12-09T06:36:17.329383+00:00",
-      "scanned": 66,
-      "qualified": 12,
-      "report_mode": "County issued residential report matched to numbered public permit details",
-      "report_note": "12 new homes confirmed from 12 report candidates.",
-      "newest_raw_issue_date": "2026-12-08",
-      "detail_checks_requested": 4,
-      "detail_errors": 0
-    },
-    {
       "source": "Onslow County",
-      "checked_utc": "2026-12-10T00:46:45.957452+00:00",
+      "checked_utc": "2026-12-10T06:36:43.225303+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,

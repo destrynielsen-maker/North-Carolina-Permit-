@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-10T00:50:24.995004+00:00",
+  "as_of_utc": "2026-12-10T06:40:08.751407+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
@@ -165,8 +165,8 @@
     },
     {
       "jurisdiction": "Greensboro",
-      "screened_permits": 931,
-      "contractor_available": 931,
+      "screened_permits": 936,
+      "contractor_available": 936,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
       "contractor_license_available": 0,
@@ -176,13 +176,13 @@
       "subdivision_available": 0,
       "parcel_number_available": 0,
       "project_phase_available": 0,
-      "square_feet_available": 900,
+      "square_feet_available": 905,
       "stories_available": 4,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
-      "housing_units_available": 862,
-      "source_record_url_available": 931,
-      "permit_detail_url_available": 931,
+      "housing_units_available": 867,
+      "source_record_url_available": 936,
+      "permit_detail_url_available": 936,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0
     },

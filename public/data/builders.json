@@ -158,6 +158,17 @@
     ]
   },
   {
+    "builder": "PULTE HOME CORP.",
+    "projects": 47,
+    "valuation": 9675085.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "PULTE HOME CORP."
+    ]
+  },
+  {
     "builder": "EASTWOOD CONSTRUCTION CO, INC",
     "projects": 46,
     "valuation": 10263021.0,
@@ -166,17 +177,6 @@
     ],
     "aliases": [
       "EASTWOOD CONSTRUCTION CO, INC"
-    ]
-  },
-  {
-    "builder": "PULTE HOME CORP.",
-    "projects": 43,
-    "valuation": 8959085.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "PULTE HOME CORP."
     ]
   },
   {
@@ -2819,17 +2819,6 @@
     ]
   },
   {
-    "builder": "2020 BUILDERS, LLC",
-    "projects": 1,
-    "valuation": 252101.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "2020 BUILDERS, LLC"
-    ]
-  },
-  {
     "builder": "2X4 Custom Homes LLC",
     "projects": 1,
     "valuation": 834592.0,
@@ -3116,17 +3105,6 @@
     ]
   },
   {
-    "builder": "Baumgardner House Raising, LLC",
-    "projects": 1,
-    "valuation": 244073.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "Baumgardner House Raising, LLC"
-    ]
-  },
-  {
     "builder": "BEAUTIFUL INVESTMENTS",
     "projects": 1,
     "valuation": 93000.0,
@@ -3190,17 +3168,6 @@
     ],
     "aliases": [
       "BIERMAN LLC"
-    ]
-  },
-  {
-    "builder": "BIG HILLS CONSTRUCTION LLC*",
-    "projects": 1,
-    "valuation": 635547.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "BIG HILLS CONSTRUCTION LLC*"
     ]
   },
   {
@@ -3333,17 +3300,6 @@
     ],
     "aliases": [
       "BTM CONSTRUCTION, LLC (LIC# 80317)"
-    ]
-  },
-  {
-    "builder": "BYRON CONLEY OSTEEN",
-    "projects": 1,
-    "valuation": 185830.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "BYRON CONLEY OSTEEN"
     ]
   },
   {
@@ -3696,17 +3652,6 @@
     ],
     "aliases": [
       "Coral Construction Com LLC"
-    ]
-  },
-  {
-    "builder": "Cornerstone Contracting llc",
-    "projects": 1,
-    "valuation": 476190.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "Cornerstone Contracting llc"
     ]
   },
   {
@@ -4081,6 +4026,17 @@
     ],
     "aliases": [
       "G & G BUILDERS OF WENDELL, INC."
+    ]
+  },
+  {
+    "builder": "GALLERY BUILDERS, LLC",
+    "projects": 1,
+    "valuation": 458000.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "GALLERY BUILDERS, LLC"
     ]
   },
   {
@@ -4656,17 +4612,6 @@
     ]
   },
   {
-    "builder": "Lemoine Disaster Recovery, L.L.C.",
-    "projects": 1,
-    "valuation": 400000.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "Lemoine Disaster Recovery, L.L.C."
-    ]
-  },
-  {
     "builder": "LIGHTNING LABOR CONSTRUCTION SERVICES LLC (LIC #100531)",
     "projects": 1,
     "valuation": 231609.0,
@@ -4939,17 +4884,6 @@
     ],
     "aliases": [
       "PARAGON BUILDING GROUP"
-    ]
-  },
-  {
-    "builder": "PAUL MICHAEL WITT",
-    "projects": 1,
-    "valuation": 469871.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "PAUL MICHAEL WITT"
     ]
   },
   {
@@ -5250,17 +5184,6 @@
     ]
   },
   {
-    "builder": "ROSE CONSTRUCTION MANAGEMENT",
-    "projects": 1,
-    "valuation": 800000.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "ROSE CONSTRUCTION MANAGEMENT"
-    ]
-  },
-  {
     "builder": "ROUTH CONSTRUCTION, CO",
     "projects": 1,
     "valuation": 100500.0,
@@ -5335,17 +5258,6 @@
     ],
     "aliases": [
       "SEPTEMBER SIGNS & GRAPHICS LLC (LIC# 82749)"
-    ]
-  },
-  {
-    "builder": "Shepherd Response, LLC",
-    "projects": 1,
-    "valuation": 351055.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "Shepherd Response, LLC"
     ]
   },
   {
@@ -5514,17 +5426,6 @@
     ]
   },
   {
-    "builder": "Stonewater, Inc.",
-    "projects": 1,
-    "valuation": 373900.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "Stonewater, Inc."
-    ]
-  },
-  {
     "builder": "STONEWOOD HOMES",
     "projects": 1,
     "valuation": 950000.0,
@@ -5544,17 +5445,6 @@
     ],
     "aliases": [
       "STRONGLAST BUILDERS LLC (LIC# 103610)"
-    ]
-  },
-  {
-    "builder": "TH CUSTOM HOME BUILDERS, LLC",
-    "projects": 1,
-    "valuation": 1200000.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "TH CUSTOM HOME BUILDERS, LLC"
     ]
   },
   {
@@ -5632,17 +5522,6 @@
     ],
     "aliases": [
       "TIDAL WAVE HOMES LLC (B) (LIC # 79581)"
-    ]
-  },
-  {
-    "builder": "TINSLEY CONSTRUCTION & BUILDING IMPROVEM (BRIGHTWATER BUILDERS)*",
-    "projects": 1,
-    "valuation": 600000.0,
-    "jurisdictions": [
-      "Henderson County"
-    ],
-    "aliases": [
-      "TINSLEY CONSTRUCTION & BUILDING IMPROVEM (BRIGHTWATER BUILDERS)*"
     ]
   },
   {
