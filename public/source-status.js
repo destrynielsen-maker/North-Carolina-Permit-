@@ -44,6 +44,9 @@ function renderSourceStatus(report, latestArchiveIssue) {
       }
       return ["limited", "Limited coverage", "The latest check found no permits that met the dashboard’s criteria."];
     }
+    if (source.access_policy_url) {
+      return ["blocked", "Access hold", source.detail];
+    }
     if (source.state?.startsWith("paused")) {
       return ["blocked", "No issued-permit feed", source.id === "fayetteville"
         ? "Weekly reports are available in project activity. The reports omit individual permit issue dates."
@@ -55,7 +58,7 @@ function renderSourceStatus(report, latestArchiveIssue) {
   }
 
   const groups = {
-    blocked: { title: "Unavailable", description: "No current permits from these sources.", cards: [] },
+    blocked: { title: "Unavailable", description: "Check each source for retained coverage.", cards: [] },
     limited: { title: "Limited or delayed", description: "Check each source for coverage limits.", cards: [] },
     good: { title: "Working", description: "These sources are collecting normally.", cards: [] },
   };
