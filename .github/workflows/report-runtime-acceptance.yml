@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.sha }}
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -33,7 +33,7 @@ jobs:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           test "$(git rev-parse HEAD)" = "$PR_HEAD"
-          test "$(git rev-parse HEAD^)" = "$PR_BASE"
+          test "$(git merge-base HEAD "$PR_BASE")" = "$PR_BASE"
       - name: Prepare existing pinned workbook readers for local fixtures
         run: python -m pip install --disable-pip-version-check xlrd==2.0.2 openpyxl==3.1.5
       - name: Observe installed runner tools

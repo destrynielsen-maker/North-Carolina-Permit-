@@ -19,7 +19,7 @@ from unittest.mock import patch
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'src'))
+sys.path[:0] = [str(ROOT), str(ROOT / 'src')]
 
 import collect as nc
 import holly_springs_reports as holly
