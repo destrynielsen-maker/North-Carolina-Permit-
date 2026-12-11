@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
+      "checked_utc": "2026-12-11T06:36:18.768027+00:00",
       "scanned": 2908,
       "qualified": 730,
       "newest_raw_issue_date": "2026-12-09",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
+      "checked_utc": "2026-12-11T06:36:18.768027+00:00",
       "scanned": 21261,
       "qualified": 801,
       "newest_raw_issue_date": "2026-12-08",
@@ -127,18 +127,18 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
-      "scanned": 3580,
-      "qualified": 878,
-      "newest_raw_issue_date": "2026-12-09",
+      "checked_utc": "2026-12-11T06:36:18.768027+00:00",
+      "scanned": 3599,
+      "qualified": 882,
+      "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1372,
-        "New Construction": 995,
-        "Miscellaneous": 349,
-        "Addition": 215,
+        "Int/Ext Alteration": 1378,
+        "New Construction": 999,
+        "Miscellaneous": 353,
+        "Addition": 217,
         "Int/Ext Demolition": 121,
-        "Reroof": 103,
+        "Reroof": 106,
         "Deck": 102,
         "Accessory Building - Residential": 99,
         "Repair": 77,
@@ -149,13 +149,13 @@
         "Place on Lot": 3
       },
       "permit_types": {
-        "Int/Ext Alteration One Family Residence": 846,
-        "New Construction One Family Residence": 532,
+        "Int/Ext Alteration One Family Residence": 850,
+        "New Construction One Family Residence": 536,
         "New Construction Townhouse": 256,
-        "Int/Ext Alteration Business": 205,
-        "Addition One Family Residence": 199,
-        "Miscellaneous Sign": 163,
-        "Miscellaneous ABC": 118,
+        "Int/Ext Alteration Business": 206,
+        "Addition One Family Residence": 201,
+        "Miscellaneous Sign": 165,
+        "Miscellaneous ABC": 119,
         "Deck One Family Residence": 101,
         "Accessory Building - Residential One Family Residence": 84,
         "Int/Ext Alteration Assembly": 62,
@@ -166,12 +166,12 @@
         "Repair One Family Residence": 44
       },
       "statuses": {
-        "Issued                                                      ": 1808,
-        "Final Inspection Made                                       ": 1772
+        "Issued                                                      ": 1814,
+        "Final Inspection Made                                       ": 1785
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2386,
-        "no_explicit_new_construction": 268,
+        "excluded_work_or_trade": 2399,
+        "no_explicit_new_construction": 270,
         "missing_building_category": 48
       }
     },
@@ -374,7 +374,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
+      "checked_utc": "2026-12-11T06:36:18.768027+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -397,7 +397,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
+      "checked_utc": "2026-12-11T06:36:18.768027+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,

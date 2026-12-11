@@ -57,9 +57,9 @@
         "D.R. HORTON INC",
         "D.R. Horton Inc."
       ],
-      "permit_count": 214,
-      "valuation": 45120805.0,
-      "valued_permits": 208,
+      "permit_count": 216,
+      "valuation": 45543805.0,
+      "valued_permits": 210,
       "jurisdictions": [
         "Greensboro",
         "Greenville",
@@ -67,12 +67,12 @@
       ],
       "categories": {
         "Commercial": 1,
-        "Single Family": 213
+        "Single Family": 215
       },
       "last_issued_date": "2026-12-10",
-      "issued_last_30_days": 24,
-      "issued_last_90_days": 66,
-      "average_valuation": 216926.95,
+      "issued_last_30_days": 26,
+      "issued_last_90_days": 68,
+      "average_valuation": 216875.26,
       "rank": 3
     },
     {
@@ -175,21 +175,21 @@
         "TRUE HOMES, LLC",
         "True Homes, LLC"
       ],
-      "permit_count": 147,
-      "valuation": 32990980.0,
-      "valued_permits": 144,
+      "permit_count": 149,
+      "valuation": 33536305.0,
+      "valued_permits": 146,
       "jurisdictions": [
         "Greensboro",
         "Harnett County",
         "Union County"
       ],
       "categories": {
-        "Single Family": 147
+        "Single Family": 149
       },
-      "last_issued_date": "2026-12-04",
-      "issued_last_30_days": 16,
-      "issued_last_90_days": 42,
-      "average_valuation": 229104.03,
+      "last_issued_date": "2026-12-10",
+      "issued_last_30_days": 18,
+      "issued_last_90_days": 44,
+      "average_valuation": 229700.72,
       "rank": 8
     },
     {
