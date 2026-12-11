@@ -15,7 +15,7 @@
   {
     "builder": "D R HORTON, INC",
     "projects": 214,
-    "valuation": 45287980.0,
+    "valuation": 45120805.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -28,15 +28,17 @@
     ]
   },
   {
-    "builder": "LENNAR CAROLINAS, LLC",
-    "projects": 169,
+    "builder": "LENNAR CAROLINAS LLC",
+    "projects": 170,
     "valuation": 59969803.45,
     "jurisdictions": [
       "Durham City and County",
+      "Garner",
       "Leland",
       "Raleigh"
     ],
     "aliases": [
+      "LENNAR CAROLINAS LLC",
       "LENNAR CAROLINAS, LLC",
       "Lennar Carolinas, LLC"
     ]
@@ -57,6 +59,23 @@
     ]
   },
   {
+    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+    "projects": 143,
+    "valuation": 50620419.669999994,
+    "jurisdictions": [
+      "Burlington",
+      "Durham City and County",
+      "Garner",
+      "New Hanover County",
+      "Union County"
+    ],
+    "aliases": [
+      "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
+      "PULTE HOME COMPANY, LLC",
+      "Pulte Home Company, LLC"
+    ]
+  },
+  {
     "builder": "D.R. Horton, Inc. T/A Emerald Homes",
     "projects": 142,
     "valuation": 45149555.45000001,
@@ -67,20 +86,6 @@
     "aliases": [
       "D.R. Horton, Inc. T/A Emerald Homes",
       "D.R. Horton, Inc., T-A Emerald Homes"
-    ]
-  },
-  {
-    "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 139,
-    "valuation": 50934856.45999999,
-    "jurisdictions": [
-      "Durham City and County",
-      "New Hanover County",
-      "Union County"
-    ],
-    "aliases": [
-      "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-      "Pulte Home Company, LLC"
     ]
   },
   {
@@ -123,6 +128,19 @@
     ]
   },
   {
+    "builder": "MATTAMY HOMES LLC",
+    "projects": 60,
+    "valuation": 22979105.0,
+    "jurisdictions": [
+      "Garner",
+      "Harnett County"
+    ],
+    "aliases": [
+      "MATTAMY HOMES LLC",
+      "Mattamy Homes LLC"
+    ]
+  },
+  {
     "builder": "Dream Finders Homes LLC",
     "projects": 56,
     "valuation": 20886375.0,
@@ -144,17 +162,6 @@
     ],
     "aliases": [
       "JORDAN, HAROLD K. CO., INC."
-    ]
-  },
-  {
-    "builder": "Mattamy Homes LLC",
-    "projects": 52,
-    "valuation": 22979105.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Mattamy Homes LLC"
     ]
   },
   {
@@ -535,18 +542,6 @@
     ]
   },
   {
-    "builder": "NVR Inc. dba Ryan Homes",
-    "projects": 14,
-    "valuation": 2879610.0,
-    "jurisdictions": [
-      "Greenville",
-      "Harnett County"
-    ],
-    "aliases": [
-      "NVR Inc. dba Ryan Homes"
-    ]
-  },
-  {
     "builder": "SMITH DOUGLAS HOMES",
     "projects": 14,
     "valuation": 8417648.34,
@@ -567,6 +562,18 @@
     ],
     "aliases": [
       "Taylor Morrison of Carolina"
+    ]
+  },
+  {
+    "builder": "NVR Inc. dba Ryan Homes",
+    "projects": 13,
+    "valuation": 2879610.0,
+    "jurisdictions": [
+      "Greenville",
+      "Harnett County"
+    ],
+    "aliases": [
+      "NVR Inc. dba Ryan Homes"
     ]
   },
   {
@@ -798,6 +805,17 @@
     ],
     "aliases": [
       "CLANCY & THEYS CONSTRUCTION CO (LIC# 02077)"
+    ]
+  },
+  {
+    "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
+    "projects": 8,
+    "valuation": 0,
+    "jurisdictions": [
+      "Burlington"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc., T/A - Molly Frogge"
     ]
   },
   {
@@ -1963,6 +1981,17 @@
     ]
   },
   {
+    "builder": "2A Construction LLC",
+    "projects": 2,
+    "valuation": 425000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "2A Construction LLC"
+    ]
+  },
+  {
     "builder": "ADRIAN BUILT HOMES LLC",
     "projects": 2,
     "valuation": 278055.0,
@@ -3086,6 +3115,17 @@
     ]
   },
   {
+    "builder": "Baumgardner House Raising, LLC",
+    "projects": 1,
+    "valuation": 244073.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Baumgardner House Raising, LLC"
+    ]
+  },
+  {
     "builder": "BEAUTIFUL INVESTMENTS",
     "projects": 1,
     "valuation": 93000.0,
@@ -3163,6 +3203,17 @@
     ]
   },
   {
+    "builder": "BIG HILLS CONSTRUCTION LLC*",
+    "projects": 1,
+    "valuation": 635547.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "BIG HILLS CONSTRUCTION LLC*"
+    ]
+  },
+  {
     "builder": "BKA BUILDERS LLC",
     "projects": 1,
     "valuation": 607539.0,
@@ -3193,6 +3244,17 @@
     ],
     "aliases": [
       "Bliss homes"
+    ]
+  },
+  {
+    "builder": "Blue Pinnacle Homes LLC",
+    "projects": 1,
+    "valuation": 550000.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Blue Pinnacle Homes LLC"
     ]
   },
   {
@@ -3292,6 +3354,17 @@
     ],
     "aliases": [
       "BTM CONSTRUCTION, LLC (LIC# 80317)"
+    ]
+  },
+  {
+    "builder": "BYRON CONLEY OSTEEN",
+    "projects": 1,
+    "valuation": 185830.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "BYRON CONLEY OSTEEN"
     ]
   },
   {
@@ -3724,17 +3797,6 @@
     ]
   },
   {
-    "builder": "Dimitriy Meshalkin",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "Dimitriy Meshalkin"
-    ]
-  },
-  {
     "builder": "Dixon/Kirby & Company, Inc.",
     "projects": 1,
     "valuation": 759110.8,
@@ -3999,17 +4061,6 @@
     ]
   },
   {
-    "builder": "First Colony Construction Co",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "First Colony Construction Co"
-    ]
-  },
-  {
     "builder": "FOGLEMAN & ASSOCIATES OF NC IN",
     "projects": 1,
     "valuation": 615000.0,
@@ -4153,6 +4204,17 @@
     ]
   },
   {
+    "builder": "GROVER BARNWELL (GB CONSTRUCTION)*",
+    "projects": 1,
+    "valuation": 427000.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "GROVER BARNWELL (GB CONSTRUCTION)*"
+    ]
+  },
+  {
     "builder": "GUPTON BUILT LLC",
     "projects": 1,
     "valuation": 540200.4,
@@ -4227,6 +4289,17 @@
     ],
     "aliases": [
       "Helms Builders, Inc."
+    ]
+  },
+  {
+    "builder": "Henry Astul Segovia Crespo",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Burlington"
+    ],
+    "aliases": [
+      "Henry Astul Segovia Crespo"
     ]
   },
   {
@@ -4329,6 +4402,17 @@
     ]
   },
   {
+    "builder": "Horton, Inc., D.R.",
+    "projects": 1,
+    "valuation": 150000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Horton, Inc., D.R."
+    ]
+  },
+  {
     "builder": "HUGH SURLES BUILDERS LLC",
     "projects": 1,
     "valuation": 451275.0,
@@ -4403,6 +4487,17 @@
     ],
     "aliases": [
       "Ivan Prosanov"
+    ]
+  },
+  {
+    "builder": "J & G General Construction LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Burlington"
+    ],
+    "aliases": [
+      "J & G General Construction LLC"
     ]
   },
   {
@@ -4637,6 +4732,17 @@
     ]
   },
   {
+    "builder": "Lakeview Building Group LLC",
+    "projects": 1,
+    "valuation": 722000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Lakeview Building Group LLC"
+    ]
+  },
+  {
     "builder": "LAZZARI CONSTRUCTION INC",
     "projects": 1,
     "valuation": 2963704.04,
@@ -4656,6 +4762,17 @@
     ],
     "aliases": [
       "LEGACY BUILDING GROUP, INC (L.104243)"
+    ]
+  },
+  {
+    "builder": "Lemoine Disaster Recovery, L.L.C.",
+    "projects": 1,
+    "valuation": 400000.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Lemoine Disaster Recovery, L.L.C."
     ]
   },
   {
@@ -4747,6 +4864,17 @@
     ]
   },
   {
+    "builder": "MacNeil Homes, LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "MacNeil Homes, LLC"
+    ]
+  },
+  {
     "builder": "MAROLF CONSTRUCTION, INC",
     "projects": 1,
     "valuation": 0,
@@ -4832,6 +4960,17 @@
     ],
     "aliases": [
       "MONTEREY BAY CONSTRUCTION RALEIGH LLC"
+    ]
+  },
+  {
+    "builder": "Morris And Moffitt, Inc.",
+    "projects": 1,
+    "valuation": 284138.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Morris And Moffitt, Inc."
     ]
   },
   {
@@ -4945,6 +5084,17 @@
     ]
   },
   {
+    "builder": "P & G BUILDERS LLC",
+    "projects": 1,
+    "valuation": 375000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "P & G BUILDERS LLC"
+    ]
+  },
+  {
     "builder": "PARAGON BUILDING GROUP",
     "projects": 1,
     "valuation": 961270.8,
@@ -4964,6 +5114,17 @@
     ],
     "aliases": [
       "Paramount Homes Inc"
+    ]
+  },
+  {
+    "builder": "PAUL MICHAEL WITT",
+    "projects": 1,
+    "valuation": 469871.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "PAUL MICHAEL WITT"
     ]
   },
   {
@@ -5352,6 +5513,17 @@
     ]
   },
   {
+    "builder": "SCHUMACHER HOMES OF NORTH CAROLINA, INC",
+    "projects": 1,
+    "valuation": 723308.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "SCHUMACHER HOMES OF NORTH CAROLINA, INC"
+    ]
+  },
+  {
     "builder": "SEPTEMBER SIGNS & GRAPHICS LLC (LIC# 82749)",
     "projects": 1,
     "valuation": 0,
@@ -5360,6 +5532,17 @@
     ],
     "aliases": [
       "SEPTEMBER SIGNS & GRAPHICS LLC (LIC# 82749)"
+    ]
+  },
+  {
+    "builder": "Shepherd Response, LLC",
+    "projects": 1,
+    "valuation": 351055.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Shepherd Response, LLC"
     ]
   },
   {
@@ -5517,6 +5700,17 @@
     ]
   },
   {
+    "builder": "Steward Builders LLC",
+    "projects": 1,
+    "valuation": 300000.0,
+    "jurisdictions": [
+      "Catawba County / Hickory"
+    ],
+    "aliases": [
+      "Steward Builders LLC"
+    ]
+  },
+  {
     "builder": "STEWART BUILDING COMPANY LLC",
     "projects": 1,
     "valuation": 186610.68,
@@ -5525,6 +5719,17 @@
     ],
     "aliases": [
       "STEWART BUILDING COMPANY LLC"
+    ]
+  },
+  {
+    "builder": "Stonewater, Inc.",
+    "projects": 1,
+    "valuation": 373900.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "Stonewater, Inc."
     ]
   },
   {
@@ -5547,6 +5752,17 @@
     ],
     "aliases": [
       "STRONGLAST BUILDERS LLC (LIC# 103610)"
+    ]
+  },
+  {
+    "builder": "TH CUSTOM HOME BUILDERS, LLC",
+    "projects": 1,
+    "valuation": 1200000.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "TH CUSTOM HOME BUILDERS, LLC"
     ]
   },
   {
@@ -5624,6 +5840,17 @@
     ],
     "aliases": [
       "TIDAL WAVE HOMES LLC (B) (LIC # 79581)"
+    ]
+  },
+  {
+    "builder": "TINSLEY CONSTRUCTION & BUILDING IMPROVEM (BRIGHTWATER BUILDERS)*",
+    "projects": 1,
+    "valuation": 600000.0,
+    "jurisdictions": [
+      "Henderson County"
+    ],
+    "aliases": [
+      "TINSLEY CONSTRUCTION & BUILDING IMPROVEM (BRIGHTWATER BUILDERS)*"
     ]
   },
   {
