@@ -54,22 +54,29 @@ jobs:
         run: python src/import_mecklenburg.py --refresh-official-download
         timeout-minutes: 4
         continue-on-error: true
-      - name: Prepare tools for public permit reports
+      - name: Prepare published workbook readers
+        run: python -m pip install --disable-pip-version-check xlrd==2.0.2 openpyxl==3.1.5
+        timeout-minutes: 4
+        continue-on-error: true
+      - name: Prepare browser for public permit reports
         run: |
           REPORT_TOOLS="$RUNNER_TEMP/nc-report-tools"
           npm install --no-save --prefix "$REPORT_TOOLS" playwright-core@1.62.1
-          if ! command -v pdftotext >/dev/null; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq poppler-utils
-          fi
-          pdftotext -v
           if command -v google-chrome >/dev/null; then
             google-chrome --version
             printf 'NC_REPORT_BROWSER=%s\n' "$(command -v google-chrome)" >> "$GITHUB_ENV"
           else
             "$REPORT_TOOLS/node_modules/.bin/playwright-core" install chromium
           fi
-          python -m pip install --disable-pip-version-check xlrd==2.0.2 openpyxl==3.1.5
+        timeout-minutes: 4
+        continue-on-error: true
+      - name: Prepare PDF text extraction for public permit reports
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq poppler-utils
+          fi
+          pdftotext -v
         timeout-minutes: 4
         continue-on-error: true
       - name: Collect official municipal and county sources

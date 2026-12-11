@@ -31,6 +31,9 @@ CIVIC_ACCESS_FIELDS = {
     'validation': 'County Civic Access search by individual building permit issue date',
 }
 
+PUBLISHER_ACCESS_HOLD = ('Publisher policy excludes automated report and permit lookup. '
+                         'Previously verified permits remain available under the normal feed limits.')
+
 SOURCES = [
     {
         'id': 'raleigh', 'name': 'Raleigh', 'enabled': True,
@@ -207,8 +210,9 @@ SOURCES = [
         'validation': 'City-issued new homes and individual townhomes matched to current city GIS records',
     },
     {
-        'id': 'burlington', 'name': 'Burlington', 'enabled': True,
+        'id': 'burlington', 'name': 'Burlington', 'enabled': False,
         'url': 'https://ci-burlington-nc.smartgovcommunity.com/Public/ReportsView',
+        'access_policy_url': 'https://ci-burlington-nc.smartgovcommunity.com/robots.txt',
         'date': 'issued', 'number': 'permit', 'status': 'status',
         'type_fields': ['work'], 'work_fields': ['work'], 'description_fields': ['description'],
         'contractor': 'contractor', 'contractor_role': 'Primary contractor (city permit report)',
@@ -219,8 +223,9 @@ SOURCES = [
         'validation': 'City-issued residential permits with explicit new dwelling scope and issue date',
     },
     {
-        'id': 'catawba', 'name': 'Catawba County / Hickory', 'enabled': True,
+        'id': 'catawba', 'name': 'Catawba County / Hickory', 'enabled': False,
         'url': 'https://co-catawba-nc.smartgovcommunity.com/Public/ReportsView',
+        'access_policy_url': 'https://co-catawba-nc.smartgovcommunity.com/robots.txt',
         'date': 'issued', 'number': 'permit', 'status': 'status',
         'type_fields': ['work'], 'work_fields': ['work'], 'description_fields': ['description'],
         'contractor': 'contractor', 'contractor_role': 'Primary contractor (county permit report)',
@@ -231,8 +236,9 @@ SOURCES = [
         'validation': 'County single-family permits from reports restricted to a single issue date',
     },
     {
-        'id': 'garner', 'name': 'Garner', 'enabled': True,
+        'id': 'garner', 'name': 'Garner', 'enabled': False,
         'url': 'https://twn-garner-nc.smartgovcommunity.com/Public/ReportsView',
+        'access_policy_url': 'https://twn-garner-nc.smartgovcommunity.com/robots.txt',
         'date': 'issued', 'number': 'permit', 'status': 'status',
         'type_fields': ['type'], 'work_fields': ['work'], 'description_fields': ['description'],
         'contractor': 'contractor', 'contractor_role': 'Primary contractor (town permit detail)',
@@ -242,8 +248,9 @@ SOURCES = [
         'validation': 'Town issued-permit entries matched to exact records with explicit new single-family structures',
     },
     {
-        'id': 'henderson', 'name': 'Henderson County', 'enabled': True,
+        'id': 'henderson', 'name': 'Henderson County', 'enabled': False,
         'url': 'https://co-henderson-nc.smartgovcommunity.com/Public/ReportsView',
+        'access_policy_url': 'https://co-henderson-nc.smartgovcommunity.com/robots.txt',
         'date': 'issued', 'number': 'permit', 'status': 'status',
         'type_fields': ['type'], 'work_fields': ['work'], 'description_fields': ['description'],
         'contractor': 'contractor', 'contractor_role': 'Primary contractor (county permit detail)',
@@ -955,6 +962,8 @@ def collect(source, today=None, diagnostics=None):
 
     Pagination cap errors rather than falsely claiming a complete scan.
     """
+    if source.get('access_policy_url'):
+        raise RuntimeError(PUBLISHER_ACCESS_HOLD)
     today = today or dt.datetime.now(dt.timezone.utc).date()
     if source.get('collector') in ('evolve_reports', 'garner_reports', 'henderson_reports'):
         normalizer = lambda row, day: normalize(row, source, day)
@@ -1223,10 +1232,20 @@ def main():
         latest_previous = previous.get('newest_raw_issue_date')
         last_attempt = previous.get('last_attempt_utc')
         interval = source.get('check_interval_hours', 0)
-        if source['enabled'] and interval and last_attempt and previous.get('state') == 'collected' and (
-                now - dt.datetime.fromisoformat(last_attempt)).total_seconds() < interval * 3600:
-            status.update(previous)
-            status.update(new_permits=0, new_permits_after_prior_issue_date=0, initial_backfill_count=0)
+        policy_url = source.get('access_policy_url')
+        waiting_for_next_check = (source['enabled'] and interval and last_attempt and previous.get('state') == 'collected'
+                                  and (now - dt.datetime.fromisoformat(last_attempt)).total_seconds() < interval * 3600)
+        if policy_url or waiting_for_next_check:
+            if policy_url:
+                status.update(state='paused - publisher access hold', detail=PUBLISHER_ACCESS_HOLD,
+                              access_policy_url=policy_url, retained_count=len(saved),
+                              qualified=sum(row.get('collection_mode') == 'current_scan' for row in saved.values()),
+                              last_attempt_utc=last_attempt, last_success_utc=last_success,
+                              newest_raw_issue_date=latest_previous,
+                              newest_qualified_issue_date=previous.get('newest_qualified_issue_date'))
+            else:
+                status.update(previous)
+                status.update(new_permits=0, new_permits_after_prior_issue_date=0, initial_backfill_count=0)
             if name in previous_diagnostics:
                 diagnostics_by_source.append(previous_diagnostics[name])
             for record in saved.values():

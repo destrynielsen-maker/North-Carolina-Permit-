@@ -1,0 +1,53 @@
+name: North Carolina report runtime acceptance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/permits.yml'
+      - '.github/workflows/report-runtime-acceptance.yml'
+      - 'public/source-status.js'
+      - 'src/collect.py'
+      - 'tests/verify_report_runtime_acceptance.py'
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    if: github.head_ref == 'fix/nc-isolate-report-runtime' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact candidate and base
+        env:
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$PR_HEAD"
+          test "$(git rev-parse HEAD^)" = "$PR_BASE"
+      - name: Prepare existing pinned workbook readers for local fixtures
+        run: python -m pip install --disable-pip-version-check xlrd==2.0.2 openpyxl==3.1.5
+      - name: Observe installed runner tools
+        run: |
+          for tool in google-chrome pdftotext; do
+            if command -v "$tool" >/dev/null; then
+              command -v "$tool"
+            else
+              printf '%s is unavailable on this runner\n' "$tool"
+            fi
+          done
+      - name: Verify offline runtime, holds, exports and workbook controls
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          node --check public/source-status.js
+          python -X utf8 tests/verify_report_runtime_acceptance.py "$PR_BASE"
