@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-11T12:31:17.424632+00:00",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
       "scanned": 2924,
       "qualified": 732,
       "newest_raw_issue_date": "2026-12-10",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-11T12:31:17.424632+00:00",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
       "scanned": 21343,
       "qualified": 806,
       "newest_raw_issue_date": "2026-12-09",
@@ -127,7 +127,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-11T12:31:17.424632+00:00",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
       "scanned": 3599,
       "qualified": 882,
       "newest_raw_issue_date": "2026-12-10",
@@ -177,31 +177,31 @@
     },
     {
       "source": "Durham City and County",
-      "checked_utc": "2026-12-10T18:28:14.167065+00:00",
-      "scanned": 597,
-      "qualified": 514,
-      "screened_input_rows": 597,
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 588,
+      "qualified": 508,
+      "screened_input_rows": 588,
       "newest_raw_issue_date": "2026-10-30",
       "report_mode": "downloaded_reports",
       "report_note": "Durham archive request or parse failed at https://www.durhamnc.gov/Archive/44: HTTP Error 403: Forbidden"
     },
     {
       "source": "Brunswick County",
-      "checked_utc": "2026-12-10T18:28:14.167065+00:00",
-      "scanned": 622,
-      "qualified": 615,
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 619,
+      "qualified": 612,
       "newest_raw_issue_date": "2026-12-09",
-      "upstream_data_edit_date": "2026-12-10",
+      "upstream_data_edit_date": "2026-12-11",
       "work_types": {
-        "New Construction": 616,
+        "New Construction": 613,
         "Residential Modular": 6
       },
       "permit_types": {
-        "Residential NEW HOME": 616,
+        "Residential NEW HOME": 613,
         "Residential RESIDENTIAL MODULAR": 6
       },
       "statuses": {
-        "Active": 622
+        "Active": 619
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 6,
@@ -232,33 +232,32 @@
     },
     {
       "source": "Johnston County",
-      "checked_utc": "2026-12-10T18:28:14.167065+00:00",
-      "scanned": 238,
-      "qualified": 140,
-      "screened_input_rows": 140,
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 240,
+      "qualified": 141,
+      "screened_input_rows": 141,
       "newest_raw_issue_date": "2026-11-24",
       "ambiguous_permit_rows": 0,
-      "detail_rows_matched": 13,
+      "detail_rows_matched": 2,
       "detail_report_errors": []
     },
     {
       "source": "High Point",
-      "checked_utc": "2026-12-10T18:28:14.167065+00:00",
-      "scanned": 161,
-      "qualified": 152,
-      "newest_raw_issue_date": "2026-12-07",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 162,
+      "qualified": 153,
+      "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": null,
       "work_types": {
-        "New Structure": 161
+        "New Structure": 162
       },
       "permit_types": {
         "Residential Construction Permit tbd from zoning": 135,
-        "Commercial Construction Permit tbd from zoning": 26
+        "Commercial Construction Permit tbd from zoning": 27
       },
       "statuses": {
-        "Permit Issued": 142,
-        "Closed - Certificate Issued": 16,
-        "Inspections Complete": 3
+        "Permit Issued": 143,
+        "Closed - Certificate Issued": 19
       },
       "rejection_reasons": {
         "excluded_work_or_trade": 8,
@@ -267,44 +266,44 @@
     },
     {
       "source": "Harnett County",
-      "checked_utc": "2026-12-10T18:28:14.167065+00:00",
-      "scanned": 489,
-      "qualified": 489,
-      "newest_raw_issue_date": "2026-12-09",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 485,
+      "qualified": 485,
+      "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": null,
       "work_types": {
-        "SFD MONO": 306,
+        "SFD MONO": 302,
         "SFD CRAWL": 113,
         "SFD STEM WALL": 56,
         "TOWNHOUSE": 9,
         "SFD BASEMENT": 5
       },
       "permit_types": {
-        "SINGLE FAMILY DWELLING": 480,
+        "SINGLE FAMILY DWELLING": 476,
         "BUILDING RESIDENTIAL": 9
       },
       "statuses": {
-        "ISSUED": 474,
-        "FINALED": 15
+        "ISSUED": 471,
+        "FINALED": 14
       },
       "rejection_reasons": {}
     },
     {
       "source": "Leland",
-      "checked_utc": "2026-12-10T18:28:14.167065+00:00",
-      "scanned": 316,
-      "qualified": 88,
-      "newest_raw_issue_date": "2026-11-30",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 318,
+      "qualified": 91,
+      "newest_raw_issue_date": "2026-12-10",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "88 permit details released out of 97 residential date-index matches.",
-      "residential_index_matches": 97,
-      "detail_attempts": 15,
+      "report_note": "91 permit details released out of 99 residential date-index matches.",
+      "residential_index_matches": 99,
+      "detail_attempts": 17,
       "detail_errors": 0,
-      "detail_held": 9,
+      "detail_held": 8,
       "conflicting_permit_numbers": 0,
       "work_types": {
-        "102 - Townhouse": 63,
-        "101 - New Single Family Dwelling": 34
+        "101 - New Single Family Dwelling": 36,
+        "102 - Townhouse": 63
       }
     },
     {
@@ -323,6 +322,17 @@
       "work_types": {
         "500 - New Single Family": 35
       }
+    },
+    {
+      "source": "Asheville",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "scanned": 108,
+      "qualified": 14,
+      "screened_input_rows": 14,
+      "newest_raw_issue_date": "2026-12-07",
+      "report_mode": "City issue-date workbook matched to the current city GIS permit record",
+      "report_note": "14 of 14 new-home report entries matched current city GIS records.",
+      "residential_report_candidates": 14
     },
     {
       "source": "Burlington",
@@ -374,7 +384,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-11T12:31:17.424632+00:00",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -397,7 +407,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-11T12:31:17.424632+00:00",
+      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,

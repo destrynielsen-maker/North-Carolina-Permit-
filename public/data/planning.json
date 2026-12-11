@@ -3,12 +3,12 @@
   "sources": {
     "Cary": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-10T18:29:20.563702+00:00",
-      "last_success_utc": "2026-12-10T18:29:20.563702+00:00",
+      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
+      "last_success_utc": "2026-12-11T18:30:36.318768+00:00",
       "detail": null,
       "schema_version": 3,
       "latest_certificate_date": "2026-11-25",
-      "record_count": 541
+      "record_count": 539
     },
     "Chatham County": {
       "state": "collected",
@@ -19,7 +19,7 @@
     },
     "Fayetteville": {
       "state": "retained",
-      "last_attempt_utc": "2026-12-11T12:33:31.865012+00:00",
+      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
       "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
@@ -27,16 +27,16 @@
     },
     "Apex": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-10T18:29:20.563702+00:00",
-      "last_success_utc": "2026-12-10T18:29:20.563702+00:00",
+      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
+      "last_success_utc": "2026-12-11T18:30:36.318768+00:00",
       "detail": null,
       "latest_certificate_date": "2026-12-04",
-      "record_count": 315
+      "record_count": 313
     },
     "Wake Forest": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-10T18:29:20.563702+00:00",
-      "last_success_utc": "2026-12-10T18:29:20.563702+00:00",
+      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
+      "last_success_utc": "2026-12-11T18:30:36.318768+00:00",
       "detail": null,
       "latest_map_update_date": "2026-12-09",
       "record_count": 28
@@ -7869,34 +7869,6 @@
       "certificate_date": "2026-08-12"
     },
     {
-      "id": "apex-co:2026-00280166",
-      "number": "2026-00280166",
-      "title": "335 JETER GROVE RD",
-      "address": "335 JETER GROVE RD",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-12",
-      "certified_units": 1.0,
-      "reported_lot": "98",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280166%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280078",
-      "number": "2026-00280078",
-      "title": "2473 VETRINA WAY",
-      "address": "2473 VETRINA WAY",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-12",
-      "certified_units": 1.0,
-      "reported_lot": "53",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280078%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
       "id": "cary-application:27-00001573",
       "number": "27-00001573",
       "title": "571 BANDON ALY, CARY, NC, 27513",
@@ -14830,40 +14802,6 @@
       "planned_units": 16.0,
       "planned_square_feet": 43969.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00005250%27&limit=5"
-    },
-    {
-      "id": "cary-plan:26-DP-5197",
-      "number": "26-DP-5197",
-      "title": "Fenton - PNC Bank - Lot 4A",
-      "record_stage": "planning_application",
-      "source_status": "In Review",
-      "application_date": "2025-12-10",
-      "action_date": null,
-      "description": "3000 SF bank",
-      "jurisdiction": "Cary",
-      "planned_units": null,
-      "planned_lots": null,
-      "planned_square_feet": null,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/developments/records?where=applicationnumber+%3D+%2726-DP-5197%27&limit=5",
-      "official_action_url": ""
-    },
-    {
-      "id": "cary-application:24-00007773",
-      "number": "24-00007773",
-      "title": "600 HEDRICK RIDGE RD, CARY, NC, 27519",
-      "record_stage": "construction_certificate",
-      "source_status": "Town-reported certificate of occupancy or compliance",
-      "application_date": "2024-03-12",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2025-03-13",
-      "description": "CONDO SHELL BLDG 2 ONLY",
-      "address": "600 HEDRICK RIDGE RD, CARY, NC, 27519",
-      "contractor": "STANLEY MARTIN HOMES, LLC",
-      "valuation": 2008383.0,
-      "planned_units": 14.0,
-      "planned_square_feet": 38653.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2724-00007773%27&limit=5",
-      "certificate_date": "2025-12-10"
     },
     {
       "id": "cary-application:26-00002302",

@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 237,
-    "valuation": 71863758.40000004,
+    "projects": 234,
+    "valuation": 70749918.40000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -129,8 +129,8 @@
   },
   {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 60,
-    "valuation": 22979105.0,
+    "projects": 62,
+    "valuation": 23899600.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -368,21 +368,6 @@
     ]
   },
   {
-    "builder": "DRB Group - North Carolina, LLC",
-    "projects": 18,
-    "valuation": 9979770.92,
-    "jurisdictions": [
-      "Durham City and County",
-      "Harnett County",
-      "Raleigh",
-      "Union County"
-    ],
-    "aliases": [
-      "DRB Group - North Carolina, LLC",
-      "DRB Group North Carolina, LLC"
-    ]
-  },
-  {
     "builder": "GARMAN HOMES, LLC",
     "projects": 18,
     "valuation": 4588700.0,
@@ -395,8 +380,8 @@
   },
   {
     "builder": "HOMES BY DICKERSON INC",
-    "projects": 18,
-    "valuation": 8218898.58,
+    "projects": 17,
+    "valuation": 7620146.58,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -426,6 +411,21 @@
     ],
     "aliases": [
       "Davidson Homes, LLC"
+    ]
+  },
+  {
+    "builder": "DRB Group - North Carolina, LLC",
+    "projects": 16,
+    "valuation": 8720285.92,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County",
+      "Raleigh",
+      "Union County"
+    ],
+    "aliases": [
+      "DRB Group - North Carolina, LLC",
+      "DRB Group North Carolina, LLC"
     ]
   },
   {
@@ -819,17 +819,6 @@
     ]
   },
   {
-    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
-    "projects": 8,
-    "valuation": 4267472.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "EPCON COMMUNITIES CAROLINAS LLC"
-    ]
-  },
-  {
     "builder": "HABITAT FOR HUMANITY",
     "projects": 8,
     "valuation": 1503250.0,
@@ -884,17 +873,6 @@
     ],
     "aliases": [
       "P4 CONSTRUCTION, LLC"
-    ]
-  },
-  {
-    "builder": "SMG PRECISION PROPERTIES LLC",
-    "projects": 8,
-    "valuation": 3746495.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "SMG PRECISION PROPERTIES LLC"
     ]
   },
   {
@@ -1041,6 +1019,17 @@
     ]
   },
   {
+    "builder": "SMG PRECISION PROPERTIES LLC",
+    "projects": 7,
+    "valuation": 3201345.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SMG PRECISION PROPERTIES LLC"
+    ]
+  },
+  {
     "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
     "projects": 7,
     "valuation": 2554426.69,
@@ -1074,6 +1063,17 @@
     ]
   },
   {
+    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
+    "projects": 6,
+    "valuation": 3329568.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "EPCON COMMUNITIES CAROLINAS LLC"
+    ]
+  },
+  {
     "builder": "Fischer Homes Carolinas, LLC",
     "projects": 6,
     "valuation": 3402675.0,
@@ -1093,6 +1093,17 @@
     ],
     "aliases": [
       "Logan Homes"
+    ]
+  },
+  {
+    "builder": "NVR dba Ryan Homes",
+    "projects": 6,
+    "valuation": 900000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "NVR dba Ryan Homes"
     ]
   },
   {
@@ -1148,6 +1159,17 @@
     ],
     "aliases": [
       "CCH RDU, LLC"
+    ]
+  },
+  {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 5,
+    "valuation": 875000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
     ]
   },
   {
@@ -1261,17 +1283,6 @@
     ]
   },
   {
-    "builder": "NVR dba Ryan Homes",
-    "projects": 5,
-    "valuation": 750000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "NVR dba Ryan Homes"
-    ]
-  },
-  {
     "builder": "R&K Cleaning and restoration Inc. AKA Knapp Construction",
     "projects": 5,
     "valuation": 1744432.0,
@@ -1285,7 +1296,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1428,20 +1439,9 @@
     ]
   },
   {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 4,
-    "valuation": 700000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
-    ]
-  },
-  {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1650,17 +1650,6 @@
     ]
   },
   {
-    "builder": "CAMDEN DEVELOPMENT, INC.",
-    "projects": 3,
-    "valuation": 22799927.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "CAMDEN DEVELOPMENT, INC."
-    ]
-  },
-  {
     "builder": "Caruso Homes",
     "projects": 3,
     "valuation": 1528334.97,
@@ -1702,6 +1691,17 @@
     ],
     "aliases": [
       "COPPER BUILDERS LLC (LIC# 73657)"
+    ]
+  },
+  {
+    "builder": "D.R. Horton",
+    "projects": 3,
+    "valuation": 382835.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "D.R. Horton"
     ]
   },
   {
@@ -2144,17 +2144,6 @@
     ],
     "aliases": [
       "COLLINS & GALYON GEN CONTRS"
-    ]
-  },
-  {
-    "builder": "D.R. Horton",
-    "projects": 2,
-    "valuation": 380952.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "D.R. Horton"
     ]
   },
   {
@@ -3431,6 +3420,17 @@
     ],
     "aliases": [
       "CAMBRIDGE CLASSIC HOMES LLC"
+    ]
+  },
+  {
+    "builder": "CAMDEN DEVELOPMENT, INC.",
+    "projects": 1,
+    "valuation": 10902542.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "CAMDEN DEVELOPMENT, INC."
     ]
   },
   {
