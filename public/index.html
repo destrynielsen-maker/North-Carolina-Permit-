@@ -285,6 +285,7 @@ function render(){
   sourceLink.textContent=isHistoric?"Official downloadable data":
    p.jurisdiction==="Onslow County"?"Official county issuance report":
    p.jurisdiction==="Johnston County"?"Search county permit report":
+   p.jurisdiction==="Greensboro"&&p.source_record_url?"GIS permit lookup":
    p.permit_detail_url&&p.permit_detail_url===p.source_record_url?"Official permit record":
    p.source_record_url?"Exact GIS record":"GIS source";
   sourceLink.title="View original government source data";sourceLink.target="_blank";sourceLink.rel="noopener noreferrer";
