@@ -273,7 +273,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
   if(["Wake County","Henderson County","Guilford County","Pitt County","Pender County"].includes(p.jurisdiction))addLink("Official county permit",official,true);
   else if(["Garner","Holly Springs"].includes(p.jurisdiction))addLink("Official town permit",official,true);
   else addLink("Official city permit",official,true);
-  addLink("Exact GIS record",specific,!official);
+  addLink(p.jurisdiction==="Greensboro"?"GIS permit lookup":"Exact GIS record",specific,!official);
   if(["Johnston County","Leland","Union County"].includes(p.jurisdiction))addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
   if(p.jurisdiction==="Burlington")addLink("Official city issued-permit reports",trusted(p.source_record_url,"report"),true);
   if(p.jurisdiction==="Catawba County / Hickory")addLink("Official county issued-permit reports",trusted(p.source_record_url,"report"),true);
