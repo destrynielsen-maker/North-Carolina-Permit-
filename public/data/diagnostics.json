@@ -3,13 +3,13 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
-      "scanned": 2924,
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 2923,
       "qualified": 732,
       "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": "2026-12-11",
       "work_types": {
-        "Existing Alteration/Repairs": 1207,
+        "Existing Alteration/Repairs": 1206,
         "New Townhouse": 406,
         "Existing New Residential Dwelling": 348,
         "Existing Deck/Porch": 329,
@@ -26,7 +26,7 @@
         "Existing Cell Tower": 3
       },
       "permit_types": {
-        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1345,
+        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1344,
         "Building Non-Residential Building ADDITION/ALTERATION NONRESIDENTIAL BLDG": 405,
         "Building Residential Building RESIDENTIAL TOWNHOUSE": 379,
         "Building Residential Building DETACHED SINGLE FAMILY DWELLING": 285,
@@ -44,7 +44,7 @@
       },
       "statuses": {
         "Issued": 2186,
-        "Complete": 718,
+        "Complete": 717,
         "Withdrawn": 12,
         "On Hold": 3,
         "Void": 2,
@@ -53,94 +53,28 @@
         "Active": 1
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2136,
+        "excluded_work_or_trade": 2135,
         "no_explicit_new_construction": 26,
         "blocked_status": 19,
         "missing_building_category": 11
       }
     },
     {
-      "source": "New Hanover County",
-      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
-      "scanned": 21343,
-      "qualified": 806,
-      "newest_raw_issue_date": "2026-12-09",
-      "upstream_data_edit_date": null,
-      "work_types": {
-        "Mechanical HVAC": 5383,
-        "Electrical": 3030,
-        "Alteration/Renovation": 1957,
-        "Mechanical": 1727,
-        "New": 1652,
-        "Stand Alone": 1534,
-        "NSFR": 1222,
-        "Addition": 941,
-        "Plumbing": 901,
-        "Alteration/Renovation, General Repair, Accessory": 809,
-        "Prior Cut On": 390,
-        "EV Charger": 242,
-        "Sign": 226,
-        "General Repairs": 217,
-        "Demolition": 195
-      },
-      "permit_types": {
-        "NHC Residential Trade Permit": 8636,
-        "NHC Residential Building": 2770,
-        "NHC Commercial Trade Permit": 2647,
-        "NHC Residential Electrical": 1002,
-        "NHC Commercial Electrical": 880,
-        "NHC Commercial Building": 538,
-        "NHC FLI Public Swimming Pool": 442,
-        "NHC Residential Plumbing": 399,
-        "NHC Residential Accessory": 384,
-        "NHC Residential Mechanical": 330,
-        "NHC Residential Addition": 304,
-        "NHC Commercial Plumbing": 297,
-        "NHC Commercial Mechanical": 283,
-        "NHC Land Disturbance Permit": 278,
-        "NHC FLI Body Art": 243
-      },
-      "statuses": {
-        "Complete": 11405,
-        "Issued": 7097,
-        "Certificate of Compliance (CC) Issued": 944,
-        "Expired": 923,
-        "Certificate of Occupancy (CO) Issued": 660,
-        "Void": 122,
-        "Withdrawn": 113,
-        "In Review": 49,
-        "Awaiting Payment": 13,
-        "Certificate Review": 7,
-        "On Hold": 6,
-        "Application Incomplete": 1,
-        "Partial Certificate of Compliance (PCC) Issued": 1,
-        "Resubmittal Required": 1,
-        "Revoked": 1
-      },
-      "rejection_reasons": {
-        "excluded_work_or_trade": 17635,
-        "no_explicit_new_construction": 1639,
-        "blocked_status": 1228,
-        "missing_building_category": 33,
-        "outside_date_window": 2
-      }
-    },
-    {
       "source": "Greensboro",
-      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
-      "scanned": 3599,
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 3583,
       "qualified": 882,
       "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1378,
+        "Int/Ext Alteration": 1364,
         "New Construction": 999,
-        "Miscellaneous": 353,
+        "Miscellaneous": 352,
         "Addition": 217,
         "Int/Ext Demolition": 121,
         "Reroof": 106,
         "Deck": 102,
-        "Accessory Building - Residential": 99,
+        "Accessory Building - Residential": 98,
         "Repair": 77,
         "Total Demolish": 74,
         "Retaining Wall": 41,
@@ -149,15 +83,15 @@
         "Place on Lot": 3
       },
       "permit_types": {
-        "Int/Ext Alteration One Family Residence": 850,
+        "Int/Ext Alteration One Family Residence": 842,
         "New Construction One Family Residence": 536,
         "New Construction Townhouse": 256,
-        "Int/Ext Alteration Business": 206,
+        "Int/Ext Alteration Business": 203,
         "Addition One Family Residence": 201,
-        "Miscellaneous Sign": 165,
+        "Miscellaneous Sign": 164,
         "Miscellaneous ABC": 119,
         "Deck One Family Residence": 101,
-        "Accessory Building - Residential One Family Residence": 84,
+        "Accessory Building - Residential One Family Residence": 83,
         "Int/Ext Alteration Assembly": 62,
         "Int/Ext Alteration Mercantile": 57,
         "Int/Ext Demolition Business": 47,
@@ -166,11 +100,11 @@
         "Repair One Family Residence": 44
       },
       "statuses": {
-        "Issued                                                      ": 1814,
-        "Final Inspection Made                                       ": 1785
+        "Issued                                                      ": 1809,
+        "Final Inspection Made                                       ": 1774
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2399,
+        "excluded_work_or_trade": 2383,
         "no_explicit_new_construction": 270,
         "missing_building_category": 48
       }
@@ -210,20 +144,20 @@
     },
     {
       "source": "Wake County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
-      "scanned": 108,
-      "qualified": 94,
-      "newest_raw_issue_date": "2026-12-07",
-      "upstream_data_edit_date": "2026-12-10",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 105,
+      "qualified": 91,
+      "newest_raw_issue_date": "2026-12-10",
+      "upstream_data_edit_date": "2026-12-11",
       "work_types": {
-        "New One- and Two-Family Dwelling": 108
+        "New One- and Two-Family Dwelling": 105
       },
       "permit_types": {
-        "Residential Building": 108
+        "Residential Building": 105
       },
       "statuses": {
-        "Issued": 106,
-        "Complete": 2
+        "Issued": 102,
+        "Complete": 3
       },
       "rejection_reasons": {
         "excluded_work_or_trade": 14
@@ -308,19 +242,19 @@
     },
     {
       "source": "Union County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
-      "scanned": 628,
-      "qualified": 35,
-      "newest_raw_issue_date": "2026-12-10",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 652,
+      "qualified": 37,
+      "newest_raw_issue_date": "2026-12-11",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "35 permit details released out of 35 residential date-index matches.",
-      "residential_index_matches": 35,
-      "detail_attempts": 7,
+      "report_note": "37 permit details released out of 37 residential date-index matches.",
+      "residential_index_matches": 37,
+      "detail_attempts": 8,
       "detail_errors": 0,
       "detail_held": 0,
       "conflicting_permit_numbers": 0,
       "work_types": {
-        "500 - New Single Family": 35
+        "500 - New Single Family": 37
       }
     },
     {
@@ -384,7 +318,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -397,7 +331,7 @@
     },
     {
       "source": "Rowan County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
       "scanned": 42,
       "qualified": 41,
       "screened_input_rows": 41,
@@ -407,7 +341,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-11T18:27:28.991659+00:00",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,
@@ -417,10 +351,10 @@
     },
     {
       "source": "Alamance County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
       "scanned": 235,
       "qualified": 128,
-      "newest_raw_issue_date": "2026-12-09",
+      "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": null,
       "work_types": {
         "(blank)": 235
@@ -429,8 +363,8 @@
         "RESIDENTIAL PERMIT": 235
       },
       "statuses": {
-        "ACTIVE": 210,
-        "CLOSED": 25
+        "ACTIVE": 211,
+        "CLOSED": 24
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 72,
@@ -439,23 +373,23 @@
     },
     {
       "source": "Guilford County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
-      "scanned": 33,
-      "qualified": 30,
-      "screened_input_rows": 30,
-      "newest_raw_issue_date": "2026-12-10",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 34,
+      "qualified": 31,
+      "screened_input_rows": 31,
+      "newest_raw_issue_date": "2026-12-11",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 12 checked, 2 held, 0 unavailable."
+      "report_note": "Individual permit details: 5 checked, 2 held, 0 unavailable."
     },
     {
       "source": "Pitt County",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
-      "scanned": 15,
-      "qualified": 14,
-      "screened_input_rows": 14,
-      "newest_raw_issue_date": "2026-12-10",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 16,
+      "qualified": 15,
+      "screened_input_rows": 15,
+      "newest_raw_issue_date": "2026-12-11",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 4 checked, 0 held, 0 unavailable."
+      "report_note": "Individual permit details: 1 checked, 0 held, 0 unavailable."
     },
     {
       "source": "Pender County",
@@ -469,13 +403,13 @@
     },
     {
       "source": "Greenville",
-      "checked_utc": "2026-12-11T00:45:45.896804+00:00",
-      "scanned": 27,
-      "qualified": 25,
-      "screened_input_rows": 25,
-      "newest_raw_issue_date": "2026-12-10",
+      "checked_utc": "2026-12-12T00:46:21.651633+00:00",
+      "scanned": 29,
+      "qualified": 27,
+      "screened_input_rows": 27,
+      "newest_raw_issue_date": "2026-12-11",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 6 checked, 1 held, 0 unavailable."
+      "report_note": "Individual permit details: 7 checked, 2 held, 0 unavailable."
     }
   ]
 }

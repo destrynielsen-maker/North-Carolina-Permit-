@@ -1,5 +1,11 @@
 {
   "policy": "Audit only. No cross-agency records removed based solely on addresses or permit numbers.",
   "wake_enabled": true,
-  "cross_source_number_collision_pairs": []
+  "cross_source_number_collision_pairs": [
+    {
+      "jurisdictions": "Greensboro | Union County",
+      "same_number": 1,
+      "same_number_and_issued_date": 0
+    }
+  ]
 }
