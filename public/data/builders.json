@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 234,
-    "valuation": 70749918.40000004,
+    "projects": 235,
+    "valuation": 71093140.88000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -90,8 +90,8 @@
   },
   {
     "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 134,
-    "valuation": 35651424.54000001,
+    "projects": 140,
+    "valuation": 37628655.84,
     "jurisdictions": [
       "Durham City and County",
       "Greensboro",
@@ -462,19 +462,6 @@
     ]
   },
   {
-    "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 16,
-    "valuation": 5593817.81,
-    "jurisdictions": [
-      "New Hanover County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK HOMES TRIANGLE LLC",
-      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
-    ]
-  },
-  {
     "builder": "TM BTR OF CAROLINAS, LLC",
     "projects": 16,
     "valuation": 5659535.640000001,
@@ -554,6 +541,19 @@
     ]
   },
   {
+    "builder": "ROBUCK HOMES TRIANGLE LLC",
+    "projects": 14,
+    "valuation": 4918070.9799999995,
+    "jurisdictions": [
+      "New Hanover County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "ROBUCK HOMES TRIANGLE LLC",
+      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
+    ]
+  },
+  {
     "builder": "SMITH DOUGLAS HOMES",
     "projects": 14,
     "valuation": 8417648.34,
@@ -577,6 +577,17 @@
     ]
   },
   {
+    "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
+    "projects": 14,
+    "valuation": 7303751.999999999,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "WILLIAMS REALTY & BUILDING COMPANY INC."
+    ]
+  },
+  {
     "builder": "RAM HOMES, INC",
     "projects": 13,
     "valuation": 2046420.0,
@@ -596,17 +607,6 @@
     ],
     "aliases": [
       "Ryan Homes and/or NV Homes NVR, Inc."
-    ]
-  },
-  {
-    "builder": "WILLIAMS REALTY & BUILDING COMPANY INC.",
-    "projects": 13,
-    "valuation": 7092494.799999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "WILLIAMS REALTY & BUILDING COMPANY INC."
     ]
   },
   {
@@ -687,14 +687,14 @@
     ]
   },
   {
-    "builder": "COLEMAN FINE HOMES LLC (LIC# 79419)",
+    "builder": "COLEMAN FINE HOMES LLC (B)  (LIC# 79419)",
     "projects": 10,
     "valuation": 5152307.640000001,
     "jurisdictions": [
       "New Hanover County"
     ],
     "aliases": [
-      "COLEMAN FINE HOMES LLC (LIC# 79419)"
+      "COLEMAN FINE HOMES LLC (B)  (LIC# 79419)"
     ]
   },
   {
@@ -865,6 +865,17 @@
     ]
   },
   {
+    "builder": "Legacy Custom Homes NC, Inc",
+    "projects": 8,
+    "valuation": 4556878.59,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Legacy Custom Homes NC, Inc"
+    ]
+  },
+  {
     "builder": "P4 CONSTRUCTION, LLC",
     "projects": 8,
     "valuation": 1051200.0,
@@ -972,17 +983,6 @@
     ],
     "aliases": [
       "KB HOME, RALEIGH-DURHAM LLC"
-    ]
-  },
-  {
-    "builder": "Legacy Custom Homes NC, Inc",
-    "projects": 7,
-    "valuation": 3691396.83,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Legacy Custom Homes NC, Inc"
     ]
   },
   {
@@ -1296,7 +1296,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1700000002,
+    "valuation": 873103.1699999999,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1441,7 +1441,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.1700000002,
+    "valuation": 1648213.17,
     "jurisdictions": [
       "Pender County"
     ],
@@ -2180,6 +2180,17 @@
     ]
   },
   {
+    "builder": "DREES HOME",
+    "projects": 2,
+    "valuation": 1427485.58,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "DREES HOME"
+    ]
+  },
+  {
     "builder": "East Coast Custom Contractors, LLC",
     "projects": 2,
     "valuation": 373000.0,
@@ -2551,6 +2562,17 @@
     ],
     "aliases": [
       "Production Construction Inc."
+    ]
+  },
+  {
+    "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
+    "projects": 2,
+    "valuation": 1121304.3599999999,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "REDEEMING DEVELOPMENT GROUP LLC."
     ]
   },
   {
@@ -3863,14 +3885,14 @@
     ]
   },
   {
-    "builder": "DREES HOME",
+    "builder": "DR Horton",
     "projects": 1,
-    "valuation": 777449.6,
+    "valuation": 346178.81,
     "jurisdictions": [
-      "Raleigh"
+      "Pender County"
     ],
     "aliases": [
-      "DREES HOME"
+      "DR Horton"
     ]
   },
   {
@@ -4765,14 +4787,14 @@
     ]
   },
   {
-    "builder": "LEGACY BUILDING GROUP, INC (L.104243)",
+    "builder": "LEGACY BUILDING GROUP INC (B) (LIC# 104243)",
     "projects": 1,
     "valuation": 158817.6,
     "jurisdictions": [
       "New Hanover County"
     ],
     "aliases": [
-      "LEGACY BUILDING GROUP, INC (L.104243)"
+      "LEGACY BUILDING GROUP INC (B) (LIC# 104243)"
     ]
   },
   {
@@ -5304,17 +5326,6 @@
     ]
   },
   {
-    "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
-    "projects": 1,
-    "valuation": 709060.11,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "REDEEMING DEVELOPMENT GROUP LLC."
-    ]
-  },
-  {
     "builder": "REESE CONSTRUCTION LLC",
     "projects": 1,
     "valuation": 456035.0,
@@ -5422,17 +5433,6 @@
     ],
     "aliases": [
       "ROCAPE, INC"
-    ]
-  },
-  {
-    "builder": "ROCKFORD REAL ESTATE INC (LIC# 68257)",
-    "projects": 1,
-    "valuation": 391308.92,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "ROCKFORD REAL ESTATE INC (LIC# 68257)"
     ]
   },
   {

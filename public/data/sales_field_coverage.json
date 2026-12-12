@@ -1,6 +1,6 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-12T06:34:39.847498+00:00",
+  "as_of_utc": "2026-12-12T12:30:00.408329+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
@@ -396,7 +396,7 @@
     {
       "jurisdiction": "New Hanover County",
       "screened_permits": 873,
-      "contractor_available": 809,
+      "contractor_available": 810,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
       "contractor_license_available": 0,
@@ -487,25 +487,25 @@
     },
     {
       "jurisdiction": "Raleigh",
-      "screened_permits": 879,
-      "contractor_available": 873,
-      "contractor_phone_available": 745,
-      "contractor_email_available": 826,
+      "screened_permits": 890,
+      "contractor_available": 883,
+      "contractor_phone_available": 754,
+      "contractor_email_available": 836,
       "contractor_license_available": 0,
-      "project_name_available": 499,
+      "project_name_available": 505,
       "project_number_available": 0,
       "project_contact_available": 0,
       "subdivision_available": 0,
-      "parcel_number_available": 766,
+      "parcel_number_available": 777,
       "project_phase_available": 0,
       "square_feet_available": 0,
       "stories_available": 0,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
       "housing_units_available": 0,
-      "source_record_url_available": 879,
+      "source_record_url_available": 890,
       "permit_detail_url_available": 0,
-      "phone_or_email_available": 846,
+      "phone_or_email_available": 856,
       "historical_snapshot_count": 0
     },
     {
