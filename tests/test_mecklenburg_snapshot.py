@@ -89,7 +89,9 @@ class MecklenburgSnapshotTests(unittest.TestCase):
         self.assertIn('id="archived"',page)
         self.assertIn('p.collection_mode==="historic_snapshot"',page)
         self.assertIn('snapshot_as_of_utc',page)
-        self.assertIn('sourceLink.href=isHistoric?"https://maps.mecklenburgcountync.gov/openmapping/data.html"',page)
+        self.assertIn('PermitLinks.forRecord(p)',page)
+        policy=(pathlib.Path(__file__).resolve().parents[1]/'public/permit-links.js').read_text()
+        self.assertIn('https://maps.mecklenburgcountync.gov/openmapping/data.html',policy)
         self.assertIn('"snapshot_as_of_utc"',page)
 
     def test_archived_detail_page_excludes_live_gis_navigation(self):
@@ -97,9 +99,11 @@ class MecklenburgSnapshotTests(unittest.TestCase):
         self.assertIn('var historic=p.collection_mode==="historic_snapshot"',page)
         self.assertIn('HISTORIC SNAPSHOT',page)
         self.assertIn('if(historic){',page)
-        self.assertIn('Mecklenburg open-data downloads',page)
-        self.assertIn('Official county permit search (manual)',page)
-        self.assertIn('addLink("Official city permit",official,true);',page)
+        policy=(pathlib.Path(__file__).resolve().parents[1]/'public/permit-links.js').read_text()
+        self.assertIn("if(p.collection_mode==='historic_snapshot')",policy)
+        self.assertIn('Open official downloadable data',policy)
+        self.assertIn('Search official county permits',policy)
+        self.assertIn('PermitLinks.forRecord(p)',page)
         self.assertIn('if(historic){',page)
 
     def test_standalone_frozen_archive_is_not_overwritten_on_later_runs(self):

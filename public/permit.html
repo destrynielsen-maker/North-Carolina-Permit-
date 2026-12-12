@@ -134,6 +134,7 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
    <div class="state" id="verificationnotice">This is a screened permit candidate, not an independently audited sales lead. Source records can be amended, voided, or updated after collection.</div>
    <p class="note">The original government data is preserved separately from this formatted sales view.</p>
   </section>
+  <section class="panel" id="collected-fields" aria-label="Complete collected permit data"></section>
   <section class="panel">
    <h2>Sales actions</h2>
    <div class="links">
@@ -148,6 +149,8 @@ footer{padding:25px;text-align:center;color:#738599;font-size:12px}
 </div>
 </main>
 <footer>North Carolina Construction Intelligence · Screened government records for research and outreach</footer>
+<script src="permit-ui-v1.js"></script>
+<script src="permit-links.js"></script>
 <script>
 (function(){
 "use strict";
@@ -155,50 +158,6 @@ function el(id){return document.getElementById(id);}
 function text(id,val){var node=el(id);var good=val!==null&&val!==undefined&&String(val).trim()!=="";node.textContent=good?String(val):"Not provided";node.classList.toggle("empty",!good);}
 function money(n){if(n===null||n===undefined||!Number.isFinite(Number(n)))return "Not provided";return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(Number(n));}
 function qty(n,suffix){return typeof n==="number"&&Number.isFinite(n)&&n>0?new Intl.NumberFormat("en-US").format(n)+(suffix||""):"Not provided";}
-function trusted(url,kind){
- try{
-  var u=new URL(String(url||""));
-  if(u.protocol!=="https:"||u.username||u.password)return "";
-  var gis=["services.arcgis.com","gisport.nhcgov.com","meckgis.mecklenburgcountync.gov","gis.greensboro-nc.gov","webgis.durhamnc.gov","services1.arcgis.com","gisentapp01.highpointnc.gov","gis.harnett.org","gis.ashevillenc.gov"];
-  if(kind==="gis"&&(gis.includes(u.hostname)||u.hostname==="gis.rowancountync.gov"&&
-    /^\/arcgis\/rest\/services\/Public\/Building_Permits\/MapServer\/6(?:\/query)?$/.test(u.pathname)||
-    u.hostname==="apps.alamance-nc.com"&&
-    /^\/arcgis\/rest\/services\/BuildingInspections\/InspectionPermits\/FeatureServer\/0(?:\/query)?$/.test(u.pathname)))return u.href;
-  if(kind==="report"&&u.hostname==="www.johnstonnc.gov"&&(
-    u.pathname==="/insp/permit_by_apno.cfm"&&/^\d{5,9}$/.test(u.searchParams.get("PermitNum")||"")||
-    u.pathname==="/insp/permitbydateonly.cfm"&&/^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("PermitDate")||"")
-  ))return u.href;
-  if(kind==="report"&&u.hostname==="www.durhamnc.gov"&&/^\/Archive\/ViewFile\/Item\/\d+$/i.test(u.pathname))return u.href;
-  if(kind==="report"&&u.hostname==="evolve-public.infovisionsoftware.com"&&u.pathname==="/leland/")return u.href;
-  if(kind==="report"&&u.hostname==="ucinspect.unioncountync.gov"&&u.pathname==="/evolvepublic/")return u.href;
-  if(kind==="report"&&u.hostname==="ci-burlington-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
-  if(kind==="report"&&u.hostname==="co-catawba-nc.smartgovcommunity.com"&&u.pathname==="/Public/ReportsView")return u.href;
-  if(kind==="report"&&u.hostname==="www.onslowcountync.gov"&&
-    /^\/DocumentCenter\/View\/\d+\/Weekly-(?:Permit-Issuance-Report|Contractor-Listing-for-Permits)$/.test(u.pathname))return u.href;
-  if(kind==="report"&&u.hostname==="www.rowancountync.gov"&&
-    /^\/DocumentCenter\/View\/\d+\/Monthly-Permit-Report---[A-Za-z]+-\d{4}-PDF$/.test(u.pathname))return u.href;
-  if(kind==="report"&&u.hostname==="www.hollyspringsnc.gov"&&/^\/DocumentCenter\/View\/\d+$/.test(u.pathname))return u.href;
-  if(kind==="permit"&&u.hostname==="cityview.hollyspringsnc.us"&&u.pathname==="/Portal/Permit/Status"&&
-    /^\d+$/.test(u.searchParams.get("permitId")||""))return u.href;
-  if(kind==="report"&&u.hostname==="services.ashevillenc.gov"&&u.pathname.toLowerCase()==="/citizenaccess/report/reportparameter.aspx"&&
-    u.searchParams.get("reportID")==="43"&&u.searchParams.get("reportType")==="LINK_REPORT_LIST")return u.href;
-  if(["twn-garner-nc.smartgovcommunity.com","co-henderson-nc.smartgovcommunity.com"].includes(u.hostname)&&(
-    kind==="report"&&u.pathname==="/Public/ReportsView"||
-    kind==="permit"&&/^\/PermittingPublic\/PermitLandingPagePublic\/Index\/[0-9a-f-]{36}$/i.test(u.pathname)
-  ))return u.href;
-  if(kind==="permit"&&u.hostname==="wakecountync-energovpub.tylerhost.net"&&
-      u.pathname.toLowerCase()==="/apps/selfservice"&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
-  var civicAccessPaths={
-    "citizenaccess.guilfordcountync.gov":"/energov_prod/selfservice/GuilfordCountyNC_Prod",
-    "pittcountync-energovweb.tylerhost.net":"/apps/selfservice",
-    "eplselfservice.pendercountync.gov":"/energovprod/selfservice",
-    "cityofgreenvillenc-energovweb.tylerhost.net":"/apps/selfservice"
-  };
-  if(kind==="permit"&&u.pathname===civicAccessPaths[u.hostname]&&/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash))return u.href;
-  if(kind==="permit"&&u.hostname==="bisched.greensboro-nc.gov"&&u.pathname==="/frmBuildingPermitView.aspx"&&u.searchParams.has("bldgPermitNumber"))return u.href;
- }catch(e){}
- return "";
-}
 function addLink(label,url,primary){
  if(!url)return;
  var link=document.createElement("a");
@@ -260,31 +219,18 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  text("businessaddress",p.contractor_address);
  contact("phone",p.contractor_phone,"tel:",/^[+()0-9 .-]{7,25}$/);
  contact("email",p.contractor_email,"mailto:",/^[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+$/);
- var official=trusted(p.permit_detail_url,"permit");
- var specific=trusted(p.source_record_url,"gis");
- var database=trusted(p.source_url,"gis");
- var onslowReport=p.jurisdiction==="Onslow County"?trusted(p.source_record_url,"report"):"";
- if(historic){
-  // The county's commercial reuse rules require downloaded/local data rather
-  // than using this app to query live Mecklenburg GIS endpoints.
-  addLink("Mecklenburg open-data downloads","https://maps.mecklenburgcountync.gov/openmapping/data.html",true);
-  addLink("Official county permit search (manual)","https://gis.mecklenburgcountync.gov/meck-accela/",false);
- }else{
-  if(["Wake County","Henderson County","Guilford County","Pitt County","Pender County"].includes(p.jurisdiction))addLink("Official county permit",official,true);
-  else if(["Garner","Holly Springs"].includes(p.jurisdiction))addLink("Official town permit",official,true);
-  else addLink("Official city permit",official,true);
-  addLink(p.jurisdiction==="Greensboro"?"GIS permit lookup":"Exact GIS record",specific,!official);
-  if(["Johnston County","Leland","Union County"].includes(p.jurisdiction))addLink("Official permit search by number",trusted(p.source_record_url,"report"),true);
-  if(p.jurisdiction==="Burlington")addLink("Official city issued-permit reports",trusted(p.source_record_url,"report"),true);
-  if(p.jurisdiction==="Catawba County / Hickory")addLink("Official county issued-permit reports",trusted(p.source_record_url,"report"),true);
-  addLink("Official county issuance report",onslowReport,true);
-  addLink(onslowReport?"Official county contractor report":"Original issued-building report",trusted(p.source_report_url,"report"),false);
-  addLink("Original data source",database,false);
-  if(p.verification_status==="official_record_spot_checked"){
-   var methods=document.createElement("a");
-   methods.href="data/record_verifications.json";methods.textContent="Spot-check evidence";
-   methods.className="action secondary";el("sourcelinks").appendChild(methods);
-  }
+ const officialLinks=PermitLinks.forRecord(p);
+ officialLinks.forEach(function(link,index){addLink(link.label,link.url,index===0);});
+ if(!officialLinks.length){
+  const missing=document.createElement("p");missing.className="note";
+  missing.textContent="A stable official record link is not available in the published data.";el("sourcelinks").appendChild(missing);
+ }else if(!officialLinks[0].individual){
+  const note=document.createElement("p");note.className="note";note.textContent=officialLinks[0].note;el("sourcelinks").appendChild(note);
+ }
+ PermitUI.appendCollectedFields(el("collected-fields"),p);
+ if(!historic&&p.verification_status==="official_record_spot_checked"){
+  var methods=document.createElement("a");methods.href="data/record_verifications.json";methods.textContent="Spot-check evidence";
+  methods.className="action secondary";el("sourcelinks").appendChild(methods);
  }
  if(p.jurisdiction==="Mecklenburg County / Charlotte"){
   addLink("County permit search (enter permit #)","https://gis.mecklenburgcountync.gov/meck-accela/",false);
@@ -296,7 +242,6 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
  if(p.contractor){
   addLink("Verify contractor license in NC","https://portal.nclbgc.org/Public/Search",false);
  }
- if(!historic&&!official&&!specific&&!onslowReport){var msg=document.createElement("p");msg.className="note";msg.textContent="An individual government permit URL is not yet available for this source. Use the original database link and permit number.";el("sourcelinks").appendChild(msg);}
  var map=el("maplink");
  if(p.address){map.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.address);}
  else{map.removeAttribute("href");map.style.display="none";}
@@ -323,7 +268,7 @@ fetch("data/permits.json",{cache:"no-store"}).then(function(response){
    "Phone: "+(p.contractor_phone||"Not provided"),
    "Email: "+(p.contractor_email||"Not provided"),
    "Project: "+(p.description||"Not provided"),
-   "Source: "+(specific||database||"Not available"),
+   "Source: "+(officialLinks[0]?.url||"Not available"),
    historic?"Status: HISTORICAL SNAPSHOT — collected "+String(p.snapshot_as_of_utc||"").slice(0,10)+"; not refreshed or independently verified":"Status: Screened public record, not independently verified"
   ].join("\n");
   if(navigator.clipboard&&navigator.clipboard.writeText){
