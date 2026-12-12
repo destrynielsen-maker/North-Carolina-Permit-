@@ -15,3 +15,8 @@ jobs:
           node-version: '22'
       - name: Verify published counts, record navigation, and complete details without network requests
         run: node --test tests/test_permit_ui.cjs tests/test_dashboard_ui.cjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify planning history and collection provenance with mocked sources
+        run: python -m unittest discover -s tests -p test_planning_retention.py -v

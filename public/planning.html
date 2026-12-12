@@ -12,7 +12,7 @@ header a{color:#c4d4e2}h1{margin:12px 0 0;font-size:28px}
 main{max-width:1248px;margin:auto;padding:24px}
 section{background:white;border:1px solid #dce5ed;border-radius:12px;padding:20px}
 .controls{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
-input,select{padding:10px 12px;border:1px solid #cbd7e2;border-radius:7px;font:inherit;background:white}
+input,select,button{padding:10px 12px;border:1px solid #cbd7e2;border-radius:7px;font:inherit;background:white}button{cursor:pointer}
 input{flex:1;min-width:230px}
 .scroller{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{padding:12px;border-bottom:1px solid #e7ecf2;text-align:left;vertical-align:top}
@@ -26,6 +26,7 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
 <main>
 <section aria-label="Official project activity">
 <p>Browse plan applications, approvals, subdivision records, project map updates, weekly building reports, and completion certificates. Issued building permits are listed on the construction opportunities dashboard.</p>
+<p class="muted">Previously published records remain available when a source's collection window advances. Historical and retained rows show the last reported facts; their current project status has not been reverified.</p>
 <p class="muted" id="health" role="status">Loading official records…</p>
 <div class="controls">
 <label for="stage">Record type</label>
@@ -41,7 +42,14 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
  <option value="construction_certificate">Cary occupancy or compliance certificates</option>
  <option value="development_map_entry">Wake Forest development map</option>
 </select>
+<label for="collection">Collection view</label>
+<select id="collection">
+ <option value="">All published records</option>
+ <option value="current">Observed in latest check</option>
+ <option value="retained">Historical / retained records</option>
+</select>
 <input id="search" type="search" aria-label="Search project activity" placeholder="Search project, address or case number">
+<button id="export" type="button">Export matching CSV</button>
 </div>
 <div class="scroller">
 <table><thead><tr><th>Project / application</th><th>Stage</th><th>Key dates</th><th>Reported scope</th><th>Government evidence</th></tr></thead>
@@ -64,7 +72,25 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   construction_certificate:"Occupancy or compliance certificate",
   development_map_entry:"Town development map entry"
  };
- let all=[];
+ let all=[],matching=[],statuses={};
+ const replacedSnapshots=["Cary","Chatham County","Apex","Wake Forest"];
+ function collectionMode(record){
+  if(record.collection_mode)return record.collection_mode;
+  const state=statuses[record.jurisdiction]?.state;
+  return state==="retained"?"retained_source_error":state==="collected"&&replacedSnapshots.includes(record.jurisdiction)?"current_scan":"legacy_snapshot";
+ }
+ function lastCollected(record){
+  if("last_seen_utc" in record)return record.last_seen_utc;
+  if(record.collection_mode||!replacedSnapshots.includes(record.jurisdiction))return null;
+  return statuses[record.jurisdiction]?.last_success_utc||null;
+ }
+ function collectionLabel(record){
+  const mode=collectionMode(record);
+  return mode==="current_scan"?"Observed in latest check":
+   mode==="historical_record"?"Historical record - current project status unverified":
+   mode==="legacy_snapshot"?"Legacy report snapshot - latest scan inclusion and current project status unverified":
+   "Retained after source error - current project status unverified";
+ }
  function line(parent,value,style){
   if(!value)return;
   const node=document.createElement("div");node.textContent=value;
@@ -84,15 +110,22 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
   const row=document.createElement("div");row.appendChild(a);parent.appendChild(row);
  }
  function render(){
-  const stage=el("stage").value, search=el("search").value.toLowerCase().trim();
+  const stage=el("stage").value, search=el("search").value.toLowerCase().trim(),collection=el("collection").value;
   const records=all.filter(record=>(!stage||record.record_stage===stage)&&
+   (!collection||(collection==="current") === (collectionMode(record)==="current_scan"))&&
    [record.title,record.number,record.address,record.description,record.contractor,record.jurisdiction].join(" ").toLowerCase().includes(search));
+  matching=records;
   el("rows").replaceChildren();
   records.forEach(record=>{
    const row=el("rows").insertRow();
    const project=row.insertCell();line(project,record.title,"badge");line(project,[record.jurisdiction,record.number].filter(Boolean).join(" · "),"muted");line(project,record.description);
    if(record.address&&record.address!==record.title)line(project,record.address,"muted");
-   const state=row.insertCell();line(state,labels[record.record_stage],"badge");line(state,record.source_status);line(state,record.category);
+   const state=row.insertCell(),mode=collectionMode(record),historical=mode!=="current_scan";
+   line(state,labels[record.record_stage],"badge");
+   if(historical)line(state,mode==="historical_record"?"Historical record · absent from the latest scoped scan":
+    mode==="legacy_snapshot"?"Legacy report snapshot · latest scan inclusion unverified":"Retained after a source error","badge");
+   line(state,(historical?"Last reported status: ":"")+(record.source_status||"Not reported"));line(state,record.category);
+   if(historical)line(state,"Current project status has not been reverified.","muted");
    const dates=row.insertCell();
    if(record.application_date)line(dates,"Applied "+record.application_date);
    if(record.original_development_date)line(dates,"Original development date "+record.original_development_date);
@@ -101,6 +134,11 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    if(record.report_period_end)line(dates,"Report period "+record.report_period_start+" to "+record.report_period_end);
    if(record.certificate_date)line(dates,"Certificate issued "+record.certificate_date);
    if(record.map_updated_date)line(dates,"Map record updated "+record.map_updated_date);
+   if(historical){
+    const lastSeen=lastCollected(record);
+    line(dates,lastSeen?"Last collected "+lastSeen:"Last collection date not recorded","muted");
+    if(record.retained_since_utc)line(dates,"Retained since "+record.retained_since_utc,"muted");
+   }
    const scope=row.insertCell();
    if(record.dwellings_reported)line(scope,record.dwellings_reported+" dwellings listed in county GIS");
    if(record.planned_lots)line(scope,record.planned_lots+" proposed lots");
@@ -116,19 +154,37 @@ a{color:#15628f}.muted{color:#637487;font-size:14px}.badge{display:block;font-we
    const evidence=row.insertCell();link(evidence,record.source_record_url,"Official "+record.jurisdiction+" record");
    link(evidence,record.official_action_url,"Town action document");
   });
-  el("count").textContent=records.length?records.length+" matching records":"No matching records.";
+  const current=all.filter(record=>collectionMode(record)==="current_scan").length;
+  el("count").textContent="Published "+all.length+" · Observed in latest checks "+current+
+   " · Historical / retained "+(all.length-current)+" · Matching "+records.length;
  }
- el("stage").addEventListener("input",render);el("search").addEventListener("input",render);
+ el("stage").addEventListener("input",render);el("search").addEventListener("input",render);el("collection").addEventListener("input",render);
+ el("export").addEventListener("click",()=>{
+  const rows=matching.map(record=>({...record,collection_status:collectionLabel(record),collection_mode:collectionMode(record),
+   first_seen_utc:record.first_seen_utc??null,last_seen_utc:lastCollected(record),retained_since_utc:record.retained_since_utc??null,
+   retention_reason:record.retention_reason||(collectionMode(record)==="retained_source_error"?"source_refresh_failed":
+    collectionMode(record)==="legacy_snapshot"?"legacy_accumulated_snapshot":null)}));
+  const fields=[...new Set(["id","jurisdiction","title","record_stage","source_status","collection_status","collection_mode",
+   "first_seen_utc","last_seen_utc","retained_since_utc","retention_reason",...rows.flatMap(record=>Object.keys(record))])];
+  const quote=value=>{
+   let text=value==null?"":typeof value==="object"?JSON.stringify(value):String(value);
+   if(typeof value==="string"&&/^[\s]*[=+@-]/.test(text))text="'"+text;
+   return '"'+text.replace(/"/g,'""')+'"';
+  };
+  const csv=[fields.map(quote).join(","),...rows.map(record=>fields.map(field=>quote(record[field])).join(","))].join("\r\n");
+  const download=document.createElement("a");download.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+  download.download="nc-planning-matching.csv";download.click();URL.revokeObjectURL(download.href);
+ });
  fetch("data/planning.json",{cache:"no-cache"}).then(response=>{
   if(!response.ok)throw new Error("Planning data unavailable");
   return response.json();
  }).then(data=>{
   all=data.records||[];
-  const statuses=data.sources||{Cary:data};
+  statuses=data.sources||{Cary:data};
   el("health").textContent=Object.entries(statuses).map(([area,status])=>
    area+" · "+(status.last_success_utc?"Checked "+status.last_success_utc.slice(0,10):"Awaiting a usable scan")+
     (status.latest_report_period_end?" · Reports shown through "+status.latest_report_period_end:"")+
-    (status.latest_certificate_date?" · Latest certificate "+status.latest_certificate_date:"")+
+    (status.latest_certificate_date?" · Latest stored certificate "+status.latest_certificate_date:"")+
     (status.latest_map_update_date?" · Latest map update "+status.latest_map_update_date:"")+
     (status.state==="collected"?"":" · Latest check failed")).join(" | ");
   render();
