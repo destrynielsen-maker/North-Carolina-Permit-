@@ -3,12 +3,12 @@
   "sources": {
     "Cary": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
-      "last_success_utc": "2026-12-11T18:30:36.318768+00:00",
+      "last_attempt_utc": "2026-12-12T16:43:50.719062+00:00",
+      "last_success_utc": "2026-12-12T16:43:50.719062+00:00",
       "detail": null,
       "schema_version": 3,
       "latest_certificate_date": "2026-11-25",
-      "record_count": 539
+      "record_count": 538
     },
     "Chatham County": {
       "state": "collected",
@@ -19,7 +19,7 @@
     },
     "Fayetteville": {
       "state": "retained",
-      "last_attempt_utc": "2026-12-12T12:30:00.760945+00:00",
+      "last_attempt_utc": "2026-12-12T16:43:50.719062+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
       "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
@@ -27,16 +27,16 @@
     },
     "Apex": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
-      "last_success_utc": "2026-12-11T18:30:36.318768+00:00",
+      "last_attempt_utc": "2026-12-12T16:43:50.719062+00:00",
+      "last_success_utc": "2026-12-12T16:43:50.719062+00:00",
       "detail": null,
       "latest_certificate_date": "2026-12-04",
-      "record_count": 313
+      "record_count": 305
     },
     "Wake Forest": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-11T18:30:36.318768+00:00",
-      "last_success_utc": "2026-12-11T18:30:36.318768+00:00",
+      "last_attempt_utc": "2026-12-12T16:43:50.719062+00:00",
+      "last_success_utc": "2026-12-12T16:43:50.719062+00:00",
       "detail": null,
       "latest_map_update_date": "2026-12-09",
       "record_count": 28
@@ -7739,118 +7739,6 @@
       "certificate_date": "2026-08-13"
     },
     {
-      "id": "apex-co:2026-00280179",
-      "number": "2026-00280179",
-      "title": "327 JETER GROVE RD",
-      "address": "327 JETER GROVE RD",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "96",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280179%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280076",
-      "number": "2026-00280076",
-      "title": "3103 CATHEDRAL COMB DR",
-      "address": "3103 CATHEDRAL COMB DR",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "276",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280076%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280072",
-      "number": "2026-00280072",
-      "title": "3101 CATHEDRAL COMB DR",
-      "address": "3101 CATHEDRAL COMB DR",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "277",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280072%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280064",
-      "number": "2026-00280064",
-      "title": "2325 ENGLEMANN DR",
-      "address": "2325 ENGLEMANN DR",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "139",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280064%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280043",
-      "number": "2026-00280043",
-      "title": "948 STEEL MILL LN",
-      "address": "948 STEEL MILL LN",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "32",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280043%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280042",
-      "number": "2026-00280042",
-      "title": "946 STEEL MILL LN",
-      "address": "946 STEEL MILL LN",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "33",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280042%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280041",
-      "number": "2026-00280041",
-      "title": "944 STEEL MILL LN",
-      "address": "944 STEEL MILL LN",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "34",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280041%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
-      "id": "apex-co:2026-00280036",
-      "number": "2026-00280036",
-      "title": "940 STEEL MILL LN",
-      "address": "940 STEEL MILL LN",
-      "record_stage": "occupancy_certificate",
-      "jurisdiction": "Apex",
-      "category": "Single-Family",
-      "source_status": "Residential certificate of occupancy issued",
-      "certificate_date": "2026-08-13",
-      "certified_units": 1.0,
-      "reported_lot": "36",
-      "source_record_url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/CO_Layer_FY2122/FeatureServer/0/query?f=pjson&where=PermitNumb+%3D+%272026-00280036%27&outFields=PermitNumb%2CService_Ad%2CDate_Issue%2CType%2CLot__%2CUnits&returnGeometry=false"
-    },
-    {
       "id": "cary-application:26-00007162",
       "number": "26-00007162",
       "title": "112 RIVULET CT, CARY, NC, 27519",
@@ -14785,23 +14673,6 @@
       "planned_square_feet": 4751.0,
       "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2725-00010202%27&limit=5",
       "certificate_date": "2025-12-12"
-    },
-    {
-      "id": "cary-application:26-00005250",
-      "number": "26-00005250",
-      "title": "1305 GRANHOLM RD, CARY, NC, 27519",
-      "record_stage": "building_permit_application",
-      "source_status": "PERMIT ISSUED (PI)",
-      "application_date": "2025-12-11",
-      "jurisdiction": "Cary",
-      "reported_first_issuance_date": "2026-01-29",
-      "description": "Twyla Walk Condo Bldg 43 - Shell",
-      "address": "1305 GRANHOLM RD, CARY, NC, 27519",
-      "contractor": "STANLEY MARTIN HOMES, LLC",
-      "valuation": 1744448.0,
-      "planned_units": 16.0,
-      "planned_square_feet": 43969.0,
-      "source_record_url": "https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum+%3D+%2726-00005250%27&limit=5"
     },
     {
       "id": "cary-application:26-00002302",

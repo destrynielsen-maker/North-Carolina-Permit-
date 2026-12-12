@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 217,
-    "valuation": 45543805.0,
+    "projects": 218,
+    "valuation": 45985550.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -90,12 +90,11 @@
   },
   {
     "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 140,
-    "valuation": 37628655.84,
+    "projects": 139,
+    "valuation": 37360655.84,
     "jurisdictions": [
       "Durham City and County",
       "Greensboro",
-      "Leland",
       "Raleigh"
     ],
     "aliases": [
@@ -105,8 +104,8 @@
   },
   {
     "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 130,
-    "valuation": 49750817.02,
+    "projects": 124,
+    "valuation": 47786711.02,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -117,8 +116,8 @@
   },
   {
     "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 65,
-    "valuation": 21356390.32,
+    "projects": 63,
+    "valuation": 20638220.32,
     "jurisdictions": [
       "Harnett County",
       "Raleigh"
@@ -129,8 +128,8 @@
   },
   {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 62,
-    "valuation": 23899600.0,
+    "projects": 60,
+    "valuation": 23123750.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -138,19 +137,6 @@
     "aliases": [
       "MATTAMY HOMES LLC",
       "Mattamy Homes LLC"
-    ]
-  },
-  {
-    "builder": "Dream Finders Homes LLC",
-    "projects": 56,
-    "valuation": 20886375.0,
-    "jurisdictions": [
-      "Harnett County",
-      "Union County"
-    ],
-    "aliases": [
-      "Dream Finders Homes LLC",
-      "Dream Finders Homes, LLC"
     ]
   },
   {
@@ -162,6 +148,19 @@
     ],
     "aliases": [
       "JORDAN, HAROLD K. CO., INC."
+    ]
+  },
+  {
+    "builder": "Dream Finders Homes LLC",
+    "projects": 54,
+    "valuation": 20059410.0,
+    "jurisdictions": [
+      "Harnett County",
+      "Union County"
+    ],
+    "aliases": [
+      "Dream Finders Homes LLC",
+      "Dream Finders Homes, LLC"
     ]
   },
   {
@@ -1096,17 +1095,6 @@
     ]
   },
   {
-    "builder": "NVR dba Ryan Homes",
-    "projects": 6,
-    "valuation": 900000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "NVR dba Ryan Homes"
-    ]
-  },
-  {
     "builder": "Pulte Homes",
     "projects": 6,
     "valuation": 1089500.0,
@@ -1283,6 +1271,17 @@
     ]
   },
   {
+    "builder": "NVR dba Ryan Homes",
+    "projects": 5,
+    "valuation": 750000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "NVR dba Ryan Homes"
+    ]
+  },
+  {
     "builder": "R&K Cleaning and restoration Inc. AKA Knapp Construction",
     "projects": 5,
     "valuation": 1744432.0,
@@ -1296,7 +1295,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1428,6 +1427,17 @@
     ]
   },
   {
+    "builder": "BROWN KEITH MICHAEL",
+    "projects": 4,
+    "valuation": 823845.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "BROWN KEITH MICHAEL"
+    ]
+  },
+  {
     "builder": "Brown Roots Construction, LLC",
     "projects": 4,
     "valuation": 564984.0,
@@ -1441,7 +1451,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1458,17 +1468,6 @@
     ],
     "aliases": [
       "DJF BUILDERS, INC."
-    ]
-  },
-  {
-    "builder": "Durham Building Company, LLC",
-    "projects": 4,
-    "valuation": 1623645.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "Durham Building Company, LLC"
     ]
   },
   {
@@ -1617,6 +1616,18 @@
     ]
   },
   {
+    "builder": "Bill Clark Homes",
+    "projects": 3,
+    "valuation": 425004.0,
+    "jurisdictions": [
+      "Greenville",
+      "Leland"
+    ],
+    "aliases": [
+      "Bill Clark Homes"
+    ]
+  },
+  {
     "builder": "BLUE OCEAN DEV LLC",
     "projects": 3,
     "valuation": 480000.0,
@@ -1625,17 +1636,6 @@
     ],
     "aliases": [
       "BLUE OCEAN DEV LLC"
-    ]
-  },
-  {
-    "builder": "BROWN KEITH MICHAEL",
-    "projects": 3,
-    "valuation": 658350.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "BROWN KEITH MICHAEL"
     ]
   },
   {
@@ -1658,17 +1658,6 @@
     ],
     "aliases": [
       "Caruso Homes"
-    ]
-  },
-  {
-    "builder": "CATES BUILDING INC",
-    "projects": 3,
-    "valuation": 1360520.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "CATES BUILDING INC"
     ]
   },
   {
@@ -1746,6 +1735,17 @@
     ],
     "aliases": [
       "Draughn Building Company, LLC"
+    ]
+  },
+  {
+    "builder": "Durham Building Company, LLC",
+    "projects": 3,
+    "valuation": 1293273.0,
+    "jurisdictions": [
+      "Durham City and County"
+    ],
+    "aliases": [
+      "Durham Building Company, LLC"
     ]
   },
   {
@@ -2080,17 +2080,6 @@
     ]
   },
   {
-    "builder": "Bill Clark Homes",
-    "projects": 2,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "Bill Clark Homes"
-    ]
-  },
-  {
     "builder": "BLANTON BUILDING INC (LIC# 37481)",
     "projects": 2,
     "valuation": 1768169.28,
@@ -2111,6 +2100,17 @@
     ],
     "aliases": [
       "Caruso Homes of North Carolina"
+    ]
+  },
+  {
+    "builder": "CATES BUILDING INC",
+    "projects": 2,
+    "valuation": 864390.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CATES BUILDING INC"
     ]
   },
   {
@@ -5774,6 +5774,17 @@
     ],
     "aliases": [
       "STRONGLAST BUILDERS LLC (LIC# 103610)"
+    ]
+  },
+  {
+    "builder": "TeeItUp Ventures LLC dba Liberty Homes",
+    "projects": 1,
+    "valuation": 932275.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "TeeItUp Ventures LLC dba Liberty Homes"
     ]
   },
   {
