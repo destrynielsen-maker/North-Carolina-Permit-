@@ -27,8 +27,8 @@ async function page(name, records, search = '') {
     static revokeObjectURL() {}
   }
   const nodes = new Map(),get = id => { if (!nodes.has(id)) nodes.set(id, new Node()); return nodes.get(id); };
-  get('freshness').value = 'current'; get('score').value = '0';
-  const window = {}, geographic = {city: '', clear() { this.city = ''; }, setRecords() {}, matches: () => true};
+  get('freshness').value = 'all'; get('score').value = '0';
+  const window = {addEventListener() {}}, geographic = {city: '', clear() { this.city = ''; }, setRecords() {}, matches: () => true};
   const context = vm.createContext({window, document: {body: new Node('body'), getElementById: get, createElement: tag => new Node(tag), querySelectorAll: () => []},
     URL: PageURL, URLSearchParams, Intl, Blob, location: {href: 'https://example.test/' + name + search, search},
     navigator: {clipboard: {writeText: async value => { copied = value; }}}, alert() {},
@@ -62,8 +62,18 @@ function nodesOf(node, tag) { return [node, ...node.children.filter(child => typ
 
 test('current, retained, archive and all totals match the displayed result; pagination and CSV expose every ID', async () => {
   const records = Array.from({length: 315}, (_, index) => record(index, index < 200 ? 'current_scan' : index < 275 ? 'historical_permit' : 'historic_snapshot'));
+  records[0].valuation = 123.45;
+  records[1].valuation = null;
+  records[2].category = 'Residential';
+  records[3].score = null;
   const b = await page('index.html', records);
   assert.equal(b.get('published').textContent, '315');
+  assert.equal(b.get('total').textContent, '315');
+  assert.equal(b.get('days').value, '');
+  assert.equal(b.get('other-count').textContent, '1');
+  assert.equal(b.get('valuation').textContent, '$123.45');
+  assert.equal(b.get('valuation-coverage').textContent, 'Value reported for 314 of 315 records');
+  b.get('freshness').value = 'current'; b.fire('freshness', 'input');
   assert.equal(b.get('total').textContent, '200');
   assert.match(b.get('resultSummary').textContent, /200 matching permits · Showing 1–150/);
   b.get('freshness').value = 'retained'; b.fire('freshness', 'input');
@@ -89,7 +99,17 @@ test('current, retained, archive and all totals match the displayed result; pagi
   assert.match(csv, /maps.mecklenburgcountync.gov\/openmapping\/data.html/);
   b.get('search').value = 'no match'; b.fire('search', 'input');
   assert.equal(b.get('total').textContent, '0');
+  assert.equal(b.get('valuation').textContent, '—');
+  assert.equal(b.get('export').disabled, true);
   assert.match(b.get('resultSummary').textContent, /0 matching permits · Showing 0–0/);
+  b.fire('showAll');
+  b.fire('top');
+  assert.equal(b.get('score').value, '60');
+  assert.equal(b.get('top')['aria-pressed'], 'true');
+  assert.equal(b.get('totalLabel').textContent, 'Matching top opportunities');
+  assert.match(b.get('dateWindow').textContent, /Minimum score: 60\+/);
+  b.fire('showAll');
+  assert.equal(b.get('mobile-sort').value, 'issued_date:-1');
 });
 
 test('historic navigation excludes all live GIS and known permit IDs are checked in every evidence field', async () => {
