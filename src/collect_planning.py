@@ -188,6 +188,67 @@ def collect_chatham(today):
     return records
 
 
+def saved_planning_records(records, source):
+    """Add collection provenance to older public rows without inventing dates."""
+    saved = {}
+    for original in records:
+        record = dict(original)
+        legacy = not record.get('collection_mode')
+        # These sources previously replaced the complete scoped snapshot. The
+        # Fayetteville report archive instead accumulated rows, so its source
+        # refresh time cannot establish when each older row was last observed.
+        replaced_snapshot = record.get('jurisdiction') in ('Cary', 'Chatham County', 'Apex', 'Wake Forest')
+        if legacy:
+            record['collection_mode'] = ('retained_source_error' if source.get('state') == 'retained'
+                                         else 'current_scan' if source.get('state') == 'collected' and replaced_snapshot
+                                         else 'legacy_snapshot')
+        record.setdefault('first_seen_utc', None)
+        record.setdefault('last_seen_utc', source.get('last_success_utc') if legacy and replaced_snapshot else None)
+        if record['collection_mode'] == 'retained_source_error':
+            record.setdefault('retained_since_utc', None)
+            record.setdefault('retention_reason', 'source_refresh_failed')
+        elif record['collection_mode'] == 'legacy_snapshot':
+            record.setdefault('retained_since_utc', None)
+            record.setdefault('retention_reason', 'legacy_accumulated_snapshot')
+        saved[record['id']] = record
+    return list(saved.values())
+
+
+def retain_planning_records(records, checked_at, failed=False):
+    """Keep source facts intact; only the collection state can change here."""
+    retained = {}
+    for original in records:
+        record = dict(original)
+        record.setdefault('first_seen_utc', None)
+        record.setdefault('last_seen_utc', None)
+        # A failed refresh cannot make an already historical row current again,
+        # or replace the known reason that it became historical.
+        if not (failed and record.get('collection_mode') == 'historical_record'):
+            record['collection_mode'] = 'retained_source_error' if failed else 'historical_record'
+            record['retention_reason'] = ('source_refresh_failed' if failed
+                                          else 'not_in_latest_scoped_scan')
+            record.setdefault('retained_since_utc', checked_at)
+        retained[record['id']] = record
+    return list(retained.values())
+
+
+def merge_planning_records(previous, latest, checked_at):
+    """Upsert returned IDs and retain absent IDs as unverified historical rows."""
+    saved = {record['id']: record for record in previous}
+    observed = {record['id']: record for record in latest}
+    merged = {record['id']: record for record in retain_planning_records(
+        [record for key, record in saved.items() if key not in observed], checked_at)}
+    for key, original in observed.items():
+        prior = saved.get(key)
+        record = dict(original)
+        record.update(collection_mode='current_scan', last_seen_utc=checked_at,
+                      first_seen_utc=prior.get('first_seen_utc') if prior else checked_at)
+        record.pop('retention_reason', None)
+        record.pop('retained_since_utc', None)
+        merged[key] = record
+    return list(merged.values())
+
+
 def main():
     path = OUT / 'planning.json'
     previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
@@ -202,7 +263,8 @@ def main():
     ]:
         prior = previous_sources.get(jurisdiction, {})
         status = {key: prior[key] for key in ('state', 'last_attempt_utc', 'last_success_utc', 'detail', 'schema_version') if key in prior}
-        records = [record for record in previous.get('records', []) if record.get('jurisdiction') == jurisdiction]
+        records = saved_planning_records(
+            [record for record in previous.get('records', []) if record.get('jurisdiction') == jurisdiction], prior)
         last_attempt = prior.get('last_attempt_utc')
         fresh_check = last_attempt and now - dt.datetime.fromisoformat(last_attempt) < dt.timedelta(hours=interval)
         schema_current = jurisdiction != 'Cary' or prior.get('schema_version') == CARY_SCHEMA_VERSION
@@ -210,14 +272,12 @@ def main():
             status['last_attempt_utc'] = now.isoformat()
             try:
                 latest = collector(now.date())
-                if jurisdiction == 'Fayetteville':
-                    records = list({record['id']: record for record in records + latest}.values())
-                else:
-                    records = latest
+                records = merge_planning_records(records, latest, now.isoformat())
                 status.update(state='collected', last_success_utc=now.isoformat(), detail=None)
                 if jurisdiction == 'Cary':
                     status['schema_version'] = CARY_SCHEMA_VERSION
             except Exception as exc:
+                records = retain_planning_records(records, now.isoformat(), failed=True)
                 status.update(state='retained', detail=str(exc)[:250])
         period_ends = [record['report_period_end'] for record in records if record.get('report_period_end')]
         if period_ends:
@@ -228,7 +288,9 @@ def main():
         map_dates = [record['map_updated_date'] for record in records if record.get('map_updated_date')]
         if map_dates:
             status['latest_map_update_date'] = max(map_dates)
-        statuses[jurisdiction] = dict(status, record_count=len(records))
+        current_count = sum(record['collection_mode'] == 'current_scan' for record in records)
+        statuses[jurisdiction] = dict(status, record_count=len(records), current_count=current_count,
+                                      retained_count=len(records) - current_count)
         output.extend(records)
     output.sort(key=lambda record: (
         record.get('certificate_date') or record.get('action_date') or record.get('application_date')

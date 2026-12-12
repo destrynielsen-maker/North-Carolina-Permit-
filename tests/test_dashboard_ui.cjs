@@ -18,6 +18,8 @@ async function page(name, records, search = '') {
     removeAttribute(name) { delete this[name]; }
     addEventListener(type, listener) { this.events[type] = listener; }
     add(option) { this.children.push(option); }
+    insertRow() { return this.appendChild(new Node('tr')); }
+    insertCell() { return this.appendChild(new Node('td')); }
     click() { this.events.click?.call(this); }
   }
   class PageURL extends URL {
@@ -31,7 +33,7 @@ async function page(name, records, search = '') {
     URL: PageURL, URLSearchParams, Intl, Blob, location: {href: 'https://example.test/' + name + search, search},
     navigator: {clipboard: {writeText: async value => { copied = value; }}}, alert() {},
     Option: function(text, value) { return {text, value}; }, PermitGeography: {mount: () => geographic}, renderSourceStatus() {},
-    fetch: async url => ({ok: true, json: async () => url === 'data/permits.json' ? records : {sources: [], builders: [], permits: [], issues: []}})});
+    fetch: async url => ({ok: true, json: async () => ['data/permits.json', 'data/planning.json'].includes(url) ? records : {sources: [], builders: [], permits: [], issues: []}})});
   for (const script of ['permit-ui-v1.js', 'permit-links.js']) {
     vm.runInContext(fs.readFileSync(path.join(root, 'public', script), 'utf8'), context);
     context.PermitUI = window.PermitUI; context.PermitLinks = window.PermitLinks;
@@ -132,4 +134,73 @@ test('all retained published records have labelled navigation without changing t
     if (record.collection_mode === 'historic_snapshot') assert.equal(links.some(link => /FeatureServer|MapServer|meckgis/.test(link.url)), false, record.id);
     assert.equal(JSON.stringify(record), before);
   }
+});
+
+test('planning history is visible and separately filterable without presenting its last status as current', async () => {
+  const common = {jurisdiction: 'Cary', record_stage: 'building_permit_application', source_status: 'In Review',
+    application_date: '2025-12-11', source_record_url: 'https://data.carync.gov/api/explore/v2.1/catalog/datasets/permit-applications/records?where=permitnum%3D%2726-00005250%27'};
+  const records = [
+    {...common, id: 'current', title: 'Current application', collection_mode: 'current_scan'},
+    {...common, id: 'historical', title: 'Archived <b>application</b>', collection_mode: 'historical_record',
+      last_seen_utc: '2026-12-11T18:30:36+00:00', retained_since_utc: '2026-12-12T16:43:50+00:00'},
+    {...common, id: 'error', title: 'Source error record', collection_mode: 'retained_source_error', last_seen_utc: null}
+  ];
+  const b = await page('planning.html', {records, sources: {Cary: {state: 'collected', last_success_utc: '2026-12-12T16:43:50+00:00'}}});
+  assert.equal(b.get('rows').children.length, 3);
+  assert.equal(b.get('count').textContent, 'Published 3 · Observed in latest checks 1 · Historical / retained 2 · Matching 3');
+  const history = b.get('rows').children[1].textContent;
+  assert.match(history, /Historical record · absent from the latest scoped scan/);
+  assert.match(history, /Last reported status: In Review/);
+  assert.match(history, /Current project status has not been reverified/);
+  assert.match(history, /Applied 2025-12-11/);
+  assert.match(history, /Last collected 2026-12-11T18:30:36\+00:00/);
+  assert.equal(nodesOf(b.get('rows'), 'b').length, 0);
+  assert.match(b.get('rows').children[2].textContent, /Last collection date not recorded/);
+  b.get('collection').value = 'current'; b.fire('collection', 'input');
+  assert.equal(b.get('rows').children.length, 1);
+  assert.match(b.get('rows').textContent, /Current application/);
+  b.get('collection').value = 'retained'; b.fire('collection', 'input');
+  assert.equal(b.get('rows').children.length, 2);
+  b.fire('export');
+  const csv = await b.exported().text();
+  assert.equal(csv.trim().split('\r\n').length, 3);
+  assert.match(csv, /"collection_status","collection_mode","first_seen_utc","last_seen_utc","retained_since_utc"/);
+  assert.match(csv, /Historical record - current project status unverified/);
+  assert.match(csv, /Retained after source error - current project status unverified/);
+  assert.match(csv, /"2026-12-11T18:30:36\+00:00"/);
+  assert.match(csv, /"2025-12-11"/);
+  assert.match(csv, /"In Review"/);
+  assert.doesNotMatch(csv, /Current application/);
+  b.get('search').value = 'Archived'; b.fire('search', 'input');
+  assert.equal(b.get('rows').children.length, 1);
+  b.get('search').value = 'no match'; b.fire('search', 'input');
+  assert.match(b.get('count').textContent, /Matching 0$/);
+});
+
+test('legacy planning rows from a failed source stay out of the latest-scan view', async () => {
+  const b = await page('planning.html', {records: [{id: 'legacy', jurisdiction: 'Fayetteville', title: 'Published report',
+    record_stage: 'building_report_entry', source_status: 'Published weekly report', report_period_start: '2026-11-15', report_period_end: '2026-11-21'}],
+    sources: {Fayetteville: {state: 'retained', last_success_utc: '2026-12-01T19:59:27+00:00'}}});
+  assert.match(b.get('rows').textContent, /Retained after a source error/);
+  assert.match(b.get('rows').textContent, /Last collection date not recorded/);
+  assert.doesNotMatch(b.get('rows').textContent, /Last collected 2026-12-01/);
+  assert.match(b.get('rows').textContent, /Report period 2026-11-15 to 2026-11-21/);
+  b.get('collection').value = 'current'; b.fire('collection', 'input');
+  assert.equal(b.get('rows').children.length, 0);
+  assert.match(b.get('count').textContent, /Published 1 .* Historical \/ retained 1 · Matching 0/);
+});
+
+test('legacy accumulated reports are not presented or exported as latest-scan observations', async () => {
+  const b = await page('planning.html', {records: [{id: 'legacy-success', jurisdiction: 'Fayetteville', title: 'Earlier published report',
+    record_stage: 'building_report_entry', source_status: 'Published weekly report', report_period_start: '2026-11-15', report_period_end: '2026-11-21'}],
+    sources: {Fayetteville: {state: 'collected', last_success_utc: '2026-12-12T16:43:50+00:00'}}});
+  assert.match(b.get('rows').textContent, /Legacy report snapshot · latest scan inclusion unverified/);
+  assert.match(b.get('rows').textContent, /Last collection date not recorded/);
+  b.fire('export');
+  const csv = await b.exported().text();
+  assert.match(csv, /"legacy_snapshot"/);
+  assert.doesNotMatch(csv, /2026-12-12T16:43:50/);
+  assert.doesNotMatch(csv, /Observed in latest check/);
+  b.get('collection').value = 'current'; b.fire('collection', 'input');
+  assert.equal(b.get('rows').children.length, 0);
 });
