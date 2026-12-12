@@ -632,6 +632,13 @@ def public_permit_detail_url(source, permit_number):
 
 def public_record_query_url(source, a):
     """Link a unique GIS feature by its permit identifier when available."""
+    if source['id'] == 'greensboro':
+        number = source_contact(a, source['number'])
+        if not re.fullmatch(r'[0-9]{6,12}', number):
+            return ''
+        return source['url'] + '/query?' + urllib.parse.urlencode({
+            'f': 'pjson', 'where': f"PermitNum = {number}",
+            'outFields': '*', 'returnGeometry': 'false'})
     if source['id'] == 'alamance':
         number = source_contact(a, source['number'])
         if re.fullmatch(r'\d+RB\d+', number):
@@ -1226,6 +1233,11 @@ def main():
 
         previous = old_health.get(name, {})
         saved = old_records.pop(name, {})
+        if source['id'] == 'greensboro':
+            for record in saved.values():
+                record['source_record_url'] = public_record_query_url(
+                    source, {source['number']: record.get('permit_number')},
+                )
         last_success = previous.get('last_success_utc')
         if not last_success and previous.get('state', '').startswith('collected') and 'last_success_utc' not in previous:
             last_success = previous_run.get('last_checked_utc')

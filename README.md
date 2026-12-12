@@ -64,7 +64,7 @@ See [source directory](docs/SOURCE_DIRECTORY.md) and [Chunk 7 checkpoint](docs/C
 
 ## Official permit-detail links
 
-For Greensboro, the permit number in the dashboard now opens the city's public **Building Permit Query** page at `https://bisched.greensboro-nc.gov/frmBuildingPermitView.aspx?bldgPermitNumber=<PermitNum>`. This pattern is documented by publicly accessible city permit pages; individual new permit pages still need to be spot-checked in a browser. The original ArcGIS layer remains as `source_url` for provenance. Other jurisdictions continue linking to their published source unless a supported direct-permit URL format is verified.
+For Greensboro, the permit number in the dashboard now opens the city's public **Building Permit Query** page at `https://bisched.greensboro-nc.gov/frmBuildingPermitView.aspx?bldgPermitNumber=<PermitNum>`. This pattern is documented by publicly accessible city permit pages; individual new permit pages still need to be spot-checked in a browser. The original ArcGIS layer remains as `source_url` for provenance. Greensboro's GIS lookup uses the official permit number. The City can reassign internal GIS row IDs when it refreshes the layer. Retained records stay available when the City removes a row or clears a current issue-date field, so the GIS lookup can show less information than the retained snapshot. Other jurisdictions continue linking to their published source unless a supported direct-permit URL format is verified.
 
 RSS items, CSV exports and the QA queue also use or expose the Greensboro direct-link field after a successful data refresh.
 

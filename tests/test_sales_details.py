@@ -1,8 +1,11 @@
 """Sales-friendly permit detail contracts. Synthetic data, no live network."""
 import datetime as dt
 import importlib.util
+import json
 import pathlib
+import tempfile
 import unittest
+from unittest.mock import patch
 from urllib.parse import parse_qs, urlsplit
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -94,8 +97,36 @@ class SalesDetailTests(unittest.TestCase):
                            OccupancyDesc='Single Family',Contractor='House Corp'),
                        GREENSBORO,TODAY)
         self.assertIn('bldgPermitNumber=202518414',p['permit_detail_url'])
-        self.assertIn('OBJECTID+%3D+181231',p['source_record_url'])
+        params = parse_qs(urlsplit(p['source_record_url']).query)
+        self.assertEqual(params['where'], ['PermitNum = 202518414'])
         self.assertEqual(p['source_url'],GREENSBORO['url'])
+        changed_row_id = nc.public_record_query_url(
+            GREENSBORO, {'PermitNum': 202518414, 'OBJECTID': 42},
+        )
+        self.assertEqual(changed_row_id, p['source_record_url'])
+        self.assertEqual(nc.public_record_query_url(
+            GREENSBORO, {'PermitNum': '202518414 OR 1=1', 'OBJECTID': 42},
+        ), '')
+
+    def test_greensboro_retained_record_uses_permit_lookup_after_failure(self):
+        permit = nc.normalize(row(GREENSBORO, PermitNum='202518414',
+                                  OccupancyDesc='Single Family'), GREENSBORO, TODAY)
+        permit['source_record_url'] = GREENSBORO['url'] + '/query?where=OBJECTID+%3D+181231'
+        with tempfile.TemporaryDirectory() as temporary:
+            output = pathlib.Path(temporary)
+            history = output / 'permits.json'
+            history.write_text(json.dumps([permit]), encoding='utf-8')
+            with patch.object(nc, 'OUT', output), patch.object(nc, 'rss'), patch.object(
+                nc, 'collect', side_effect=OSError('temporary source failure'),
+            ):
+                nc.main()
+            retained = next(record for record in json.loads(history.read_text(encoding='utf-8'))
+                            if record['id'] == permit['id'])
+        self.assertEqual(retained['issued_date'], permit['issued_date'])
+        self.assertEqual(retained['permit_detail_url'], permit['permit_detail_url'])
+        self.assertEqual(retained['collection_mode'], 'retained_source_error')
+        self.assertEqual(parse_qs(urlsplit(retained['source_record_url']).query)['where'],
+                         ['PermitNum = 202518414'])
 
     def test_greensboro_official_building_area_and_stories_are_preserved(self):
         p=nc.normalize(row(GREENSBORO,PermitNum='202518414',OBJECTID=181231,
