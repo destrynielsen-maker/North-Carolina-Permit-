@@ -13,7 +13,7 @@ main{max-width:1280px;margin:auto;padding:24px}.metrics{display:grid;grid-templa
 .filters[hidden]{display:none}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
 input,select,button{padding:10px 12px;border:1px solid #cbd7e2;border-radius:7px;background:white;font:inherit}
 input{flex:2;min-width:230px}select{flex:1;min-width:130px}button{background:#185c8d;color:white;cursor:pointer}
-.scroller{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{background:#f7f9fb;color:#546b7e;text-align:left;font-size:11px;text-transform:uppercase;white-space:nowrap}
+.scroller,.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{background:#f7f9fb;color:#546b7e;text-align:left;font-size:11px;text-transform:uppercase;white-space:nowrap}
 th,td{padding:12px;border-bottom:1px solid #e7ecf2;vertical-align:top}th[data-key]{cursor:pointer}tbody tr:hover{background:#f7fbff}a{color:#15628f}
 .pill{border-radius:12px;padding:4px 8px;background:#eaf2fc}.empty{text-align:center;padding:25px;color:#728090}
 .archive-notice{background:#edf4fa;border:1px solid #dce5ed;border-radius:7px;padding:12px;margin-bottom:15px}.archive-notice p{margin:0}.archive-notice button{margin-top:8px}button:disabled{opacity:.55;cursor:default}
@@ -42,8 +42,11 @@ th,td{padding:12px;border-bottom:1px solid #e7ecf2;vertical-align:top}th[data-ke
 .source-audits{font-size:13px;margin-top:14px}.source-audits p,.research-evidence p{margin:8px 0 0}.research-evidence{font-size:13px}
 @media(max-width:650px){.source-card{grid-template-columns:minmax(0,1fr)}.source-group h3 small{display:block;margin:3px 0 0}.source-facts{font-size:12px}}
 footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
+.filters .permit-geography{flex:1 1 150px;max-width:270px}
+.filters .permit-geography input{min-width:0}
 @media(max-width:750px){.metrics{grid-template-columns:repeat(2,1fr)}main{padding:12px}.panel{padding:12px}header h1{font-size:23px}}
 </style>
+<link rel="stylesheet" href="permit-geography-v1.css">
 </head>
 <body>
 <header><h1>North Carolina Construction Intelligence</h1><p>Publicly issued new construction · builder intelligence · permit opportunities</p></header>
@@ -64,6 +67,8 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <input id="search" placeholder="Search builder, permit, address or project">
 <select id="type"><option value="">All types</option><option>Single Family</option><option>Multifamily</option><option value="Residential">Residential (units unspecified)</option><option>Commercial</option></select>
 <select id="jur"><option value="">All jurisdictions</option></select>
+<div id="county-filter"></div>
+<div id="city-filter"></div>
 <select id="days"><option value="">All issuance dates</option><option value="365">Past year</option><option value="90">90 days</option><option value="30">30 days</option><option value="7">7 days</option></select>
 <select id="score"><option value="0">All scores</option><option value="40">40+</option><option value="60">60+</option><option value="80">80+</option></select>
 <select id="contact" title="Filter by source-published builder contact details"><option value="">All contact availability</option><option value="any">Has phone or email</option><option value="phone">Has phone</option><option value="email">Has email</option></select>
@@ -71,6 +76,7 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 <button id="top" type="button">Top opportunities</button>
 <button id="export" type="button">Export CSV</button>
 </div>
+<p class="muted">Jobsite filters cover Greensboro and Guilford County. Use the jurisdiction filter for other sources.</p>
 <div id="archiveNotice" class="archive-notice" hidden>
  <p id="archiveStatus" class="muted" aria-live="polite"></p>
  <button id="viewArchive" type="button">View archived permits</button>
@@ -121,11 +127,24 @@ footer{text-align:center;padding:24px;color:#687b8b;font-size:12px}
 </section>
 </main><footer>Public-record research tool. Screened permits must be independently verified.</footer>
 <script src="source-status.js?v=5"></script>
+<script src="permit-geography-v1.js"></script>
 <script>
 (function(){
 var all=[],order="issued_date",dir=-1,page=0,pageSize=150;
 var mecklenburg="Mecklenburg County / Charlotte",archiveCount=0,latestArchiveIssue="",archiveOnly=false,previousFilters=null;
 function el(id){return document.getElementById(id)}
+function isGreensboroSite(record){
+ // The city collector appends the permit site's City and State fields to FullAddress.
+ return record.id.startsWith("greensboro:")&&
+  /\bGreensboro[ ,]+(?:North Carolina|NC)\s*$/i.test(record.address||"");
+}
+var geography=PermitGeography.mount({
+ countyHost:el("county-filter"),cityHost:el("city-filter"),
+ getCity:record=>isGreensboroSite(record)?"Greensboro":"",
+ // Greensboro's incorporated limits are within Guilford County. County Civic Access records use their own jurisdiction.
+ getCounty:record=>isGreensboroSite(record)||record.id.startsWith("guilford_county:")?"Guilford County":"",
+ getState:()=>"NC",onChange:()=>{page=0;render()},
+});
 function money(n){return n == null ? "Not reported" : new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n)}
 function isCurrent(p){return !p.collection_mode||p.collection_mode==="current_scan"}
 function verificationIssueUrl(p){
@@ -194,7 +213,7 @@ function filtered(){
    &&(!contact||(contact==="any"&&(hasPhone||hasEmail))||(contact==="phone"&&hasPhone)||(contact==="email"&&hasEmail))
    &&(!builderStatus||(builderStatus==="listed"&&!!String(p.contractor||"").trim())||
          (builderStatus==="missing"&&!String(p.contractor||"").trim()))
-   &&(!kind||p.category===kind)&&(!j||p.jurisdiction===j)&&Number(p.score)>=score
+   &&(!kind||p.category===kind)&&(!j||p.jurisdiction===j)&&Number(p.score)>=score&&geography.matches(p)
    &&(!days||Math.floor((now-Date.parse(p.issued_date+"T00:00:00Z"))/86400000)<=days)
    &&[p.address,p.contractor,p.contractor_dba,p.contractor_license,
       p.contractor_phone,p.contractor_email,p.project_name,p.project_number,
@@ -478,6 +497,7 @@ Promise.allSettled([
  var latest="";
  if(permits.status==="fulfilled"){
   all=permits.value;
+  geography.setRecords(all);
   var archived=all.filter(function(p){return p.jurisdiction===mecklenburg&&p.collection_mode==="historic_snapshot"});
   archiveCount=archived.length;
   archiveOnly=archiveCount>0&&!all.some(function(p){return p.jurisdiction===mecklenburg&&isCurrent(p)});
