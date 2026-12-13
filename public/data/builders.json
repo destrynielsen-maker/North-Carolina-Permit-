@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 218,
-    "valuation": 45985550.0,
+    "projects": 217,
+    "valuation": 45495915.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -29,8 +29,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 170,
-    "valuation": 59969803.45,
+    "projects": 167,
+    "valuation": 58031752.45,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -104,26 +104,14 @@
   },
   {
     "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 124,
-    "valuation": 47786711.02,
+    "projects": 120,
+    "valuation": 46478390.02,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
     ],
     "aliases": [
       "Meritage Homes of the Carolinas, Inc."
-    ]
-  },
-  {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 60,
-    "valuation": 20010080.32,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "KB Home Raleigh-Durham Inc."
     ]
   },
   {
@@ -140,6 +128,18 @@
     ]
   },
   {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 59,
+    "valuation": 19744060.32,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
+    ]
+  },
+  {
     "builder": "JORDAN, HAROLD K. CO., INC.",
     "projects": 56,
     "valuation": 36544036.0,
@@ -152,8 +152,8 @@
   },
   {
     "builder": "Dream Finders Homes LLC",
-    "projects": 53,
-    "valuation": 20059410.0,
+    "projects": 48,
+    "valuation": 18254375.0,
     "jurisdictions": [
       "Harnett County",
       "Union County"
@@ -243,20 +243,6 @@
     ]
   },
   {
-    "builder": "TRI Pointe Homes Holdings, Inc",
-    "projects": 31,
-    "valuation": 11929329.06,
-    "jurisdictions": [
-      "Durham City and County",
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "TRI Pointe Homes Holdings, Inc",
-      "TRI Pointe Homes Holdings, Inc."
-    ]
-  },
-  {
     "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
     "projects": 29,
     "valuation": 15121920.0,
@@ -265,6 +251,20 @@
     ],
     "aliases": [
       "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES"
+    ]
+  },
+  {
+    "builder": "TRI Pointe Homes Holdings, Inc",
+    "projects": 29,
+    "valuation": 11239759.06,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "TRI Pointe Homes Holdings, Inc",
+      "TRI Pointe Homes Holdings, Inc."
     ]
   },
   {
@@ -853,17 +853,6 @@
     ]
   },
   {
-    "builder": "JPI Construction, LLC",
-    "projects": 8,
-    "valuation": 86907880.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "JPI Construction, LLC"
-    ]
-  },
-  {
     "builder": "Legacy Custom Homes NC, Inc",
     "projects": 8,
     "valuation": 4556878.59,
@@ -1139,17 +1128,6 @@
     ]
   },
   {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 5,
-    "valuation": 875000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
-    ]
-  },
-  {
     "builder": "CUMBERLAND HOMES INC",
     "projects": 5,
     "valuation": 2032775.0,
@@ -1284,7 +1262,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1449,9 +1427,20 @@
     ]
   },
   {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 4,
+    "valuation": 700000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
+    ]
+  },
+  {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -2111,17 +2100,6 @@
     ],
     "aliases": [
       "CATES BUILDING INC"
-    ]
-  },
-  {
-    "builder": "CAVINESS & CATES BUILDING AND",
-    "projects": 2,
-    "valuation": 913975.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "CAVINESS & CATES BUILDING AND"
     ]
   },
   {
@@ -3486,6 +3464,17 @@
     ],
     "aliases": [
       "CAROLINA's CONSTRUCTION ORGANIZATION INC."
+    ]
+  },
+  {
+    "builder": "CAVINESS & CATES BUILDING AND",
+    "projects": 1,
+    "valuation": 444675.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CAVINESS & CATES BUILDING AND"
     ]
   },
   {

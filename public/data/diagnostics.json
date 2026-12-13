@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
       "scanned": 2918,
       "qualified": 735,
       "newest_raw_issue_date": "2026-12-11",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
       "scanned": 21263,
       "qualified": 800,
       "newest_raw_issue_date": "2026-12-10",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
       "scanned": 3586,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-11",
@@ -176,31 +176,31 @@
     },
     {
       "source": "Durham City and County",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
-      "scanned": 579,
-      "qualified": 501,
-      "screened_input_rows": 579,
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
+      "scanned": 562,
+      "qualified": 486,
+      "screened_input_rows": 562,
       "newest_raw_issue_date": "2026-10-30",
       "report_mode": "downloaded_reports",
       "report_note": "Durham archive request or parse failed at https://www.durhamnc.gov/Archive/44: HTTP Error 403: Forbidden"
     },
     {
       "source": "Brunswick County",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
-      "scanned": 615,
-      "qualified": 608,
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
+      "scanned": 599,
+      "qualified": 592,
       "newest_raw_issue_date": "2026-12-09",
       "upstream_data_edit_date": "2026-12-11",
       "work_types": {
-        "New Construction": 609,
+        "New Construction": 593,
         "Residential Modular": 6
       },
       "permit_types": {
-        "Residential NEW HOME": 609,
+        "Residential NEW HOME": 593,
         "Residential RESIDENTIAL MODULAR": 6
       },
       "statuses": {
-        "Active": 615
+        "Active": 599
       },
       "rejection_reasons": {
         "no_explicit_new_construction": 6,
@@ -231,32 +231,32 @@
     },
     {
       "source": "Johnston County",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
-      "scanned": 241,
-      "qualified": 142,
-      "screened_input_rows": 142,
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
+      "scanned": 239,
+      "qualified": 141,
+      "screened_input_rows": 141,
       "newest_raw_issue_date": "2026-11-24",
       "ambiguous_permit_rows": 0,
-      "detail_rows_matched": 2,
+      "detail_rows_matched": 0,
       "detail_report_errors": []
     },
     {
       "source": "High Point",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
-      "scanned": 162,
-      "qualified": 153,
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
+      "scanned": 157,
+      "qualified": 148,
       "newest_raw_issue_date": "2026-12-10",
       "upstream_data_edit_date": null,
       "work_types": {
-        "New Structure": 162
+        "New Structure": 157
       },
       "permit_types": {
-        "Residential Construction Permit tbd from zoning": 135,
+        "Residential Construction Permit tbd from zoning": 130,
         "Commercial Construction Permit tbd from zoning": 27
       },
       "statuses": {
         "Permit Issued": 143,
-        "Closed - Certificate Issued": 19
+        "Closed - Certificate Issued": 14
       },
       "rejection_reasons": {
         "excluded_work_or_trade": 8,
@@ -265,43 +265,43 @@
     },
     {
       "source": "Harnett County",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
-      "scanned": 480,
-      "qualified": 480,
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
+      "scanned": 470,
+      "qualified": 470,
       "newest_raw_issue_date": "2026-12-11",
       "upstream_data_edit_date": null,
       "work_types": {
-        "SFD MONO": 296,
-        "SFD CRAWL": 114,
+        "SFD MONO": 287,
+        "SFD CRAWL": 113,
         "SFD STEM WALL": 56,
         "TOWNHOUSE": 9,
         "SFD BASEMENT": 5
       },
       "permit_types": {
-        "SINGLE FAMILY DWELLING": 471,
+        "SINGLE FAMILY DWELLING": 461,
         "BUILDING RESIDENTIAL": 9
       },
       "statuses": {
-        "ISSUED": 469,
+        "ISSUED": 459,
         "FINALED": 11
       },
       "rejection_reasons": {}
     },
     {
       "source": "Leland",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
-      "scanned": 322,
-      "qualified": 97,
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
+      "scanned": 314,
+      "qualified": 96,
       "newest_raw_issue_date": "2026-12-11",
       "report_mode": "Public Evolve issued-date search with bounded permit detail checks",
-      "report_note": "97 permit details released out of 105 residential date-index matches.",
-      "residential_index_matches": 105,
-      "detail_attempts": 20,
+      "report_note": "96 permit details released out of 104 residential date-index matches.",
+      "residential_index_matches": 104,
+      "detail_attempts": 14,
       "detail_errors": 0,
-      "detail_held": 5,
+      "detail_held": 8,
       "conflicting_permit_numbers": 0,
       "work_types": {
-        "101 - New Single Family Dwelling": 36,
+        "101 - New Single Family Dwelling": 35,
         "102 - Townhouse": 69
       }
     },
@@ -324,7 +324,7 @@
     },
     {
       "source": "Asheville",
-      "checked_utc": "2026-12-12T16:41:35.695074+00:00",
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
       "scanned": 109,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -383,7 +383,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -406,7 +406,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
+      "checked_utc": "2026-12-13T18:25:28.295144+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,
