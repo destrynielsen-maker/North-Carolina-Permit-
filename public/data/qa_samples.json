@@ -3,6 +3,50 @@
   "independently_verified": false,
   "records": [
     {
+      "id": "alamance:42687RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42687RB12026",
+      "issued_date": "2026-12-11",
+      "category": "Single Family",
+      "address": "3040 CREEK POINT RD, GRAHAM, NC 27253",
+      "contractor": "",
+      "valuation": 778000.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742687RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
+      "id": "alamance:42706RB12026",
+      "jurisdiction": "Alamance County",
+      "permit_number": "42706RB12026",
+      "issued_date": "2026-12-11",
+      "category": "Single Family",
+      "address": "1611 ABBERLY PL, GRAHAM, NC 27253",
+      "contractor": "",
+      "valuation": 246800.0,
+      "status": "ACTIVE",
+      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
+      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742706RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
+      "permit_detail_url": "",
+      "collection_state": "current_scan",
+      "verification_status": "manual_review_required",
+      "verification_checklist": [
+        "confirm permit number in issuing-agency record",
+        "confirm original issue date and current status",
+        "confirm ground-up classification and building use",
+        "confirm site address, contractor and valuation"
+      ]
+    },
+    {
       "id": "alamance:42678RB12026",
       "jurisdiction": "Alamance County",
       "permit_number": "42678RB12026",
@@ -80,50 +124,6 @@
       "status": "ACTIVE",
       "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
       "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742542RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
-      "permit_detail_url": "",
-      "collection_state": "current_scan",
-      "verification_status": "manual_review_required",
-      "verification_checklist": [
-        "confirm permit number in issuing-agency record",
-        "confirm original issue date and current status",
-        "confirm ground-up classification and building use",
-        "confirm site address, contractor and valuation"
-      ]
-    },
-    {
-      "id": "alamance:42498RB12026",
-      "jurisdiction": "Alamance County",
-      "permit_number": "42498RB12026",
-      "issued_date": "2026-11-20",
-      "category": "Single Family",
-      "address": "2904 FOREST CREEK LN, MEBANE, NC 27302",
-      "contractor": "",
-      "valuation": 470000.0,
-      "status": "ACTIVE",
-      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
-      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742498RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
-      "permit_detail_url": "",
-      "collection_state": "current_scan",
-      "verification_status": "manual_review_required",
-      "verification_checklist": [
-        "confirm permit number in issuing-agency record",
-        "confirm original issue date and current status",
-        "confirm ground-up classification and building use",
-        "confirm site address, contractor and valuation"
-      ]
-    },
-    {
-      "id": "alamance:42506RB12026",
-      "jurisdiction": "Alamance County",
-      "permit_number": "42506RB12026",
-      "issued_date": "2026-11-20",
-      "category": "Single Family",
-      "address": "2992 ARTHUR HALL WAY, GRAHAM, NC 27253",
-      "contractor": "",
-      "valuation": 220000.0,
-      "status": "ACTIVE",
-      "source_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0",
-      "source_query_url": "https://apps.alamance-nc.com/arcgis/rest/services/BuildingInspections/InspectionPermits/FeatureServer/0/query?f=pjson&where=FullPermitNumber+%3D+%2742506RB12026%27&returnGeometry=false&outFields=FullPermitNumber%2CDate_Issued%2CType%2CStatus_1%2CDescription%2CFullAddress%2CSubdivision%2CTotal_SQ_Feet%2CConstruction_Cost",
       "permit_detail_url": "",
       "collection_state": "current_scan",
       "verification_status": "manual_review_required",

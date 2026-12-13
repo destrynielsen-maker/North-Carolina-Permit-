@@ -1,10 +1,10 @@
 {
   "note": "Source-published business contact availability among screened records; not independently verified leads",
-  "as_of_utc": "2026-12-12T20:20:08.512124+00:00",
+  "as_of_utc": "2026-12-13T00:52:13.259671+00:00",
   "sources": [
     {
       "jurisdiction": "Alamance County",
-      "screened_permits": 143,
+      "screened_permits": 145,
       "contractor_available": 0,
       "contractor_phone_available": 0,
       "contractor_email_available": 0,
@@ -12,15 +12,15 @@
       "project_name_available": 0,
       "project_number_available": 0,
       "project_contact_available": 0,
-      "subdivision_available": 126,
-      "parcel_number_available": 104,
+      "subdivision_available": 127,
+      "parcel_number_available": 106,
       "project_phase_available": 0,
-      "square_feet_available": 143,
+      "square_feet_available": 145,
       "stories_available": 0,
       "heated_square_feet_available": 0,
       "unheated_square_feet_available": 0,
       "housing_units_available": 0,
-      "source_record_url_available": 143,
+      "source_record_url_available": 145,
       "permit_detail_url_available": 0,
       "phone_or_email_available": 0,
       "historical_snapshot_count": 0

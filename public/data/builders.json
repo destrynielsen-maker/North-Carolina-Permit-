@@ -45,7 +45,7 @@
   },
   {
     "builder": "True Homes LLC",
-    "projects": 149,
+    "projects": 148,
     "valuation": 33536305.0,
     "jurisdictions": [
       "Greensboro",
@@ -59,9 +59,22 @@
     ]
   },
   {
+    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
+    "projects": 142,
+    "valuation": 45149555.45000001,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc. T/A Emerald Homes",
+      "D.R. Horton, Inc., T-A Emerald Homes"
+    ]
+  },
+  {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 143,
-    "valuation": 50620419.669999994,
+    "projects": 142,
+    "valuation": 50305982.879999995,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
@@ -73,19 +86,6 @@
       "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
       "PULTE HOME COMPANY, LLC",
       "Pulte Home Company, LLC"
-    ]
-  },
-  {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 142,
-    "valuation": 45149555.45000001,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes",
-      "D.R. Horton, Inc., T-A Emerald Homes"
     ]
   },
   {
@@ -116,8 +116,8 @@
   },
   {
     "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 63,
-    "valuation": 20638220.32,
+    "projects": 60,
+    "valuation": 20010080.32,
     "jurisdictions": [
       "Harnett County",
       "Raleigh"
@@ -152,7 +152,7 @@
   },
   {
     "builder": "Dream Finders Homes LLC",
-    "projects": 54,
+    "projects": 53,
     "valuation": 20059410.0,
     "jurisdictions": [
       "Harnett County",
@@ -1139,17 +1139,6 @@
     ]
   },
   {
-    "builder": "CCH RDU, LLC",
-    "projects": 5,
-    "valuation": 3529899.5700000003,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "CCH RDU, LLC"
-    ]
-  },
-  {
     "builder": "Chesapeake Homes of Wilmington NC, Inc.",
     "projects": 5,
     "valuation": 875000.0,
@@ -1446,6 +1435,17 @@
     ],
     "aliases": [
       "Brown Roots Construction, LLC"
+    ]
+  },
+  {
+    "builder": "CCH RDU, LLC",
+    "projects": 4,
+    "valuation": 2707108.37,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "CCH RDU, LLC"
     ]
   },
   {
@@ -2587,17 +2587,6 @@
     ]
   },
   {
-    "builder": "ROERS GENERAL CONTRACTING LLC",
-    "projects": 2,
-    "valuation": 35165338.56,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROERS GENERAL CONTRACTING LLC"
-    ]
-  },
-  {
     "builder": "RONALD JAMES BARNELLO II (B) (LIC# 87739)",
     "projects": 2,
     "valuation": 1072239.38,
@@ -2672,17 +2661,6 @@
     ],
     "aliases": [
       "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)"
-    ]
-  },
-  {
-    "builder": "SHELTER ROCK BUILDERS LLC (LIC# 87938)",
-    "projects": 2,
-    "valuation": 412705.18,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SHELTER ROCK BUILDERS LLC (LIC# 87938)"
     ]
   },
   {
@@ -3343,17 +3321,6 @@
     ],
     "aliases": [
       "BRASFIELD & GORRIE, L.L.C."
-    ]
-  },
-  {
-    "builder": "Brentech Builders",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "Brentech Builders"
     ]
   },
   {
@@ -5554,6 +5521,17 @@
     ],
     "aliases": [
       "SEPTEMBER SIGNS & GRAPHICS LLC (LIC# 82749)"
+    ]
+  },
+  {
+    "builder": "SHELTER ROCK BUILDERS LLC (LIC# 87938)",
+    "projects": 1,
+    "valuation": 267122.38,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "SHELTER ROCK BUILDERS LLC (LIC# 87938)"
     ]
   },
   {
