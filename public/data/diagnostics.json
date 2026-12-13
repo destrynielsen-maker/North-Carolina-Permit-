@@ -3,11 +3,11 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-13T06:33:17.215980+00:00",
+      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
       "scanned": 2918,
       "qualified": 735,
       "newest_raw_issue_date": "2026-12-11",
-      "upstream_data_edit_date": "2026-12-12",
+      "upstream_data_edit_date": "2026-12-13",
       "work_types": {
         "Existing Alteration/Repairs": 1203,
         "New Townhouse": 409,
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-13T06:33:17.215980+00:00",
+      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
       "scanned": 21263,
       "qualified": 800,
       "newest_raw_issue_date": "2026-12-10",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-13T06:33:17.215980+00:00",
+      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
       "scanned": 3586,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-11",
@@ -383,7 +383,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-13T06:33:17.215980+00:00",
+      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -406,7 +406,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-13T06:33:17.215980+00:00",
+      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,
@@ -458,13 +458,13 @@
     },
     {
       "source": "Pender County",
-      "checked_utc": "2026-12-12T12:28:43.152956+00:00",
+      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
       "scanned": 23,
       "qualified": 23,
       "screened_input_rows": 23,
       "newest_raw_issue_date": "2026-12-10",
       "report_mode": "Public issue-date search with individual permit details",
-      "report_note": "Individual permit details: 1 checked, 0 held, 0 unavailable."
+      "report_note": "Individual permit details: 0 checked, 0 held, 0 unavailable."
     },
     {
       "source": "Greenville",
