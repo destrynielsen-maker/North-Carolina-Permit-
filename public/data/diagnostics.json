@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-14T06:46:57.176515+00:00",
+      "checked_utc": "2026-12-14T12:32:31.591990+00:00",
       "scanned": 2896,
       "qualified": 732,
       "newest_raw_issue_date": "2026-12-11",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-14T06:46:57.176515+00:00",
+      "checked_utc": "2026-12-14T12:32:31.591990+00:00",
       "scanned": 21263,
       "qualified": 800,
       "newest_raw_issue_date": "2026-12-10",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-14T06:46:57.176515+00:00",
+      "checked_utc": "2026-12-14T12:32:31.591990+00:00",
       "scanned": 3586,
       "qualified": 883,
       "newest_raw_issue_date": "2026-12-11",
@@ -383,7 +383,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-14T06:46:57.176515+00:00",
+      "checked_utc": "2026-12-14T12:32:31.591990+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -406,7 +406,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-14T06:46:57.176515+00:00",
+      "checked_utc": "2026-12-14T12:32:31.591990+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,
@@ -458,10 +458,10 @@
     },
     {
       "source": "Pender County",
-      "checked_utc": "2026-12-13T12:29:29.713648+00:00",
-      "scanned": 23,
-      "qualified": 23,
-      "screened_input_rows": 23,
+      "checked_utc": "2026-12-14T12:32:31.591990+00:00",
+      "scanned": 22,
+      "qualified": 22,
+      "screened_input_rows": 22,
       "newest_raw_issue_date": "2026-12-10",
       "report_mode": "Public issue-date search with individual permit details",
       "report_note": "Individual permit details: 0 checked, 0 held, 0 unavailable."
