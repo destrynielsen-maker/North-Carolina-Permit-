@@ -29,8 +29,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 167,
-    "valuation": 58031752.45,
+    "projects": 164,
+    "valuation": 57493679.45,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -1084,17 +1084,6 @@
     ]
   },
   {
-    "builder": "Pulte Homes",
-    "projects": 6,
-    "valuation": 1089500.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Pulte Homes"
-    ]
-  },
-  {
     "builder": "TRUE HOME LLC AKA TRIBUTE HOMES TRUE HOMES LLC T/A (B) (LIC#67353)",
     "projects": 6,
     "valuation": 1322046.23,
@@ -1249,6 +1238,17 @@
     ]
   },
   {
+    "builder": "Pulte Homes",
+    "projects": 5,
+    "valuation": 872500.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Pulte Homes"
+    ]
+  },
+  {
     "builder": "R&K Cleaning and restoration Inc. AKA Knapp Construction",
     "projects": 5,
     "valuation": 1744432.0,
@@ -1262,7 +1262,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1440,7 +1440,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -3662,17 +3662,6 @@
     ],
     "aliases": [
       "COASTAL CYPRESS BUILDERS LLC  (GC) (LIC # 108542)"
-    ]
-  },
-  {
-    "builder": "Coastline Homes",
-    "projects": 1,
-    "valuation": 504000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Coastline Homes"
     ]
   },
   {
