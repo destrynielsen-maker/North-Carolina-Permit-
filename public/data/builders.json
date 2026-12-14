@@ -104,8 +104,8 @@
   },
   {
     "builder": "Meritage Homes of the Carolinas, Inc.",
-    "projects": 120,
-    "valuation": 46478390.02,
+    "projects": 119,
+    "valuation": 46054142.82,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -675,17 +675,6 @@
     ]
   },
   {
-    "builder": "Smoot Custom Homes, LLC",
-    "projects": 11,
-    "valuation": 1892073.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Smoot Custom Homes, LLC"
-    ]
-  },
-  {
     "builder": "COLEMAN FINE HOMES LLC (B)  (LIC# 79419)",
     "projects": 10,
     "valuation": 5152307.640000001,
@@ -771,6 +760,17 @@
     ],
     "aliases": [
       "Furr Construction and Development, Inc."
+    ]
+  },
+  {
+    "builder": "Smoot Custom Homes, LLC",
+    "projects": 9,
+    "valuation": 1548690.0,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Smoot Custom Homes, LLC"
     ]
   },
   {
@@ -4259,17 +4259,6 @@
     ]
   },
   {
-    "builder": "Helms Builders, Inc.",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "Helms Builders, Inc."
-    ]
-  },
-  {
     "builder": "Henry Astul Segovia Crespo",
     "projects": 1,
     "valuation": 0,
@@ -5785,17 +5774,6 @@
     ],
     "aliases": [
       "THE CHRISTMAN COMPANY"
-    ]
-  },
-  {
-    "builder": "The Kiker Group, LLC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "The Kiker Group, LLC"
     ]
   },
   {
