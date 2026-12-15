@@ -334,6 +334,17 @@
     ]
   },
   {
+    "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
+    "projects": 19,
+    "valuation": 8560709.799999999,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
+    ]
+  },
+  {
     "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
     "projects": 19,
     "valuation": 4415519.210000001,
@@ -353,17 +364,6 @@
     ],
     "aliases": [
       "New Home Inc LLC"
-    ]
-  },
-  {
-    "builder": "CHARTER BUILDING GROUP INC (B) (LIC# 67679)",
-    "projects": 18,
-    "valuation": 8199068.89,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "CHARTER BUILDING GROUP INC (B) (LIC# 67679)"
     ]
   },
   {
@@ -1262,7 +1262,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1700000002,
+    "valuation": 873103.1699999999,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1440,7 +1440,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.1700000002,
+    "valuation": 1648213.17,
     "jurisdictions": [
       "Pender County"
     ],
@@ -2386,6 +2386,17 @@
     ],
     "aliases": [
       "KONRADY & SON CONSTRUCTION LLC (LIC# 69050)"
+    ]
+  },
+  {
+    "builder": "L AND L OF RALEIGH INC",
+    "projects": 2,
+    "valuation": 1510267.83,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "L AND L OF RALEIGH INC"
     ]
   },
   {
@@ -4696,17 +4707,6 @@
     ],
     "aliases": [
       "Koval Builders, LLC"
-    ]
-  },
-  {
-    "builder": "L AND L OF RALEIGH INC",
-    "projects": 1,
-    "valuation": 873331.2,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "L AND L OF RALEIGH INC"
     ]
   },
   {
