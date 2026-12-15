@@ -14,7 +14,7 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 217,
+    "projects": 218,
     "valuation": 45495915.0,
     "jurisdictions": [
       "Greensboro",
@@ -152,7 +152,7 @@
   },
   {
     "builder": "Dream Finders Homes LLC",
-    "projects": 48,
+    "projects": 49,
     "valuation": 18254375.0,
     "jurisdictions": [
       "Harnett County",
@@ -367,6 +367,21 @@
     ]
   },
   {
+    "builder": "DRB Group - North Carolina, LLC",
+    "projects": 18,
+    "valuation": 8720285.92,
+    "jurisdictions": [
+      "Durham City and County",
+      "Harnett County",
+      "Raleigh",
+      "Union County"
+    ],
+    "aliases": [
+      "DRB Group - North Carolina, LLC",
+      "DRB Group North Carolina, LLC"
+    ]
+  },
+  {
     "builder": "GARMAN HOMES, LLC",
     "projects": 18,
     "valuation": 4588700.0,
@@ -410,21 +425,6 @@
     ],
     "aliases": [
       "Davidson Homes, LLC"
-    ]
-  },
-  {
-    "builder": "DRB Group - North Carolina, LLC",
-    "projects": 16,
-    "valuation": 8720285.92,
-    "jurisdictions": [
-      "Durham City and County",
-      "Harnett County",
-      "Raleigh",
-      "Union County"
-    ],
-    "aliases": [
-      "DRB Group - North Carolina, LLC",
-      "DRB Group North Carolina, LLC"
     ]
   },
   {
@@ -1760,17 +1760,6 @@
     ]
   },
   {
-    "builder": "Haven Build",
-    "projects": 3,
-    "valuation": 510309.60000000003,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Haven Build"
-    ]
-  },
-  {
     "builder": "HOME LIFE INC (GC) (LIC # 38767)",
     "projects": 3,
     "valuation": 1037718.6099999999,
@@ -2188,6 +2177,17 @@
     ],
     "aliases": [
       "EASTERN HOME AND PROPERTY LLC (LIC# 81476)"
+    ]
+  },
+  {
+    "builder": "Eastwood Construction",
+    "projects": 2,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Eastwood Construction"
     ]
   },
   {
@@ -2862,6 +2862,17 @@
     ]
   },
   {
+    "builder": "A. Skinner Building and Development, LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Pitt County"
+    ],
+    "aliases": [
+      "A. Skinner Building and Development, LLC"
+    ]
+  },
+  {
     "builder": "Abode Contracting LLC",
     "projects": 1,
     "valuation": 1145499.63,
@@ -3090,6 +3101,17 @@
     ],
     "aliases": [
       "BARR & BARR INC"
+    ]
+  },
+  {
+    "builder": "Baucom Homes LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Baucom Homes LLC"
     ]
   },
   {
@@ -3904,17 +3926,6 @@
     ],
     "aliases": [
       "EASTERN ADU LLC (B) (LIC #104507)"
-    ]
-  },
-  {
-    "builder": "Eastwood Construction",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "Eastwood Construction"
     ]
   },
   {
