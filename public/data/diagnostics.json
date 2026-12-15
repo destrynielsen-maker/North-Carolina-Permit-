@@ -3,13 +3,13 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-15T00:46:15.626962+00:00",
-      "scanned": 2880,
+      "checked_utc": "2026-12-15T06:36:32.919162+00:00",
+      "scanned": 2879,
       "qualified": 729,
       "newest_raw_issue_date": "2026-12-11",
       "upstream_data_edit_date": "2026-12-13",
       "work_types": {
-        "Existing Alteration/Repairs": 1191,
+        "Existing Alteration/Repairs": 1190,
         "New Townhouse": 406,
         "Existing New Residential Dwelling": 349,
         "Existing Deck/Porch": 317,
@@ -26,7 +26,7 @@
         "Existing Cell Tower": 3
       },
       "permit_types": {
-        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1329,
+        "Building Residential Building ADDITION/ALTERATION RESIDENTIAL BLDG": 1328,
         "Building Non-Residential Building ADDITION/ALTERATION NONRESIDENTIAL BLDG": 393,
         "Building Residential Building RESIDENTIAL TOWNHOUSE": 379,
         "Building Residential Building DETACHED SINGLE FAMILY DWELLING": 286,
@@ -44,7 +44,7 @@
       },
       "statuses": {
         "Issued": 2165,
-        "Complete": 695,
+        "Complete": 694,
         "Withdrawn": 12,
         "On Hold": 3,
         "Void": 2,
@@ -53,7 +53,7 @@
         "Active": 1
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2097,
+        "excluded_work_or_trade": 2096,
         "no_explicit_new_construction": 24,
         "blocked_status": 19,
         "missing_building_category": 11
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-15T00:46:15.626962+00:00",
+      "checked_utc": "2026-12-15T06:36:32.919162+00:00",
       "scanned": 21261,
       "qualified": 800,
       "newest_raw_issue_date": "2026-12-10",
@@ -126,37 +126,37 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-15T00:46:15.626962+00:00",
-      "scanned": 3586,
-      "qualified": 883,
-      "newest_raw_issue_date": "2026-12-11",
+      "checked_utc": "2026-12-15T06:36:32.919162+00:00",
+      "scanned": 3592,
+      "qualified": 884,
+      "newest_raw_issue_date": "2026-12-14",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1368,
-        "New Construction": 1000,
-        "Miscellaneous": 353,
+        "Int/Ext Alteration": 1370,
+        "New Construction": 1001,
+        "Miscellaneous": 354,
         "Addition": 216,
         "Int/Ext Demolition": 121,
         "Reroof": 105,
         "Deck": 103,
-        "Accessory Building - Residential": 95,
+        "Accessory Building - Residential": 96,
         "Repair": 77,
         "Total Demolish": 76,
         "Retaining Wall": 40,
         "Initial Up-Fit": 21,
         "Sign": 8,
-        "Place on Lot": 3
+        "Place on Lot": 4
       },
       "permit_types": {
         "Int/Ext Alteration One Family Residence": 844,
         "New Construction One Family Residence": 537,
         "New Construction Townhouse": 256,
-        "Int/Ext Alteration Business": 202,
+        "Int/Ext Alteration Business": 203,
         "Addition One Family Residence": 200,
-        "Miscellaneous Sign": 165,
+        "Miscellaneous Sign": 166,
         "Miscellaneous ABC": 118,
         "Deck One Family Residence": 101,
-        "Accessory Building - Residential One Family Residence": 80,
+        "Accessory Building - Residential One Family Residence": 81,
         "Int/Ext Alteration Assembly": 63,
         "Int/Ext Alteration Mercantile": 57,
         "Int/Ext Demolition Business": 47,
@@ -165,11 +165,11 @@
         "New Construction Storage": 44
       },
       "statuses": {
-        "Issued                                                      ": 1811,
-        "Final Inspection Made                                       ": 1775
+        "Issued                                                      ": 1809,
+        "Final Inspection Made                                       ": 1783
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2385,
+        "excluded_work_or_trade": 2390,
         "no_explicit_new_construction": 270,
         "missing_building_category": 48
       }
@@ -383,7 +383,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-15T00:46:15.626962+00:00",
+      "checked_utc": "2026-12-15T06:36:32.919162+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -406,7 +406,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-15T00:46:15.626962+00:00",
+      "checked_utc": "2026-12-15T06:36:32.919162+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,

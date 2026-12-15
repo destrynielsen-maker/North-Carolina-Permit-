@@ -734,6 +734,27 @@
       "rank": 34
     },
     {
+      "builder": "WINDSOR CONTRACTING, LLC",
+      "aliases": [
+        "WINDSOR CONTRACTING, LLC"
+      ],
+      "permit_count": 10,
+      "valuation": 20281301.0,
+      "valued_permits": 10,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Multifamily": 7,
+        "Single Family": 3
+      },
+      "last_issued_date": "2026-12-14",
+      "issued_last_30_days": 1,
+      "issued_last_90_days": 10,
+      "average_valuation": 2028130.1,
+      "rank": 35
+    },
+    {
       "builder": "Davidson Homes, LLC",
       "aliases": [
         "Davidson Homes, LLC"
@@ -751,7 +772,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 10,
       "average_valuation": 624184.5,
-      "rank": 35
+      "rank": 36
     },
     {
       "builder": "FACT Construction Company",
@@ -771,7 +792,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 10,
       "average_valuation": 549687.48,
-      "rank": 36
+      "rank": 37
     },
     {
       "builder": "JSJ BUILDERS INC.",
@@ -791,7 +812,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 10,
       "average_valuation": 433030.0,
-      "rank": 37
+      "rank": 38
     },
     {
       "builder": "ALARIS HOMES",
@@ -811,7 +832,7 @@
       "issued_last_30_days": 7,
       "issued_last_90_days": 9,
       "average_valuation": 237213.72,
-      "rank": 38
+      "rank": 39
     },
     {
       "builder": "Taylor Morrison of Carolina",
@@ -831,7 +852,7 @@
       "issued_last_30_days": 4,
       "issued_last_90_days": 9,
       "average_valuation": 314481.82,
-      "rank": 39
+      "rank": 40
     },
     {
       "builder": "LGI Homes-NC, LLC",
@@ -851,27 +872,6 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 9,
       "average_valuation": 291392.33,
-      "rank": 40
-    },
-    {
-      "builder": "WINDSOR CONTRACTING, LLC",
-      "aliases": [
-        "WINDSOR CONTRACTING, LLC"
-      ],
-      "permit_count": 9,
-      "valuation": 20211301.0,
-      "valued_permits": 9,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Multifamily": 6,
-        "Single Family": 3
-      },
-      "last_issued_date": "2026-10-27",
-      "issued_last_30_days": 0,
-      "issued_last_90_days": 9,
-      "average_valuation": 2245700.11,
       "rank": 41
     },
     {

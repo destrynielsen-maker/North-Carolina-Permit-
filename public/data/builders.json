@@ -741,6 +741,17 @@
     ]
   },
   {
+    "builder": "WINDSOR CONTRACTING, LLC",
+    "projects": 10,
+    "valuation": 20281301.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "WINDSOR CONTRACTING, LLC"
+    ]
+  },
+  {
     "builder": "D STONE BUILDERS, INC",
     "projects": 9,
     "valuation": 5399000.0,
@@ -771,17 +782,6 @@
     ],
     "aliases": [
       "Smoot Custom Homes, LLC"
-    ]
-  },
-  {
-    "builder": "WINDSOR CONTRACTING, LLC",
-    "projects": 9,
-    "valuation": 20211301.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "WINDSOR CONTRACTING, LLC"
     ]
   },
   {
