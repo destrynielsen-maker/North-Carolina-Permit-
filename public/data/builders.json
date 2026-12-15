@@ -115,6 +115,18 @@
     ]
   },
   {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 60,
+    "valuation": 20119910.32,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
+    ]
+  },
+  {
     "builder": "MATTAMY HOMES LLC",
     "projects": 60,
     "valuation": 23123750.0,
@@ -125,18 +137,6 @@
     "aliases": [
       "MATTAMY HOMES LLC",
       "Mattamy Homes LLC"
-    ]
-  },
-  {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 59,
-    "valuation": 19744060.32,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "KB Home Raleigh-Durham Inc."
     ]
   },
   {
@@ -1051,6 +1051,17 @@
     ]
   },
   {
+    "builder": "D.R. Horton",
+    "projects": 6,
+    "valuation": 709139.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "D.R. Horton"
+    ]
+  },
+  {
     "builder": "EPCON COMMUNITIES CAROLINAS LLC",
     "projects": 6,
     "valuation": 3329568.0,
@@ -1262,7 +1273,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1383,6 +1394,18 @@
     ]
   },
   {
+    "builder": "Bill Clark Homes",
+    "projects": 4,
+    "valuation": 830932.0,
+    "jurisdictions": [
+      "Greenville",
+      "Leland"
+    ],
+    "aliases": [
+      "Bill Clark Homes"
+    ]
+  },
+  {
     "builder": "BLUE RIDGE ATLANTIC CONSTRUCTION LLC (LIC# 99270)",
     "projects": 4,
     "valuation": 26452297.08,
@@ -1427,20 +1450,9 @@
     ]
   },
   {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 4,
-    "valuation": 700000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
-    ]
-  },
-  {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1605,18 +1617,6 @@
     ]
   },
   {
-    "builder": "Bill Clark Homes",
-    "projects": 3,
-    "valuation": 425004.0,
-    "jurisdictions": [
-      "Greenville",
-      "Leland"
-    ],
-    "aliases": [
-      "Bill Clark Homes"
-    ]
-  },
-  {
     "builder": "BLUE OCEAN DEV LLC",
     "projects": 3,
     "valuation": 480000.0,
@@ -1650,6 +1650,17 @@
     ]
   },
   {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 3,
+    "valuation": 525000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
+    ]
+  },
+  {
     "builder": "CHRISTIAN BROTHERS, INC",
     "projects": 3,
     "valuation": 5300877.0,
@@ -1669,17 +1680,6 @@
     ],
     "aliases": [
       "COPPER BUILDERS LLC (LIC# 73657)"
-    ]
-  },
-  {
-    "builder": "D.R. Horton",
-    "projects": 3,
-    "valuation": 382835.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "D.R. Horton"
     ]
   },
   {
@@ -2022,17 +2022,6 @@
     ],
     "aliases": [
       "AMERICAS HOME PLACE OF WILMINGTON LLC (LIC# 88113"
-    ]
-  },
-  {
-    "builder": "Atlantic Building Company",
-    "projects": 2,
-    "valuation": 1240000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Atlantic Building Company"
     ]
   },
   {
@@ -3016,6 +3005,17 @@
     ]
   },
   {
+    "builder": "Atlantic Building Company",
+    "projects": 1,
+    "valuation": 625000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Atlantic Building Company"
+    ]
+  },
+  {
     "builder": "ATLANTIC BUILDING COMPANY NC LLC (B) (LIC# 102235)",
     "projects": 1,
     "valuation": 430903.03,
@@ -3343,6 +3343,17 @@
     ],
     "aliases": [
       "Brian & Donna Destefano"
+    ]
+  },
+  {
+    "builder": "Brown Family Builders",
+    "projects": 1,
+    "valuation": 456265.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Brown Family Builders"
     ]
   },
   {
@@ -5488,6 +5499,17 @@
     ],
     "aliases": [
       "SCHUMACHER HOMES OF NORTH CAROLINA, INC"
+    ]
+  },
+  {
+    "builder": "Seneca Homes, Inc.",
+    "projects": 1,
+    "valuation": 561670.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Seneca Homes, Inc."
     ]
   },
   {
