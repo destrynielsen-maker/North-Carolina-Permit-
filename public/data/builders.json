@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 235,
-    "valuation": 71093140.88000004,
+    "projects": 234,
+    "valuation": 70611615.88000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -60,22 +60,9 @@
     ]
   },
   {
-    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 142,
-    "valuation": 45149555.45000001,
-    "jurisdictions": [
-      "Durham City and County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "D.R. Horton, Inc. T/A Emerald Homes",
-      "D.R. Horton, Inc., T-A Emerald Homes"
-    ]
-  },
-  {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 142,
-    "valuation": 50305982.879999995,
+    "projects": 141,
+    "valuation": 49775342.879999995,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
@@ -91,16 +78,28 @@
   },
   {
     "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 139,
-    "valuation": 37360655.84,
+    "projects": 138,
+    "valuation": 36965474.84,
     "jurisdictions": [
-      "Durham City and County",
       "Greensboro",
       "Raleigh"
     ],
     "aliases": [
       "STANLEY MARTIN HOMES LLC",
       "Stanley Martin Homes, LLC"
+    ]
+  },
+  {
+    "builder": "D.R. Horton, Inc. T/A Emerald Homes",
+    "projects": 137,
+    "valuation": 43433057.45000001,
+    "jurisdictions": [
+      "Durham City and County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "D.R. Horton, Inc. T/A Emerald Homes",
+      "D.R. Horton, Inc., T-A Emerald Homes"
     ]
   },
   {
@@ -129,8 +128,8 @@
   },
   {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 60,
-    "valuation": 23123750.0,
+    "projects": 57,
+    "valuation": 21499035.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -142,8 +141,8 @@
   },
   {
     "builder": "JORDAN, HAROLD K. CO., INC.",
-    "projects": 56,
-    "valuation": 36544036.0,
+    "projects": 55,
+    "valuation": 19189390.0,
     "jurisdictions": [
       "Durham City and County"
     ],
@@ -209,19 +208,6 @@
     ]
   },
   {
-    "builder": "WJH LLC",
-    "projects": 33,
-    "valuation": 5795120.0,
-    "jurisdictions": [
-      "Greensboro",
-      "Harnett County"
-    ],
-    "aliases": [
-      "WJH LLC",
-      "WJH, LLC"
-    ]
-  },
-  {
     "builder": "ROYAL HOMES OF NC",
     "projects": 32,
     "valuation": 8557063.0,
@@ -230,6 +216,19 @@
     ],
     "aliases": [
       "ROYAL HOMES OF NC"
+    ]
+  },
+  {
+    "builder": "WJH LLC",
+    "projects": 32,
+    "valuation": 5475825.0,
+    "jurisdictions": [
+      "Greensboro",
+      "Harnett County"
+    ],
+    "aliases": [
+      "WJH LLC",
+      "WJH, LLC"
     ]
   },
   {
@@ -258,17 +257,6 @@
     ]
   },
   {
-    "builder": "Adams Homes AEC, LLC",
-    "projects": 28,
-    "valuation": 14319860.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Adams Homes AEC, LLC"
-    ]
-  },
-  {
     "builder": "Front Street Construction Services, LLC",
     "projects": 28,
     "valuation": 26280896.94,
@@ -277,6 +265,17 @@
     ],
     "aliases": [
       "Front Street Construction Services, LLC"
+    ]
+  },
+  {
+    "builder": "Adams Homes AEC, LLC",
+    "projects": 26,
+    "valuation": 13172345.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Adams Homes AEC, LLC"
     ]
   },
   {
@@ -487,17 +486,6 @@
     ]
   },
   {
-    "builder": "Drees Homes",
-    "projects": 15,
-    "valuation": 9580825.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Drees Homes"
-    ]
-  },
-  {
     "builder": "HAGOOD HOMES INC (B) (LIC# 36868)",
     "projects": 15,
     "valuation": 3899082.370000001,
@@ -539,6 +527,17 @@
     ],
     "aliases": [
       "Concept 8, LLC"
+    ]
+  },
+  {
+    "builder": "Drees Homes",
+    "projects": 14,
+    "valuation": 9000045.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Drees Homes"
     ]
   },
   {
@@ -920,6 +919,17 @@
     ]
   },
   {
+    "builder": "D.R. Horton",
+    "projects": 7,
+    "valuation": 833417.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "D.R. Horton"
+    ]
+  },
+  {
     "builder": "Family Building Company, LLC",
     "projects": 7,
     "valuation": 1804278.0,
@@ -1049,17 +1059,6 @@
     ],
     "aliases": [
       "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)"
-    ]
-  },
-  {
-    "builder": "D.R. Horton",
-    "projects": 6,
-    "valuation": 709139.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "D.R. Horton"
     ]
   },
   {
@@ -1285,7 +1284,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1429,17 +1428,6 @@
     ]
   },
   {
-    "builder": "BROWN KEITH MICHAEL",
-    "projects": 4,
-    "valuation": 823845.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "BROWN KEITH MICHAEL"
-    ]
-  },
-  {
     "builder": "Brown Roots Construction, LLC",
     "projects": 4,
     "valuation": 564984.0,
@@ -1473,9 +1461,20 @@
     ]
   },
   {
+    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
+    "projects": 4,
+    "valuation": 700000.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Chesapeake Homes of Wilmington NC, Inc."
+    ]
+  },
+  {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1659,17 +1658,6 @@
     ],
     "aliases": [
       "C HERMAN CONSTRUCTION, LLC"
-    ]
-  },
-  {
-    "builder": "Chesapeake Homes of Wilmington NC, Inc.",
-    "projects": 3,
-    "valuation": 525000.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Chesapeake Homes of Wilmington NC, Inc."
     ]
   },
   {
@@ -1893,14 +1881,14 @@
     ]
   },
   {
-    "builder": "RiverWILD Homes, LLC AKA: RMS Investments,LLC",
+    "builder": "RAYNOR BUILDERS INC",
     "projects": 3,
-    "valuation": 986225.0,
+    "valuation": 793005.0,
     "jurisdictions": [
       "Harnett County"
     ],
     "aliases": [
-      "RiverWILD Homes, LLC AKA: RMS Investments,LLC"
+      "RAYNOR BUILDERS INC"
     ]
   },
   {
@@ -2071,6 +2059,17 @@
     ]
   },
   {
+    "builder": "BROWN KEITH MICHAEL",
+    "projects": 2,
+    "valuation": 343365.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "BROWN KEITH MICHAEL"
+    ]
+  },
+  {
     "builder": "Caruso Homes of North Carolina",
     "projects": 2,
     "valuation": 874540.0,
@@ -2093,14 +2092,14 @@
     ]
   },
   {
-    "builder": "CAVINESS LAND DEVELOPMENT",
+    "builder": "Clayton Properties Group, Inc DBA Mungo Homes",
     "projects": 2,
-    "valuation": 975240.0,
+    "valuation": 526200.0,
     "jurisdictions": [
-      "Harnett County"
+      "Leland"
     ],
     "aliases": [
-      "CAVINESS LAND DEVELOPMENT"
+      "Clayton Properties Group, Inc DBA Mungo Homes"
     ]
   },
   {
@@ -2511,6 +2510,17 @@
     ]
   },
   {
+    "builder": "ONSITE HOMES LLC",
+    "projects": 2,
+    "valuation": 497630.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "ONSITE HOMES LLC"
+    ]
+  },
+  {
     "builder": "ORDNER CONSTRUCTION CO. INC",
     "projects": 2,
     "valuation": 32800000.0,
@@ -2563,6 +2573,17 @@
     ],
     "aliases": [
       "RHNC BUILDERS LLC"
+    ]
+  },
+  {
+    "builder": "RiverWILD Homes, LLC AKA: RMS Investments,LLC",
+    "projects": 2,
+    "valuation": 640135.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "RiverWILD Homes, LLC AKA: RMS Investments,LLC"
     ]
   },
   {
@@ -3512,6 +3533,17 @@
     ]
   },
   {
+    "builder": "CAVINESS LAND DEVELOPMENT",
+    "projects": 1,
+    "valuation": 530770.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "CAVINESS LAND DEVELOPMENT"
+    ]
+  },
+  {
     "builder": "CDI BUILDERS II, INC",
     "projects": 1,
     "valuation": 530000.0,
@@ -3652,17 +3684,6 @@
     ],
     "aliases": [
       "Clayton Homes of Youngsville #665"
-    ]
-  },
-  {
-    "builder": "Clayton Properties Group, Inc DBA Mungo Homes",
-    "projects": 1,
-    "valuation": 324975.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Clayton Properties Group, Inc DBA Mungo Homes"
     ]
   },
   {
@@ -4150,6 +4171,17 @@
     ]
   },
   {
+    "builder": "Golden Properties and Development Inc",
+    "projects": 1,
+    "valuation": 283895.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Golden Properties and Development Inc"
+    ]
+  },
+  {
     "builder": "Good Neighbor Fence Co",
     "projects": 1,
     "valuation": 406919.2,
@@ -4389,17 +4421,6 @@
     ],
     "aliases": [
       "Horton, Inc., D.R."
-    ]
-  },
-  {
-    "builder": "HUGH SURLES BUILDERS LLC",
-    "projects": 1,
-    "valuation": 451275.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "HUGH SURLES BUILDERS LLC"
     ]
   },
   {
@@ -5269,17 +5290,6 @@
     ],
     "aliases": [
       "Raunel Beritez"
-    ]
-  },
-  {
-    "builder": "RAYNOR BUILDERS INC",
-    "projects": 1,
-    "valuation": 264335.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "RAYNOR BUILDERS INC"
     ]
   },
   {
