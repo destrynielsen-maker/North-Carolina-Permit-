@@ -116,6 +116,18 @@
     ]
   },
   {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 60,
+    "valuation": 20364067.59,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
+    ]
+  },
+  {
     "builder": "MATTAMY HOMES LLC",
     "projects": 60,
     "valuation": 23123750.0,
@@ -126,18 +138,6 @@
     "aliases": [
       "MATTAMY HOMES LLC",
       "Mattamy Homes LLC"
-    ]
-  },
-  {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 59,
-    "valuation": 19908364.32,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "KB Home Raleigh-Durham Inc."
     ]
   },
   {
@@ -462,6 +462,19 @@
     ]
   },
   {
+    "builder": "ROBUCK HOMES TRIANGLE LLC",
+    "projects": 16,
+    "valuation": 5593817.81,
+    "jurisdictions": [
+      "New Hanover County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "ROBUCK HOMES TRIANGLE LLC",
+      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
+    ]
+  },
+  {
     "builder": "TM BTR OF CAROLINAS, LLC",
     "projects": 16,
     "valuation": 5659535.640000001,
@@ -518,6 +531,17 @@
     ]
   },
   {
+    "builder": "Concept 8, LLC",
+    "projects": 14,
+    "valuation": 5312788.14,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Concept 8, LLC"
+    ]
+  },
+  {
     "builder": "M I HOMES OF RALEIGH",
     "projects": 14,
     "valuation": 4252002.4,
@@ -538,19 +562,6 @@
     ],
     "aliases": [
       "NVR Inc. dba Ryan Homes"
-    ]
-  },
-  {
-    "builder": "ROBUCK HOMES TRIANGLE LLC",
-    "projects": 14,
-    "valuation": 4918070.9799999995,
-    "jurisdictions": [
-      "New Hanover County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "ROBUCK HOMES TRIANGLE LLC",
-      "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
     ]
   },
   {
@@ -607,17 +618,6 @@
     ],
     "aliases": [
       "Ryan Homes and/or NV Homes NVR, Inc."
-    ]
-  },
-  {
-    "builder": "Concept 8, LLC",
-    "projects": 12,
-    "valuation": 4555183.38,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Concept 8, LLC"
     ]
   },
   {
@@ -678,7 +678,7 @@
   {
     "builder": "COLEMAN FINE HOMES LLC (B)  (LIC# 79419)",
     "projects": 10,
-    "valuation": 5152307.640000001,
+    "valuation": 5376196.34,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -865,6 +865,17 @@
     ]
   },
   {
+    "builder": "MURDOCK GANNON CONSTRUCTION, I",
+    "projects": 8,
+    "valuation": 5193626.08,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "MURDOCK GANNON CONSTRUCTION, I"
+    ]
+  },
+  {
     "builder": "P4 CONSTRUCTION, LLC",
     "projects": 8,
     "valuation": 1051200.0,
@@ -961,17 +972,6 @@
     ],
     "aliases": [
       "KB HOME, RALEIGH-DURHAM LLC"
-    ]
-  },
-  {
-    "builder": "MURDOCK GANNON CONSTRUCTION, I",
-    "projects": 7,
-    "valuation": 4557151.78,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "MURDOCK GANNON CONSTRUCTION, I"
     ]
   },
   {
@@ -1285,7 +1285,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1700000002,
+    "valuation": 873103.1699999999,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1359,6 +1359,17 @@
     ],
     "aliases": [
       "WEAVER HOMES INC."
+    ]
+  },
+  {
+    "builder": "WIMCO CORP (B) LIC# 03478)",
+    "projects": 5,
+    "valuation": 2280983.4,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "WIMCO CORP (B) LIC# 03478)"
     ]
   },
   {
@@ -1440,6 +1451,17 @@
     ]
   },
   {
+    "builder": "Caruso Homes",
+    "projects": 4,
+    "valuation": 2209501.17,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Caruso Homes"
+    ]
+  },
+  {
     "builder": "CCH RDU, LLC",
     "projects": 4,
     "valuation": 2707108.37,
@@ -1453,7 +1475,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.1700000002,
+    "valuation": 1648213.17,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1596,17 +1618,6 @@
     ]
   },
   {
-    "builder": "WIMCO CORP (B) LIC# 03478)",
-    "projects": 4,
-    "valuation": 1743084.22,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "WIMCO CORP (B) LIC# 03478)"
-    ]
-  },
-  {
     "builder": "ALLURE HOMES, LLC",
     "projects": 3,
     "valuation": 1987402.56,
@@ -1648,17 +1659,6 @@
     ],
     "aliases": [
       "C HERMAN CONSTRUCTION, LLC"
-    ]
-  },
-  {
-    "builder": "Caruso Homes",
-    "projects": 3,
-    "valuation": 1528334.97,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Caruso Homes"
     ]
   },
   {
@@ -2629,17 +2629,6 @@
     ],
     "aliases": [
       "Sean Holland"
-    ]
-  },
-  {
-    "builder": "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)",
-    "projects": 2,
-    "valuation": 2512470.48,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)"
     ]
   },
   {
@@ -5063,6 +5052,17 @@
     ]
   },
   {
+    "builder": "Norsouth Construction Company of Georgia, Inc.",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Norsouth Construction Company of Georgia, Inc."
+    ]
+  },
+  {
     "builder": "NorthView Construction, LLC",
     "projects": 1,
     "valuation": 8139.0,
@@ -5522,6 +5522,17 @@
     ],
     "aliases": [
       "SEPTEMBER SIGNS & GRAPHICS LLC (LIC# 82749)"
+    ]
+  },
+  {
+    "builder": "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)",
+    "projects": 1,
+    "valuation": 607710.48,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "SEXTON CONSTRUCTION COASTAL LLC (B) (LIC# 74848)"
     ]
   },
   {
