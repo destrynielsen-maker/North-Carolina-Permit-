@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 218,
-    "valuation": 45495915.0,
+    "projects": 214,
+    "valuation": 44951640.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -29,12 +29,13 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 164,
+    "projects": 165,
     "valuation": 57493679.45,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
       "Leland",
+      "Pitt County",
       "Raleigh"
     ],
     "aliases": [
@@ -115,18 +116,6 @@
     ]
   },
   {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 60,
-    "valuation": 20119910.32,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "KB Home Raleigh-Durham Inc."
-    ]
-  },
-  {
     "builder": "MATTAMY HOMES LLC",
     "projects": 60,
     "valuation": 23123750.0,
@@ -137,6 +126,18 @@
     "aliases": [
       "MATTAMY HOMES LLC",
       "Mattamy Homes LLC"
+    ]
+  },
+  {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 59,
+    "valuation": 19908364.32,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
     ]
   },
   {
@@ -232,17 +233,6 @@
     ]
   },
   {
-    "builder": "Front Street Construction Services, LLC",
-    "projects": 31,
-    "valuation": 27058924.14,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Front Street Construction Services, LLC"
-    ]
-  },
-  {
     "builder": "CLAYTON PROPERTIES GROUP, INC., T/A MUNGO HOMES",
     "projects": 29,
     "valuation": 15121920.0,
@@ -276,6 +266,17 @@
     ],
     "aliases": [
       "Adams Homes AEC, LLC"
+    ]
+  },
+  {
+    "builder": "Front Street Construction Services, LLC",
+    "projects": 28,
+    "valuation": 26280896.94,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Front Street Construction Services, LLC"
     ]
   },
   {
@@ -897,17 +898,6 @@
     ]
   },
   {
-    "builder": "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)",
-    "projects": 7,
-    "valuation": 1081944.9,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)"
-    ]
-  },
-  {
     "builder": "COMET BUILDERS, LLC",
     "projects": 7,
     "valuation": 21500000.0,
@@ -1048,6 +1038,17 @@
     ],
     "aliases": [
       "BRIDGEWATER BUILDERS, INC. (LIC# 106967)"
+    ]
+  },
+  {
+    "builder": "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)",
+    "projects": 6,
+    "valuation": 939450.22,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)"
     ]
   },
   {
@@ -1281,17 +1282,6 @@
     "aliases": [
       "Rete Construction Inc",
       "RETE CONSTRUCTION INC (B) (LIC# 83556)"
-    ]
-  },
-  {
-    "builder": "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)",
-    "projects": 5,
-    "valuation": 2347963.81,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)"
     ]
   },
   {
@@ -1537,6 +1527,17 @@
     "aliases": [
       "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
       "Monteith Construction Corp."
+    ]
+  },
+  {
+    "builder": "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)",
+    "projects": 4,
+    "valuation": 1804675.2700000003,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "RICHARD WALLACE BUILDER INC (B) (LIC# 29206)"
     ]
   },
   {
@@ -2309,17 +2310,6 @@
     ],
     "aliases": [
       "JACOBS REDEVELOPMENT LLC (B) (LIC# 88121)"
-    ]
-  },
-  {
-    "builder": "JW2 BUILDING COMPANY",
-    "projects": 2,
-    "valuation": 1153877.0699999998,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "JW2 BUILDING COMPANY"
     ]
   },
   {
@@ -4094,17 +4084,6 @@
     ]
   },
   {
-    "builder": "Frontier Building Corp",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "Frontier Building Corp"
-    ]
-  },
-  {
     "builder": "G & G BUILDERS OF WENDELL, INC.",
     "projects": 1,
     "valuation": 136852.0,
@@ -4146,6 +4125,17 @@
     ],
     "aliases": [
       "GAZLAY STEVEN"
+    ]
+  },
+  {
+    "builder": "GCH Builders LLC",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "GCH Builders LLC"
     ]
   },
   {
@@ -4630,6 +4620,17 @@
     ],
     "aliases": [
       "John Rice"
+    ]
+  },
+  {
+    "builder": "JW2 BUILDING COMPANY",
+    "projects": 1,
+    "valuation": 366319.47,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "JW2 BUILDING COMPANY"
     ]
   },
   {
@@ -5191,17 +5192,6 @@
     ],
     "aliases": [
       "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)"
-    ]
-  },
-  {
-    "builder": "Prewitt-Douglas Custom Homes",
-    "projects": 1,
-    "valuation": 501645.6,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Prewitt-Douglas Custom Homes"
     ]
   },
   {
