@@ -14,8 +14,8 @@
     },
     "Chatham County": {
       "state": "collected",
-      "last_attempt_utc": "2026-12-09T00:43:10.536215+00:00",
-      "last_success_utc": "2026-12-09T00:43:10.536215+00:00",
+      "last_attempt_utc": "2026-12-16T06:28:39.320156+00:00",
+      "last_success_utc": "2026-12-16T06:28:39.320156+00:00",
       "detail": null,
       "record_count": 8,
       "current_count": 8,
@@ -23,7 +23,7 @@
     },
     "Fayetteville": {
       "state": "retained",
-      "last_attempt_utc": "2026-12-16T00:41:30.725206+00:00",
+      "last_attempt_utc": "2026-12-16T06:28:39.320156+00:00",
       "last_success_utc": "2026-12-01T19:59:27.094422+00:00",
       "detail": "HTTP Error 403: Forbidden",
       "latest_report_period_end": "2026-11-21",
@@ -9124,8 +9124,8 @@
       "dwellings_reported": 87.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7BA81C73AE-AA74-4EFB-973B-0818996CC1B2%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:27-00001893",
@@ -10450,8 +10450,8 @@
       "dwellings_reported": 4.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7BB86CB996-46C1-47BF-A7AD-1AFB7529F0B9%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:25-00005242",
@@ -11023,8 +11023,8 @@
       "dwellings_reported": 4.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B70049872-C2A9-462F-9F54-99B952581A14%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:27-00000589",
@@ -12375,8 +12375,8 @@
       "dwellings_reported": 174.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B6F39A358-1CCB-4B87-8F00-A40FACC73B0F%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:26-00004887",
@@ -13924,8 +13924,8 @@
       "dwellings_reported": 29.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7BD687546A-1C32-4959-826E-9B3137B52EE5%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:25-00008577",
@@ -13958,8 +13958,8 @@
       "dwellings_reported": 26.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B3B666EFB-4001-4076-99D8-DE1B3D215906%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:26-00008903",
@@ -16591,8 +16591,8 @@
       "dwellings_reported": 39.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B18970435-CE27-4321-A47F-34CBEC6DC477%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:25-00011167",
@@ -17607,8 +17607,8 @@
       "dwellings_reported": 5.0,
       "source_record_url": "https://gisservices.chathamcountync.gov/opendataagol/rest/services/Cadastral/Chatham_Subdivisions/MapServer/0/query?f=pjson&where=GlobalID+%3D+%27%7B3E138850-FAD1-43C3-AC58-E89B9790C1A0%7D%27&outFields=Subdivision_Name%2CSubdivisionType%2COriginalDevelopmentDate%2CTotalDwellings&returnGeometry=false",
       "collection_mode": "current_scan",
-      "first_seen_utc": null,
-      "last_seen_utc": "2026-12-09T00:43:10.536215+00:00"
+      "last_seen_utc": "2026-12-16T06:28:39.320156+00:00",
+      "first_seen_utc": null
     },
     {
       "id": "cary-application:26-00005412",
