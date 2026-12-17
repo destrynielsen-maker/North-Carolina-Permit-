@@ -29,8 +29,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 166,
-    "valuation": 57493679.45,
+    "projects": 167,
+    "valuation": 58064040.56,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -393,6 +393,17 @@
     ]
   },
   {
+    "builder": "Dream Finders Homes",
+    "projects": 17,
+    "valuation": 4726399.589999999,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Dream Finders Homes"
+    ]
+  },
+  {
     "builder": "HOMES BY DICKERSON INC",
     "projects": 17,
     "valuation": 7620146.58,
@@ -620,17 +631,6 @@
     ]
   },
   {
-    "builder": "Dream Finders Homes",
-    "projects": 12,
-    "valuation": 3334323.9599999995,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "Dream Finders Homes"
-    ]
-  },
-  {
     "builder": "BLUE RIDGE GENERAL CONTRACTORS",
     "projects": 11,
     "valuation": 37121749.0,
@@ -774,6 +774,17 @@
     ]
   },
   {
+    "builder": "ICG HOMES, LLC",
+    "projects": 9,
+    "valuation": 9787037.829999998,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "ICG HOMES, LLC"
+    ]
+  },
+  {
     "builder": "Smoot Custom Homes, LLC",
     "projects": 9,
     "valuation": 1548690.0,
@@ -839,17 +850,6 @@
     "aliases": [
       "HARDISON BUILDING INC (B) (LIC# 38799)",
       "Hardison Building, Inc"
-    ]
-  },
-  {
-    "builder": "ICG HOMES, LLC",
-    "projects": 8,
-    "valuation": 7619172.459999999,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "ICG HOMES, LLC"
     ]
   },
   {
@@ -1273,7 +1273,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1700000002,
+    "valuation": 873103.1699999999,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1463,7 +1463,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.1700000002,
+    "valuation": 1648213.17,
     "jurisdictions": [
       "Pender County"
     ],
@@ -2543,6 +2543,17 @@
     ]
   },
   {
+    "builder": "RALEIGH CUSTOM HOMES",
+    "projects": 2,
+    "valuation": 2099871.3499999996,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "RALEIGH CUSTOM HOMES"
+    ]
+  },
+  {
     "builder": "REDEEMING DEVELOPMENT GROUP LLC.",
     "projects": 2,
     "valuation": 1121304.3599999999,
@@ -2925,6 +2936,17 @@
     ],
     "aliases": [
       "America's Home Place of Fayettville LLC"
+    ]
+  },
+  {
+    "builder": "American Homesmith NC, LLC GC",
+    "projects": 1,
+    "valuation": 337800.51,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "American Homesmith NC, LLC GC"
     ]
   },
   {
@@ -5271,17 +5293,6 @@
     ]
   },
   {
-    "builder": "RALEIGH CUSTOM HOMES",
-    "projects": 1,
-    "valuation": 1258308.15,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "RALEIGH CUSTOM HOMES"
-    ]
-  },
-  {
     "builder": "Raunel Beritez",
     "projects": 1,
     "valuation": 572352.0,
@@ -5400,6 +5411,17 @@
     ],
     "aliases": [
       "ROCAPE, INC"
+    ]
+  },
+  {
+    "builder": "ROCKFORD REAL ESTATE INC (LIC# 68257)",
+    "projects": 1,
+    "valuation": 391308.92,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "ROCKFORD REAL ESTATE INC (LIC# 68257)"
     ]
   },
   {
@@ -5810,6 +5832,17 @@
     ]
   },
   {
+    "builder": "THE CATAMOUNT GROUP LLC (LIC# 103860)",
+    "projects": 1,
+    "valuation": 343140.0,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "THE CATAMOUNT GROUP LLC (LIC# 103860)"
+    ]
+  },
+  {
     "builder": "THE CHRISTMAN COMPANY",
     "projects": 1,
     "valuation": 68270181.0,
@@ -5994,6 +6027,17 @@
     ],
     "aliases": [
       "TURNER-DUNN CONSTRUCTION, LLC ((GC) LIC# 102411)"
+    ]
+  },
+  {
+    "builder": "TUSCANY CONSTRUCTION GROUP,  LLC",
+    "projects": 1,
+    "valuation": 839437.17,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "TUSCANY CONSTRUCTION GROUP,  LLC"
     ]
   },
   {
