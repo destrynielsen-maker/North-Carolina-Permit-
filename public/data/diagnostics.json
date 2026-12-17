@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-17T18:20:47.489492+00:00",
+      "checked_utc": "2026-12-17T18:34:26.213403+00:00",
       "scanned": 2907,
       "qualified": 739,
       "newest_raw_issue_date": "2026-12-15",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-17T18:20:47.489492+00:00",
+      "checked_utc": "2026-12-17T18:34:26.213403+00:00",
       "scanned": 21310,
       "qualified": 801,
       "newest_raw_issue_date": "2026-12-15",
@@ -126,7 +126,7 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-17T18:20:47.489492+00:00",
+      "checked_utc": "2026-12-17T18:34:26.213403+00:00",
       "scanned": 3610,
       "qualified": 889,
       "newest_raw_issue_date": "2026-12-16",
@@ -383,7 +383,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-17T18:20:47.489492+00:00",
+      "checked_utc": "2026-12-17T18:34:26.213403+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -406,7 +406,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-17T18:20:47.489492+00:00",
+      "checked_utc": "2026-12-17T18:34:26.213403+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,
