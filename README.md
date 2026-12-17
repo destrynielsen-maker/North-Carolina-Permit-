@@ -72,6 +72,12 @@ For Greensboro, the permit number in the dashboard now opens the city's public *
 
 RSS items, CSV exports and the QA queue also use or expose the Greensboro direct-link field after a successful data refresh.
 
+### Historical contractor roles reviewed December 17, 2026
+
+The [review manifest](reviews/historical-contractor-roles.json) covers 120 retained permits with a contractor name already on file. The review matched each city permit number once, checked the official issue date and jobsite, and required the exact same named contractor. The [Greensboro Building Permits layer](https://gis.greensboro-nc.gov/arcgis/rest/services/EngineeringInspections/BuildingPermits_MS/MapServer/6) identified a building contractor in `Contractor` on 30 records issued November 13–26, 2025. Owner-performed work and placeholders were excluded. The [Raleigh Building Permits archive](https://data.raleighnc.gov/datasets/bdfad82b15344d37beb28d7f90b6c4be) identified a contractor company in `contractorcompanyname` on 90 records issued May 18–October 20, 2026. A permit-number query in the archive keeps the official record accessible after the 180-day layer rolls forward.
+
+Each digest binds the permit identity, jurisdiction, date, address, contractor, original source and recorded status. The collector fills only missing historical roles on an exact match. It leaves four Raleigh contractor conflicts and 29 unconfirmed New Hanover roles unresolved. These records remain historical and do not enter current builder rankings or RSS. A contractor listing alone establishes neither the general contractor nor a purchasing relationship.
+
 ## Chunk 10 — staged jurisdiction and new-home research
 
 The new `src/validate_chunk10.py` reads a bounded sample of Wake issued new-dwelling permits and queries the official Wake planning-jurisdiction polygons for Raleigh ETJ overlap evidence. Separately, it samples the county's own Brunswick Residential New Home permit categories while rejecting future and unparseable dates. Results are aggregate-only and should appear in `public/data/chunk10_validation.json` after a successful workflow run.
