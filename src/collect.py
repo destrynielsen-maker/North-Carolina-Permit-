@@ -8,6 +8,7 @@ from __future__ import annotations
 import datetime as dt
 from email.utils import format_datetime
 from collections import Counter
+import hashlib
 import json
 import pathlib
 import re
@@ -21,6 +22,8 @@ MAX_PAGES = 40
 DAYS_TO_KEEP = 365
 RECENT_FEED_DAYS = 90
 SITE_URL = "https://destrynielsen-maker.github.io/North-Carolina-Permit-/"
+HISTORICAL_ROLES = json.loads((ROOT / 'reviews' / 'historical-contractor-roles.json').read_text(encoding='utf-8'))
+RALEIGH_ARCHIVE = 'https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Building_Permits/FeatureServer/0'
 
 CIVIC_ACCESS_FIELDS = {
     'enabled': True, 'date': 'issued', 'number': 'permit', 'status': 'status',
@@ -628,6 +631,32 @@ def public_permit_detail_url(source, permit_number):
         return ''
     return ('https://bisched.greensboro-nc.gov/frmBuildingPermitView.aspx?'
             + urllib.parse.urlencode({'bldgPermitNumber': number}))
+
+
+def apply_historical_role(source, record):
+    """Fill only a previously reviewed, unchanged historical contractor field."""
+    expected = HISTORICAL_ROLES.get(record['id'])
+    if (not expected or record.get('collection_mode') != 'historical_permit'
+            or record.get('contractor_role') or not record.get('contractor')
+            or record.get('source_url') != source['url']):
+        return
+    fields = ('id', 'jurisdiction', 'permit_number', 'issued_date', 'address', 'contractor', 'source_url', 'status')
+    facts = json.dumps([record.get(k) for k in fields], separators=(',', ':')).encode('ascii')
+    if hashlib.sha256(facts).hexdigest() != expected:
+        return
+    if source['id'] == 'greensboro' and source['contractor'] == 'Contractor':
+        record['contractor_role'] = 'Building contractor (city permit)'
+    elif source['id'] == 'raleigh' and source['contractor'] == 'contractorcompanyname':
+        # The rolling 180-day layer drops older rows. The archive supports a
+        # permit-number lookup, unlike the original transient OBJECTID link.
+        number = record['permit_number']
+        if not re.fullmatch(r'BLDN?R-\d{6}-\d{4}', number):
+            return
+        record['source_record_url'] = RALEIGH_ARCHIVE + '/query?' + urllib.parse.urlencode({
+            'f': 'pjson', 'where': f"permitnum = '{number}'", 'returnGeometry': 'false',
+            'outFields': 'permitnum,issueddate,originaladdress1,originalcity,originalstate,contractorcompanyname,statuscurrent',
+        })
+        record['contractor_role'] = 'Contractor company (Raleigh permit)'
 
 
 def public_record_query_url(source, a):
@@ -1355,6 +1384,8 @@ def main():
         retained = {key: record for key, record in saved.items() if key not in observed}
         status['retained_count'] = len(retained)
         for record in retained.values():
+            if past_mode == 'historical_permit' and source['enabled']:
+                apply_historical_role(source, record)
             record.setdefault('last_seen_utc', last_success)
             permits.append(dict(record, collection_mode=past_mode, score=0,
                                 purchasing_stage='Historical record · confirm current status'))

@@ -7,6 +7,8 @@ on:
       - 'public/index.html'
       - 'public/permit-geography-v1.js'
       - 'public/permit-geography-v1.css'
+      - 'reviews/historical-contractor-roles.json'
+      - 'tests/test_historical_roles.py'
       - '.github/workflows/dashboard-acceptance.yml'
 
 permissions:
@@ -38,3 +40,6 @@ jobs:
           PY
       - name: Test permit exports and source handling
         run: python -X utf8 -m unittest discover -s tests
+      - name: Reconcile the historical contractor review with the production seed
+        if: github.head_ref == 'fix/nc-reviewed-historical-roles'
+        run: python -X utf8 tests/test_historical_roles.py --review-snapshot
