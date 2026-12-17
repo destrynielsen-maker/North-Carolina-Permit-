@@ -282,6 +282,26 @@
       "rank": 12
     },
     {
+      "builder": "CLAYTON PROPERTIES INC",
+      "aliases": [
+        "CLAYTON PROPERTIES INC"
+      ],
+      "permit_count": 23,
+      "valuation": 4077974.0,
+      "valued_permits": 23,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 23
+      },
+      "last_issued_date": "2026-12-16",
+      "issued_last_30_days": 7,
+      "issued_last_90_days": 23,
+      "average_valuation": 177303.22,
+      "rank": 13
+    },
+    {
       "builder": "KB Home Raleigh-Durham Inc.",
       "aliases": [
         "KB Home Raleigh-Durham Inc."
@@ -300,7 +320,7 @@
       "issued_last_30_days": 4,
       "issued_last_90_days": 22,
       "average_valuation": 345153.69,
-      "rank": 13
+      "rank": 14
     },
     {
       "builder": "Adams Homes AEC, LLC",
@@ -320,7 +340,7 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 21,
       "average_valuation": 506628.65,
-      "rank": 14
+      "rank": 15
     },
     {
       "builder": "Center Park Builder Services NC, LLC",
@@ -340,26 +360,6 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 21,
       "average_valuation": 327300.29,
-      "rank": 15
-    },
-    {
-      "builder": "CLAYTON PROPERTIES INC",
-      "aliases": [
-        "CLAYTON PROPERTIES INC"
-      ],
-      "permit_count": 20,
-      "valuation": 3532415.0,
-      "valued_permits": 20,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 20
-      },
-      "last_issued_date": "2026-11-23",
-      "issued_last_30_days": 4,
-      "issued_last_90_days": 20,
-      "average_valuation": 176620.75,
       "rank": 16
     },
     {
@@ -1559,6 +1559,26 @@
       "rank": 75
     },
     {
+      "builder": "EASTWOOD CONSTRUCTION CO, INC",
+      "aliases": [
+        "EASTWOOD CONSTRUCTION CO, INC"
+      ],
+      "permit_count": 47,
+      "valuation": 10507221.0,
+      "valued_permits": 47,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 47
+      },
+      "last_issued_date": "2026-12-16",
+      "issued_last_30_days": 3,
+      "issued_last_90_days": 3,
+      "average_valuation": 223557.89,
+      "rank": 76
+    },
+    {
       "builder": "RAYNOR BUILDERS INC",
       "aliases": [
         "RAYNOR BUILDERS INC"
@@ -1576,7 +1596,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 3,
       "average_valuation": 264335.0,
-      "rank": 76
+      "rank": 77
     },
     {
       "builder": "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)",
@@ -1596,7 +1616,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 228785.58,
-      "rank": 77
+      "rank": 78
     },
     {
       "builder": "WEAVER HOMES INC.",
@@ -1616,7 +1636,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 338040.0,
-      "rank": 78
+      "rank": 79
     },
     {
       "builder": "McMurphy Homes",
@@ -1636,7 +1656,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 208449.88,
-      "rank": 79
+      "rank": 80
     },
     {
       "builder": "ALLURE HOMES, LLC",
@@ -1657,7 +1677,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 662467.52,
-      "rank": 80
+      "rank": 81
     },
     {
       "builder": "CHRISTIAN BROTHERS, INC",
@@ -1677,7 +1697,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 1766959.0,
-      "rank": 81
+      "rank": 82
     },
     {
       "builder": "Eastwood Construction Partners, LLC",
@@ -1697,7 +1717,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 307346.71,
-      "rank": 82
+      "rank": 83
     },
     {
       "builder": "Harbinger Homes, LLC",
@@ -1717,7 +1737,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 360973.33,
-      "rank": 83
+      "rank": 84
     },
     {
       "builder": "Jose Antonio Jaime Hernandez",
@@ -1737,7 +1757,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 275385.0,
-      "rank": 84
+      "rank": 85
     },
     {
       "builder": "Lauren Wellons White, LLC",
@@ -1757,7 +1777,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 340751.67,
-      "rank": 85
+      "rank": 86
     },
     {
       "builder": "LEGACY BUILDING CO., LLC",
@@ -1777,7 +1797,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 565000.0,
-      "rank": 86
+      "rank": 87
     },
     {
       "builder": "SCHUMACHER HOMES OF NC INC",
@@ -1797,26 +1817,6 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 426680.0,
-      "rank": 87
-    },
-    {
-      "builder": "EASTWOOD CONSTRUCTION CO, INC",
-      "aliases": [
-        "EASTWOOD CONSTRUCTION CO, INC"
-      ],
-      "permit_count": 46,
-      "valuation": 10263021.0,
-      "valued_permits": 46,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 46
-      },
-      "last_issued_date": "2026-12-01",
-      "issued_last_30_days": 2,
-      "issued_last_90_days": 2,
-      "average_valuation": 223109.15,
       "rank": 88
     },
     {

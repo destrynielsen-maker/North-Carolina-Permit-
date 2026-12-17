@@ -164,6 +164,17 @@
     ]
   },
   {
+    "builder": "EASTWOOD CONSTRUCTION CO, INC",
+    "projects": 47,
+    "valuation": 10507221.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "EASTWOOD CONSTRUCTION CO, INC"
+    ]
+  },
+  {
     "builder": "PULTE HOME CORP.",
     "projects": 47,
     "valuation": 9675085.0,
@@ -172,17 +183,6 @@
     ],
     "aliases": [
       "PULTE HOME CORP."
-    ]
-  },
-  {
-    "builder": "EASTWOOD CONSTRUCTION CO, INC",
-    "projects": 46,
-    "valuation": 10263021.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "EASTWOOD CONSTRUCTION CO, INC"
     ]
   },
   {
@@ -301,6 +301,17 @@
     ]
   },
   {
+    "builder": "CLAYTON PROPERTIES INC",
+    "projects": 23,
+    "valuation": 4077974.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "CLAYTON PROPERTIES INC"
+    ]
+  },
+  {
     "builder": "Center Park Builder Services NC, LLC",
     "projects": 21,
     "valuation": 6873305.999999997,
@@ -320,17 +331,6 @@
     ],
     "aliases": [
       "Toll Brothers"
-    ]
-  },
-  {
-    "builder": "CLAYTON PROPERTIES INC",
-    "projects": 20,
-    "valuation": 3532415.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "CLAYTON PROPERTIES INC"
     ]
   },
   {
