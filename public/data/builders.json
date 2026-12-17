@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 234,
-    "valuation": 70611615.88000004,
+    "projects": 233,
+    "valuation": 70211655.88000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -61,8 +61,8 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 143,
-    "valuation": 49775342.879999995,
+    "projects": 139,
+    "valuation": 47557038.879999995,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
@@ -91,8 +91,8 @@
   },
   {
     "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 137,
-    "valuation": 43433057.45000001,
+    "projects": 122,
+    "valuation": 38304303.45000001,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -128,8 +128,8 @@
   },
   {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 57,
-    "valuation": 21499035.0,
+    "projects": 59,
+    "valuation": 22346040.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -818,6 +818,17 @@
     ]
   },
   {
+    "builder": "D.R. Horton",
+    "projects": 8,
+    "valuation": 1007855.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "D.R. Horton"
+    ]
+  },
+  {
     "builder": "D.R. Horton, Inc., T/A - Molly Frogge",
     "projects": 8,
     "valuation": 0,
@@ -919,17 +930,6 @@
     ]
   },
   {
-    "builder": "D.R. Horton",
-    "projects": 7,
-    "valuation": 833417.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "D.R. Horton"
-    ]
-  },
-  {
     "builder": "Family Building Company, LLC",
     "projects": 7,
     "valuation": 1804278.0,
@@ -1007,17 +1007,6 @@
     ]
   },
   {
-    "builder": "SMG PRECISION PROPERTIES LLC",
-    "projects": 7,
-    "valuation": 3201345.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "SMG PRECISION PROPERTIES LLC"
-    ]
-  },
-  {
     "builder": "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)",
     "projects": 7,
     "valuation": 2554426.69,
@@ -1081,6 +1070,17 @@
     ],
     "aliases": [
       "Logan Homes"
+    ]
+  },
+  {
+    "builder": "SMG PRECISION PROPERTIES LLC",
+    "projects": 6,
+    "valuation": 2760335.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "SMG PRECISION PROPERTIES LLC"
     ]
   },
   {
@@ -1273,7 +1273,7 @@
   {
     "builder": "Rete Construction Inc",
     "projects": 5,
-    "valuation": 873103.1699999999,
+    "valuation": 873103.1700000002,
     "jurisdictions": [
       "New Hanover County",
       "Pender County"
@@ -1463,7 +1463,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -2067,17 +2067,6 @@
     ],
     "aliases": [
       "Caruso Homes of North Carolina"
-    ]
-  },
-  {
-    "builder": "CATES BUILDING INC",
-    "projects": 2,
-    "valuation": 864390.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "CATES BUILDING INC"
     ]
   },
   {
@@ -3544,14 +3533,14 @@
     ]
   },
   {
-    "builder": "CAVINESS & CATES BUILDING AND",
+    "builder": "CATES BUILDING INC",
     "projects": 1,
-    "valuation": 444675.0,
+    "valuation": 430350.0,
     "jurisdictions": [
       "Harnett County"
     ],
     "aliases": [
-      "CAVINESS & CATES BUILDING AND"
+      "CATES BUILDING INC"
     ]
   },
   {
@@ -4960,17 +4949,6 @@
     ],
     "aliases": [
       "MCKINLEY BUILDING CORP (B) (LIC# 30896)"
-    ]
-  },
-  {
-    "builder": "METROCON, INC.",
-    "projects": 1,
-    "valuation": 10707090.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "METROCON, INC."
     ]
   },
   {
