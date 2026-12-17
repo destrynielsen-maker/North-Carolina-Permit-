@@ -14,7 +14,7 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 214,
+    "projects": 213,
     "valuation": 44951640.0,
     "jurisdictions": [
       "Greensboro",
@@ -29,7 +29,7 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 165,
+    "projects": 166,
     "valuation": 57493679.45,
     "jurisdictions": [
       "Durham City and County",
@@ -61,7 +61,7 @@
   },
   {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 141,
+    "projects": 143,
     "valuation": 49775342.879999995,
     "jurisdictions": [
       "Burlington",
@@ -198,8 +198,8 @@
   },
   {
     "builder": "NEW LEAF BUILDERS OF NC LLC (B) (LIC# 86840)",
-    "projects": 35,
-    "valuation": 9049956.240000002,
+    "projects": 33,
+    "valuation": 8648280.06,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -1026,17 +1026,6 @@
     ],
     "aliases": [
       "SOURCE CONSTRUCTION LLC (B) (LIC# 100275)"
-    ]
-  },
-  {
-    "builder": "Sutton Capital Group",
-    "projects": 7,
-    "valuation": 0,
-    "jurisdictions": [
-      "Greenville"
-    ],
-    "aliases": [
-      "Sutton Capital Group"
     ]
   },
   {
@@ -2180,17 +2169,6 @@
     ]
   },
   {
-    "builder": "Eastwood Construction",
-    "projects": 2,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "Eastwood Construction"
-    ]
-  },
-  {
     "builder": "ENVIRONMENTS UNLIMITED INC (B) (LIC# 68071)",
     "projects": 2,
     "valuation": 3539455.5,
@@ -2199,6 +2177,17 @@
     ],
     "aliases": [
       "ENVIRONMENTS UNLIMITED INC (B) (LIC# 68071)"
+    ]
+  },
+  {
+    "builder": "Eric Storey",
+    "projects": 2,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Eric Storey"
     ]
   },
   {
@@ -2859,6 +2848,17 @@
     ],
     "aliases": [
       "A & M CONSTRUCTION SERVICES"
+    ]
+  },
+  {
+    "builder": "A Elks Construction, Inc.",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Greenville"
+    ],
+    "aliases": [
+      "A Elks Construction, Inc."
     ]
   },
   {
@@ -3959,6 +3959,17 @@
     ],
     "aliases": [
       "EASTERN ADU LLC (B) (LIC #104507)"
+    ]
+  },
+  {
+    "builder": "Eastwood Construction",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "Eastwood Construction"
     ]
   },
   {
@@ -5205,17 +5216,6 @@
     ]
   },
   {
-    "builder": "Pinnacle Homes, USA",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "Pinnacle Homes, USA"
-    ]
-  },
-  {
     "builder": "PREMIER CONSTRUCTION GROUP, INC.(LIC# 102003)",
     "projects": 1,
     "valuation": 412690.2,
@@ -6258,17 +6258,6 @@
     ],
     "aliases": [
       "WILLIAM BRADLEY HAMILTON, T/A (LIC 81155)"
-    ]
-  },
-  {
-    "builder": "William R Homes LLC",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "William R Homes LLC"
     ]
   },
   {
