@@ -382,6 +382,17 @@
     ]
   },
   {
+    "builder": "Dream Finders Homes",
+    "projects": 18,
+    "valuation": 5001485.939999999,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "Dream Finders Homes"
+    ]
+  },
+  {
     "builder": "GARMAN HOMES, LLC",
     "projects": 18,
     "valuation": 4588700.0,
@@ -393,14 +404,14 @@
     ]
   },
   {
-    "builder": "Dream Finders Homes",
+    "builder": "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)",
     "projects": 17,
-    "valuation": 4726399.589999999,
+    "valuation": 4643429.58,
     "jurisdictions": [
-      "Raleigh"
+      "New Hanover County"
     ],
     "aliases": [
-      "Dream Finders Homes"
+      "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)"
     ]
   },
   {
@@ -447,17 +458,6 @@
     ],
     "aliases": [
       "Davidson Homes, LLC"
-    ]
-  },
-  {
-    "builder": "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)",
-    "projects": 16,
-    "valuation": 4643429.58,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)"
     ]
   },
   {
@@ -987,6 +987,17 @@
     ]
   },
   {
+    "builder": "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)",
+    "projects": 7,
+    "valuation": 1521009.39,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)"
+    ]
+  },
+  {
     "builder": "KB HOME, RALEIGH-DURHAM LLC",
     "projects": 7,
     "valuation": 2478784.0,
@@ -1163,17 +1174,6 @@
     ]
   },
   {
-    "builder": "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)",
-    "projects": 5,
-    "valuation": 1143927.88,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)"
-    ]
-  },
-  {
     "builder": "KIRK PIGFORD HOMES LLC (B) (LIC# 66732)",
     "projects": 5,
     "valuation": 2343772.79,
@@ -1204,17 +1204,6 @@
     ],
     "aliases": [
       "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
-    ]
-  },
-  {
-    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
-    "projects": 5,
-    "valuation": 942353.49,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Logan Developers, Inc/Brookfield Branch, Inc"
     ]
   },
   {
@@ -1259,19 +1248,6 @@
     ],
     "aliases": [
       "R&K Cleaning and restoration Inc. AKA Knapp Construction"
-    ]
-  },
-  {
-    "builder": "Rete Construction Inc",
-    "projects": 5,
-    "valuation": 873103.1700000002,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "Rete Construction Inc",
-      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -1454,7 +1430,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.1700000002,
+    "valuation": 1648213.17,
     "jurisdictions": [
       "Pender County"
     ],
@@ -1539,6 +1515,19 @@
     "aliases": [
       "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
       "Monteith Construction Corp."
+    ]
+  },
+  {
+    "builder": "Rete Construction Inc",
+    "projects": 4,
+    "valuation": 712459.6200000001,
+    "jurisdictions": [
+      "New Hanover County",
+      "Pender County"
+    ],
+    "aliases": [
+      "Rete Construction Inc",
+      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -1792,6 +1781,28 @@
     ],
     "aliases": [
       "LEGACY CUSTOM HOMES"
+    ]
+  },
+  {
+    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
+    "projects": 3,
+    "valuation": 583434.47,
+    "jurisdictions": [
+      "Pender County"
+    ],
+    "aliases": [
+      "Logan Developers, Inc/Brookfield Branch, Inc"
+    ]
+  },
+  {
+    "builder": "LTB CONSTRUCTION LLC",
+    "projects": 3,
+    "valuation": 1952790.54,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "LTB CONSTRUCTION LLC"
     ]
   },
   {
@@ -2413,17 +2424,6 @@
     ]
   },
   {
-    "builder": "LTB CONSTRUCTION LLC",
-    "projects": 2,
-    "valuation": 1316008.02,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LTB CONSTRUCTION LLC"
-    ]
-  },
-  {
     "builder": "Mangum Design-Build, Inc.",
     "projects": 2,
     "valuation": 2143329.9,
@@ -2602,7 +2602,7 @@
   {
     "builder": "SCHMIDT CUSTOM BUILDERS, INC (LIC# 58046)",
     "projects": 2,
-    "valuation": 546928.11,
+    "valuation": 1296928.1099999999,
     "jurisdictions": [
       "New Hanover County"
     ],
@@ -5281,17 +5281,6 @@
     ],
     "aliases": [
       "REESE CONSTRUCTION LLC"
-    ]
-  },
-  {
-    "builder": "Reeves Custom Homes",
-    "projects": 1,
-    "valuation": 523315.19,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Reeves Custom Homes"
     ]
   },
   {
