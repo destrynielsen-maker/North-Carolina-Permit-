@@ -1561,6 +1561,26 @@
       "rank": 75
     },
     {
+      "builder": "HONDON LLC",
+      "aliases": [
+        "HONDON LLC"
+      ],
+      "permit_count": 17,
+      "valuation": 2329475.0,
+      "valued_permits": 17,
+      "jurisdictions": [
+        "Greensboro"
+      ],
+      "categories": {
+        "Single Family": 17
+      },
+      "last_issued_date": "2026-12-17",
+      "issued_last_30_days": 2,
+      "issued_last_90_days": 3,
+      "average_valuation": 137027.94,
+      "rank": 76
+    },
+    {
       "builder": "RAYNOR BUILDERS INC",
       "aliases": [
         "RAYNOR BUILDERS INC"
@@ -1578,7 +1598,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 3,
       "average_valuation": 264335.0,
-      "rank": 76
+      "rank": 77
     },
     {
       "builder": "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)",
@@ -1598,7 +1618,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 228785.58,
-      "rank": 77
+      "rank": 78
     },
     {
       "builder": "WEAVER HOMES INC.",
@@ -1618,7 +1638,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 338040.0,
-      "rank": 78
+      "rank": 79
     },
     {
       "builder": "McMurphy Homes",
@@ -1638,7 +1658,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 208449.88,
-      "rank": 79
+      "rank": 80
     },
     {
       "builder": "ALLURE HOMES, LLC",
@@ -1659,7 +1679,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 662467.52,
-      "rank": 80
+      "rank": 81
     },
     {
       "builder": "CHRISTIAN BROTHERS, INC",
@@ -1679,7 +1699,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 1766959.0,
-      "rank": 81
+      "rank": 82
     },
     {
       "builder": "Eastwood Construction Partners, LLC",
@@ -1699,7 +1719,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 307346.71,
-      "rank": 82
+      "rank": 83
     },
     {
       "builder": "Harbinger Homes, LLC",
@@ -1719,7 +1739,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 360973.33,
-      "rank": 83
+      "rank": 84
     },
     {
       "builder": "Jose Antonio Jaime Hernandez",
@@ -1739,7 +1759,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 275385.0,
-      "rank": 84
+      "rank": 85
     },
     {
       "builder": "Lauren Wellons White, LLC",
@@ -1759,7 +1779,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 340751.67,
-      "rank": 85
+      "rank": 86
     },
     {
       "builder": "LEGACY BUILDING CO., LLC",
@@ -1779,7 +1799,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 565000.0,
-      "rank": 86
+      "rank": 87
     },
     {
       "builder": "SCHUMACHER HOMES OF NC INC",
@@ -1799,7 +1819,7 @@
       "issued_last_30_days": 0,
       "issued_last_90_days": 3,
       "average_valuation": 426680.0,
-      "rank": 87
+      "rank": 88
     },
     {
       "builder": "Caruso Homes",
@@ -1819,7 +1839,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 552375.29,
-      "rank": 88
+      "rank": 89
     },
     {
       "builder": "SHORELINE HOME BUILDERS LLC (LIC# 106052)",
@@ -1839,7 +1859,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 541965.06,
-      "rank": 89
+      "rank": 90
     },
     {
       "builder": "2A Construction LLC",
@@ -1859,7 +1879,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 212500.0,
-      "rank": 90
+      "rank": 91
     },
     {
       "builder": "Clayton Properties Group, Inc DBA Mungo Homes",
@@ -1879,7 +1899,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 263100.0,
-      "rank": 91
+      "rank": 92
     },
     {
       "builder": "Eric Storey",
@@ -1899,7 +1919,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": null,
-      "rank": 92
+      "rank": 93
     },
     {
       "builder": "HHHunt Homes",
@@ -1919,7 +1939,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 503827.5,
-      "rank": 93
+      "rank": 94
     },
     {
       "builder": "IVEY CUSTOM BUILDERS LLC (LIC# 77240)",
@@ -1939,7 +1959,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 177236.03,
-      "rank": 94
+      "rank": 95
     },
     {
       "builder": "Kent Homes & Associates",
@@ -1959,7 +1979,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 647173.5,
-      "rank": 95
+      "rank": 96
     },
     {
       "builder": "ONSITE HOMES LLC",
@@ -1979,7 +1999,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": 248815.0,
-      "rank": 96
+      "rank": 97
     },
     {
       "builder": "Thomas W Harris General Contractor",
@@ -1999,7 +2019,7 @@
       "issued_last_30_days": 2,
       "issued_last_90_days": 2,
       "average_valuation": null,
-      "rank": 97
+      "rank": 98
     },
     {
       "builder": "HERRINGTON CLASSIC HOMES LLC T/A (B) (LIC# 68106)",
@@ -2021,26 +2041,6 @@
       "issued_last_30_days": 1,
       "issued_last_90_days": 2,
       "average_valuation": 232395.75,
-      "rank": 98
-    },
-    {
-      "builder": "HONDON LLC",
-      "aliases": [
-        "HONDON LLC"
-      ],
-      "permit_count": 16,
-      "valuation": 2199475.0,
-      "valued_permits": 16,
-      "jurisdictions": [
-        "Greensboro"
-      ],
-      "categories": {
-        "Single Family": 16
-      },
-      "last_issued_date": "2026-12-11",
-      "issued_last_30_days": 1,
-      "issued_last_90_days": 2,
-      "average_valuation": 137467.19,
       "rank": 99
     },
     {

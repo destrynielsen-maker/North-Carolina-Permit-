@@ -417,6 +417,17 @@
     ]
   },
   {
+    "builder": "HONDON LLC",
+    "projects": 17,
+    "valuation": 2329475.0,
+    "jurisdictions": [
+      "Greensboro"
+    ],
+    "aliases": [
+      "HONDON LLC"
+    ]
+  },
+  {
     "builder": "Weekley Homes, LLC T/A",
     "projects": 17,
     "valuation": 7367995.0,
@@ -447,17 +458,6 @@
     ],
     "aliases": [
       "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)"
-    ]
-  },
-  {
-    "builder": "HONDON LLC",
-    "projects": 16,
-    "valuation": 2199475.0,
-    "jurisdictions": [
-      "Greensboro"
-    ],
-    "aliases": [
-      "HONDON LLC"
     ]
   },
   {

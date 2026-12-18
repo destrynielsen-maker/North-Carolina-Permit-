@@ -3,7 +3,7 @@
   "sources": [
     {
       "source": "Raleigh",
-      "checked_utc": "2026-12-18T00:36:54.949584+00:00",
+      "checked_utc": "2026-12-18T06:26:32.796901+00:00",
       "scanned": 2907,
       "qualified": 739,
       "newest_raw_issue_date": "2026-12-15",
@@ -61,7 +61,7 @@
     },
     {
       "source": "New Hanover County",
-      "checked_utc": "2026-12-18T00:36:54.949584+00:00",
+      "checked_utc": "2026-12-18T06:26:32.796901+00:00",
       "scanned": 21229,
       "qualified": 801,
       "newest_raw_issue_date": "2026-12-15",
@@ -126,16 +126,16 @@
     },
     {
       "source": "Greensboro",
-      "checked_utc": "2026-12-18T00:36:54.949584+00:00",
-      "scanned": 3597,
-      "qualified": 889,
-      "newest_raw_issue_date": "2026-12-16",
+      "checked_utc": "2026-12-18T06:26:32.796901+00:00",
+      "scanned": 3601,
+      "qualified": 890,
+      "newest_raw_issue_date": "2026-12-17",
       "upstream_data_edit_date": null,
       "work_types": {
-        "Int/Ext Alteration": 1370,
-        "New Construction": 1007,
+        "Int/Ext Alteration": 1372,
+        "New Construction": 1008,
         "Miscellaneous": 353,
-        "Addition": 219,
+        "Addition": 220,
         "Int/Ext Demolition": 121,
         "Deck": 104,
         "Reroof": 103,
@@ -149,9 +149,9 @@
       },
       "permit_types": {
         "Int/Ext Alteration One Family Residence": 850,
-        "New Construction One Family Residence": 539,
+        "New Construction One Family Residence": 540,
         "New Construction Townhouse": 255,
-        "Addition One Family Residence": 203,
+        "Addition One Family Residence": 204,
         "Int/Ext Alteration Business": 200,
         "Miscellaneous Sign": 166,
         "Miscellaneous ABC": 117,
@@ -165,12 +165,12 @@
         "Repair One Family Residence": 44
       },
       "statuses": {
-        "Issued                                                      ": 1813,
-        "Final Inspection Made                                       ": 1784
+        "Issued                                                      ": 1806,
+        "Final Inspection Made                                       ": 1795
       },
       "rejection_reasons": {
-        "excluded_work_or_trade": 2393,
-        "no_explicit_new_construction": 267,
+        "excluded_work_or_trade": 2395,
+        "no_explicit_new_construction": 268,
         "missing_building_category": 48
       }
     },
@@ -383,7 +383,7 @@
     },
     {
       "source": "Onslow County",
-      "checked_utc": "2026-12-18T00:36:54.949584+00:00",
+      "checked_utc": "2026-12-18T06:26:32.796901+00:00",
       "scanned": 15,
       "qualified": 13,
       "screened_input_rows": 13,
@@ -406,7 +406,7 @@
     },
     {
       "source": "Holly Springs",
-      "checked_utc": "2026-12-18T00:36:54.949584+00:00",
+      "checked_utc": "2026-12-18T06:26:32.796901+00:00",
       "scanned": 1136,
       "qualified": 0,
       "screened_input_rows": 0,
