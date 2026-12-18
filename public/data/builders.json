@@ -930,6 +930,19 @@
     ]
   },
   {
+    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
+    "projects": 7,
+    "valuation": 3329568.0,
+    "jurisdictions": [
+      "Durham City and County",
+      "Union County"
+    ],
+    "aliases": [
+      "EPCON COMMUNITIES CAROLINAS LLC",
+      "Epcon Communities Carolinas, LLC"
+    ]
+  },
+  {
     "builder": "Family Building Company, LLC",
     "projects": 7,
     "valuation": 1804278.0,
@@ -1037,17 +1050,6 @@
     ],
     "aliases": [
       "CAPE FEAR HABITAT FOR HUMANITY INC (B) (LIC# 46532)"
-    ]
-  },
-  {
-    "builder": "EPCON COMMUNITIES CAROLINAS LLC",
-    "projects": 6,
-    "valuation": 3329568.0,
-    "jurisdictions": [
-      "Durham City and County"
-    ],
-    "aliases": [
-      "EPCON COMMUNITIES CAROLINAS LLC"
     ]
   },
   {
@@ -1169,17 +1171,6 @@
     ],
     "aliases": [
       "JOHNSON CUSTOM BUILDERS LLC (LIC#82124)"
-    ]
-  },
-  {
-    "builder": "KH Carolinas Homes, LLC",
-    "projects": 5,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "KH Carolinas Homes, LLC"
     ]
   },
   {
@@ -4545,6 +4536,17 @@
     ]
   },
   {
+    "builder": "J.R. Gettys Construction Co., Inc",
+    "projects": 1,
+    "valuation": 0,
+    "jurisdictions": [
+      "Union County"
+    ],
+    "aliases": [
+      "J.R. Gettys Construction Co., Inc"
+    ]
+  },
+  {
     "builder": "Jacob Wells",
     "projects": 1,
     "valuation": 300256.0,
@@ -5048,17 +5050,6 @@
     ],
     "aliases": [
       "NELLA CONSTRUCTORS INC"
-    ]
-  },
-  {
-    "builder": "NewPath Properties, Inc.",
-    "projects": 1,
-    "valuation": 0,
-    "jurisdictions": [
-      "Union County"
-    ],
-    "aliases": [
-      "NewPath Properties, Inc."
     ]
   },
   {
