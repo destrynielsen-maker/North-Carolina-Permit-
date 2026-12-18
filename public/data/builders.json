@@ -1,8 +1,8 @@
 [
   {
     "builder": "CLAYTON PROPERTIES GROUP INC (LIC# 81396)",
-    "projects": 233,
-    "valuation": 70211655.88000004,
+    "projects": 232,
+    "valuation": 69717430.88000004,
     "jurisdictions": [
       "Harnett County",
       "New Hanover County"
@@ -60,9 +60,22 @@
     ]
   },
   {
+    "builder": "STANLEY MARTIN HOMES LLC",
+    "projects": 138,
+    "valuation": 36965474.84,
+    "jurisdictions": [
+      "Greensboro",
+      "Raleigh"
+    ],
+    "aliases": [
+      "STANLEY MARTIN HOMES LLC",
+      "Stanley Martin Homes, LLC"
+    ]
+  },
+  {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
-    "projects": 139,
-    "valuation": 47557038.879999995,
+    "projects": 136,
+    "valuation": 46333641.879999995,
     "jurisdictions": [
       "Burlington",
       "Durham City and County",
@@ -77,22 +90,9 @@
     ]
   },
   {
-    "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 138,
-    "valuation": 36965474.84,
-    "jurisdictions": [
-      "Greensboro",
-      "Raleigh"
-    ],
-    "aliases": [
-      "STANLEY MARTIN HOMES LLC",
-      "Stanley Martin Homes, LLC"
-    ]
-  },
-  {
     "builder": "D.R. Horton, Inc. T/A Emerald Homes",
-    "projects": 122,
-    "valuation": 38304303.45000001,
+    "projects": 121,
+    "valuation": 37873896.45000001,
     "jurisdictions": [
       "Durham City and County",
       "Raleigh"
@@ -115,21 +115,9 @@
     ]
   },
   {
-    "builder": "KB Home Raleigh-Durham Inc.",
-    "projects": 60,
-    "valuation": 20364067.59,
-    "jurisdictions": [
-      "Harnett County",
-      "Raleigh"
-    ],
-    "aliases": [
-      "KB Home Raleigh-Durham Inc."
-    ]
-  },
-  {
     "builder": "MATTAMY HOMES LLC",
-    "projects": 59,
-    "valuation": 22346040.0,
+    "projects": 62,
+    "valuation": 23476835.0,
     "jurisdictions": [
       "Garner",
       "Harnett County"
@@ -137,6 +125,18 @@
     "aliases": [
       "MATTAMY HOMES LLC",
       "Mattamy Homes LLC"
+    ]
+  },
+  {
+    "builder": "KB Home Raleigh-Durham Inc.",
+    "projects": 61,
+    "valuation": 20744867.59,
+    "jurisdictions": [
+      "Harnett County",
+      "Raleigh"
+    ],
+    "aliases": [
+      "KB Home Raleigh-Durham Inc."
     ]
   },
   {
@@ -269,8 +269,8 @@
   },
   {
     "builder": "Adams Homes AEC, LLC",
-    "projects": 26,
-    "valuation": 13172345.0,
+    "projects": 25,
+    "valuation": 12574430.0,
     "jurisdictions": [
       "Harnett County"
     ],
@@ -404,6 +404,17 @@
     ]
   },
   {
+    "builder": "Weekley Homes, LLC T/A",
+    "projects": 18,
+    "valuation": 7840850.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Weekley Homes, LLC T/A"
+    ]
+  },
+  {
     "builder": "HALLMARK BUILDING CORPORATION, T/A (B) (LIC#67549)",
     "projects": 17,
     "valuation": 4643429.58,
@@ -436,17 +447,6 @@
     ],
     "aliases": [
       "HONDON LLC"
-    ]
-  },
-  {
-    "builder": "Weekley Homes, LLC T/A",
-    "projects": 17,
-    "valuation": 7367995.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Weekley Homes, LLC T/A"
     ]
   },
   {
@@ -541,17 +541,6 @@
     ]
   },
   {
-    "builder": "Drees Homes",
-    "projects": 14,
-    "valuation": 9000045.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "Drees Homes"
-    ]
-  },
-  {
     "builder": "M I HOMES OF RALEIGH",
     "projects": 14,
     "valuation": 4252002.4,
@@ -628,6 +617,17 @@
     ],
     "aliases": [
       "Ryan Homes and/or NV Homes NVR, Inc."
+    ]
+  },
+  {
+    "builder": "Drees Homes",
+    "projects": 12,
+    "valuation": 7678665.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "Drees Homes"
     ]
   },
   {
@@ -1086,6 +1086,17 @@
     ]
   },
   {
+    "builder": "Pulte Homes",
+    "projects": 6,
+    "valuation": 1073500.0,
+    "jurisdictions": [
+      "Leland"
+    ],
+    "aliases": [
+      "Pulte Homes"
+    ]
+  },
+  {
     "builder": "SMG PRECISION PROPERTIES LLC",
     "projects": 6,
     "valuation": 2760335.0,
@@ -1226,17 +1237,6 @@
     ],
     "aliases": [
       "NVR dba Ryan Homes"
-    ]
-  },
-  {
-    "builder": "Pulte Homes",
-    "projects": 5,
-    "valuation": 872500.0,
-    "jurisdictions": [
-      "Leland"
-    ],
-    "aliases": [
-      "Pulte Homes"
     ]
   },
   {
@@ -1430,7 +1430,7 @@
   {
     "builder": "Cross RoadsConstruction, Inc.",
     "projects": 4,
-    "valuation": 1648213.17,
+    "valuation": 1648213.1700000002,
     "jurisdictions": [
       "Pender County"
     ],
@@ -2696,6 +2696,17 @@
     ],
     "aliases": [
       "Thomas W Harris General Contractor"
+    ]
+  },
+  {
+    "builder": "TM Homes, LLC",
+    "projects": 2,
+    "valuation": 1340085.0,
+    "jurisdictions": [
+      "Harnett County"
+    ],
+    "aliases": [
+      "TM Homes, LLC"
     ]
   },
   {
@@ -5864,17 +5875,6 @@
     ],
     "aliases": [
       "TINSLEY CONSTRUCTION & BUILDING IMPROVEM (BRIGHTWATER BUILDERS)*"
-    ]
-  },
-  {
-    "builder": "TM Homes, LLC",
-    "projects": 1,
-    "valuation": 934695.0,
-    "jurisdictions": [
-      "Harnett County"
-    ],
-    "aliases": [
-      "TM Homes, LLC"
     ]
   },
   {
