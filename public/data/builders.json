@@ -29,8 +29,8 @@
   },
   {
     "builder": "LENNAR CAROLINAS LLC",
-    "projects": 167,
-    "valuation": 58064040.56,
+    "projects": 168,
+    "valuation": 58540548.68,
     "jurisdictions": [
       "Durham City and County",
       "Garner",
@@ -450,6 +450,18 @@
     ]
   },
   {
+    "builder": "TM BTR OF CAROLINAS, LLC",
+    "projects": 17,
+    "valuation": 6072858.66,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "TM BTR OF CAROLINAS, LLC",
+      "TM BTR of Carolinas, LLC"
+    ]
+  },
+  {
     "builder": "Davidson Homes, LLC",
     "projects": 16,
     "valuation": 6241845.0,
@@ -482,18 +494,6 @@
     "aliases": [
       "ROBUCK HOMES TRIANGLE LLC",
       "ROBUCK HOMES TRIANGLE LLC (B) (LIC# 57083)"
-    ]
-  },
-  {
-    "builder": "TM BTR OF CAROLINAS, LLC",
-    "projects": 16,
-    "valuation": 5659535.640000001,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "TM BTR OF CAROLINAS, LLC",
-      "TM BTR of Carolinas, LLC"
     ]
   },
   {
@@ -628,6 +628,17 @@
     ],
     "aliases": [
       "Drees Homes"
+    ]
+  },
+  {
+    "builder": "HABITAT FOR HUMANITY OF WAKE COUNTY",
+    "projects": 12,
+    "valuation": 1947353.44,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "HABITAT FOR HUMANITY OF WAKE COUNTY"
     ]
   },
   {
@@ -851,19 +862,6 @@
     ]
   },
   {
-    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
-    "projects": 8,
-    "valuation": 3799056.95,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "HARDISON BUILDING INC (B) (LIC# 38799)",
-      "Hardison Building, Inc"
-    ]
-  },
-  {
     "builder": "Legacy Custom Homes NC, Inc",
     "projects": 8,
     "valuation": 4556878.59,
@@ -965,14 +963,14 @@
     ]
   },
   {
-    "builder": "HABITAT FOR HUMANITY OF WAKE COUNTY",
+    "builder": "HARDISON BUILDING INC (B) (LIC# 38799)",
     "projects": 7,
-    "valuation": 1127796.46,
+    "valuation": 3578630.56,
     "jurisdictions": [
-      "Raleigh"
+      "New Hanover County"
     ],
     "aliases": [
-      "HABITAT FOR HUMANITY OF WAKE COUNTY"
+      "HARDISON BUILDING INC (B) (LIC# 38799)"
     ]
   },
   {
@@ -1207,17 +1205,6 @@
     ]
   },
   {
-    "builder": "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)",
-    "projects": 5,
-    "valuation": 1188926.2,
-    "jurisdictions": [
-      "New Hanover County"
-    ],
-    "aliases": [
-      "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
-    ]
-  },
-  {
     "builder": "Meritage Homes",
     "projects": 5,
     "valuation": 2189668.7600000002,
@@ -1428,17 +1415,6 @@
     ]
   },
   {
-    "builder": "Cross RoadsConstruction, Inc.",
-    "projects": 4,
-    "valuation": 1648213.1700000002,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Cross RoadsConstruction, Inc."
-    ]
-  },
-  {
     "builder": "DJF BUILDERS, INC.",
     "projects": 4,
     "valuation": 3886855.0700000003,
@@ -1483,6 +1459,17 @@
     ]
   },
   {
+    "builder": "LTB CONSTRUCTION LLC",
+    "projects": 4,
+    "valuation": 3370910.76,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "LTB CONSTRUCTION LLC"
+    ]
+  },
+  {
     "builder": "MCKINNEY AND SONS CONST LLC",
     "projects": 4,
     "valuation": 818100.0,
@@ -1515,19 +1502,6 @@
     "aliases": [
       "MONTEITH CONSTRUCTION CORP (B) (LIC# 43319)",
       "Monteith Construction Corp."
-    ]
-  },
-  {
-    "builder": "Rete Construction Inc",
-    "projects": 4,
-    "valuation": 712459.6200000001,
-    "jurisdictions": [
-      "New Hanover County",
-      "Pender County"
-    ],
-    "aliases": [
-      "Rete Construction Inc",
-      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -1784,28 +1758,6 @@
     ]
   },
   {
-    "builder": "Logan Developers, Inc/Brookfield Branch, Inc",
-    "projects": 3,
-    "valuation": 583434.47,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Logan Developers, Inc/Brookfield Branch, Inc"
-    ]
-  },
-  {
-    "builder": "LTB CONSTRUCTION LLC",
-    "projects": 3,
-    "valuation": 1952790.54,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "LTB CONSTRUCTION LLC"
-    ]
-  },
-  {
     "builder": "McKee Homes LLC",
     "projects": 3,
     "valuation": 2520320.0,
@@ -1880,6 +1832,17 @@
     ],
     "aliases": [
       "RAYNOR BUILDERS INC"
+    ]
+  },
+  {
+    "builder": "RETE CONSTRUCTION INC (B) (LIC# 83556)",
+    "projects": 3,
+    "valuation": 542957.67,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "RETE CONSTRUCTION INC (B) (LIC# 83556)"
     ]
   },
   {
@@ -2182,6 +2145,17 @@
     ]
   },
   {
+    "builder": "EXETER BUILDING COMPANY",
+    "projects": 2,
+    "valuation": 2737789.14,
+    "jurisdictions": [
+      "Raleigh"
+    ],
+    "aliases": [
+      "EXETER BUILDING COMPANY"
+    ]
+  },
+  {
     "builder": "Fargo Construction Partners, LLC",
     "projects": 2,
     "valuation": 641020.0,
@@ -2399,6 +2373,17 @@
     ],
     "aliases": [
       "Leo Construction and Development LLC (GC) (LIC#108263)"
+    ]
+  },
+  {
+    "builder": "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)",
+    "projects": 2,
+    "valuation": 670122.04,
+    "jurisdictions": [
+      "New Hanover County"
+    ],
+    "aliases": [
+      "LEWIS COASTAL HOMES AND RENOVATIONS LLC (B) (LIC# 87899)"
     ]
   },
   {
@@ -2927,17 +2912,6 @@
     ],
     "aliases": [
       "America's Home Place of Fayettville LLC"
-    ]
-  },
-  {
-    "builder": "American Homesmith NC, LLC GC",
-    "projects": 1,
-    "valuation": 337800.51,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "American Homesmith NC, LLC GC"
     ]
   },
   {
@@ -3601,17 +3575,6 @@
     ]
   },
   {
-    "builder": "Christian Hart Custom Homes, Inc.,",
-    "projects": 1,
-    "valuation": 442594.19,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Christian Hart Custom Homes, Inc.,"
-    ]
-  },
-  {
     "builder": "Christopher M. Helms",
     "projects": 1,
     "valuation": 0,
@@ -3799,17 +3762,6 @@
     ]
   },
   {
-    "builder": "Cypress Lake LLC",
-    "projects": 1,
-    "valuation": 502661.12,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Cypress Lake LLC"
-    ]
-  },
-  {
     "builder": "D. B. Little Custom Homes, Inc.",
     "projects": 1,
     "valuation": 0,
@@ -3895,17 +3847,6 @@
     ],
     "aliases": [
       "Done Right the First Time Contractors - Troy Anthony White"
-    ]
-  },
-  {
-    "builder": "DR Horton",
-    "projects": 1,
-    "valuation": 346178.81,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "DR Horton"
     ]
   },
   {
@@ -4052,17 +3993,6 @@
     ]
   },
   {
-    "builder": "EXETER BUILDING COMPANY",
-    "projects": 1,
-    "valuation": 1182202.8,
-    "jurisdictions": [
-      "Raleigh"
-    ],
-    "aliases": [
-      "EXETER BUILDING COMPANY"
-    ]
-  },
-  {
     "builder": "F2 CONSTRUCTION & DEV LLC",
     "projects": 1,
     "valuation": 165000.0,
@@ -4148,17 +4078,6 @@
     ],
     "aliases": [
       "GALLERY BUILDERS, LLC"
-    ]
-  },
-  {
-    "builder": "Gannon Building Group, LLC",
-    "projects": 1,
-    "valuation": 908936.85,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Gannon Building Group, LLC"
     ]
   },
   {
@@ -4896,17 +4815,6 @@
     ],
     "aliases": [
       "LYNNDALE, INC. ((GC) LIC # 11727)"
-    ]
-  },
-  {
-    "builder": "M & E Home Solutions",
-    "projects": 1,
-    "valuation": 269011.94,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "M & E Home Solutions"
     ]
   },
   {
@@ -6128,17 +6036,6 @@
     ],
     "aliases": [
       "W. H. Bass, Inc."
-    ]
-  },
-  {
-    "builder": "Wallace Carpentry Inc.",
-    "projects": 1,
-    "valuation": 275541.44,
-    "jurisdictions": [
-      "Pender County"
-    ],
-    "aliases": [
-      "Wallace Carpentry Inc."
     ]
   },
   {
