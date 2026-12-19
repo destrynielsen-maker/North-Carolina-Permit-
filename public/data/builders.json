@@ -14,8 +14,8 @@
   },
   {
     "builder": "D R HORTON, INC",
-    "projects": 213,
-    "valuation": 44951640.0,
+    "projects": 212,
+    "valuation": 44771265.0,
     "jurisdictions": [
       "Greensboro",
       "Greenville",
@@ -60,19 +60,6 @@
     ]
   },
   {
-    "builder": "STANLEY MARTIN HOMES LLC",
-    "projects": 138,
-    "valuation": 36965474.84,
-    "jurisdictions": [
-      "Greensboro",
-      "Raleigh"
-    ],
-    "aliases": [
-      "STANLEY MARTIN HOMES LLC",
-      "Stanley Martin Homes, LLC"
-    ]
-  },
-  {
     "builder": "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
     "projects": 136,
     "valuation": 46333641.879999995,
@@ -87,6 +74,19 @@
       "PULTE HOME COMPANY LLC (B) (LIC# 19311)",
       "PULTE HOME COMPANY, LLC",
       "Pulte Home Company, LLC"
+    ]
+  },
+  {
+    "builder": "STANLEY MARTIN HOMES LLC",
+    "projects": 134,
+    "valuation": 36118134.84,
+    "jurisdictions": [
+      "Greensboro",
+      "Raleigh"
+    ],
+    "aliases": [
+      "STANLEY MARTIN HOMES LLC",
+      "Stanley Martin Homes, LLC"
     ]
   },
   {
